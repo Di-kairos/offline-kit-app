@@ -14,3 +14,5 @@ store/screenshots/
 store/review/
 *.zim
 *.gguf
+.build/
+.swiftpm/

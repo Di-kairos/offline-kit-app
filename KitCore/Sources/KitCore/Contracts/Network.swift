@@ -1,0 +1,41 @@
+// Контракт: куда приложение ходит само и что открывает по ссылке (SPEC §5, §6 п. 2, §7).
+import Foundation
+
+public enum NetworkPolicy {
+    /// Каталог моделей и архивов. ASSUMPTION: отдельный публичный репо-сайт по образцу notebook-pdf
+    /// (`di-kairos.github.io/notebook-pdf-site`); имя меняется вместе с названием продукта до Pack 6.
+    public static let catalogURL = URL(string: "https://di-kairos.github.io/offline-kit-site/catalog/v1/catalog.json")!
+    public static let opdsEntriesURL = URL(string: "https://opds.library.kiwix.org/catalog/v2/entries")!
+    /// meta4 — только отсюда, и конечный адрес после переходов тоже отсюда (D-002, факт D-003: download → lb).
+    public static let meta4Hosts: Set<String> = ["download.kiwix.org", "lb.download.kiwix.org"]
+    public static let maxRedirects = 5
+    /// Хосты внешних ссылок, которые открывает пользователь. Только https.
+    public static let userLinkHosts: Set<String> = [
+        "huggingface.co", "lmstudio.ai", "apps.apple.com", "organicmaps.app",
+        "library.kiwix.org", "browse.library.kiwix.org", "kiwix.org",
+    ]
+
+    /// Можно ли идти по этому адресу при загрузке. Проверяется на исходном адресе и на КАЖДОМ переходе.
+    /// Только https, не локальные адреса (localhost, *.local, частные и link-local IPv4, любые IPv6-литералы).
+    /// ponytail: имя, которое резолвится в частный адрес (DNS rebinding), не ловим; доверие к данным даёт SHA-256 от Kiwix,
+    /// а скачиваем только .zim — исполнять нечего. Ловить на уровне сокета — если появится вход для чужих адресов.
+    public static func isAllowedDownloadHop(_ url: URL?) -> Bool {
+        guard let url, url.scheme == "https", let host = url.host?.lowercased(), !host.isEmpty else { return false }
+        if host == "localhost" || host.hasSuffix(".local") || host.hasSuffix(".localhost") { return false }
+        if host.contains(":") { return false }   // IPv6-литерал
+        let octets = host.split(separator: ".").compactMap { UInt8($0) }
+        if octets.count == 4, host.allSatisfy({ $0.isNumber || $0 == "." }) {
+            switch (octets[0], octets[1]) {
+            case (0, _), (10, _), (127, _), (169, 254), (192, 168): return false
+            case (172, 16...31): return false
+            case (100, 64...127): return false   // CGNAT
+            default: return true
+            }
+        }
+        return true
+    }
+
+    public static func isAllowedUserLink(_ url: URL) -> Bool {
+        url.scheme == "https" && userLinkHosts.contains(url.host?.lowercased() ?? "")
+    }
+}
