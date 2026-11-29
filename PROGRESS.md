@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "50cffeb"
+head: "c6e35e5"
 tests: "n/a (кода нет)"
 last_session: 00
 last_reviewed: 2026-11-29
@@ -32,4 +32,4 @@ next_actions:
 
 ## Текущее состояние
 S00 (2026-11-29): фундамент, спецификация и план сборки после аудита Codex (D-002); кода нет.
-HEAD `50cffeb` (docs: spec and build plan after Codex audit (D-002)).
+HEAD `c6e35e5` (docs: Codex second pass — Pack 0 approved, contract leftovers listed).
