@@ -12,10 +12,11 @@
 справочники Kiwix скачать под выбранный объём; списки «что иметь офлайн» — музыка, классика, фильмы, книги.
 **Не является:** чатом с моделью (это Locally AI, LM Studio) и читалкой Kiwix — приложение планирует и скачивает ZIM,
 читают и запускают другие программы.
-**Обещание:** ничего не уходит с устройства — без облака, аккаунтов и телеметрии (позиционирование как у paranoid-tools).
+**Обещание:** характеристики Mac никуда не отправляются; своей аналитики, аккаунтов и телеметрии нет (позиционирование
+как у paranoid-tools). Точная формулировка и список соединений — `docs/SPEC.md` §7.
 **Списки медиа — только названия произведений**, без источников скачивания. Списки свои или из открытых данных
 (Wikidata, MusicBrainz — CC0); чужие подборки целиком не копируем.
-**Цена:** бесплатная загрузка + разовая покупка внутри (niche-lab D-023); граница и цена — `docs/SPEC.md` §7.
+**Цена:** бесплатная загрузка + разовая покупка внутри (niche-lab D-023); граница и цена — `docs/SPEC.md` §8.
 **Откуда:** niche-lab `/Volumes/X10 Pro/NEW PROJECTS/` — D-026, D-027, `01-directions/offline-kit.data/CHECK.md`,
 `02-experiments/offline-kit-app/PLAN.md`.
 **Контент:** публичный гайд Di-kairos `/Volumes/X10 Pro/projects/offline-kit/` (таблица «память → модель», `full-kit.md`,
@@ -28,18 +29,21 @@
 
 - Xcode, Swift 6, SwiftUI multiplatform (macOS сначала, iOS вторым шагом), `project.yml` → `xcodegen generate`.
 - Железо: `sysctl` (`hw.memsize`, `machdep.cpu.brand_string`), свободное место — `volumeAvailableCapacityForImportantUsage`.
-- Каталоги: Kiwix OPDS `library.kiwix.org/catalog/v2/entries` (размеры ZIM), каталог моделей — свой JSON на GitHub Pages.
+  Обязательные данные скана — память, архитектура, ёмкость; названия — по возможности.
+- Каталоги: Kiwix OPDS `opds.library.kiwix.org/catalog/v2/entries`, выпуск и SHA-256 — из `.meta4` на `download.kiwix.org`;
+  каталог моделей — свой JSON на GitHub Pages.
 - Образец подписи, выкладки и support-страницы: `/Volumes/X10 Pro/projects/notebook-pdf/` (`site/`, `store/`).
 - Bundle id: `com.dikairos.<name>` после выбора названия.
 
 ## 2. Scope MVP (заморожен до первого доллара)
 
-Полностью — `docs/SPEC.md` §3. Сборка — 3–5 дней (niche-lab D-015). Не делаем: Telegram-бот, веб, Windows, запуск
+Полностью — `docs/SPEC.md` §3. Сборка — 7 рабочих дней в четыре сессии, `docs/PLAN.md`. Не делаем: Telegram-бот, веб, Windows, запуск
 моделей внутри приложения, источники скачивания медиа, аккаунты.
 
 ## 3. Правила
 
-- `docs/SPEC.md` — единственная живая спецификация.
+- `docs/SPEC.md` — единственная живая спецификация. Загрузчик — строго по SPEC §6.
+- В каталог Kiwix — только архивы с лицензией, разрешающей коммерческое использование (iFixit — нет, D-002).
 - App Review 4.2: приложение не должно быть «списком ссылок» — скан железа, раскладка диска и загрузка ZIM обязательны в MVP.
 - Название — без чужих товарных знаков (Kiwix, Wikipedia, LM Studio, Ollama — только в описании как совместимость);
   коллизии в MAS проверить до первой строки кода.
@@ -49,5 +53,5 @@
 
 ## 4. Навигация
 
-- `PROGRESS.md` — состояние · `DECISIONS.md` — D-XXX · `docs/SPEC.md` — спецификация · `docs/sessions/` — kickoff/отчёты
+- `PROGRESS.md` — состояние · `DECISIONS.md` — D-XXX · `docs/SPEC.md` — спецификация · `docs/PLAN.md` — план сборки · `docs/sessions/` — kickoff/отчёты
 - niche-lab: `/Volumes/X10 Pro/NEW PROJECTS/` — рамка, проверка идеи, выдача стора
