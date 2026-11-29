@@ -36,7 +36,7 @@ KitCore/                 локальный Swift-пакет без UI; `swift t
   Sources/KitCore/Download/   загрузка по SPEC §6
   Tests/KitCoreTests/         + Fixtures/
 App/                     SwiftUI: экраны, PurchaseStore (StoreKit 2), ресурсы, строки, PrivacyInfo
-catalog/                 models.json, kiwix.json, lists/*.json — источник каталога
+catalog/                 catalog.json (models + kiwix), lists/*.json — источник каталога
 tools/                   build_lists.py (Wikidata), kiwix_check.py
 spike/                   Pack 0, в сборку не входит
 store/ site/             Pack 6, по образцу ../notebook-pdf
@@ -83,7 +83,7 @@ store/ site/             Pack 6, по образцу ../notebook-pdf
 | Задача | Папка | Проверка |
 |---|---|---|
 | 1a Hardware + Planner | `Hardware/`, `Planner/` | фикстуры: 8/16/24/32/64/96/128 ГБ, Intel, FAT32, бюджет ноль и меньше минимума, модель ровно в бюджет, равный `rank`, ручная правка не влезает, нет архива на языке |
-| 1b Catalog | `Catalog/`, `catalog/models.json`, `catalog/kiwix.json` | битый JSON; валидный, но неверный (дубли id, отрицательный размер, цикл вариантов) → последняя исправная копия; ссылка вне белого списка |
+| 1b Catalog | `Catalog/`, `catalog/catalog.json` | битый JSON; валидный, но неверный (дубли id, отрицательный размер, цикл вариантов) → последняя исправная копия; ссылка вне белого списка |
 | 1c Kiwix | `Kiwix/` | сохранённые ответы OPDS и meta4 из `Fixtures/`: несколько выпусков, нет суммы; нет сети → снимок |
 | 1d Download | `Download/` | локальный HTTP-сервер в тесте: обрыв и докачка, `200` на Range, `416`, смена размера, неверная сумма, нет места, чужой файл с тем же именем |
 
@@ -94,8 +94,8 @@ store/ site/             Pack 6, по образцу ../notebook-pdf
 | Задача | Результат | Проверка |
 |---|---|---|
 | 2a Списки | `tools/build_lists.py` + снимок ответа Wikidata + `catalog/lists/{music,classical,films,books}.json`, по 50–100 строк | из сохранённого снимка скрипт даёт тот же файл; у каждой строки QID |
-| 2b Архивы | `tools/kiwix_check.py` + отчёт по набору `kiwix.json` | каждое имя найдено в OPDS, у выпуска есть meta4 с SHA-256, лицензия записана и разрешает коммерческое использование |
-| 2c Модели | проверка строк `models.json` | страница Hugging Face открывается, лицензия и `gated` записаны, размер совпадает |
+| 2b Архивы | `tools/kiwix_check.py` + отчёт по разделу `kiwix` в `catalog.json` | каждое имя найдено в OPDS, у выпуска есть meta4 с SHA-256, лицензия записана и разрешает коммерческое использование |
+| 2c Модели | проверка раздела `models` в `catalog.json` | страница Hugging Face открывается, лицензия и `gated` записаны, размер совпадает |
 
 Opus проверяет выборочно 10 строк каждого списка руками. Финальные тексты — за Di-kairos.
 
