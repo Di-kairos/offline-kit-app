@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "e2a14a4"
+head: "50cffeb"
 tests: "n/a (кода нет)"
 last_session: 00
 last_reviewed: 2026-11-29
@@ -31,4 +31,5 @@ next_actions:
 План офлайн-набора под железо для Mac и iPhone. Продукт niche-lab (D-027). Спецификация — `docs/SPEC.md`.
 
 ## Текущее состояние
-S00 (2026-11-29): фундамент заложен, кода нет. HEAD `e2a14a4` (chore: project foundation from niche-lab D-027).
+S00 (2026-11-29): фундамент, спецификация и план сборки после аудита Codex (D-002); кода нет.
+HEAD `50cffeb` (docs: spec and build plan after Codex audit (D-002)).
