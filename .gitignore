@@ -1,0 +1,16 @@
+.claude/
+.env
+.env.*
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+graphify-out/
+tri-mozga-out/
+out/
+# Скриншоты, видео и скачанные ZIM/модели — бинарники, живут только на X10 (§7)
+store/screenshots/
+store/review/
+*.zim
+*.gguf
