@@ -8,7 +8,7 @@
 5. Контент каталога: `/Volumes/X10 Pro/projects/offline-kit/` (README — таблица «память → модель», `kiwix.txt`)
 
 ## Состояние на старт
-`main` `b303a79` (feat: Pack 0 — sandbox spike facts and KitCore contracts). `swift test --package-path KitCore` 4/4.
+`main` `60e9c10` (docs(sessions): S01 progress report); последний код — `b303a79` (feat: Pack 0 — sandbox spike facts and KitCore contracts). `swift test --package-path KitCore` 4/4.
 Pack 0 закрыт, стоп-гейт не сработал.
 
 ## Фокус S02 — Pack 1 + Pack 2
