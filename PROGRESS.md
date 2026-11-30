@@ -8,7 +8,7 @@ hosting: "Mac App Store (iOS вторым шагом); код только ло�
 head: "3340cc5"
 tests: "swift test KitCore 4/4"
 last_session: 01
-last_reviewed: 2026-11-29
+last_reviewed: 2026-11-30
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
