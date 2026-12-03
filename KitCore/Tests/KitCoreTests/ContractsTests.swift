@@ -44,3 +44,10 @@ private func vol(total: Bytes, free: Bytes) -> VolumeInfo {
     #expect(latestRelease(list, name: "wikipedia_ru_all", flavour: "mini") == nil)
     #expect(latestRelease(list, name: "other", flavour: "maxi") == nil)
 }
+
+@Test func unflavouredKiwixDecodesFromEmptyString() throws {
+    let json = #"{"name":"superuser.com_en_all","flavour":"","language":"eng","category":"howto","priority":1,"license":"CC BY-SA","rightsHolder":"SE","title":{"en":"a","ru":"a","uk":"a"},"snapshotSizeBytes":1}"#
+    let e = try JSONDecoder().decode(KiwixEntry.self, from: Data(json.utf8))
+    #expect(e.flavour == .none)
+    #expect(e.id == "superuser.com_en_all")
+}

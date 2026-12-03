@@ -351,7 +351,7 @@
   },
   {
    "name": "diy.stackexchange.com_en_all",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "howto",
    "priority": 21,
@@ -366,7 +366,7 @@
   },
   {
    "name": "electronics.stackexchange.com_en_all",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "howto",
    "priority": 22,
@@ -381,7 +381,7 @@
   },
   {
    "name": "superuser.com_en_all",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "howto",
    "priority": 23,
@@ -396,7 +396,7 @@
   },
   {
    "name": "apple.stackexchange.com_en_all",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "howto",
    "priority": 24,
@@ -576,7 +576,7 @@
   },
   {
    "name": "gutenberg_ru_all",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "rus",
    "category": "books",
    "priority": 41,
@@ -591,7 +591,7 @@
   },
   {
    "name": "gutenberg_en_lcc-r",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "books",
    "priority": 42,
@@ -606,7 +606,7 @@
   },
   {
    "name": "gutenberg_en_lcc-s",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "books",
    "priority": 43,
@@ -621,7 +621,7 @@
   },
   {
    "name": "gutenberg_en_lcc-t",
-   "flavour": "maxi",
+   "flavour": "",
    "language": "eng",
    "category": "books",
    "priority": 44,

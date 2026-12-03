@@ -40,8 +40,10 @@ public struct ModelEntry: Codable, Sendable, Equatable, Identifiable {
 
 public enum KiwixFlavour: String, Codable, Sendable, CaseIterable {
     case maxi, nopic, mini
-    /// Порядок отступления, когда полный вариант не влез (SPEC §4 п. 5).
-    public static let fallbackOrder: [KiwixFlavour] = [.maxi, .nopic, .mini]
+    /// Архив без вариантов: OPDS отдаёт пустой `<flavour>` (Stack Exchange, Gutenberg — факт 2026-12-03).
+    case none = ""
+    /// Порядок отступления, когда полный вариант не влез (SPEC §4 п. 5). `none` всегда один в группе.
+    public static let fallbackOrder: [KiwixFlavour] = [.maxi, .nopic, .mini, .none]
 }
 
 public enum KiwixCategory: String, Codable, Sendable { case medicine, wikipedia, howto, dictionary, books }
@@ -49,7 +51,8 @@ public enum KiwixCategory: String, Codable, Sendable { case medicine, wikipedia,
 /// Запись своего отбора. Ключ выпуска в OPDS — пара (`name`, `flavour`): OPDS отдаёт по одной свежей записи на пару
 /// (факт D-003). Группа вариантов — записи с одинаковым `name`.
 public struct KiwixEntry: Codable, Sendable, Equatable, Identifiable {
-    public var id: String { "\(name)/\(flavour.rawValue)" }
+    /// `name/flavour`; у архива без вариантов — просто `name`.
+    public var id: String { flavour == .none ? name : "\(name)/\(flavour.rawValue)" }
     /// Имя без варианта, вида `wikipedia_ru_all` (поле `<name>` в OPDS).
     public var name: String
     public var flavour: KiwixFlavour
