@@ -16,7 +16,7 @@
     "uk": "Легка версія універсальної моделі для Mac з пам'яттю 16 ГБ."
    },
    "runtime": "lmstudio",
-   "revision": "main",
+   "revision": "f45bda5639cf187cd5f127a5484813f5f1e3a6ad",
    "gated": false,
    "tested": null
   },
@@ -35,7 +35,7 @@
     "uk": "Та сама модель у повнішій 8-бітній збірці; підходить Mac з 24 ГБ."
    },
    "runtime": "lmstudio",
-   "revision": "main",
+   "revision": "f74b9a78b9c0347e0f765d9cce7ed08a80079f33",
    "gated": false,
    "tested": null
   },
@@ -54,7 +54,7 @@
     "uk": "Більша модель: на кожну відповідь працюють 4 млрд параметрів із 26; для Mac з 32-64 ГБ."
    },
    "runtime": "lmstudio",
-   "revision": "main",
+   "revision": "79290e197d238113e50abe4cbd4731b65288f88e",
    "gated": false,
    "tested": null
   },
@@ -73,7 +73,7 @@
     "uk": "Найбільша модель набору, для Mac з пам'яттю від 96 ГБ."
    },
    "runtime": "lmstudio",
-   "revision": "main",
+   "revision": "81e5ac3ad0af6efb1298a8e8c7a10ed2990c137b",
    "gated": false,
    "tested": null
   }
