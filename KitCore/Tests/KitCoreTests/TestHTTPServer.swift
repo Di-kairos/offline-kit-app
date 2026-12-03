@@ -70,14 +70,14 @@ final class TestHTTPServer: @unchecked Sendable {
 
     /// Файл с поддержкой Range (206). `dropAfter` — после стольких байт тела оборвать соединение.
     func file(_ r: TestRequest, ignoreRange: Bool = false, dropAfter: Int? = nil, delay: TimeInterval = 0,
-              totalOverride: Int? = nil) -> TestPlan {
+              totalOverride: Int? = nil, contentRange: String? = nil) -> TestPlan {
         let n = data.count
         var h = ["Last-Modified": Self.lastModified, "Accept-Ranges": "bytes", "Content-Type": "application/octet-stream"]
         let start = ignoreRange ? nil : r.rangeStart
         var plan = TestPlan(headers: h, chunkDelay: delay)
         if let s = start {
             guard s < n else { return TestPlan(status: 416, headers: ["Content-Range": "bytes */\(n)"]) }
-            h["Content-Range"] = "bytes \(s)-\((totalOverride ?? n) - 1)/\(totalOverride ?? n)"
+            h["Content-Range"] = contentRange ?? "bytes \(s)-\((totalOverride ?? n) - 1)/\(totalOverride ?? n)"
             plan.status = 206; plan.headers = h
             plan.declaredLength = n - s
             plan.body = data.subdata(in: s..<(dropAfter.map { min(n, s + $0) } ?? n))

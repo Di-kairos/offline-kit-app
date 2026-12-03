@@ -72,9 +72,23 @@ private func terminal(_ s: AsyncStream<(TaskID, DownloadPhase)>, timeout: Durati
     }
 }
 
-private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downloader {
-    Downloader(hopPolicy: loopbackOnly, configuration: .ephemeral, writer: writer ?? systemPartWriter, maxFileSize: { _ in max })
+private func downloader(_ tweak: (inout DownloaderHooks) -> Void = { _ in }) -> Downloader {
+    var h = DownloaderHooks()
+    h.maxFileSize = { _ in nil }
+    tweak(&h)
+    return Downloader(hopPolicy: loopbackOnly, configuration: .ephemeral, hooks: h)
 }
+
+private final class Box<T: Sendable>: @unchecked Sendable {
+    private let l = NSLock(); private var v: T
+    init(_ v: T) { self.v = v }
+    var value: T { get { l.withLock { v } } set { l.withLock { v = newValue } } }
+    /// Возвращает прежнее значение и меняет на новое.
+    func swap(_ n: T) -> T { l.withLock { let o = v; v = n; return o } }
+}
+
+private func bytes(_ u: URL) -> Data? { try? Data(contentsOf: u) }
+private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u.path) }
 
 @Suite(.serialized) struct DownloaderTests {
 
@@ -116,14 +130,24 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
         #expect(rig.server.requests.first?.rangeStart == 500_000)
     }
 
-    @Test func range416AtFullSizeGoesStraightToVerification() async throws {
+    @Test func fullOwnPartIsVerifiedLocallyWithoutNetwork() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
         try rig.seedPart(rig.data)
         let end = try await rig.run(downloader())
         #expect(end == .done(rig.zim))
         #expect(try Data(contentsOf: rig.zim) == rig.data)
-        #expect(rig.server.requests.count == 1)
+        #expect(rig.server.requests.isEmpty)
+    }
+
+    @Test func fullOwnPartWithWrongContentIsTruncatedAndRedownloaded() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(Data(repeating: 9, count: rig.data.count))
+        let end = try await rig.run(downloader())
+        #expect(end == .done(rig.zim))
+        #expect(try Data(contentsOf: rig.zim) == rig.data)
+        #expect(rig.server.requests.first?.rangeStart == 0)
     }
 
     @Test func range416BelowSizeRetriesOnceFromZero() async throws {
@@ -178,10 +202,10 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
     @Test func noSpaceOnWritePausesAndKeepsPart() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
-        let d = downloader({ fd, buf, off in
+        let d = downloader { $0.writer = { fd, buf, off in
             if off >= 100_000 { errno = ENOSPC; return -1 }
             return pwrite(fd, buf.baseAddress, buf.count, off_t(off))
-        })
+        } }
         let end = try await rig.run(d)
         #expect(end == .paused(.noSpace))
         #expect(!FileManager.default.fileExists(atPath: rig.zim.path))
@@ -229,11 +253,16 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
         defer { rig.server.stop() }
         let mine = Data("someone else's".utf8)
         try mine.write(to: rig.part)
-        let end = try await rig.run(downloader())
+        let d = downloader()
+        let s = await d.phases()
+        let id = try await d.enqueue(rig.release, into: rig.folder)
+        let end = await terminal(s)
         #expect(end == .failed(.foreignFileExists(rig.release.fileName + ".part")))
-        #expect(try Data(contentsOf: rig.part) == mine)
-        #expect(!FileManager.default.fileExists(atPath: rig.json.path))
         #expect(rig.server.requests.isEmpty)
+        await d.cancel(id)
+        try await Task.sleep(for: .milliseconds(200))
+        #expect(bytes(rig.part) == mine)   // после отказа и после cancel — байты те же, файл на месте
+        #expect(!exists(rig.json))
     }
 
     @Test func partJSONOfAnotherTaskIsLeftAlone() async throws {
@@ -242,17 +271,31 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
         let old = rig.release
         rig.release.taskID = UUID()
         try Data("x".utf8).write(to: rig.part)
-        try JSONEncoder().encode(old).write(to: rig.json)
-        let end = try await rig.run(downloader())
+        let oldJSON = try JSONEncoder().encode(old)
+        try oldJSON.write(to: rig.json)
+        let d = downloader()
+        let s = await d.phases()
+        let id = try await d.enqueue(rig.release, into: rig.folder)
+        let end = await terminal(s)
         #expect(end == .failed(.foreignFileExists(rig.release.fileName + ".part.json")))
-        #expect(partJSONTaskID(rig) == old.taskID)
+        await d.cancel(id)
+        try await Task.sleep(for: .milliseconds(200))
+        #expect(bytes(rig.json) == oldJSON)
+        #expect(bytes(rig.part) == Data("x".utf8))
     }
 
     @Test func lastModifiedIsPersistedBeforeBodyEnds() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
         rig.server.setHandler { [s = rig.server] r in s.file(r, delay: 0.03) }   // ~2 с на 3 МБ
-        let d = downloader()
+        let atFirstWrite = Box<String?>(nil), wrote = Box(false)
+        let jsonURL = rig.json
+        let d = downloader { $0.writer = { fd, buf, off in
+            if !wrote.swap(true) {   // первый байт тела: .part.json уже должен содержать Last-Modified
+                atFirstWrite.value = (try? Data(contentsOf: jsonURL)).flatMap { try? JSONDecoder().decode(PinnedRelease.self, from: $0) }?.lastModified
+            }
+            return pwrite(fd, buf.baseAddress, buf.count, off_t(off))
+        } }
         let s = await d.phases()
         _ = try await d.enqueue(rig.release, into: rig.folder)
         var seen = false
@@ -264,6 +307,18 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
         #expect(!FileManager.default.fileExists(atPath: rig.zim.path))
         #expect(await d.isHoldingActivity)   // правило 7: пока качаем — не засыпаем
         #expect(await terminal(s) == .done(rig.zim))
+        #expect(atFirstWrite.value == TestHTTPServer.lastModified)
+    }
+
+    @Test func failedMetadataWriteMeansNoBodyBytes() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data.prefix(1000))   // свой .part.json без Last-Modified
+        chmod(rig.folder.url.path, 0o555)   // атомарная запись .part.json в папку невозможна
+        defer { chmod(rig.folder.url.path, 0o755) }
+        let end = try await rig.run(downloader())
+        guard case .failed(.allMirrorsFailed) = end else { Issue.record("got \(String(describing: end))"); return }
+        #expect(bytes(rig.part) == rig.data.prefix(1000))
     }
 
     @Test func redirectToForbiddenHostSkipsMirror() async throws {
@@ -320,7 +375,7 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
     @Test func fileLargerThanVolumeLimitIsRefusedAtEnqueue() async throws {
         let rig = try await Rig.make(size: 5000)
         defer { rig.server.stop() }
-        let d = downloader(max: 1000)
+        let d = downloader { $0.maxFileSize = { _ in 1000 } }
         await #expect(throws: DownloadError.fileTooLargeForVolume(size: 5000, max: 1000)) {
             try await d.enqueue(rig.release, into: rig.folder)
         }
@@ -339,11 +394,15 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
         #expect(await !d.isHoldingActivity)
         let partSize = (try FileManager.default.attributesOfItem(atPath: rig.part.path)[.size] as? NSNumber)?.int64Value ?? 0
         #expect(partSize > 0 && partSize < Int64(rig.data.count))
+        // укорачиваем .part до известного префикса: следующий Range обязан равняться его длине
+        let keep = Int(partSize) / 2
+        let fh = try FileHandle(forWritingTo: rig.part)
+        try fh.truncate(atOffset: UInt64(keep)); try fh.close()
         rig.server.setHandler { [s = rig.server] r in s.file(r) }
         await d.resume(id)
         #expect(await terminal(s) == .done(rig.zim))
         #expect(try Data(contentsOf: rig.zim) == rig.data)
-        #expect(rig.server.requests.last?.rangeStart ?? 0 >= Int(partSize))
+        #expect(rig.server.requests.last?.rangeStart == keep)
     }
 
     @Test func cancelRemovesOnlyOwnFiles() async throws {
@@ -360,9 +419,172 @@ private func downloader(_ writer: PartWriter? = nil, max: Bytes? = nil) -> Downl
         #expect(!FileManager.default.fileExists(atPath: rig.json.path))
         #expect(rig.folder.closeCount == 1)
     }
-}
 
-private func partJSONTaskID(_ r: Rig) -> UUID? { r.partJSON()?.taskID }
+    // MARK: ревью: безопасная публикация и строгий возобновляемый протокол
+
+    @Test func zimAppearingAfterChecksumIsNotOverwrittenAndResumeFinishesLocally() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let other = Data("appeared".utf8), first = Box(true)
+        let zim = rig.zim
+        let d = downloader { $0.beforePublish = { _, _ in if first.swap(false) { try? other.write(to: zim) } } }
+        let s = await d.phases()
+        let id = try await d.enqueue(rig.release, into: rig.folder)
+        #expect(await terminal(s) == .failed(.foreignFileExists(rig.release.fileName)))
+        #expect(bytes(rig.zim) == other)
+        #expect(bytes(rig.part) == rig.data)   // проверенный .part сохранён
+        let requests = rig.server.requests.count
+        try FileManager.default.removeItem(at: rig.zim)
+        await d.resume(id)   // повторяет только локальную финализацию
+        #expect(await terminal(s) == .done(rig.zim))
+        #expect(bytes(rig.zim) == rig.data)
+        #expect(rig.server.requests.count == requests)
+    }
+
+    @Test func cancelAfterNameConflictKeepsVerifiedPart() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let zim = rig.zim
+        let d = downloader { $0.beforePublish = { _, _ in try? Data("x".utf8).write(to: zim) } }
+        let s = await d.phases()
+        let id = try await d.enqueue(rig.release, into: rig.folder)
+        #expect(await terminal(s) == .failed(.foreignFileExists(rig.release.fileName)))
+        let partBefore = bytes(rig.part), jsonBefore = bytes(rig.json)
+        await d.cancel(id)
+        try await Task.sleep(for: .milliseconds(200))
+        #expect(partBefore == rig.data && bytes(rig.part) == partBefore && bytes(rig.json) == jsonBefore)
+        #expect(bytes(rig.zim) == Data("x".utf8))
+    }
+
+    @Test func partReplacedBetweenChecksumAndPublishIsNotPublished() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let first = Box(true), n = rig.data.count
+        let d = downloader { $0.beforePublish = { part, _ in
+            if first.swap(false) {   // другой inode с другим содержимым под тем же именем
+                try? FileManager.default.removeItem(at: part)
+                try? Data(repeating: 1, count: n).write(to: part)
+            }
+        } }
+        let end = try await rig.run(d)
+        #expect(end == .failed(.checksumMismatch))
+        #expect(!exists(rig.zim))
+    }
+
+    @Test func publishWithoutExclRenameUsesPlaceholder() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
+        #expect(try await rig.run(d) == .done(rig.zim))
+        #expect(bytes(rig.zim) == rig.data)
+        #expect(!exists(rig.part))
+    }
+
+    @Test func placeholderPathNeverOverwritesForeignFile() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let zim = rig.zim, other = Data("late".utf8)
+        let d = downloader {
+            $0.exclRename = { _, _ in errno = ENOTSUP; return -1 }
+            $0.beforePublish = { _, _ in try? other.write(to: zim) }
+        }
+        #expect(try await rig.run(d) == .failed(.foreignFileExists(rig.release.fileName)))
+        #expect(bytes(rig.zim) == other)
+        #expect(bytes(rig.part) == rig.data)
+    }
+
+    @Test func invalidReleasesAreRefusedBeforeAnyWrite() async throws {
+        let rig = try await Rig.make(size: 2000)
+        defer { rig.server.stop() }
+        var cases: [PinnedRelease] = []
+        for name in ["../x.zim", "a/b.zim", ".hidden.zim", "x.txt", "", ".zim", ".."] {
+            var r = rig.release; r.fileName = name; cases.append(r)
+        }
+        var r = rig.release; r.mirrors = []; cases.append(r)
+        r = rig.release; r.sizeBytes = 0; cases.append(r)
+        r = rig.release; r.sha256 = "ABC"; cases.append(r)
+        r = rig.release; r.sha256 = String(repeating: "A", count: 64); cases.append(r)
+        let d = downloader()
+        for c in cases {
+            do { _ = try await d.enqueue(c, into: rig.folder); Issue.record("accepted \(c.fileName)") }
+            catch { if case .invalidRelease = error {} else { Issue.record("wrong error \(error)") } }
+        }
+        #expect((try FileManager.default.contentsOfDirectory(atPath: rig.folder.url.path)).isEmpty)
+    }
+
+    @Test func partJSONOfSameTaskButOtherReleaseIsInvalidAndUntouched() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        var other = rig.release; other.sha256 = String(repeating: "0", count: 64)
+        let json = try JSONEncoder().encode(other)
+        try json.write(to: rig.json); try Data("p".utf8).write(to: rig.part)
+        let end = try await rig.run(downloader())
+        guard case .failed(.invalidRelease) = end else { Issue.record("got \(String(describing: end))"); return }
+        #expect(bytes(rig.json) == json && bytes(rig.part) == Data("p".utf8))
+        #expect(rig.server.requests.isEmpty)
+    }
+
+    @Test func fsyncErrorPausesAndKeepsPart() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let d = downloader { $0.syncFD = { _ in errno = EIO; return -1 } }
+        #expect(try await rig.run(d) == .paused(.diskMissing))
+        #expect(!exists(rig.zim))
+        #expect(exists(rig.part))
+    }
+
+    @Test func zeroByteWriterDoesNotHang() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let d = downloader { $0.writer = { _, _, _ in 0 } }
+        #expect(try await rig.run(d, timeout: .seconds(10)) == .paused(.diskMissing))
+    }
+
+    @Test func malformedContentRangeIsReleaseChanged() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let n = rig.data.count
+        rig.server.setHandler { [s = rig.server] r in s.file(r, contentRange: "bytes 0/\(n - 1)-\(n)") }   // числа верные, разделители нет
+        #expect(try await rig.run(downloader()) == .failed(.releaseChanged))
+        #expect(rig.server.requests.count == 1)
+    }
+
+    @Test func attemptWithoutGrowthCountsAsMirrorFailure() async throws {
+        let rig = try await Rig.make(mirrors: ["/a"])
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data.prefix(500_000))
+        // 200 + обрыв: .part обнулён и дорос только до 300 КБ (< 500 КБ до попытки) — отказ зеркала, не цикл
+        rig.server.setHandler { [s = rig.server] r in s.file(r, ignoreRange: true, dropAfter: 300_000) }
+        let end = try await rig.run(downloader(), timeout: .seconds(15))
+        guard case .failed(.allMirrorsFailed) = end else { Issue.record("got \(String(describing: end))"); return }
+        #expect(rig.server.requests.count == 1)
+    }
+
+    @Test func attemptWithoutGrowthMovesToNextMirror() async throws {
+        let rig = try await Rig.make(mirrors: ["/a", "/b"])
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data.prefix(500_000))
+        rig.server.setHandler { [s = rig.server] r in r.path == "/a" ? s.file(r, ignoreRange: true, dropAfter: 300_000) : s.file(r) }
+        #expect(try await rig.run(downloader()) == .done(rig.zim))
+        #expect(bytes(rig.zim) == rig.data)
+        #expect(rig.server.requests.map(\.path) == ["/a", "/b"])
+    }
+
+    @Test func sharedFolderIsClosedByLastTask() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        var second = rig.release
+        second.taskID = UUID(); second.fileName = "u_2026-11.zim"
+        let d = downloader()
+        let s = await d.phases()
+        _ = try await d.enqueue(rig.release, into: rig.folder)
+        _ = try await d.enqueue(second, into: rig.folder)
+        #expect(await terminal(s) == .done(rig.zim))
+        #expect(rig.folder.closeCount == 0)   // вторая задача ещё держит папку
+        #expect(await terminal(s) == .done(rig.folder.file("u_2026-11.zim")))
+        #expect(rig.folder.closeCount == 1)
+    }
+}
 
 @Suite(.serialized) struct BookmarkStoreTests {
     private func defaults() -> UserDefaults {
@@ -386,7 +608,7 @@ private func partJSONTaskID(_ r: Rig) -> UUID? { r.partJSON()?.taskID }
         let dir = try tempDir()
         defer { try? FileManager.default.removeItem(at: dir) }
         let stops = Counter()
-        let store = BookmarkFolderStore(defaults: defaults(), stop: { _ in stops.bump() })
+        let store = BookmarkFolderStore(defaults: defaults(), stop: { stops.bump(); $0.stopAccessingSecurityScopedResource() })
         try store.save(dir)
         let access = try store.open()
         #expect(access.url.resolvingSymlinksInPath().path == dir.resolvingSymlinksInPath().path)
@@ -402,8 +624,7 @@ private func partJSONTaskID(_ r: Rig) -> UUID? { r.partJSON()?.taskID }
 
     @Test func garbageBookmarkIsUnresolvable() {
         let d = defaults()
-        d.set(Data("garbage".utf8), forKey: BookmarkFolderStore.bookmarkKey)
-        d.set("some-uuid", forKey: BookmarkFolderStore.uuidKey)
+        d.set(BookmarkFolderStore.encode(bookmark: Data("garbage".utf8), volumeUUID: "some-uuid"), forKey: BookmarkFolderStore.recordKey)
         let store = BookmarkFolderStore(defaults: d, stop: { _ in })
         #expect(throws: FolderAccessError.unresolvable) { try store.open() }
     }
@@ -413,9 +634,12 @@ private func partJSONTaskID(_ r: Rig) -> UUID? { r.partJSON()?.taskID }
         defer { try? FileManager.default.removeItem(at: dir) }
         let d = defaults()
         let stops = Counter()
-        let store = BookmarkFolderStore(defaults: d, stop: { _ in stops.bump() })
+        let store = BookmarkFolderStore(defaults: d, stop: { stops.bump(); $0.stopAccessingSecurityScopedResource() })
         try store.save(dir)
-        d.set("another-volume", forKey: BookmarkFolderStore.uuidKey)
+        // закладка и UUID — одна запись: подменяем UUID внутри неё
+        var rec = try JSONDecoder().decode(BookmarkFolderStore.Record.self, from: d.data(forKey: BookmarkFolderStore.recordKey)!)
+        rec.volumeUUID = "another-volume"
+        d.set(try JSONEncoder().encode(rec), forKey: BookmarkFolderStore.recordKey)
         #expect(throws: FolderAccessError.differentVolume) { try store.open() }
         #expect(stops.value == 1)   // start без stop не оставляем
     }

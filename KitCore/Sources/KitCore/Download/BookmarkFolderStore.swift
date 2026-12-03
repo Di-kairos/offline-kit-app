@@ -24,7 +24,13 @@ public final class BookmarkFolderAccess: FolderAccess, @unchecked Sendable {
 public struct BookmarkFolderStore: FolderAccessStoring, @unchecked Sendable {
     private let defaults: UserDefaults
     private let stop: @Sendable (URL) -> Void
-    static let bookmarkKey = "folderBookmark", uuidKey = "folderVolumeUUID"
+    /// Закладка и UUID тома — одной записью, чтобы не разъехались.
+    static let recordKey = "folderAccessRecord"
+    struct Record: Codable { var bookmark: Data; var volumeUUID: String }
+
+    static func encode(bookmark: Data, volumeUUID: String) -> Data {
+        (try? JSONEncoder().encode(Record(bookmark: bookmark, volumeUUID: volumeUUID))) ?? Data()
+    }
 
     /// `stop` подменяется только в тестах (подсчёт вызовов).
     public init(defaults: UserDefaults = .standard) {
@@ -38,19 +44,20 @@ public struct BookmarkFolderStore: FolderAccessStoring, @unchecked Sendable {
     public func save(_ url: URL) throws(FolderAccessError) {
         guard let data = try? url.bookmarkData(options: [.withSecurityScope], includingResourceValuesForKeys: nil, relativeTo: nil),
               let uuid = Self.volumeUUID(url) else { throw .accessDenied }
-        defaults.set(data, forKey: Self.bookmarkKey)
-        defaults.set(uuid, forKey: Self.uuidKey)
+        defaults.set(Self.encode(bookmark: data, volumeUUID: uuid), forKey: Self.recordKey)
     }
 
     public func open() throws(FolderAccessError) -> FolderAccess {
-        guard let data = defaults.data(forKey: Self.bookmarkKey), let saved = defaults.string(forKey: Self.uuidKey) else { throw .noBookmark }
+        guard let raw = defaults.data(forKey: Self.recordKey), let rec = try? JSONDecoder().decode(Record.self, from: raw) else { throw .noBookmark }
         var stale = false
-        guard let url = try? URL(resolvingBookmarkData: data, options: [.withSecurityScope, .withoutUI], relativeTo: nil, bookmarkDataIsStale: &stale)
+        guard let url = try? URL(resolvingBookmarkData: rec.bookmark, options: [.withSecurityScope, .withoutUI], relativeTo: nil, bookmarkDataIsStale: &stale)
         else { throw .unresolvable }
         guard url.startAccessingSecurityScopedResource() else { throw .accessDenied }
-        guard let now = Self.volumeUUID(url), now == saved else { stop(url); throw .differentVolume }
-        if stale, let fresh = try? url.bookmarkData(options: [.withSecurityScope], includingResourceValuesForKeys: nil, relativeTo: nil) {
-            defaults.set(fresh, forKey: Self.bookmarkKey)   // освежаем, пока доступ открыт
+        guard let now = Self.volumeUUID(url), now == rec.volumeUUID else { stop(url); throw .differentVolume }
+        // освежаем, пока доступ открыт, и только если запись всё ещё та, что прочитана (не затираем чужое save)
+        if stale, defaults.data(forKey: Self.recordKey) == raw,
+           let fresh = try? url.bookmarkData(options: [.withSecurityScope], includingResourceValuesForKeys: nil, relativeTo: nil) {
+            defaults.set(Self.encode(bookmark: fresh, volumeUUID: now), forKey: Self.recordKey)
         }
         return BookmarkFolderAccess(url: url, volumeUUID: now, stop: stop)
     }
