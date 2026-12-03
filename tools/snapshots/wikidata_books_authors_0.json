@@ -1,0 +1,378 @@
+{
+  "head" : {
+    "vars" : [ "item", "a" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15228"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. R. R. Tolkien"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q74287"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. R. R. Tolkien"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165318"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fyodor Dostoyevsky"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60220"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Virgil"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25338"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Antoine de Saint-Exupéry"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40185"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dante Alighieri"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11859"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hans Christian Andersen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8275"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Homer"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35160"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Homer"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208460"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "George Orwell"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1396889"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "George Orwell"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q480"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Miguel de Cervantes"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9184"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moses"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34990"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moses"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107388"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark the Evangelist"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48203"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul the Apostle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51613"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul the Apostle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80355"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul the Apostle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123808"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul the Apostle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128620"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul the Apostle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131104"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paul the Apostle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40591"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Friedrich Engels"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4579"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Solomon"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39939"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luke the Evangelist"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40309"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Luke the Evangelist"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92640"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lewis Carroll"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q147787"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leo Tolstoy"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8279"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abu-Mansur Daqiqi"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37293"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Valmiki"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8258"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "various authors"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19786"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "various authors"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q727413"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "various authors"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42040"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John of Patmos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8269"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Murasaki Shikibu"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8265"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cao Xueqin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8276"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vyasa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46802"
+      },
+      "a" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vyasa"
+      }
+    } ]
+  }
+}
