@@ -24,8 +24,8 @@ final class Transfer: NSObject, URLSessionDataDelegate, @unchecked Sendable {
     private let part: URL, size: Int64, ifRange: String?, recordLastModified: Bool
     private let hop: DownloadHopPolicy, writer: PartWriter, syncFD: @Sendable (Int32) -> Int32
     private let progress: @Sendable (Int64) -> Void
-    /// Пишет `Last-Modified` в `.part.json`; `false` — тело не принимаем.
-    private let onLastModified: @Sendable (String) -> Bool
+    /// Пишет `Last-Modified` в `.part.json`; не 0 (errno) — тело не принимаем.
+    private let onLastModified: @Sendable (String) -> Int32
     private struct Control { var task: URLSessionTask?; var cancelled = false }
     private let control = OSAllocatedUnfairLock(initialState: Control())
 
@@ -36,7 +36,7 @@ final class Transfer: NSObject, URLSessionDataDelegate, @unchecked Sendable {
 
     init(part: URL, size: Int64, ifRange: String?, recordLastModified: Bool, hop: @escaping DownloadHopPolicy,
          writer: @escaping PartWriter, syncFD: @escaping @Sendable (Int32) -> Int32,
-         progress: @escaping @Sendable (Int64) -> Void, onLastModified: @escaping @Sendable (String) -> Bool) {
+         progress: @escaping @Sendable (Int64) -> Void, onLastModified: @escaping @Sendable (String) -> Int32) {
         self.part = part; self.size = size; self.ifRange = ifRange; self.recordLastModified = recordLastModified
         self.hop = hop; self.writer = writer; self.syncFD = syncFD; self.progress = progress; self.onLastModified = onLastModified
     }
@@ -92,7 +92,8 @@ final class Transfer: NSObject, URLSessionDataDelegate, @unchecked Sendable {
             guard fstat(fd, &st) == 0, Int64(st.st_size) == start else { return stop(.failed("part size changed")) }
             // п. 4: Last-Modified — один раз, из первого 206, в .part.json сразу после заголовков и до тела
             if recordLastModified, let lm = h.value(forHTTPHeaderField: "Last-Modified") {
-                guard onLastModified(lm) else { return stop(.failed("cannot write .part.json")) }
+                let e = onLastModified(lm)
+                guard e == 0 else { return stop(Self.map(errno: e)) }   // ENOSPC → пауза, не отказ зеркала
                 lastModified = lm
             }
         case 200:

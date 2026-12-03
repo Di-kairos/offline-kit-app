@@ -467,8 +467,9 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
             }
         } }
         let end = try await rig.run(d)
-        #expect(end == .failed(.checksumMismatch))
+        guard case .failed(.cannotPublishSafely) = end else { Issue.record("got \(String(describing: end))"); return }
         #expect(!exists(rig.zim))
+        #expect(bytes(rig.part) == Data(repeating: 1, count: n))   // подставленный файл не удалён и не обрезан
     }
 
     @Test func publishWithoutExclRenameUsesPlaceholder() async throws {
@@ -583,6 +584,94 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         #expect(rig.folder.closeCount == 0)   // вторая задача ещё держит папку
         #expect(await terminal(s) == .done(rig.folder.file("u_2026-11.zim")))
         #expect(rig.folder.closeCount == 1)
+    }
+
+    // MARK: повторное ревью
+
+    @Test func emptyZimLeftoverIsReusedAsPlaceholder() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data)
+        try Data().write(to: rig.zim)
+        let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
+        #expect(try await rig.run(d) == .done(rig.zim))
+        #expect(bytes(rig.zim) == rig.data)
+        #expect(rig.server.requests.isEmpty)
+    }
+
+    @Test func nonEmptyZimBesideVerifiedPartIsForeign() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data)
+        try Data("mine".utf8).write(to: rig.zim)
+        let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
+        #expect(try await rig.run(d) == .failed(.foreignFileExists(rig.release.fileName)))
+        #expect(bytes(rig.zim) == Data("mine".utf8))
+        #expect(bytes(rig.part) == rig.data)
+    }
+
+    @Test func failedRenameLeavesFinalAndPartInPlace() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data)
+        try Data().write(to: rig.zim)
+        chmod(rig.folder.url.path, 0o555)   // rename в папке невозможен
+        defer { chmod(rig.folder.url.path, 0o755) }
+        let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
+        let end = try await rig.run(d)
+        guard case .failed(.cannotPublishSafely) = end else { Issue.record("got \(String(describing: end))"); return }
+        #expect(exists(rig.zim) && bytes(rig.zim) == Data())   // final не удаляем никогда
+        #expect(bytes(rig.part) == rig.data)
+    }
+
+    @Test func conflictOfOtherReleaseSurvivesResumeAndCancel() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        var other = rig.release; other.mirrors = [rig.server.url("/elsewhere")]   // тот же taskID, другие зеркала
+        let json = try JSONEncoder().encode(other)
+        try json.write(to: rig.json); try Data("p".utf8).write(to: rig.part)
+        let d = downloader()
+        let s = await d.phases()
+        let id = try await d.enqueue(rig.release, into: rig.folder)
+        guard case .failed(.invalidRelease) = await terminal(s) else { Issue.record("not invalid"); return }
+        await d.resume(id)
+        guard case .failed(.invalidRelease) = await terminal(s) else { Issue.record("not invalid after resume"); return }
+        await d.cancel(id)
+        try await Task.sleep(for: .milliseconds(200))
+        #expect(bytes(rig.json) == json && bytes(rig.part) == Data("p".utf8))
+    }
+
+    @Test func jsonWriteNoSpaceDuringTransferPauses() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data.prefix(1000))
+        let d = downloader { $0.writeJSON = { _, _ in ENOSPC } }
+        #expect(try await rig.run(d) == .paused(.noSpace))
+        #expect(bytes(rig.part) == rig.data.prefix(1000))
+    }
+
+    @Test func fsyncFailureBeforeLocalVerificationPauses() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data)
+        let d = downloader { $0.syncFD = { _ in errno = EIO; return -1 } }
+        #expect(try await rig.run(d) == .paused(.diskMissing))
+        #expect(!exists(rig.zim))
+    }
+
+    @Test func counterResetsAfterFailedLocalVerification() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(Data(repeating: 9, count: rig.data.count))
+        let d = downloader()
+        let s = await d.phases()
+        _ = try await d.enqueue(rig.release, into: rig.folder)
+        var sawZero = false
+        for await (_, p) in s {
+            if case .downloading(let w, _, _) = p, w == 0 { sawZero = true }
+            if isTerminal(p) { break }
+        }
+        #expect(sawZero)
     }
 }
 

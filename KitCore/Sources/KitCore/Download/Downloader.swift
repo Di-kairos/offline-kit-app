@@ -11,6 +11,18 @@ struct DownloaderHooks: Sendable {
     var maxFileSize: @Sendable (URL) -> Bytes? = Downloader.volumeMaxFileSize
     /// `rename` без замены; −1 + errno при отказе.
     var exclRename: @Sendable (String, String) -> Int32 = { renamex_np($0, $1, UInt32(RENAME_EXCL)) }
+    /// Пишет `.part.json`; 0 — успех, иначе errno (ENOSPC → пауза «нет места»).
+    var writeJSON: @Sendable (PinnedRelease, URL) -> Int32 = { r, url in
+        do { try JSONEncoder().encode(r).write(to: url, options: .atomic); return 0 }
+        catch {
+            let e = error as NSError
+            if e.domain == NSCocoaErrorDomain {
+                switch e.code { case NSFileWriteOutOfSpaceError: return ENOSPC; case NSFileWriteNoPermissionError: return EACCES; default: break }
+            }
+            if let u = e.userInfo[NSUnderlyingErrorKey] as? NSError, u.domain == NSPOSIXErrorDomain { return Int32(u.code) }
+            return EIO
+        }
+    }
     /// Вызывается после сверки суммы и до публикации (точка финализации).
     var beforePublish: (@Sendable (URL, URL) async -> Void)?
 }
@@ -86,8 +98,7 @@ public actor Downloader: DownloadManaging {
 
     public func resume(_ id: TaskID) {
         guard let job = jobs[id], !job.cancelRequested, job.state == .paused || job.state == .conflict else { return }
-        job.keepFiles = false
-        job.state = .queued
+        job.state = .queued   // keepFiles снимается только после повторной проверки владения (в run)
         emit(job, .queued)
         pump()
     }
@@ -222,7 +233,7 @@ public actor Downloader: DownloadManaging {
         func alive() -> Bool { job.token == token }
 
         // п. 6: файл с конечным именем уже есть — сумма совпала = готово, нет = спрашиваем (проверенный .part не трогаем)
-        if FS.exists(final) {
+        if let st = FS.lstatInfo(final), !(FS.isReg(st) && st.st_size == 0) {   // пустой файл — остаток плейсхолдера (см. publish)
             beginActivity()
             emit(job, .verifying(read: 0, total: r.sizeBytes))
             let h = (try? await hash(final, job, token)) ?? nil
@@ -236,14 +247,17 @@ public actor Downloader: DownloadManaging {
             guard let d = FS.readRegular(json), let p = try? JSONDecoder().decode(PinnedRelease.self, from: d), p.taskID == r.taskID else {
                 return finishKeep(job, .failed(.foreignFileExists(r.fileName + ".part.json")))
             }
-            guard p.fileName == r.fileName, p.sizeBytes == r.sizeBytes, p.sha256 == r.sha256 else {
+            guard p.fileName == r.fileName, p.sizeBytes == r.sizeBytes, p.sha256 == r.sha256, p.mirrors == r.mirrors else {
                 return finishKeep(job, .failed(.invalidRelease(".part.json describes another release")))
             }
             if job.release.lastModified == nil { job.release.lastModified = p.lastModified }
+            job.keepFiles = false
         } else if FS.exists(part) {
             return finishKeep(job, .failed(.foreignFileExists(r.fileName + ".part")))
         } else {
-            guard (try? JSONEncoder().encode(r).write(to: json, options: .atomic)) != nil else { return park(job, .diskMissing) }
+            let e = hooks.writeJSON(r, json)
+            guard e == 0 else { return park(job, e == ENOSPC || e == EDQUOT ? .noSpace : .diskMissing) }
+            job.keepFiles = false
         }
 
         beginActivity()
@@ -255,19 +269,21 @@ public actor Downloader: DownloadManaging {
             // п. 5: полный свой .part — сразу локальная проверка, без сети
             if await verifyAndPublish(job, token, part, final, json) == .handled { return }
             do { try FS.truncate(part) } catch { return park(job, .diskMissing) }   // не совпал — наш файл, качаем с нуля
+            emit(job, .downloading(written: 0, total: r.sizeBytes, bytesPerSecond: 0))
+            job.lastT = Date(); job.lastW = 0
         }
 
         // п. 2, 4: зеркала по кругу. Попытка, после которой .part не вырос, — отказ зеркала.
         var i = 0, fails = 0, zeroRetried = false, lastError = ""
         let mirrors = r.mirrors
         while true {
-            let rel = job.release, jsonURL = json, id = job.id
+            let rel = job.release, jsonURL = json, id = job.id, writeJSON = hooks.writeJSON
             let t = Transfer(part: part, size: r.sizeBytes, ifRange: rel.lastModified, recordLastModified: rel.lastModified == nil,
                              hop: hopPolicy, writer: hooks.writer, syncFD: hooks.syncFD,
                              progress: { w in Task { await self.onProgress(id, token, w) } },
                              onLastModified: { lm in
                                  var p = rel; p.lastModified = lm
-                                 return (try? JSONEncoder().encode(p).write(to: jsonURL, options: .atomic)) != nil
+                                 return writeJSON(p, jsonURL)
                              })
             job.transfer = t
             let res = await t.run(mirrors[i % mirrors.count], configuration: configuration)
@@ -304,24 +320,28 @@ public actor Downloader: DownloadManaging {
 
     private enum Verified { case handled, mismatch }
 
-    /// Сумма по открытому fd → сверка личности файла по имени → публикация. До трёх кругов, если `.part` подменили.
+    /// Fsync → сумма по открытому fd → сверка личности файла по имени → публикация.
+    /// Подмена `.part` между суммой и публикацией — конфликт: ничего не перехешируем, не удаляем и не обрезаем.
     private func verifyAndPublish(_ job: Job, _ token: Int, _ part: URL, _ final: URL, _ json: URL) async -> Verified {
         let r = job.release
-        for _ in 0..<3 {
-            emit(job, .verifying(read: 0, total: r.sizeBytes))
-            let h: Hashed?
-            do { h = try await hash(part, job, token) } catch { finish(job, .failed(.folderAccessLost)); return .handled }
-            guard job.token == token else { return .handled }
-            guard let h else { finish(job, .failed(.folderAccessLost)); return .handled }
-            guard h.hex == r.sha256 else { return .mismatch }
-            await hooks.beforePublish?(part, final)
-            guard job.token == token else { return .handled }
-            // тот ли файл лежит под именем .part, который хешировали (dev+ino, обычный файл, размер)
-            guard let st = FS.lstatInfo(part), FS.isReg(st), st.st_dev == h.dev, st.st_ino == h.ino, Int64(st.st_size) == h.size else { continue }
-            await publish(job, token, part, final, json)
+        // данные должны лечь на диск до проверки (в т.ч. после resume); ошибка — пауза, к публикации не идём
+        if let e = FS.fsyncFile(part, hooks.syncFD) {
+            park(job, e == ENOSPC || e == EDQUOT ? .noSpace : .diskMissing); return .handled
+        }
+        emit(job, .verifying(read: 0, total: r.sizeBytes))
+        let res: Result<Hashed?, Error>
+        do { res = .success(try await hash(part, job, token)) } catch { res = .failure(error) }
+        guard job.token == token else { return .handled }   // пауза/отмена за время хеширования: состояния не трогаем
+        guard case .success(let hh) = res, let h = hh else { finish(job, .failed(.folderAccessLost)); return .handled }
+        guard h.hex == r.sha256 else { return .mismatch }
+        await hooks.beforePublish?(part, final)
+        guard job.token == token else { return .handled }
+        // тот ли файл лежит под именем .part, который хешировали (dev+ino, обычный файл, размер)
+        guard let st = FS.lstatInfo(part), FS.isReg(st), st.st_dev == h.dev, st.st_ino == h.ino, Int64(st.st_size) == h.size else {
+            finishKeep(job, .failed(.cannotPublishSafely(".part was replaced after verification")))
             return .handled
         }
-        finishKeep(job, .failed(.cannotPublishSafely(".part keeps changing during verification")))
+        await publish(job, token, part, final, json)
         return .handled
     }
 
@@ -331,20 +351,16 @@ public actor Downloader: DownloadManaging {
         switch e {
         case EEXIST: return await conflictOnFinal(job, token, final)
         case ENOTSUP, EINVAL:
-            // ponytail: том без RENAME_EXCL (FAT/exFAT) — O_EXCL-плейсхолдер и rename поверх НАШЕГО плейсхолдера;
-            // сбой между шагами оставит пустой .zim — на следующем запуске он «чужой» (сумма не совпадёт).
+            // Том без RENAME_EXCL (exFAT: ENOTSUP). O_EXCL-создание; уже есть ПУСТОЙ обычный файл — остаток плейсхолдера
+            // (терять нечего), непустой — чужой. final после этого НЕ удаляем никогда, при любом отказе .part остаётся.
+            // ponytail: окно гонки между созданием и rename неустранимо без атомарной замены на таком томе.
             let fd = open(final.path, O_WRONLY | O_CREAT | O_EXCL | O_NOFOLLOW, 0o644)
-            if fd < 0 { if errno == EEXIST { return await conflictOnFinal(job, token, final) }
-                return finishKeep(job, .failed(.cannotPublishSafely("placeholder errno \(errno)"))) }
-            var ph = stat(); let ok = fstat(fd, &ph) == 0
-            close(fd)
-            guard ok, let cur = FS.lstatInfo(final), cur.st_dev == ph.st_dev, cur.st_ino == ph.st_ino else {
-                return finishKeep(job, .failed(.cannotPublishSafely("placeholder replaced")))
-            }
+            if fd >= 0 { close(fd) }
+            else if errno == EEXIST {
+                guard let st = FS.lstatInfo(final), FS.isReg(st), st.st_size == 0 else { return await conflictOnFinal(job, token, final) }
+            } else { return finishKeep(job, .failed(.cannotPublishSafely("placeholder errno \(errno)"))) }
             if Darwin.rename(part.path, final.path) == 0 { FS.unlinkRegular(json); return finish(job, .done(final)) }
-            let re = errno
-            FS.unlinkRegular(final)   // это наш пустой плейсхолдер
-            finishKeep(job, .failed(.cannotPublishSafely("rename errno \(re)")))
+            finishKeep(job, .failed(.cannotPublishSafely("rename errno \(errno)")))
         case ENOENT, ENXIO, EIO: park(job, .diskMissing)
         default: finishKeep(job, .failed(.cannotPublishSafely("rename errno \(e)")))
         }
@@ -372,7 +388,9 @@ public actor Downloader: DownloadManaging {
     /// Удаляет `.part`/`.part.json` только если `.part.json` содержит этот taskID (правило 6); только обычные файлы.
     private static func removeOwn(_ r: PinnedRelease, in dir: URL) {
         let json = dir.appendingPathComponent(r.fileName + ".part.json")
-        guard let d = FS.readRegular(json), let p = try? JSONDecoder().decode(PinnedRelease.self, from: d), p.taskID == r.taskID else { return }
+        guard let d = FS.readRegular(json), let p = try? JSONDecoder().decode(PinnedRelease.self, from: d),
+              p.taskID == r.taskID, p.fileName == r.fileName, p.sizeBytes == r.sizeBytes, p.sha256 == r.sha256, p.mirrors == r.mirrors
+        else { return }
         FS.unlinkRegular(dir.appendingPathComponent(r.fileName + ".part"))
         FS.unlinkRegular(json)
     }
@@ -440,6 +458,14 @@ enum FS {
         var st = stat()
         guard fstat(fd, &st) == 0, isReg(st), st.st_size < 1 << 20 else { return nil }
         return try? FileHandle(fileDescriptor: fd, closeOnDealloc: false).readToEnd() ?? Data()
+    }
+
+    /// fsync файла по имени; nil — успех, иначе errno.
+    static func fsyncFile(_ url: URL, _ sync: @Sendable (Int32) -> Int32) -> Int32? {
+        let fd = open(url.path, O_RDONLY | O_NOFOLLOW)
+        guard fd >= 0 else { return errno }
+        defer { close(fd) }
+        return sync(fd) == 0 ? nil : errno
     }
 
     static func unlinkRegular(_ url: URL) {
