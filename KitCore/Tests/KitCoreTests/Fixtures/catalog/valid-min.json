@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {"id": "m1", "name": "Model One", "runtime": "lmstudio", "hfURL": "https://huggingface.co/a/b", "revision": "main",
+     "variant": "4bit", "sizeBytes": 7000000000, "minMemoryBytes": 16000000000, "rank": 1, "license": "Apache-2.0",
+     "gated": false, "why": {"en": "e", "ru": "р", "uk": "у"}, "tested": null}
+  ],
+  "kiwix": [
+    {"name": "wikipedia_ru_medicine", "flavour": "maxi", "language": "rus", "category": "medicine", "priority": 0,
+     "license": "CC BY-SA 4.0", "rightsHolder": "Wikipedia contributors", "title": {"en": "e", "ru": "р", "uk": "у"},
+     "snapshotSizeBytes": 320864256}
+  ]
+}

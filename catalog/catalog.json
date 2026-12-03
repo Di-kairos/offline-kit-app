@@ -1,0 +1,638 @@
+{
+ "schemaVersion": 1,
+ "models": [
+  {
+   "id": "gemma-4-12b-it-mlx-4bit",
+   "name": "gemma-4-12B",
+   "hfURL": "https://huggingface.co/lmstudio-community/gemma-4-12B-it-MLX-4bit",
+   "variant": "MLX 4bit",
+   "sizeBytes": 6773394640,
+   "minMemoryBytes": 16000000000,
+   "rank": 1,
+   "license": "Apache-2.0",
+   "why": {
+    "en": "Light build of a general-purpose model for Macs with 16 GB.",
+    "ru": "Лёгкая версия универсальной модели для Mac с памятью 16 ГБ.",
+    "uk": "Легка версія універсальної моделі для Mac з пам'яттю 16 ГБ."
+   },
+   "runtime": "lmstudio",
+   "revision": "main",
+   "gated": false,
+   "tested": null
+  },
+  {
+   "id": "gemma-4-12b-it-mlx-8bit",
+   "name": "gemma-4-12B",
+   "hfURL": "https://huggingface.co/lmstudio-community/gemma-4-12B-it-MLX-8bit",
+   "variant": "MLX 8bit",
+   "sizeBytes": 12748557851,
+   "minMemoryBytes": 24000000000,
+   "rank": 2,
+   "license": "Apache-2.0",
+   "why": {
+    "en": "The same model in a fuller 8-bit build; fits Macs with 24 GB.",
+    "ru": "Та же модель в более полной 8-битной сборке; подходит Mac с 24 ГБ.",
+    "uk": "Та сама модель у повнішій 8-бітній збірці; підходить Mac з 24 ГБ."
+   },
+   "runtime": "lmstudio",
+   "revision": "main",
+   "gated": false,
+   "tested": null
+  },
+  {
+   "id": "gemma-4-26b-a4b-it-mlx-4bit",
+   "name": "gemma-4-26B-A4B",
+   "hfURL": "https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit",
+   "variant": "MLX 4bit",
+   "sizeBytes": 15641261763,
+   "minMemoryBytes": 32000000000,
+   "rank": 3,
+   "license": "Apache-2.0",
+   "why": {
+    "en": "Larger model that uses 4B of its 26B parameters per answer; for Macs with 32-64 GB.",
+    "ru": "Модель крупнее: на каждый ответ работают 4 млрд параметров из 26; для Mac с 32-64 ГБ.",
+    "uk": "Більша модель: на кожну відповідь працюють 4 млрд параметрів із 26; для Mac з 32-64 ГБ."
+   },
+   "runtime": "lmstudio",
+   "revision": "main",
+   "gated": false,
+   "tested": null
+  },
+  {
+   "id": "gpt-oss-120b-mxfp4-q8",
+   "name": "gpt-oss-120b",
+   "hfURL": "https://huggingface.co/mlx-community/gpt-oss-120b-MXFP4-Q8",
+   "variant": "MLX MXFP4-Q8",
+   "sizeBytes": 63414991226,
+   "minMemoryBytes": 96000000000,
+   "rank": 4,
+   "license": "Apache-2.0",
+   "why": {
+    "en": "The largest model in the set, for Macs with 96 GB or more.",
+    "ru": "Самая крупная модель набора, для Mac с памятью от 96 ГБ.",
+    "uk": "Найбільша модель набору, для Mac з пам'яттю від 96 ГБ."
+   },
+   "runtime": "lmstudio",
+   "revision": "main",
+   "gated": false,
+   "tested": null
+  }
+ ],
+ "kiwix": [
+  {
+   "name": "wikipedia_ru_medicine",
+   "flavour": "maxi",
+   "language": "rus",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (Russian)",
+    "ru": "Медицинская Википедия (русский)",
+    "uk": "Медична Вікіпедія (російська)"
+   },
+   "snapshotSizeBytes": 320864256
+  },
+  {
+   "name": "wikipedia_ru_medicine",
+   "flavour": "nopic",
+   "language": "rus",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (Russian)",
+    "ru": "Медицинская Википедия (русский)",
+    "uk": "Медична Вікіпедія (російська)"
+   },
+   "snapshotSizeBytes": 139052032
+  },
+  {
+   "name": "wikipedia_uk_medicine",
+   "flavour": "maxi",
+   "language": "ukr",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (Ukrainian)",
+    "ru": "Медицинская Википедия (украинский)",
+    "uk": "Медична Вікіпедія (українська)"
+   },
+   "snapshotSizeBytes": 422929408
+  },
+  {
+   "name": "wikipedia_uk_medicine",
+   "flavour": "nopic",
+   "language": "ukr",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (Ukrainian)",
+    "ru": "Медицинская Википедия (украинский)",
+    "uk": "Медична Вікіпедія (українська)"
+   },
+   "snapshotSizeBytes": 93988864
+  },
+  {
+   "name": "wikipedia_uk_medicine",
+   "flavour": "mini",
+   "language": "ukr",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (Ukrainian)",
+    "ru": "Медицинская Википедия (украинский)",
+    "uk": "Медична Вікіпедія (українська)"
+   },
+   "snapshotSizeBytes": 27039744
+  },
+  {
+   "name": "wikipedia_en_medicine",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (English)",
+    "ru": "Медицинская Википедия (английский)",
+    "uk": "Медична Вікіпедія (англійська)"
+   },
+   "snapshotSizeBytes": 1864210432
+  },
+  {
+   "name": "wikipedia_en_medicine",
+   "flavour": "nopic",
+   "language": "eng",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (English)",
+    "ru": "Медицинская Википедия (английский)",
+    "uk": "Медична Вікіпедія (англійська)"
+   },
+   "snapshotSizeBytes": 1047708672
+  },
+  {
+   "name": "wikipedia_en_medicine",
+   "flavour": "mini",
+   "language": "eng",
+   "category": "medicine",
+   "priority": 0,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Medical Wikipedia (English)",
+    "ru": "Медицинская Википедия (английский)",
+    "uk": "Медична Вікіпедія (англійська)"
+   },
+   "snapshotSizeBytes": 174351360
+  },
+  {
+   "name": "wikipedia_ru_all",
+   "flavour": "maxi",
+   "language": "rus",
+   "category": "wikipedia",
+   "priority": 10,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (Russian)",
+    "ru": "Википедия (русский)",
+    "uk": "Вікіпедія (російська)"
+   },
+   "snapshotSizeBytes": 37105728512
+  },
+  {
+   "name": "wikipedia_ru_all",
+   "flavour": "nopic",
+   "language": "rus",
+   "category": "wikipedia",
+   "priority": 10,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (Russian)",
+    "ru": "Википедия (русский)",
+    "uk": "Вікіпедія (російська)"
+   },
+   "snapshotSizeBytes": 18431043584
+  },
+  {
+   "name": "wikipedia_ru_all",
+   "flavour": "mini",
+   "language": "rus",
+   "category": "wikipedia",
+   "priority": 10,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (Russian)",
+    "ru": "Википедия (русский)",
+    "uk": "Вікіпедія (російська)"
+   },
+   "snapshotSizeBytes": 5980164096
+  },
+  {
+   "name": "wikipedia_uk_all",
+   "flavour": "maxi",
+   "language": "ukr",
+   "category": "wikipedia",
+   "priority": 10,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (Ukrainian)",
+    "ru": "Википедия (украинский)",
+    "uk": "Вікіпедія (українська)"
+   },
+   "snapshotSizeBytes": 28156515328
+  },
+  {
+   "name": "wikipedia_uk_all",
+   "flavour": "nopic",
+   "language": "ukr",
+   "category": "wikipedia",
+   "priority": 10,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (Ukrainian)",
+    "ru": "Википедия (украинский)",
+    "uk": "Вікіпедія (українська)"
+   },
+   "snapshotSizeBytes": 10684796928
+  },
+  {
+   "name": "wikipedia_uk_all",
+   "flavour": "mini",
+   "language": "ukr",
+   "category": "wikipedia",
+   "priority": 10,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (Ukrainian)",
+    "ru": "Википедия (украинский)",
+    "uk": "Вікіпедія (українська)"
+   },
+   "snapshotSizeBytes": 4769228800
+  },
+  {
+   "name": "wikipedia_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "wikipedia",
+   "priority": 11,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (English)",
+    "ru": "Википедия (английский)",
+    "uk": "Вікіпедія (англійська)"
+   },
+   "snapshotSizeBytes": 127418088448
+  },
+  {
+   "name": "wikipedia_en_all",
+   "flavour": "nopic",
+   "language": "eng",
+   "category": "wikipedia",
+   "priority": 11,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (English)",
+    "ru": "Википедия (английский)",
+    "uk": "Вікіпедія (англійська)"
+   },
+   "snapshotSizeBytes": 52690707456
+  },
+  {
+   "name": "wikipedia_en_all",
+   "flavour": "mini",
+   "language": "eng",
+   "category": "wikipedia",
+   "priority": 11,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikipedia contributors",
+   "title": {
+    "en": "Wikipedia (English)",
+    "ru": "Википедия (английский)",
+    "uk": "Вікіпедія (англійська)"
+   },
+   "snapshotSizeBytes": 14386799616
+  },
+  {
+   "name": "appropedia_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "howto",
+   "priority": 20,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Appropedia contributors",
+   "title": {
+    "en": "Appropedia: water, energy, self-made solutions",
+    "ru": "Appropedia: вода, энергия, самодельные решения",
+    "uk": "Appropedia: вода, енергія, саморобні рішення"
+   },
+   "snapshotSizeBytes": 581642240
+  },
+  {
+   "name": "diy.stackexchange.com_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "howto",
+   "priority": 21,
+   "license": "CC BY-SA",
+   "rightsHolder": "Stack Exchange contributors",
+   "title": {
+    "en": "Stack Exchange: Home Improvement",
+    "ru": "Stack Exchange: ремонт дома",
+    "uk": "Stack Exchange: ремонт дому"
+   },
+   "snapshotSizeBytes": 2086025216
+  },
+  {
+   "name": "electronics.stackexchange.com_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "howto",
+   "priority": 22,
+   "license": "CC BY-SA",
+   "rightsHolder": "Stack Exchange contributors",
+   "title": {
+    "en": "Stack Exchange: Electronics",
+    "ru": "Stack Exchange: электроника",
+    "uk": "Stack Exchange: електроніка"
+   },
+   "snapshotSizeBytes": 4261398528
+  },
+  {
+   "name": "superuser.com_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "howto",
+   "priority": 23,
+   "license": "CC BY-SA",
+   "rightsHolder": "Stack Exchange contributors",
+   "title": {
+    "en": "Super User: computers",
+    "ru": "Super User: компьютеры",
+    "uk": "Super User: комп'ютери"
+   },
+   "snapshotSizeBytes": 4014454784
+  },
+  {
+   "name": "apple.stackexchange.com_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "howto",
+   "priority": 24,
+   "license": "CC BY-SA",
+   "rightsHolder": "Stack Exchange contributors",
+   "title": {
+    "en": "Stack Exchange: Ask Different (Apple)",
+    "ru": "Stack Exchange: Apple",
+    "uk": "Stack Exchange: Apple"
+   },
+   "snapshotSizeBytes": 1195599872
+  },
+  {
+   "name": "wikivoyage_ru_all",
+   "flavour": "maxi",
+   "language": "rus",
+   "category": "howto",
+   "priority": 25,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikivoyage (Russian)",
+    "ru": "Викигид (русский)",
+    "uk": "Вікімандри (російська)"
+   },
+   "snapshotSizeBytes": 576525312
+  },
+  {
+   "name": "wikivoyage_ru_all",
+   "flavour": "nopic",
+   "language": "rus",
+   "category": "howto",
+   "priority": 25,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikivoyage (Russian)",
+    "ru": "Викигид (русский)",
+    "uk": "Вікімандри (російська)"
+   },
+   "snapshotSizeBytes": 116107264
+  },
+  {
+   "name": "wikivoyage_en_all",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "howto",
+   "priority": 26,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikivoyage (English)",
+    "ru": "Викигид (английский)",
+    "uk": "Вікімандри (англійська)"
+   },
+   "snapshotSizeBytes": 1071169536
+  },
+  {
+   "name": "wikivoyage_en_all",
+   "flavour": "nopic",
+   "language": "eng",
+   "category": "howto",
+   "priority": 26,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikivoyage (English)",
+    "ru": "Викигид (английский)",
+    "uk": "Вікімандри (англійська)"
+   },
+   "snapshotSizeBytes": 272495616
+  },
+  {
+   "name": "wikibooks_ru_all",
+   "flavour": "maxi",
+   "language": "rus",
+   "category": "howto",
+   "priority": 27,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikibooks (Russian)",
+    "ru": "Викиучебник (русский)",
+    "uk": "Вікіпідручник (російська)"
+   },
+   "snapshotSizeBytes": 130569216
+  },
+  {
+   "name": "wikibooks_ru_all",
+   "flavour": "nopic",
+   "language": "rus",
+   "category": "howto",
+   "priority": 27,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikibooks (Russian)",
+    "ru": "Викиучебник (русский)",
+    "uk": "Вікіпідручник (російська)"
+   },
+   "snapshotSizeBytes": 44231680
+  },
+  {
+   "name": "wiktionary_ru_all",
+   "flavour": "nopic",
+   "language": "rus",
+   "category": "dictionary",
+   "priority": 30,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wiktionary (Russian)",
+    "ru": "Викисловарь (русский)",
+    "uk": "Вікісловник (російська)"
+   },
+   "snapshotSizeBytes": 2146354176
+  },
+  {
+   "name": "wiktionary_uk_all",
+   "flavour": "nopic",
+   "language": "ukr",
+   "category": "dictionary",
+   "priority": 31,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wiktionary (Ukrainian)",
+    "ru": "Викисловарь (украинский)",
+    "uk": "Вікісловник (українська)"
+   },
+   "snapshotSizeBytes": 77251584
+  },
+  {
+   "name": "wiktionary_en_all",
+   "flavour": "nopic",
+   "language": "eng",
+   "category": "dictionary",
+   "priority": 32,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wiktionary (English)",
+    "ru": "Викисловарь (английский)",
+    "uk": "Вікісловник (англійська)"
+   },
+   "snapshotSizeBytes": 14847562752
+  },
+  {
+   "name": "wikisource_ru_all",
+   "flavour": "maxi",
+   "language": "rus",
+   "category": "books",
+   "priority": 40,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikisource (Russian)",
+    "ru": "Викитека (русский)",
+    "uk": "Вікіджерела (російська)"
+   },
+   "snapshotSizeBytes": 6796374016
+  },
+  {
+   "name": "wikisource_ru_all",
+   "flavour": "nopic",
+   "language": "rus",
+   "category": "books",
+   "priority": 40,
+   "license": "CC BY-SA 4.0",
+   "rightsHolder": "Wikimedia project contributors",
+   "title": {
+    "en": "Wikisource (Russian)",
+    "ru": "Викитека (русский)",
+    "uk": "Вікіджерела (російська)"
+   },
+   "snapshotSizeBytes": 3816679424
+  },
+  {
+   "name": "gutenberg_ru_all",
+   "flavour": "maxi",
+   "language": "rus",
+   "category": "books",
+   "priority": 41,
+   "license": "Public domain (US)",
+   "rightsHolder": "Project Gutenberg",
+   "title": {
+    "en": "Project Gutenberg: Russian books",
+    "ru": "Project Gutenberg: книги на русском",
+    "uk": "Project Gutenberg: книги російською"
+   },
+   "snapshotSizeBytes": 15877120
+  },
+  {
+   "name": "gutenberg_en_lcc-r",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "books",
+   "priority": 42,
+   "license": "Public domain (US)",
+   "rightsHolder": "Project Gutenberg",
+   "title": {
+    "en": "Project Gutenberg: medicine",
+    "ru": "Project Gutenberg: медицина",
+    "uk": "Project Gutenberg: медицина"
+   },
+   "snapshotSizeBytes": 1533202432
+  },
+  {
+   "name": "gutenberg_en_lcc-s",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "books",
+   "priority": 43,
+   "license": "Public domain (US)",
+   "rightsHolder": "Project Gutenberg",
+   "title": {
+    "en": "Project Gutenberg: agriculture",
+    "ru": "Project Gutenberg: сельское хозяйство",
+    "uk": "Project Gutenberg: сільське господарство"
+   },
+   "snapshotSizeBytes": 3422461952
+  },
+  {
+   "name": "gutenberg_en_lcc-t",
+   "flavour": "maxi",
+   "language": "eng",
+   "category": "books",
+   "priority": 44,
+   "license": "Public domain (US)",
+   "rightsHolder": "Project Gutenberg",
+   "title": {
+    "en": "Project Gutenberg: technology",
+    "ru": "Project Gutenberg: технологии",
+    "uk": "Project Gutenberg: технології"
+   },
+   "snapshotSizeBytes": 9565649920
+  }
+ ]
+}
