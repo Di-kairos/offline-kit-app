@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:dc="http://purl.org/dc/terms/"
+      xmlns:opds="https://specs.opds.io/opds-1.2"
+      xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>fac0b877-5279-44e5-2cd9-507605bc5f21</id>
+
+  <link rel="self"
+        href="/catalog/v2/entries?lang=rus&amp;category=wikipedia&amp;count=5&amp;start=30"
+        type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="up"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+
+  <title>Filtered Entries (lang=rus&amp;category=wikipedia&amp;count=5&amp;start=30)</title>
+  <updated>2026-12-03T18:03:38Z</updated>
+  <totalResults>31</totalResults>
+  <startIndex>30</startIndex>
+  <itemsPerPage>1</itemsPerPage>
+  <entry>
+    <id>urn:uuid:bdd1ab7b-7c09-3c63-2f6c-2b4c7b46654c</id>
+    <title>Лучший из Википедии</title>
+    <updated>2026-10-07T00:00:00Z</updated>
+    <summary>Подборка 50 000 лучших статей Википедии на русском языке.</summary>
+    <language>rus</language>
+    <name>wikipedia_ru_top</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>262357</articleCount>
+    <mediaCount>398247</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/bdd1ab7b-7c09-3c63-2f6c-2b4c7b46654c/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ru_top_maxi_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-07T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_top_maxi_2026-10.zim.meta4" length="3600898048" />
+  </entry>
+</feed>

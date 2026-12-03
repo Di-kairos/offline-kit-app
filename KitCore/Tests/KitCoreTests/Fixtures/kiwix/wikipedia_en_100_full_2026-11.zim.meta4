@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <generator>MirrorBrain/2.19.0</generator>
+  <origin dynamic="true">https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_100_full_2026-11.zim.meta4</origin>
+  <published>2026-12-03T18:03:42Z</published>
+  <publisher>
+    <name>Kiwix project</name>
+    <url>https://kiwix.org</url>
+  </publisher>
+
+  <file name="wikipedia_en_100_full_2026-11.zim">
+    <size>364603062</size>
+
+    <!-- <mtime>1795423528</mtime> -->
+
+    <!-- internal id: 12726 -->
+    <hash type="md5">0519711853017566c3e2b88778eb093d</hash>
+    <hash type="sha-1">47a19708ead7480996211641e859c16dcfe31810</hash>
+    <hash type="sha-256">33b2b1da5a5d6c1b082a2ef91d303361f9951c3b31183f99a4d55afe33edee07</hash>
+    <pieces length="4194304" type="sha-1">
+      <hash>ce7f360dfdbe943c85b012264888d8e9c25e5367</hash>
+      <hash>8a8ce0a713d56e00e9fe4fd52ff0fabc99eb3011</hash>
+      <hash>de2a23d764fc46f11221396b2a1a97e7121c4aad</hash>
+      <hash>687ea81816c63c3416f0d8cbcab425c6f051a67f</hash>
+      <hash>3853e086030537f36c4c6add6d3083a37e9037ee</hash>
+      <hash>e81271ca5f647744b89185389379514f19bebe4a</hash>
+      <hash>68d12c3a115f1169345ede3fcd85531a6d8ff5df</hash>
+      <hash>32838f922c62e3ef8ab7aa6327669fc6a349e69d</hash>
+      <hash>3d2777c4000a102114181d1a4ddbe1566bbb8b43</hash>
+      <hash>13796ea2b8756d284723f593db4b841b7c150e93</hash>
+      <hash>ffeb4ebb47a70fd3bc6c0bb6c23cb4fc96420150</hash>
+      <hash>97af7e44b9d223a5f018735450b662c7694b2848</hash>
+      <hash>3fd061a62a30937c38ec42a759cf4631a8727440</hash>
+      <hash>4da04e56aa87c10ff53eab9af32c42613c9330c1</hash>
+      <hash>6e0a5f2a75768cbe285fa2991e85d5a60242de55</hash>
+      <hash>5e63933de1e4d8f03cb8ec9cdcbe2987dead32e5</hash>
+      <hash>347d433dbeb38a283fc4775d5e6d232e4f7b9a0b</hash>
+      <hash>bc153707134a0b375f510ac56ae93883abdb74a6</hash>
+      <hash>7efd935ea95dc298ce37fca646c5f6790be3cf81</hash>
+      <hash>ddf00918dc7cc43dc519f1b59746c778e1654a32</hash>
+      <hash>fa86963bd2a4b8a2510683522423433eaba23f99</hash>
+      <hash>2fdf43b9b75886b862f76083d23485e1c37b699b</hash>
+      <hash>932060d7c5028df2f6d336d2a010de81d488c1bc</hash>
+      <hash>b206f452c61e5596ecb82a7910df7ac96b69959c</hash>
+      <hash>2a63ef1c1ab7ec272e62877436769db470ddbe4a</hash>
+      <hash>fa470fa421a0ac5170a42a2febf6288125f07a0e</hash>
+      <hash>5f1141e5961b115cd7acf8d8ee35902ff4b75b64</hash>
+      <hash>7c78a70521262e08c5264d14d7fb8226b8487911</hash>
+      <hash>b3f87ec510517d1d287e9770fecd15883dd2ca85</hash>
+      <hash>6ce72f47fb37ae7371e8988657ecab60b293e584</hash>
+      <hash>4eb47b44175e705a0625ded7b38d67060dc69ae5</hash>
+      <hash>d28b431c42f7471e5d014e617634d2135fd3df7b</hash>
+      <hash>ce6b32a4ce7a419b7772a58c9a9464d5dcad27bf</hash>
+      <hash>279bd835b55065390aadf374e57ccfe9a365a479</hash>
+      <hash>acaf31b51111f21a9474c4b291ddcf7700da7709</hash>
+      <hash>12b873609e6161384a00446617bc0f19c88c2103</hash>
+      <hash>0118c78bf4fb00b94a49d161ac8b7cd749ada903</hash>
+      <hash>f4a70dd16aa7f04b750152a5473f8d767ac2ce95</hash>
+      <hash>46135bff688dc2adf31222609c6e6f432ce1cb61</hash>
+      <hash>3c697fe0f6f411b2f0d74f7be31a7437b0011cab</hash>
+      <hash>5ec48791dbe5f509bdd32e6235432be16f97243a</hash>
+      <hash>f68aaa682e72f7f8cd7d4152748744ec4881346d</hash>
+      <hash>2a3449c2d344b6e3f36595595956392f3a45a979</hash>
+      <hash>0fdab7cf653fa5519ffffc0393a47ada7d0bf577</hash>
+      <hash>3cac2fd5f8a31f4b114bd149f4beefcfc7f3a5f0</hash>
+      <hash>a5668e183a1d6501e1baddd667ccd520c77ff9a0</hash>
+      <hash>0dd4e5a7a9ea892580019e65777a8ab526cceb28</hash>
+      <hash>58a1d00223ca8de46b6355892e2a493719b22d7d</hash>
+      <hash>08b30249b6e1c26aec3836c0cbad6e33f43a5718</hash>
+      <hash>2a0065c09c6824807b77a756e721db271c90b2bc</hash>
+      <hash>9e14abaf01a9257fa783e7563795f6348b72e9d7</hash>
+      <hash>32628927e915a0a855a283220f1d24e45add1b44</hash>
+      <hash>485bcb9750712f52527465129a2eeaf0778b2929</hash>
+      <hash>76ab27a2ef54f0b0a9e9972a19a70e5c9b2fe79e</hash>
+      <hash>ac1506092301312c6501a98a94b9d045e2380811</hash>
+      <hash>f76aff04e8f72c59d7e7f121f1ea9796fe46a3c8</hash>
+      <hash>0cad7abc6d7c15c0bc73d57e77bf9ba4beae4a4f</hash>
+      <hash>6b5ea2e1acb24cf8e87b9e2aeb5b0f706e0b1f60</hash>
+      <hash>3a88117d7b7483ce875a21e89c21602c8cbe0377</hash>
+      <hash>8e0a8ee33dd57cb6dd6a8aefe5985e498182614b</hash>
+      <hash>b942959d244d12121cfd1ba2a50f73f155b45d6e</hash>
+      <hash>55b417914e636731d2c0693bf696dea637d13c8b</hash>
+      <hash>67c9e60549483e52562486484344f17d3bab3265</hash>
+      <hash>cd8dd7d71a058e5e0efd231828b3a917b8cb6dd1</hash>
+      <hash>97ae09b77516f83f562aea659d73bfcf819acbe7</hash>
+      <hash>97271d5d0826f3a4cf02c010a63f222682aa75be</hash>
+      <hash>b71688a61901d86ff0d463fcc2f5dd551772f8ec</hash>
+      <hash>c4a3e8c637ee2d27bb3cc23ce124c9397f3c9b1a</hash>
+      <hash>5298f9c5d13b369ce5360011adfeb6bc43a731d9</hash>
+      <hash>7006075bdab17683e4746578be27edacd3266c86</hash>
+      <hash>2e29c161a28797e366b1283549c14ed4feffd84c</hash>
+      <hash>702add51e56f012894d0417f16a61f926a78e066</hash>
+      <hash>74fc3ecb609f3b745b97deba714cb5ab808bc9cc</hash>
+      <hash>1da7fc90c69d47efe98b670bf9a47a58d42af12d</hash>
+      <hash>834a44dc1ba02da452bc7d57a107de6a59f5cad8</hash>
+      <hash>f775bca313b4d0922866ac7cf104e4563046b90b</hash>
+      <hash>511bf6793a698abcdfba84a0faf613aea0b9d4cd</hash>
+      <hash>3046845af6693f8a962724d293e0a13c7e663687</hash>
+      <hash>1435d4ab8fff4604bd470e4c40579a117890cc64</hash>
+      <hash>2a961a5056ea69a3aa7a4023cefbb2803cef6f5f</hash>
+      <hash>b861aa10b3acec9ca88ba021425d28605474d4d4</hash>
+      <hash>a8b2596164ca47b7a8e5afa5679ff7d3f52231d6</hash>
+      <hash>c00e4cdbbb0d225131d83273f98ccaa7f029f58c</hash>
+      <hash>26bf78719b1724b3fb3d6d28e0978a7695cd9278</hash>
+      <hash>c120255f491e9b9ee3c73cbc7413bc9f4b9c51bf</hash>
+      <hash>9d10e67c1a214a92ffa221be39211331ef3fa06f</hash>
+      <hash>65c28f0b2a60236c1b0633730129da0d35708432</hash>
+    </pieces>
+
+
+    <!-- Found 9 mirrors: 0 in the same network prefix, 0 in the same autonomous system,
+         0 handling this country, 7 in the same region, 1 elsewhere -->
+
+    <!-- Mirrors in the same network (unknown): -->
+
+    <!-- Mirrors in the same AS (unknown): -->
+
+    <!-- Mirrors which handle this country (UA): -->
+
+    <!-- Mirrors in the same continent (EU): -->
+    <url location="se" priority="1">https://mirror.accum.se/mirror/kiwix.org/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+    <url location="dk" priority="2">https://mirrors.dotsrc.org/kiwix/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+    <url location="nl" priority="3">https://ftp.nluug.nl/pub/kiwix/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+    <url location="fr" priority="4">https://mirror.download.kiwix.org/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+    <url location="de" priority="5">https://ftp.fau.de/kiwix/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+    <url location="fr" priority="6">https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+    <url location="gb" priority="7">https://www.mirrorservice.org/sites/download.kiwix.org/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+
+    <!-- Mirrors in the rest of the world: -->
+    <url location="us" priority="8">https://dumps.wikimedia.org/kiwix/zim/wikipedia/wikipedia_en_100_full_2026-11.zim</url>
+  </file>
+</metalink>

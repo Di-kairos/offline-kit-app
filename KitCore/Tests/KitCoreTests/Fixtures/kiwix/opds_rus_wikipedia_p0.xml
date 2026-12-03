@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:dc="http://purl.org/dc/terms/"
+      xmlns:opds="https://specs.opds.io/opds-1.2"
+      xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>fab03c5e-cc7c-8044-1e98-92d21249bd25</id>
+
+  <link rel="self"
+        href="/catalog/v2/entries?lang=rus&amp;category=wikipedia&amp;count=5&amp;start=0"
+        type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="up"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+
+  <title>Filtered Entries (lang=rus&amp;category=wikipedia&amp;count=5&amp;start=0)</title>
+  <updated>2026-12-03T18:03:38Z</updated>
+  <totalResults>31</totalResults>
+  <startIndex>0</startIndex>
+  <itemsPerPage>5</itemsPerPage>
+  <entry>
+    <id>urn:uuid:d418ec2f-ca25-095d-64be-6fda77b7e068</id>
+    <title>Википедия</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <summary>офлайн версия Википедии на русском</summary>
+    <language>rus</language>
+    <name>wikipedia_ru_all</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>5024467</articleCount>
+    <mediaCount>2884031</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/d418ec2f-ca25-095d-64be-6fda77b7e068/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ru_all_maxi_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-01T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_all_maxi_2026-10.zim.meta4" length="37105728512" />
+  </entry>
+  <entry>
+    <id>urn:uuid:822323fd-457c-65d4-d5f5-3b41e0698e80</id>
+    <title>Википедия</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <summary>офлайн версия Википедии на русском</summary>
+    <language>rus</language>
+    <name>wikipedia_ru_all</name>
+    <flavour>nopic</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>5024585</articleCount>
+    <mediaCount>220590</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/822323fd-457c-65d4-d5f5-3b41e0698e80/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ru_all_nopic_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-01T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_all_nopic_2026-10.zim.meta4" length="18431043584" />
+  </entry>
+  <entry>
+    <id>urn:uuid:743d08fd-7b5b-41a8-2646-c09f5fd54961</id>
+    <title>Википедия</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <summary>офлайн версия Википедии на русском</summary>
+    <language>rus</language>
+    <name>wikipedia_ru_all</name>
+    <flavour>mini</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:no;_ftindex:yes</tags>
+    <articleCount>4966742</articleCount>
+    <mediaCount>21892</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/743d08fd-7b5b-41a8-2646-c09f5fd54961/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ru_all_mini_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-01T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_all_mini_2026-10.zim.meta4" length="5980164096" />
+  </entry>
+  <entry>
+    <id>urn:uuid:1581745b-f41a-0863-5a25-5af43a2b905c</id>
+    <title>Баскетбол Википедия</title>
+    <updated>2026-09-17T00:00:00Z</updated>
+    <summary>Подборка статей Википедии по баскетболу</summary>
+    <language>rus</language>
+    <name>wikipedia_ru_basketball</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>22903</articleCount>
+    <mediaCount>7619</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/1581745b-f41a-0863-5a25-5af43a2b905c/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ru_basketball_maxi_2026-09" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-09-17T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_basketball_maxi_2026-09.zim.meta4" length="110405632" />
+  </entry>
+  <entry>
+    <id>urn:uuid:199f5cfa-1ba6-2f7f-ded7-43ba72e1a828</id>
+    <title>Баскетбол Википедия</title>
+    <updated>2026-09-17T00:00:00Z</updated>
+    <summary>Подборка статей Википедии по баскетболу</summary>
+    <language>rus</language>
+    <name>wikipedia_ru_basketball</name>
+    <flavour>nopic</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>22903</articleCount>
+    <mediaCount>227</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/199f5cfa-1ba6-2f7f-ded7-43ba72e1a828/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ru_basketball_nopic_2026-09" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-09-17T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ru_basketball_nopic_2026-09.zim.meta4" length="70111232" />
+  </entry>
+</feed>
