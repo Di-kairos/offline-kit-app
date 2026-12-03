@@ -1,0 +1,168 @@
+// Тесты Planner (SPEC §4): фикстура Fixtures/planner/catalog.json, размеры в десятичных ГБ.
+import Foundation
+import Testing
+@testable import KitCore
+
+private let G = Bytes.gigabyte
+
+private func loadCatalog() -> Catalog {
+    let url = Bundle.module.url(forResource: "catalog", withExtension: "json", subdirectory: "Fixtures/planner")!
+    return try! JSONDecoder().decode(Catalog.self, from: Data(contentsOf: url))
+}
+
+private func vol(_ uuid: String = "A", total: Bytes = 2000 * G, free: Bytes = 1900 * G,
+                 maxFile: Bytes = .max, system: Bool = false) -> VolumeInfo {
+    VolumeInfo(uuid: uuid, name: uuid, totalBytes: total, availableBytes: free, maxFileSizeBytes: maxFile, isSystem: system)
+}
+
+/// По умолчанию: один большой том (бюджет 1600 ГБ), язык rus, память в ГиБ как у реальных Mac.
+private func input(memGiB: Int64 = 128, arch: CPUArch = .arm64, archive: VolumeInfo = vol(), model: VolumeInfo? = nil,
+                   budget: Bytes? = nil, lang: String = "rus", catalog: Catalog = loadCatalog(),
+                   live: [String: Bytes] = [:], overrides: PlanOverrides = .init()) -> PlanInput {
+    PlanInput(hardware: HardwareProfile(memoryBytes: memGiB << 30, arch: arch), archiveVolume: archive,
+              modelVolume: model ?? archive, archiveBudget: budget, language: lang, catalog: catalog,
+              liveSizes: live, overrides: overrides)
+}
+
+private func plan(_ i: PlanInput) -> Plan { try! RulePlanner().plan(i).get() }
+
+private func modelID(_ p: Plan) -> String? {
+    if case .model(let m, _, _, _) = p.model { return m.id } else { return nil }
+}
+private func item(_ p: Plan, _ name: String) -> PlannedArchive? { p.archives.first { $0.entry.name == name } }
+private func status(_ p: Plan, _ name: String) -> PlanItemStatus? { item(p, name)?.status }
+private func flavour(_ p: Plan, _ name: String) -> KiwixFlavour? { item(p, name)?.entry.flavour }
+
+@Test(arguments: [(8, nil), (16, "gemma-12b-4bit"), (24, "gemma-12b-8bit"), (32, "gemma-26b-a4b"),
+                  (64, "gemma-26b-a4b"), (96, "gpt-oss-120b"), (128, "gpt-oss-120b")] as [(Int64, String?)])
+func modelByMemory(mem: Int64, expected: String?) {
+    let p = plan(input(memGiB: mem))
+    #expect(modelID(p) == expected)          // gated-big (rank 99) не выбирается никогда
+    if expected == nil { #expect(p.model == .none(.memoryBelow16GB)) }
+}
+
+@Test func intelHasNoModel() {
+    #expect(plan(input(arch: .x86_64)).model == .none(.intel))
+}
+
+@Test func neighbours() {
+    guard case .model(_, _, let lighter, let stronger) = plan(input(memGiB: 64)).model else { Issue.record("нет модели"); return }
+    #expect(lighter?.id == "gemma-12b-8bit")
+    #expect(stronger == nil)                  // gpt-oss требует 96 ГБ
+    guard case .model(_, _, let l2, let s2) = plan(input(memGiB: 128)).model else { Issue.record("нет модели"); return }
+    #expect(l2?.id == "gemma-26b-a4b" && s2 == nil)
+}
+
+@Test func fat32Statuses() {
+    let p = plan(input(memGiB: 8, archive: vol(maxFile: 4_294_967_295)))
+    #expect(status(p, "wikipedia_ru_medicine") == .included)      // 3 ГБ < 4,29
+    #expect(flavour(p, "wikipedia_ru_medicine") == .maxi)
+    #expect(status(p, "wikipedia_ru_all") == .included)           // maxi и nopic заблокированы → mini 3 ГБ
+    #expect(flavour(p, "wikipedia_ru_all") == .mini)
+    #expect(status(p, "gutenberg_en_all") == .blockedByFileSystem) // 70 ГБ
+}
+
+@Test func zeroAndTinyBudget() {
+    #expect(RulePlanner().plan(input(budget: 0)) == .failure(.budgetBelowMinimum(needed: 500_000_000, budget: 0)))
+    // мин. набор = mini 0,5 ГБ + запас 10 % бюджета
+    #expect(RulePlanner().plan(input(budget: 500_000_000)) == .failure(.budgetBelowMinimum(needed: 550_000_000, budget: 500_000_000)))
+    // ровно по границе: бюджет 556 МБ → запас 55,6, минимум 500 — проходит
+    #expect((try? RulePlanner().plan(input(memGiB: 8, budget: 556_000_000)).get()) != nil)
+}
+
+@Test func modelExactlyInBudget() {
+    // бюджет 20 ГБ: запас 2, медминимум 0,5 → остаток 17,5 ГБ
+    var c = loadCatalog()
+    let i = c.models.firstIndex { $0.id == "gemma-26b-a4b" }!
+    c.models[i].sizeBytes = 17_500_000_000
+    #expect(modelID(plan(input(memGiB: 64, budget: 20 * G, catalog: c))) == "gemma-26b-a4b")
+    c.models[i].sizeBytes = 17_500_000_001
+    #expect(modelID(plan(input(memGiB: 64, budget: 20 * G, catalog: c))) == "gemma-12b-8bit")
+}
+
+@Test func nothingFitsBudget() {
+    #expect(plan(input(memGiB: 64, budget: 5 * G)).model == .none(.nothingFitsBudget))
+}
+
+@Test func equalRankPrefersSmallerThenID() {
+    var c = loadCatalog()
+    var b = c.models[0]; b.id = "b"; b.rank = 5; b.sizeBytes = 8 * G
+    var a = b; a.id = "a"; a.sizeBytes = 9 * G
+    var cc = b; cc.id = "c"
+    c.models = [a, b, cc]
+    #expect(modelID(plan(input(memGiB: 32, catalog: c))) == "b")   // 8 ГБ: «b» раньше «c»; «a» крупнее
+    c.models = [cc, a, b]
+    #expect(modelID(plan(input(memGiB: 32, catalog: c))) == "b")
+}
+
+@Test func manualModelThatDoesNotFitStaysVisible() {
+    let p = plan(input(memGiB: 128, budget: 30 * G, overrides: .init(modelID: "gpt-oss-120b")))
+    guard case .model(let m, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(m.id == "gpt-oss-120b" && st == .doesNotFit)
+    #expect(p.usedBytes["A", default: 0] < 30 * G)                 // не учитывается в занятом
+}
+
+@Test func manualArchiveThatDoesNotFitStaysVisible() {
+    let p = plan(input(memGiB: 8, budget: 40 * G, overrides: .init(kiwixOn: ["wikipedia_en_all/maxi"])))
+    #expect(status(p, "wikipedia_en_all") == .doesNotFit)
+    #expect(flavour(p, "wikipedia_en_all") == .maxi)
+}
+
+@Test func kiwixOffIsExcluded() {
+    let p = plan(input(memGiB: 8, overrides: .init(kiwixOff: ["wikipedia_ru_all/maxi"])))
+    #expect(status(p, "wikipedia_ru_all") == .excludedByUser)
+}
+
+@Test func fallsBackToEnglish() {
+    let p = plan(input(memGiB: 8, lang: "ukr"))
+    #expect(status(p, "wikipedia_en_medicine") == .included)
+    #expect(status(p, "wikipedia_en_all") == .included)
+    #expect(!p.archives.contains { $0.entry.name == "wikipedia_ru_all" })
+    // категория со своим архивом на языке (словарь rus) — берётся он; howto на rus нет → eng
+    let r = plan(input(memGiB: 8, lang: "rus"))
+    #expect(status(r, "wiktionary_ru_all") == .included)
+    #expect(status(r, "diy_stackexchange") == .included)
+}
+
+@Test func flavourFallbackMaxiNopicMini() {
+    // остаток после запаса: 36 ГБ − медицина maxi 3 = 33: maxi 37 не влез, nopic 20 — да
+    var p = plan(input(memGiB: 8, budget: 40 * G))
+    #expect(flavour(p, "wikipedia_ru_all") == .nopic)
+    #expect(item(p, "wikipedia_ru_all")?.lighterAlternative?.flavour == .mini)
+    // бюджет 7 ГБ: остаток 6,3 − 3 = 3,3: nopic не влез, mini 3 — да
+    p = plan(input(memGiB: 8, budget: 7 * G))
+    #expect(flavour(p, "wikipedia_ru_all") == .mini)
+    p = plan(input(memGiB: 8, budget: 100 * G))
+    #expect(flavour(p, "wikipedia_ru_all") == .maxi)
+}
+
+@Test func liveSizesOverrideSnapshot() {
+    let p = plan(input(memGiB: 8, live: ["wikipedia_ru_medicine/maxi": 3_100_000_000]))
+    #expect(p.archives.first { $0.entry.id == "wikipedia_ru_medicine/maxi" }?.sizeBytes == 3_100_000_000)
+}
+
+@Test func modelOnSeparateSystemVolume() {
+    let x = vol("X", total: 1000 * G, free: 400 * G)
+    let s = vol("S", total: 1000 * G, free: 300 * G, system: true)   // бюджет по умолчанию: 300 − 150 = 150
+    let p = plan(input(memGiB: 128, archive: x, model: s, budget: 30 * G))
+    #expect(modelID(p) == "gpt-oss-120b")                             // 63 влезает в том S, хотя бюджет X всего 30
+    #expect(p.usedBytes["S"] == 63 * G)
+    #expect(p.usedBytes["X", default: 0] <= 30 * G - p.reserveBytes["X"]!)
+    #expect(p.budgetBytes["X"] == 30 * G && p.budgetBytes["S"] == 150 * G)
+    #expect(p.reserveBytes["X"] == 3 * G && p.reserveBytes["S"] == 15 * G)
+}
+
+@Test func sharedVolumeAccounting() {
+    let p = plan(input(memGiB: 128))
+    #expect(p.budgetBytes == ["A": 1600 * G] && p.reserveBytes == ["A": 160 * G])
+    let sum = p.archives.filter { $0.status == .included }.reduce(Bytes(0)) { $0 + $1.sizeBytes } + 63 * G
+    #expect(p.usedBytes["A"] == sum)
+}
+
+@Test func deterministic() {
+    let i = input(memGiB: 96, budget: 120 * G)
+    #expect(RulePlanner().plan(i) == RulePlanner().plan(i))
+    var shuffled = i
+    shuffled.catalog.models.reverse(); shuffled.catalog.kiwix.reverse()
+    #expect(RulePlanner().plan(i) == RulePlanner().plan(shuffled))
+}
