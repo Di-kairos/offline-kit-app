@@ -1,6 +1,11 @@
 // Контракт: куда приложение ходит само и что открывает по ссылке (SPEC §5, §6 п. 2, §7).
 import Foundation
 
+/// Политика перехода при загрузке. Продакшн — `NetworkPolicy.isAllowedDownloadHop`; тесты 1d на локальном
+/// HTTP-сервере передают свою (localhost/http). Реализация загрузчика берёт её в `init` и проверяет исходный адрес и
+/// КАЖДЫЙ переход только через неё.
+public typealias DownloadHopPolicy = @Sendable (URL?) -> Bool
+
 public enum NetworkPolicy {
     /// Каталог моделей и архивов. ASSUMPTION: отдельный публичный репо-сайт по образцу notebook-pdf
     /// (`di-kairos.github.io/notebook-pdf-site`); имя меняется вместе с названием продукта до Pack 6.
