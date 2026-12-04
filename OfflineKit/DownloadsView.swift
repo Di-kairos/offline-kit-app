@@ -54,6 +54,21 @@ struct DownloadKitButton: View {
                     .monospacedDigit().foregroundStyle(.secondary)
             }
         }
+        // Кнопка не должна быть серой без объяснения.
+        if model.isManual {
+            Text("Downloads are for this Mac. Turn off “Planning for another computer” on My Mac.")
+                .foregroundStyle(.secondary)
+        } else if model.chosenVolume == nil {
+            HStack {
+                Text("Choose a disk or folder for the kit first.").foregroundStyle(.secondary)
+                Spacer()
+                ChooseDiskButton()
+            }
+        } else if case .failure? = model.plan {
+            Text("Not enough space is set aside for the kit. Increase it on My Mac.").foregroundStyle(.secondary)
+        } else if !entries.isEmpty && pending.isEmpty {
+            Text("Everything in the plan is already in the queue.").foregroundStyle(.secondary)
+        }
     }
 }
 

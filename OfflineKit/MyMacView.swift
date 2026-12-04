@@ -4,7 +4,6 @@ import KitCore
 
 struct MyMacView: View {
     @Environment(AppModel.self) private var model
-    @State private var pickingFolder = false
 
     var body: some View {
         @Bindable var model = model
@@ -40,7 +39,7 @@ struct MyMacView: View {
                         Text("\(formatBytes(v.availableBytes)) free")
                     }
                     if !model.isManual {
-                        Button("Choose Disk…") { pickingFolder = true }
+                        ChooseDiskButton()
                     }
                     BudgetSlider(budget: $model.budget, available: v.availableBytes)
                 }
@@ -52,9 +51,6 @@ struct MyMacView: View {
         }
         .formStyle(.grouped)
         .navigationTitle("My Mac")
-        .fileImporter(isPresented: $pickingFolder, allowedContentTypes: [.folder]) { result in
-            if case .success(let url) = result { model.choose(folder: url) }
-        }
     }
 
     private var chipLine: String {
@@ -96,5 +92,18 @@ private struct BudgetSlider: View {
 
     private var gigabytes: Binding<Double> {
         Binding(get: { Double(budget / .gigabyte) }, set: { budget = Bytes($0.rounded()) * .gigabyte })
+    }
+}
+
+/// «Выбрать диск…»: папка для набора, запоминается закладкой.
+struct ChooseDiskButton: View {
+    @Environment(AppModel.self) private var model
+    @State private var picking = false
+
+    var body: some View {
+        Button("Choose Disk…") { picking = true }
+            .fileImporter(isPresented: $picking, allowedContentTypes: [.folder]) { result in
+                if case .success(let url) = result { model.choose(folder: url) }
+            }
     }
 }
