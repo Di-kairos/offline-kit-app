@@ -3,7 +3,7 @@ import Testing
 @testable import OfflineKit
 import KitCore
 
-private struct FakeScanner: HardwareScanning {
+struct FakeScanner: HardwareScanning {
     var hardware: HardwareProfile?
     func scanHardware() throws(HardwareScanError) -> HardwareProfile {
         guard let hardware else { throw .missingRequired(field: "memory") }
@@ -15,7 +15,7 @@ private struct FakeScanner: HardwareScanning {
     }
 }
 
-private struct NoFolders: FolderAccessStoring {
+struct NoFolders: FolderAccessStoring {
     func save(_ url: URL) throws(FolderAccessError) {}
     func open() throws(FolderAccessError) -> FolderAccess { throw .noBookmark }
 }
@@ -43,7 +43,7 @@ private struct NoFolders: FolderAccessStoring {
 }
 
 /// Каталог из бандла приложения; сеть в тестах не трогаем.
-private func offlineCatalogs() -> CatalogStore {
+func offlineCatalogs() -> CatalogStore {
     AppModel.defaultCatalogStore(fetch: { _ in throw URLError(.notConnectedToInternet) })
 }
 

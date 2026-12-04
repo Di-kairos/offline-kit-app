@@ -237,7 +237,7 @@ private struct InstallSteps: View {
 }
 
 /// Блок покупки (SPEC §8): цена — только из StoreKit.
-private struct UnlockSection: View {
+struct UnlockSection: View {
     @Environment(AppModel.self) private var model
     @State private var busy = false
 

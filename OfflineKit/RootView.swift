@@ -38,7 +38,7 @@ struct RootView: View {
             case .myMac: MyMacView()
             case .plan: PlanView()
             case .downloads: DownloadsView()
-            case let s: ContentUnavailableView(s.title, systemImage: s.symbol)
+            case .check: CheckView()
             }
         }
     }
