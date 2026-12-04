@@ -1,0 +1,2724 @@
+{
+  "head" : {
+    "vars" : [ "item", "creator", "label" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q396"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "U2"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q731908"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q396"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "U2"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q731908"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q396"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "U2"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q731908"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1203"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John Lennon"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q603000"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1203"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "John Lennon"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q603000"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1744"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Madonna"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180650"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1744"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мадонна"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180650"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1744"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Мадонна"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180650"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q261"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Linkin Park"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19996"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q261"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Linkin Park"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19996"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1203"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джон Леннон"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q603000"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1203"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джон Леннон"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q603000"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1744"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Madonna"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180650"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q261"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Linkin Park"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19996"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q261"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Linkin Park"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19996"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q396"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "U2"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q731908"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q695649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q695649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q645280"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q645280"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2831"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Michael Jackson"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719955"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2831"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Майкл Джексон"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719955"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тупак Шакур"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q637860"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tupac Shakur"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q637860"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Tupac Shakur"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q637860"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тупак Шакур"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tupac Shakur"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Tupac Shakur"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q695649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q695649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q645280"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2306"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q645280"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2831"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Michael Jackson"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719955"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q638409"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q638409"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330725"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330725"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11036"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Rolling Stones"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389281"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2831"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Майкл Джексон"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719955"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5608"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eminem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q676125"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5608"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Eminem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q676125"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5608"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эминем"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q676125"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5608"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Емінем"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q676125"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Тупак Шакур"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q637860"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Тупак Шакур"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q638409"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q638409"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330725"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10708"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Red Hot Chili Peppers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330725"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Britney Spears"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26213106"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Britney Spears"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q382449"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11649"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Nirvana"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652087"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11895"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Guns N' Roses"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q826486"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11036"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "The Rolling Stones"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389281"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11649"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nirvana"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652087"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11649"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Nirvana"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652087"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11649"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Nirvana"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q652087"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41173"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Деми Ловато"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41268"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41173"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Демі Ловато"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41268"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christina Aguilera"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q646521"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christina Aguilera"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q646521"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кристина Агилера"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q646521"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Крістіна Агілера"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q646521"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christina Aguilera"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q286119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christina Aguilera"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q286119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кристина Агилера"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q286119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41594"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Крістіна Агілера"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q286119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бритни Спирс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26213106"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Брітні Спірс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26213106"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бритни Спирс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q382449"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Брітні Спірс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q382449"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11998"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kylie Minogue"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15664485"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42482"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Iron Maiden"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725380"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42482"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Iron Maiden"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725380"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42482"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Iron Maiden"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725380"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42482"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Iron Maiden"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725380"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41173"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Demi Lovato"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41268"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41173"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Demi Lovato"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41268"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43510"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Nightwish"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18668276"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43510"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Nightwish"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18668276"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43510"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Nightwish"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18668276"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43432"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Justin Timberlake"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q513151"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43432"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джастин Тимберлейк"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q513151"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43432"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джастін Тімберлейк"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q513151"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43510"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nightwish"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18668276"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44190"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Radiohead"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q472918"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44190"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Radiohead"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q472918"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44190"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Radiohead"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q472918"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45354"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Doors"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q693627"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45354"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Doors"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q693627"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45354"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "The Doors"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q693627"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45354"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "The Doors"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q693627"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215427"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215427"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215427"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211742"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211742"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211742"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1140437"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1140437"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q755019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q755019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588529"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588529"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11998"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kylie Minogue"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15664485"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11998"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кайли Миноуг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15664485"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11998"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Кайлі Міноуг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15664485"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15862"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q724694"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11895"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Guns N' Roses"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q826486"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11895"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Guns N’ Roses"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q826486"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11895"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Guns N' Roses"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q826486"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Britney Spears"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26213106"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11975"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Britney Spears"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q382449"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15862"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Queen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q724694"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15862"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Queen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q724694"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15862"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Queen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q724694"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15935"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kanye West"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129439"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15935"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kanye West"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129439"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q146027"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "One Direction"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15061626"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165193"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avenged Sevenfold"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1751359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165193"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Avenged Sevenfold"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1751359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1140437"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1140437"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q755019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q755019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588529"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124179"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Kiss"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588529"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134541"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Black Eyed Peas"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q158326"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15935"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Канье Уэст"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129439"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15935"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Каньє Вест"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129439"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36153"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Beyoncé"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124504661"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36153"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бейонсе"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124504661"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36153"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Бейонсе"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124504661"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134541"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Black Eyed Peas"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q158326"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134541"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Black Eyed Peas"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q158326"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134541"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "The Black Eyed Peas"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q158326"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q146027"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "One Direction"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15061626"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165193"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Avenged Sevenfold"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1751359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165193"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Avenged Sevenfold"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1751359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13539256"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13539256"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13539256"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13539256"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842126"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842126"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842126"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170599"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Arctic Monkeys"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842126"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185828"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daft Punk"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8119033"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185828"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Daft Punk"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8119033"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q220730"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "The Killers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719932"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q746889"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q746889"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q746889"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q746889"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q300344"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q300344"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q300344"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q482964"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Depeche Mode"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q300344"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483285"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "My Chemical Romance"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q856869"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483285"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "My Chemical Romance"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q856869"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483285"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "My Chemical Romance"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q856869"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483285"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "My Chemical Romance"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q856869"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484918"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Simon & Garfunkel"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q655502"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750274"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q726263"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47447"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ed Sheeran"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28133332"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47447"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ed Sheeran"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28133332"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47447"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эд Ширан"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28133332"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47447"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Ед Ширан"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28133332"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750274"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750274"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750274"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q726263"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q726263"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83468"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Judas Priest"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q726263"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93346"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Who"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q729387"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185828"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Daft Punk"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8119033"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185828"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Daft Punk"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8119033"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q220730"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Killers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719932"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q220730"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Killers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719932"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q220730"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "The Killers"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q719932"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484918"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Simon & Garfunkel"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q655502"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484918"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Simon & Garfunkel"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q655502"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484918"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Simon and Garfunkel"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q655502"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1763409"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Marsheaux"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q300344"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29564107"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Billie Eilish"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106634897"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93346"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Who"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q729387"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93346"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "The Who"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q729387"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93346"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "The Who"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q729387"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215427"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q101505"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Deep Purple"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211742"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29564107"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Билли Айлиш"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106634897"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29564107"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Біллі Айліш"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106634897"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29564107"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Billie Eillish"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106634897"
+      }
+    } ]
+  }
+}

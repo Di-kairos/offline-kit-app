@@ -1,0 +1,2612 @@
+{
+  "head" : {
+    "vars" : [ "item", "creator", "label" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q692"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Вільям Шекспір"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584729"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q892"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. R. R. Tolkien"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q331651"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q892"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. R. R. Tolkien"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q331651"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q892"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джон Рональд Руэл Толкин"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q331651"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q892"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джон Рональд Руел Толкін"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q331651"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q692"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "William Shakespeare"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584729"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q692"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Уильям Шекспир"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584729"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q692"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "William Shakespeare"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584729"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q991"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fyodor Dostoyevsky"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2011716"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q991"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fyodor Dostoyevsky"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1130546"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5673"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ханс Кристиан Андерсен"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1200454"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5673"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Ганс Крістіан Андерсен"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1200454"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q991"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Фёдор Михайлович Достоевский"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2011716"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q991"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Достоєвський Федір Михайлович"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2011716"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q991"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Фёдор Михайлович Достоевский"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1130546"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q991"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Достоєвський Федір Михайлович"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1130546"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7198"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Овідій"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q704019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7198"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ovidius"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q704019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22670"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Friedrich Schiller"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466333"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22670"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Friedrich Schiller"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466333"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7198"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ovid"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q704019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7198"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Овидий"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q704019"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arthur Conan Doyle"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1151748"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Артур Конан Дойл"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1151748"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Arthur Conan Doyle"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1151748"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Артур Конан Дойл"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1151748"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arthur Conan Doyle"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Артур Конан Дойл"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Arthur Conan Doyle"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35610"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Артур Конан Дойл"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228119"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36322"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jane Austen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q477508"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22670"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Фридрих Шиллер"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466333"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22670"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Йоганн-Фрідріх Шиллер"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466333"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33977"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jules Verne"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319149"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33977"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Jules Verne"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319149"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33977"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Жюль Верн"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319149"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33977"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Жуль Верн"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319149"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5673"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hans Christian Andersen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1200454"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5673"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Hans Christian Andersen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1200454"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40640"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Рэй Брэдбери"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q918052"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40640"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Рей Бредбері"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q918052"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43353"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Aristophanes"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1164079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43353"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Аристофан"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1164079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43353"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Арістофан"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1164079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36322"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Jane Austen"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q477508"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36322"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джейн Остин"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q477508"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43444"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Gustave Flaubert"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1212285"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43444"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Гюстав Флобер"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1212285"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46599"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mikhail Lermontov"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1304649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43444"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gustave Flaubert"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1212285"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43444"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гюстав Флобер"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1212285"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34660"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джоан Роулінг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25750"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34743"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Rudyard Kipling"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q589868"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34743"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Редьярд Киплинг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q589868"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34190"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Henry Fielding"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q248096"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34190"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Henry Fielding"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q248096"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34190"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Генри Филдинг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q248096"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34190"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Генрі Філдінґ"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q248096"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34660"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25750"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36322"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джейн Остін"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q477508"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38337"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alexandre Dumas"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1639633"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38337"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Александр Дюма"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1639633"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38337"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Александр Дюма"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1639633"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38337"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Alejandro Dumas"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1639633"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38757"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bertolt Brecht"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62407"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38757"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Bertolt Brecht"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62407"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49074"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kurt Vonnegut"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49074"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kurt Vonnegut"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49074"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Курт Воннегут"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49074"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Курт Воннеґут"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41359"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46599"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Михаил Юрьевич Лермонтов"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1304649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46599"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Лермонтов Михайло Юрійович"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1304649"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48305"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Euripides"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1216943"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48305"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Еврипид"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1216943"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34660"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25750"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34660"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джоан Роулинг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25750"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q76498"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Michael Ende"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q874381"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q76498"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Михаэль Энде"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q874381"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q76498"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Міхаель Енде"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q874381"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79822"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Adam Mickiewicz"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1339346"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79822"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Адам Мицкевич"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1339346"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79822"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Адам Міцкевич"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1339346"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81796"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джеймс Баррі"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3435337"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81796"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. M. Barrie"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3435337"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34743"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Редьярд Кіплінг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q589868"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35064"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Agatha Christie"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q745079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35064"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Агата Кристи"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q745079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35064"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Agatha Christie"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q745079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35064"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Агата Крісті"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q745079"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81796"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джеймс Мэтью Барри"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3435337"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81796"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. M. Barrie"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3435337"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93620"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christopher Paolini"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q718289"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133054"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Sylvia Plath"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1213085"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133054"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сильвия Плат"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1213085"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133054"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Сильвія Плат"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1213085"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134180"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Truman Capote"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849930"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93620"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Paolini"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q718289"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93620"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кристофер Паолини"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q718289"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93620"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Крістофер Паоліні"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q718289"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133054"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sylvia Plath"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1213085"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48305"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Евріпід"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1216943"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38757"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бертольт Брехт"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62407"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38757"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Бертольт Брехт"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62407"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39829"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stephen King"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q742226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39829"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Stephen King"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q742226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39829"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Стивен Кинг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q742226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134180"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Truman Capote"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849930"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134180"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Трумен Капоте"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849930"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134180"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Трумен Капоте"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849930"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180377"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Raymond Chandler"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1649862"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180377"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Raymond Chandler"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1649862"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181659"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Урсула Ле Гуїн"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2008211"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Washington Irving"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129589"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Washington Irving"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q72309"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q76498"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Michael Ende"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q874381"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61522"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Markus Zusak"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819101"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61522"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Markus Zusak"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819101"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61522"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Маркус Зузак"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819101"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61522"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Маркус Зузак"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819101"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39829"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Стівен Кінг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q742226"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40640"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ray Bradbury"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q918052"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40640"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ray Bradbury"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q918052"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241583"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Брет Істон Елліс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466504"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q258741"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anna Sewell"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q880092"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q258741"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Anna Sewell"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q880092"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q258741"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Анна Сьюэлл"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q880092"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q258741"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Анна Сюел"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q880092"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272855"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kazuo Ishiguro"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q951587"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180377"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Рэймонд Чандлер"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1649862"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180377"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Реймонд Чендлер"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1649862"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181659"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ursula K. Le Guin"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2008211"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181659"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ursula K. Le Guin"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2008211"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181659"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Урсула Крёбер Ле Гуин"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2008211"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188987"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Вільям Ґібсон"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q662029"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189665"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ivan Goncharov"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842074"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189665"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Иван Александрович Гончаров"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842074"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Washington Irving"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129589"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Вашингтон Ирвинг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129589"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Вашингтон Ірвінґ"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1129589"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Washington Irving"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q72309"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Вашингтон Ирвинг"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q72309"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181667"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Вашингтон Ірвінґ"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q72309"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188987"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "William Gibson"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q662029"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188987"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "William Gibson"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q662029"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188987"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Уильям Гибсон"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q662029"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189665"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Гончаров Іван Олександрович"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842074"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212801"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arundhati Roy"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q378786"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212801"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Arundhati Roy"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q378786"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q309907"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Thomas Malory"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1136104"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q309907"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Томас Мэлори"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1136104"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q309907"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Томас Мелорі"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1136104"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q313289"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Richard Adams"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q936801"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q313289"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Richard Adams"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q936801"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q313289"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ричард Адамс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q936801"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607588"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Liu Cixin"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607112"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607588"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Лю Цысинь"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607112"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607588"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Лю Цисінь"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607112"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607588"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Liu Cixin"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q607112"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5546272"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "George Wilkins"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584729"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5546272"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джордж Уилкинс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q584729"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212801"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Арундати Рой"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q378786"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212801"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Арундаті Рой"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q378786"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228624"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Suzanne Collins"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40354"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q335015"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jayadeva"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389414"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q335015"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джаядева"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389414"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q335015"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Джаядева"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389414"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q335015"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "जयदेवः"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389414"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q531606"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edwin Abbott Abbott"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q728312"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q531606"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Edwin Abbott Abbott"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q728312"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q531606"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эдвин Эбботт Эбботт"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q728312"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q531606"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Еббот Едвін"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q728312"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228624"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Suzanne Collins"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40354"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228624"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сьюзен Коллинз"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40354"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228624"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Сюзанна Коллінз"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40354"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241583"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bret Easton Ellis"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466504"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241583"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Bret Easton Ellis"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466504"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241583"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Брет Истон Эллис"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466504"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q313289"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Річард Адамс"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q936801"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330521"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Вьяса"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1328292"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330521"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vyasa"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1328292"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330521"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "В'ясадева"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1328292"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330521"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "वेदव्यास"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1328292"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272855"
+      },
+      "label" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Kazuo Ishiguro"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q951587"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272855"
+      },
+      "label" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кадзуо Исигуро"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q951587"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272855"
+      },
+      "label" : {
+        "xml:lang" : "uk",
+        "type" : "literal",
+        "value" : "Кадзуо Ішіґуро"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q951587"
+      }
+    }, {
+      "creator" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q309907"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Thomas Malory"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1136104"
+      }
+    } ]
+  }
+}

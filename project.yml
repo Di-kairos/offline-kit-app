@@ -42,6 +42,10 @@ targets:
       # Встроенный каталог — запасной, если сеть и last-good недоступны (SPEC §5)
       - path: catalog/catalog.json
         buildPhase: resources
+      # Списки «что иметь офлайн» — папкой, в бандле как lists/*.json (D-006)
+      - path: catalog/lists
+        type: folder
+        buildPhase: resources
     dependencies:
       - package: KitCore
     info:

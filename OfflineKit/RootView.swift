@@ -1,8 +1,8 @@
-// Одно окно, слева разделы, справа содержимое (SPEC §3). «Списки» — в 1.1 (D-005).
+// Одно окно, слева разделы, справа содержимое (SPEC §3). «Списки» возвращены в 1.0 (D-006).
 import SwiftUI
 
 enum AppSection: String, CaseIterable, Identifiable {
-    case myMac, plan, downloads, check
+    case myMac, plan, downloads, lists, check
     var id: Self { self }
 
     var title: LocalizedStringKey {
@@ -10,6 +10,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .myMac: "My Mac"
         case .plan: "Plan"
         case .downloads: "Downloads"
+        case .lists: "Lists"
         case .check: "Check"
         }
     }
@@ -19,6 +20,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .myMac: "desktopcomputer"
         case .plan: "list.bullet.rectangle"
         case .downloads: "arrow.down.circle"
+        case .lists: "music.note.list"
         case .check: "checkmark.seal"
         }
     }
@@ -38,6 +40,7 @@ struct RootView: View {
             case .myMac: MyMacView()
             case .plan: PlanView()
             case .downloads: DownloadsView()
+            case .lists: ListsView()
             case .check: CheckView()
             }
         }

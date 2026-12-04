@@ -16,3 +16,5 @@ store/review/
 *.gguf
 .build/
 .swiftpm/
+# Черновики кандидатов «Списков» — производные снимков, пересобираются build_lists.py
+tools/drafts/
