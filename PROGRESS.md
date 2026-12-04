@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "005c4db"
-tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 10/10 (+4 args)"
+head: "78fb331"
+tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 11 (+4 args)"
 last_session: 02
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -37,4 +37,4 @@ S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтв
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
 S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
 «Списки» перенесены в 1.1 (D-005).
-HEAD `005c4db` (feat(lists): Digital Ark grows to 50 per list (D-007)).
+HEAD `78fb331` (feat(lists): own items and printable Digital Ark PDF in the full version (D-008)).
