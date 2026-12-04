@@ -27,6 +27,13 @@ public struct PlanInput: Sendable, Equatable {
     /// Живые размеры из OPDS/meta4 по `KiwixEntry.id`; нет записи — `snapshotSizeBytes`.
     public var liveSizes: [String: Bytes]
     public var overrides: PlanOverrides
+
+    public init(hardware: HardwareProfile, archiveVolume: VolumeInfo, modelVolume: VolumeInfo, archiveBudget: Bytes?,
+                language: String, catalog: Catalog, liveSizes: [String: Bytes], overrides: PlanOverrides) {
+        self.hardware = hardware; self.archiveVolume = archiveVolume; self.modelVolume = modelVolume
+        self.archiveBudget = archiveBudget; self.language = language; self.catalog = catalog
+        self.liveSizes = liveSizes; self.overrides = overrides
+    }
 }
 
 public enum PlanItemStatus: Sendable, Equatable {

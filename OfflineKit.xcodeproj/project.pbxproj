@@ -7,12 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		02006F6D9B126DC8AE02427E /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07D43761EFBEEECEA6E58CF /* PlanView.swift */; };
 		14C6DD2862A414DACA82B7E9 /* MyMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */; };
 		577E0A1489448C25CA47324D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0C2685AE6A17D5E8987ED1 /* RootView.swift */; };
 		5A86D5F92E34048FFD20A52B /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */; };
 		A2281F6286CE4F30D7C50236 /* KitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CBC357751865251A2E950D1 /* KitCore */; };
 		BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */; };
 		CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F63C1659FA03D510D46CD1F /* AppModel.swift */; };
+		E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 474F3B8DFFE7EDB912CADCE7 /* catalog.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -27,11 +29,13 @@
 
 /* Begin PBXFileReference section */
 		37F61530C87AE15080320778 /* KitCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = KitCore; path = KitCore; sourceTree = SOURCE_ROOT; };
+		474F3B8DFFE7EDB912CADCE7 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
 		5F63C1659FA03D510D46CD1F /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineKitApp.swift; sourceTree = "<group>"; };
 		743F965171B00FAB1D4BB104 /* OfflineKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OfflineKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B0C2685AE6A17D5E8987ED1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
+		C07D43761EFBEEECEA6E58CF /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
 		D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMacView.swift; sourceTree = "<group>"; };
 		FED0D48A668FF0367CCD08A7 /* OfflineKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -54,6 +58,7 @@
 				5F63C1659FA03D510D46CD1F /* AppModel.swift */,
 				D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */,
 				672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */,
+				C07D43761EFBEEECEA6E58CF /* PlanView.swift */,
 				8B0C2685AE6A17D5E8987ED1 /* RootView.swift */,
 			);
 			path = OfflineKit;
@@ -70,6 +75,7 @@
 		6390C76EF81B0DF23BDECEB3 = {
 			isa = PBXGroup;
 			children = (
+				C77DD174B3390A2B844EA173 /* catalog */,
 				1245A2B17410D93C2D4B9F13 /* OfflineKit */,
 				38BCAE3FAD83CE06537AE5BD /* OfflineKitTests */,
 				951EC27A70AB6883D9F94D8F /* Packages */,
@@ -94,6 +100,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		C77DD174B3390A2B844EA173 /* catalog */ = {
+			isa = PBXGroup;
+			children = (
+				474F3B8DFFE7EDB912CADCE7 /* catalog.json */,
+			);
+			path = catalog;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -102,6 +116,7 @@
 			buildConfigurationList = 568E9DDB6E7585CF40E48CE5 /* Build configuration list for PBXNativeTarget "OfflineKit" */;
 			buildPhases = (
 				FAE88EB486818F9368FC6ADF /* Sources */,
+				D87F5CF1CCDCB5F8C6657645 /* Resources */,
 				0C0C2DE3C82AF19E644AADC5 /* Frameworks */,
 			);
 			buildRules = (
@@ -176,6 +191,17 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		D87F5CF1CCDCB5F8C6657645 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		B526014608FFCE625FAC4484 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -192,6 +218,7 @@
 				CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */,
 				14C6DD2862A414DACA82B7E9 /* MyMacView.swift in Sources */,
 				BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */,
+				02006F6D9B126DC8AE02427E /* PlanView.swift in Sources */,
 				577E0A1489448C25CA47324D /* RootView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -20,15 +20,59 @@ final class AppModel {
     /// Сколько места отдать под архивы. Сбрасывается на значение по умолчанию при смене тома.
     var budget: Bytes = 0
 
+    private(set) var catalog: Catalog?
+    var overrides = PlanOverrides()
+    /// Галочка «Модели лежат на выбранном диске» (SPEC §3): тогда модель и архивы считаются на одном томе.
+    var modelsOnChosenDisk = false
+    /// ISO 639-3 языка системы; архивов на нём нет — планировщик берёт eng.
+    var language = Locale.current.language.languageCode?.identifier(.alpha3) ?? "eng"
+
     let purchases: any PurchaseStore
     private let scanner: HardwareScanning
     private let folders: FolderAccessStoring
+    private let catalogs: CatalogLoading
+    private let planner: Planning = RulePlanner()
 
     init(scanner: HardwareScanning = SysctlScanner(), folders: FolderAccessStoring = BookmarkFolderStore(),
-         purchases: any PurchaseStore = StubPurchaseStore()) {
+         catalogs: CatalogLoading = AppModel.defaultCatalogStore(), purchases: any PurchaseStore = StubPurchaseStore()) {
         self.scanner = scanner
         self.folders = folders
+        self.catalogs = catalogs
         self.purchases = purchases
+    }
+
+    /// Встроенный каталог из бандла + last-good в Application Support (контейнер песочницы).
+    nonisolated static func defaultCatalogStore(fetch: @escaping CatalogStore.Fetch = CatalogStore.urlSessionFetch) -> CatalogStore {
+        let builtIn = Bundle.main.url(forResource: "catalog", withExtension: "json").flatMap { try? Data(contentsOf: $0) } ?? Data()
+        let dir = URL.applicationSupportDirectory.appendingPathComponent("Catalog", isDirectory: true)
+        return CatalogStore(directory: dir, builtIn: builtIn, fetch: fetch)
+    }
+
+    func loadCatalog() async {
+        catalog = await catalogs.load().0
+    }
+
+    /// Пересчитывается при каждом изменении входа (SPEC §3 «План»). nil — каталог ещё не загружен.
+    var plan: Result<Plan, PlanError>? {
+        guard let catalog, let archive = archiveVolume else { return nil }
+        // ponytail: размеры — из снимка каталога; живые из OPDS берутся при постановке в очередь (Загрузки).
+        let model = (isManual || modelsOnChosenDisk) ? archive : (systemVolume ?? archive)
+        return planner.plan(PlanInput(hardware: hardware, archiveVolume: archive, modelVolume: model,
+                                      archiveBudget: budget, language: language, catalog: catalog,
+                                      liveSizes: [:], overrides: overrides))
+    }
+
+    /// Галочка архива: выключить включённый или вернуть выключенный.
+    func toggle(_ a: PlannedArchive) {
+        if a.status == .excludedByUser { overrides.kiwixOff.remove(a.entry.id) }
+        else { overrides.kiwixOff.insert(a.entry.id) }
+    }
+
+    /// «Без картинок»: закрепить более лёгкий вариант группы.
+    func useLighter(_ a: PlannedArchive) {
+        guard let l = a.lighterAlternative else { return }
+        overrides.kiwixOn.remove(a.entry.id)
+        overrides.kiwixOn.insert(l.id)
     }
 
     struct ManualInput: Equatable {

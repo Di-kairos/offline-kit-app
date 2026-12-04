@@ -9,7 +9,7 @@ struct MyMacView: View {
     var body: some View {
         @Bindable var model = model
         Form {
-            SwiftUI.Section {
+            Section {
                 LabeledContent("Mac", value: chipLine)
                 LabeledContent("Memory", value: memoryLine)
                 if model.scanned == nil {
@@ -18,7 +18,7 @@ struct MyMacView: View {
                 }
             }
 
-            SwiftUI.Section {
+            Section {
                 Toggle("Planning for another computer", isOn: $model.planForOther)
                 if model.isManual {
                     Picker("Memory", selection: $model.manual.memoryGB) {
@@ -34,7 +34,7 @@ struct MyMacView: View {
             .onChange(of: model.planForOther) { model.resetBudget() }
             .onChange(of: model.manual) { model.resetBudget() }
 
-            SwiftUI.Section("Disk for the kit") {
+            Section("Disk for the kit") {
                 if let v = model.archiveVolume {
                     LabeledContent(v.name) {
                         Text("\(formatBytes(v.availableBytes)) free")

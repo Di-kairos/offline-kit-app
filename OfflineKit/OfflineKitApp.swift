@@ -8,7 +8,10 @@ struct OfflineKitApp: App {
         Window("OfflineKit", id: "main") {
             RootView()
                 .environment(model)
-                .task { model.load() }
+                .task {
+                    model.load()
+                    await model.loadCatalog()
+                }
         }
         .defaultSize(width: 860, height: 620)
     }

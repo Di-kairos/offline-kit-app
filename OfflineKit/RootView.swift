@@ -1,7 +1,7 @@
 // Одно окно, слева разделы, справа содержимое (SPEC §3). «Списки» — в 1.1 (D-005).
 import SwiftUI
 
-enum Section: String, CaseIterable, Identifiable {
+enum AppSection: String, CaseIterable, Identifiable {
     case myMac, plan, downloads, check
     var id: Self { self }
 
@@ -25,17 +25,18 @@ enum Section: String, CaseIterable, Identifiable {
 }
 
 struct RootView: View {
-    @State private var selection: Section? = .myMac
+    @State private var selection: AppSection? = .myMac
 
     var body: some View {
         NavigationSplitView {
-            List(Section.allCases, selection: $selection) { s in
+            List(AppSection.allCases, selection: $selection) { s in
                 Label(s.title, systemImage: s.symbol)
             }
             .navigationSplitViewColumnWidth(min: 170, ideal: 190)
         } detail: {
             switch selection ?? .myMac {
             case .myMac: MyMacView()
+            case .plan: PlanView()
             case let s: ContentUnavailableView(s.title, systemImage: s.symbol)
             }
         }

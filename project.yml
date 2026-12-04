@@ -39,6 +39,9 @@ targets:
     sources:
       - path: OfflineKit
         excludes: ["Info.plist", "*.entitlements"]
+      # Встроенный каталог — запасной, если сеть и last-good недоступны (SPEC §5)
+      - path: catalog/catalog.json
+        buildPhase: resources
     dependencies:
       - package: KitCore
     info:

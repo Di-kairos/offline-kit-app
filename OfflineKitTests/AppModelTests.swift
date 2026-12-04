@@ -41,3 +41,35 @@ private struct NoFolders: FolderAccessStoring {
     #expect(m.hardware.isManual)
     #expect(m.budget == 250 * .gigabyte)   // 300 − 50
 }
+
+/// Каталог из бандла приложения; сеть в тестах не трогаем.
+private func offlineCatalogs() -> CatalogStore {
+    AppModel.defaultCatalogStore(fetch: { _ in throw URLError(.notConnectedToInternet) })
+}
+
+@MainActor @Test func planFromBundledCatalogForManual24GB() async throws {
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs())
+    m.load()
+    m.language = "rus"
+    m.manual = .init(memoryGB: 24, arch: .arm64, freeGB: 300)
+    m.resetBudget()
+    await m.loadCatalog()
+    let plan = try #require(try m.plan?.get())
+    guard case .model(let model, .included, _, _) = plan.model else { Issue.record("no model: \(plan.model)"); return }
+    #expect(model.minMemoryBytes <= 24 << 30)
+    #expect(plan.archives.first?.entry.category == .medicine)
+    #expect(plan.archives.first?.status == .included)
+}
+
+@MainActor @Test func uncheckingArchiveExcludesItAndCheckingBringsItBack() async throws {
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs())
+    m.load()
+    m.manual = .init(memoryGB: 24, arch: .arm64, freeGB: 300)
+    m.resetBudget()
+    await m.loadCatalog()
+    let first = try #require(try m.plan?.get().archives.first)
+    m.toggle(first)
+    #expect(try m.plan?.get().archives.first?.status == .excludedByUser)
+    m.toggle(try #require(try m.plan?.get().archives.first))
+    #expect(try m.plan?.get().archives.first?.status == .included)
+}
