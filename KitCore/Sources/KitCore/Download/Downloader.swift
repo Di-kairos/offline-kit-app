@@ -338,6 +338,7 @@ public actor Downloader: DownloadManaging {
         guard job.token == token else { return .handled }
         // тот ли файл лежит под именем .part, который хешировали (dev+ino, обычный файл, размер)
         guard let st = FS.lstatInfo(part), FS.isReg(st), st.st_dev == h.dev, st.st_ino == h.ino, Int64(st.st_size) == h.size else {
+            Self.removeOwn(r, in: job.folder.url, keepPart: true)   // отказ от .part: при повторе он чужой и не трогается
             finishKeep(job, .failed(.cannotPublishSafely(".part was replaced after verification")))
             return .handled
         }
@@ -386,12 +387,13 @@ public actor Downloader: DownloadManaging {
     // MARK: файлы
 
     /// Удаляет `.part`/`.part.json` только если `.part.json` содержит этот taskID (правило 6); только обычные файлы.
-    private static func removeOwn(_ r: PinnedRelease, in dir: URL) {
+    /// `keepPart` — удалить только `.part.json` (подменённый `.part` становится чужим).
+    private static func removeOwn(_ r: PinnedRelease, in dir: URL, keepPart: Bool = false) {
         let json = dir.appendingPathComponent(r.fileName + ".part.json")
         guard let d = FS.readRegular(json), let p = try? JSONDecoder().decode(PinnedRelease.self, from: d),
               p.taskID == r.taskID, p.fileName == r.fileName, p.sizeBytes == r.sizeBytes, p.sha256 == r.sha256, p.mirrors == r.mirrors
         else { return }
-        FS.unlinkRegular(dir.appendingPathComponent(r.fileName + ".part"))
+        if !keepPart { FS.unlinkRegular(dir.appendingPathComponent(r.fileName + ".part")) }
         FS.unlinkRegular(json)
     }
 

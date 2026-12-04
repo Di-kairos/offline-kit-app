@@ -466,10 +466,16 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
                 try? Data(repeating: 1, count: n).write(to: part)
             }
         } }
-        let end = try await rig.run(d)
+        let s = await d.phases()
+        let id = try await d.enqueue(rig.release, into: rig.folder)
+        let end = await terminal(s)
         guard case .failed(.cannotPublishSafely) = end else { Issue.record("got \(String(describing: end))"); return }
         #expect(!exists(rig.zim))
         #expect(bytes(rig.part) == Data(repeating: 1, count: n))   // подставленный файл не удалён и не обрезан
+        #expect(!exists(rig.json))   // от .part отказались: он больше не наш
+        await d.resume(id)   // повтор не трогает подставленный файл
+        #expect(await terminal(s) == .failed(.foreignFileExists(rig.release.fileName + ".part")))
+        #expect(bytes(rig.part) == Data(repeating: 1, count: n))
     }
 
     @Test func publishWithoutExclRenameUsesPlaceholder() async throws {
