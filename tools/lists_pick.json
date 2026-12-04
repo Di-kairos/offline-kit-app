@@ -23,7 +23,18 @@
    "id": "Q201949"
   },
   {
-   "id": "Q19862"
+   "id": "Q901648",
+   "title": {
+    "en": "What's Going On",
+    "ru": "What's Going On",
+    "uk": "What's Going On"
+   },
+   "creator": {
+    "en": "Marvin Gaye",
+    "ru": "Марвин Гэй",
+    "uk": "Марвін Гей"
+   },
+   "year": 1971
   },
   {
    "id": "Q201940",
@@ -52,10 +63,32 @@
    "id": "Q152873"
   },
   {
-   "id": "Q219425"
+   "id": "Q695405",
+   "title": {
+    "en": "Rumours",
+    "ru": "Rumours",
+    "uk": "Rumours"
+   },
+   "creator": {
+    "en": "Fleetwood Mac",
+    "ru": "Fleetwood Mac",
+    "uk": "Fleetwood Mac"
+   },
+   "year": 1977
   },
   {
-   "id": "Q223858"
+   "id": "Q845040",
+   "title": {
+    "en": "Songs in the Key of Life",
+    "ru": "Songs in the Key of Life",
+    "uk": "Songs in the Key of Life"
+   },
+   "creator": {
+    "en": "Stevie Wonder",
+    "ru": "Стиви Уандер",
+    "uk": "Стіві Вандер"
+   },
+   "year": 1976
   },
   {
    "id": "Q271787"
@@ -81,10 +114,21 @@
    "id": "Q217248"
   },
   {
-   "id": "Q333266"
+   "id": "Q173643"
   },
   {
-   "id": "Q76962209"
+   "id": "Q253004",
+   "title": {
+    "en": "Purple Rain",
+    "ru": "Purple Rain",
+    "uk": "Purple Rain"
+   },
+   "creator": {
+    "en": "Prince and the Revolution",
+    "ru": "Принс и The Revolution",
+    "uk": "Прінс і The Revolution"
+   },
+   "year": 1984
   }
  ],
  "classical": [
@@ -258,17 +302,18 @@
    }
   },
   {
-   "id": "openopus:24001",
+   "id": "Q210224",
    "title": {
-    "en": "Liebesträume",
-    "ru": "Грёзы любви",
-    "uk": "Мрії кохання"
+    "en": "Piano Concerto No. 2 in C minor, Op. 18",
+    "ru": "Концерт для фортепиано № 2 до минор, op. 18",
+    "uk": "Концерт для фортепіано № 2 до мінор, op. 18"
    },
    "creator": {
-    "en": "Franz Liszt",
-    "ru": "Ференц Лист",
-    "uk": "Ференц Ліст"
-   }
+    "en": "Sergei Rachmaninoff",
+    "ru": "Сергей Рахманинов",
+    "uk": "Сергій Рахманінов"
+   },
+   "year": null
   },
   {
    "id": "openopus:7680",
@@ -375,17 +420,18 @@
    }
   },
   {
-   "id": "openopus:13297",
+   "id": "Q346715",
    "title": {
-    "en": "Suite bergamasque",
-    "ru": "Бергамасская сюита",
-    "uk": "Бергамаська сюїта"
+    "en": "Adagio for Strings",
+    "ru": "Адажио для струнных",
+    "uk": "Адажіо для струнних"
    },
    "creator": {
-    "en": "Claude Debussy",
-    "ru": "Клод Дебюсси",
-    "uk": "Клод Дебюссі"
-   }
+    "en": "Samuel Barber",
+    "ru": "Сэмюел Барбер",
+    "uk": "Семюел Барбер"
+   },
+   "year": null
   },
   {
    "id": "openopus:5044",
@@ -458,10 +504,21 @@
    "id": "Q61448040"
   },
   {
-   "id": "Q105031"
+   "id": "Q155653",
+   "title": {
+    "en": "Spirited Away",
+    "ru": "Унесённые призраками",
+    "uk": "Віднесені привидами"
+   },
+   "creator": {
+    "en": "Hayao Miyazaki",
+    "ru": "Хаяо Миядзаки",
+    "uk": "Хаяо Міядзакі"
+   },
+   "year": 2001
   },
   {
-   "id": "Q106316"
+   "id": "Q189540"
   },
   {
    "id": "Q19355"
@@ -499,7 +556,7 @@
    "id": "Q25338"
   },
   {
-   "id": "Q83186"
+   "id": "Q212340"
   },
   {
    "id": "Q41567"
@@ -553,7 +610,7 @@
    "id": "Q214371"
   },
   {
-   "id": "Q183565"
+   "id": "Q182961"
   },
   {
    "id": "Q215410"

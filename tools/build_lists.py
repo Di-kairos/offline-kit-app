@@ -5,7 +5,8 @@
 --fetch : запросы; ответы как есть в tools/snapshots/lists_<list>_<stage>[_<k>].json
 без флага: из снимков (без сети, детерминированно) строит
   tools/drafts/<list>.json      — кандидаты для ручного отбора (DRAFT_N строк);
-  catalog/lists/<list>.json     — итог: только позиции из tools/lists_pick.json, в его порядке.
+  catalog/lists/<list>.json     — итог: только позиции из tools/lists_pick.json, в его порядке;
+                                позиция вне кандидатов задаётся там целиком (title, creator, year).
 
 Правила кандидатов (D-005 → D-006, ревью Codex 2026-12-04):
 - Wikidata: топ CANDIDATES по общему числу sitelinks, вес — число разделов именно Википедии; равенство — QID;
@@ -323,11 +324,17 @@ def build(name):
     out = []
     for p in picks:
         if p["id"] not in by_id:
-            sys.exit(f"{name}: {p['id']} нет среди кандидатов")
-        r = dict(by_id[p["id"]])
+            # Ручная позиция вне кандидатов (сверка с рейтингами): всё — из lists_pick.json
+            if not all(k in p for k in ("title", "creator", "year")):
+                sys.exit(f"{name}: {p['id']} нет среди кандидатов, а title/creator/year не заданы вручную")
+            r = {"id": p["id"]}
+        else:
+            r = dict(by_id[p["id"]])
         for key in ("title", "creator"):   # ручные переводы и правки поверх данных
             if key in p:
                 r[key] = {**(r.get(key) or {}), **p[key]}
+        if "year" in p:
+            r["year"] = p["year"]
         out.append({k: r[k] for k in ("id", "title", "creator", "year")})
     if len(out) != TOP_N:
         sys.exit(f"{name}: в lists_pick.json {len(out)} позиций, нужно {TOP_N}")

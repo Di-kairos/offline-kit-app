@@ -183,15 +183,15 @@
  },
  {
   "creator": {
-   "en": "Franz Liszt",
-   "ru": "Ференц Лист",
-   "uk": "Ференц Ліст"
+   "en": "Sergei Rachmaninoff",
+   "ru": "Сергей Рахманинов",
+   "uk": "Сергій Рахманінов"
   },
-  "id": "openopus:24001",
+  "id": "Q210224",
   "title": {
-   "en": "Liebesträume",
-   "ru": "Грёзы любви",
-   "uk": "Мрії кохання"
+   "en": "Piano Concerto No. 2 in C minor, Op. 18",
+   "ru": "Концерт для фортепиано № 2 до минор, op. 18",
+   "uk": "Концерт для фортепіано № 2 до мінор, op. 18"
   },
   "year": null
  },
@@ -309,15 +309,15 @@
  },
  {
   "creator": {
-   "en": "Claude Debussy",
-   "ru": "Клод Дебюсси",
-   "uk": "Клод Дебюссі"
+   "en": "Samuel Barber",
+   "ru": "Сэмюел Барбер",
+   "uk": "Семюел Барбер"
   },
-  "id": "openopus:13297",
+  "id": "Q346715",
   "title": {
-   "en": "Suite bergamasque",
-   "ru": "Бергамасская сюита",
-   "uk": "Бергамаська сюїта"
+   "en": "Adagio for Strings",
+   "ru": "Адажио для струнных",
+   "uk": "Адажіо для струнних"
   },
   "year": null
  },
