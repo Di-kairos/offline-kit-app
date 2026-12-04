@@ -240,21 +240,40 @@ private struct InstallSteps: View {
 struct UnlockSection: View {
     @Environment(AppModel.self) private var model
     @State private var busy = false
+    @State private var note: String?
 
     var body: some View {
         Section("Full version") {
             Text("Edit the plan, download the whole kit in one queue, save the plan, use the Check section and the full Lists — with your own additions and a printable PDF. One-time purchase.")
             HStack {
                 Button(model.purchases.displayPrice.map { "Unlock for \($0)" } ?? String(localized: "Unlock")) {
-                    busy = true
-                    Task { _ = try? await model.purchases.purchase(); busy = false }
+                    run { try await model.purchases.purchase() == .pending ? String(localized: "Waiting for approval. The full version unlocks once the purchase is approved.") : nil }
                 }
                 .buttonStyle(.borderedProminent)
                 .disabled(busy || model.purchases.displayPrice == nil)
                 Button("Restore Purchases") {
-                    Task { try? await model.purchases.restore() }
+                    run {
+                        try await model.purchases.restore()
+                        return model.purchases.isUnlocked ? nil : String(localized: "No purchase found for this Apple Account.")
+                    }
                 }
+                .disabled(busy)
             }
+            if let note { Text(note).foregroundStyle(.secondary) }
+        }
+    }
+
+    /// Отмена — не ошибка (молча); «ждёт одобрения» и сбой — строкой под кнопками.
+    private func run(_ action: @escaping @MainActor () async throws -> String?) {
+        busy = true
+        note = nil
+        Task {
+            do { note = try await action() } catch PurchaseError.productUnavailable {
+                note = String(localized: "The App Store is unavailable. Check the connection and try again.")
+            } catch {
+                note = String(localized: "The purchase didn't go through. Try again.")
+            }
+            busy = false
         }
     }
 }

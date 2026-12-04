@@ -35,7 +35,7 @@ final class AppModel {
     private let planner: Planning = RulePlanner()
 
     init(scanner: HardwareScanning = SysctlScanner(), folders: FolderAccessStoring = BookmarkFolderStore(),
-         catalogs: CatalogLoading = AppModel.defaultCatalogStore(), purchases: any PurchaseStore = StubPurchaseStore(),
+         catalogs: CatalogLoading = AppModel.defaultCatalogStore(), purchases: any PurchaseStore = StoreKitPurchaseStore(),
          downloads: DownloadQueue? = nil) {
         self.downloads = downloads ?? DownloadQueue(folders: folders)
         self.scanner = scanner
