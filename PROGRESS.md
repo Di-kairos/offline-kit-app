@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "d741e47"
+head: "bc6c789"
 tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 10/10 (+4 args)"
 last_session: 02
 last_reviewed: 2026-12-04
@@ -22,7 +22,7 @@ links:
 next_actions:
   - "S03: Pack 3 (экраны Mac) + Pack 4 (покупка) — docs/sessions/SESSION_03_KICKOFF.md"
   - "Ждёт Di-kairos: название (D-003 п. 6), вид экранов, граница бесплатного режима и цена, модели без фильтров (docs/PLAN.md §5)"
-  - "«Списки» в 1.0 (D-006): состав 4×25 ждёт утверждения Di-kairos (tools/lists_pick.json)"
+  - "«Списки» = «Цифровой ковчег» (D-007): состав 4×25 ждёт утверждения Di-kairos; название приложения — кандидат «Цифровой ковчег»"
   - "Дедлайн выкладки Mac: 2026-12-13 (старт + 14)"
 ---
 
@@ -37,4 +37,4 @@ S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтв
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
 S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
 «Списки» перенесены в 1.1 (D-005).
-HEAD `d741e47` (feat(lists): swap 11 picks after cross-check with critics' lists).
+HEAD `bc6c789` (feat(lists): Digital Ark — 4×25 works across all eras and continents (D-007)).
