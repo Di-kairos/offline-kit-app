@@ -1,0 +1,100 @@
+// «Мой Mac»: чип, память, диск под набор, сколько места отдать, ручной ввод (SPEC §3).
+import SwiftUI
+import KitCore
+
+struct MyMacView: View {
+    @Environment(AppModel.self) private var model
+    @State private var pickingFolder = false
+
+    var body: some View {
+        @Bindable var model = model
+        Form {
+            SwiftUI.Section {
+                LabeledContent("Mac", value: chipLine)
+                LabeledContent("Memory", value: memoryLine)
+                if model.scanned == nil {
+                    Text("Couldn't read this Mac's specs. Enter them below.")
+                        .foregroundStyle(.secondary)
+                }
+            }
+
+            SwiftUI.Section {
+                Toggle("Planning for another computer", isOn: $model.planForOther)
+                if model.isManual {
+                    Picker("Memory", selection: $model.manual.memoryGB) {
+                        ForEach(Self.memorySizes, id: \.self) { Text("\($0) GB").tag($0) }
+                    }
+                    Picker("Processor", selection: $model.manual.arch) {
+                        Text("Apple silicon").tag(CPUArch.arm64)
+                        Text("Intel").tag(CPUArch.x86_64)
+                    }
+                    TextField("Free space, GB", value: $model.manual.freeGB, format: .number)
+                }
+            }
+            .onChange(of: model.planForOther) { model.resetBudget() }
+            .onChange(of: model.manual) { model.resetBudget() }
+
+            SwiftUI.Section("Disk for the kit") {
+                if let v = model.archiveVolume {
+                    LabeledContent(v.name) {
+                        Text("\(formatBytes(v.availableBytes)) free")
+                    }
+                    if !model.isManual {
+                        Button("Choose Disk…") { pickingFolder = true }
+                    }
+                    BudgetSlider(budget: $model.budget, available: v.availableBytes)
+                }
+                if let problem = model.diskProblem, !model.isManual {
+                    Label(problem, systemImage: "exclamationmark.triangle")
+                        .foregroundStyle(.secondary)
+                }
+            }
+        }
+        .formStyle(.grouped)
+        .navigationTitle("My Mac")
+        .fileImporter(isPresented: $pickingFolder, allowedContentTypes: [.folder]) { result in
+            if case .success(let url) = result { model.choose(folder: url) }
+        }
+    }
+
+    private var chipLine: String {
+        switch (model.isManual, model.hardware.chipName) {
+        case (false, let chip?): chip
+        case _ where model.hardware.arch == .x86_64: String(localized: "Intel")
+        default: String(localized: "Apple silicon")
+        }
+    }
+
+    private var memoryLine: String {
+        "\(model.hardware.memoryBytes >> 30) GB"
+    }
+
+    static let memorySizes = [8, 16, 18, 24, 32, 36, 48, 64, 96, 128, 192, 256, 512]
+}
+
+/// Сколько места отдать под архивы. Округление до 1 ГБ (без `step`: он рисует риски).
+private struct BudgetSlider: View {
+    @Binding var budget: Bytes
+    let available: Bytes
+
+    var body: some View {
+        if available >= .gigabyte {
+            LabeledContent("Space for the kit") {
+                HStack {
+                    Slider(value: gigabytes, in: 0...Double(available / .gigabyte))
+                        .frame(minWidth: 200)
+                    Text(formatBytes(budget))
+                        .monospacedDigit()
+                        .frame(minWidth: 64, alignment: .trailing)
+                }
+            }
+        } else {
+            Text("Not enough free space on this disk.")
+                .foregroundStyle(.secondary)
+        }
+    }
+
+    private var gigabytes: Binding<Double> {
+        Binding(get: { Double(budget / .gigabyte) }, set: { budget = Bytes($0.rounded()) * .gigabyte })
+    }
+}
