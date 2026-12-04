@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "1f322be"
-tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 7/7"
+head: "bec2830"
+tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 8/8"
 last_session: 02
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -37,4 +37,4 @@ S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтв
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
 S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
 «Списки» перенесены в 1.1 (D-005).
-HEAD `1f322be` (fix(app): show chosen disk, free space and budget in Downloads).
+HEAD `bec2830` (feat(app): Check screen with offline checklist and Save Plan as Markdown (full version)).
