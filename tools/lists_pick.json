@@ -1,6 +1,34 @@
 {
- "_comment": "«Цифровой ковчег» (D-007): культура всех эпох и континентов для тех, кто останется без интернета. По 25, от древнего к новому, одно произведение на автора. Порядок = порядок на экране. Утверждает Di-kairos. id: QID Wikidata, openopus:<id> или ark:<slug> (вне Wikidata). Ручные title/creator/year перекрывают данные источника.",
+ "_comment": "«Цифровой ковчег» (D-007): культура всех эпох и континентов для тех, кто останется без интернета. По 50, от древнего к новому, одно произведение на автора. Порядок = порядок на экране. Утверждает Di-kairos. id: QID Wikidata, openopus:<id> или ark:<slug> (вне Wikidata). Ручные title/creator/year перекрывают данные источника.",
  "music": [
+  {
+   "id": "ark:morning-star",
+   "title": {
+    "en": "Morning Star and Devil Bird",
+    "ru": "«Утренняя звезда» и «Птица-дьявол»",
+    "uk": "«Ранкова зоря» і «Птах-диявол»"
+   },
+   "creator": {
+    "en": "Aboriginal songs of Arnhem Land, Australia",
+    "ru": "Песни аборигенов Арнемленда, Австралия",
+    "uk": "Пісні аборигенів Арнемленду, Австралія"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:navajo-night-chant",
+   "title": {
+    "en": "Night Chant",
+    "ru": "Ночное песнопение",
+    "uk": "Нічний спів"
+   },
+   "creator": {
+    "en": "Navajo tradition",
+    "ru": "Традиция навахо",
+    "uk": "Традиція навахо"
+   },
+   "year": null
+  },
   {
    "id": "ark:tsuru-no-sugomori",
    "title": {
@@ -72,6 +100,62 @@
    "year": null
   },
   {
+   "id": "ark:el-cascabel",
+   "title": {
+    "en": "El Cascabel",
+    "ru": "El Cascabel",
+    "uk": "El Cascabel"
+   },
+   "creator": {
+    "en": "Lorenzo Barcelata and the Mariachi México",
+    "ru": "Лоренсо Барселата и «Мариачи Мехико»",
+    "uk": "Лоренсо Барселата і «Маріачі Мехіко»"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:izlel-delyo",
+   "title": {
+    "en": "Izlel e Delyo Haydutin",
+    "ru": "Излел е Дельо хайдутин",
+    "uk": "Ізлел є Дельо гайдутин"
+   },
+   "creator": {
+    "en": "Valya Balkanska, Bulgaria",
+    "ru": "Валя Балканска, Болгария",
+    "uk": "Валя Балканська, Болгарія"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:duma-marusia",
+   "title": {
+    "en": "Duma about Marusia Bohuslavka",
+    "ru": "Дума о Марусе Богуславке",
+    "uk": "Дума про Марусю Богуславку"
+   },
+   "creator": {
+    "en": "Ukrainian kobzars",
+    "ru": "Украинские кобзари",
+    "uk": "Українські кобзарі"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:el-condor-pasa",
+   "title": {
+    "en": "El Cóndor Pasa",
+    "ru": "El Cóndor Pasa",
+    "uk": "El Cóndor Pasa"
+   },
+   "creator": {
+    "en": "Daniel Alomía Robles, Peru",
+    "ru": "Даниэль Аломия Роблес, Перу",
+    "uk": "Даніель Аломія Роблес, Перу"
+   },
+   "year": 1913
+  },
+  {
    "id": "ark:dark-was-the-night",
    "title": {
     "en": "Dark Was the Night, Cold Was the Ground",
@@ -114,6 +198,34 @@
    "year": 1939
   },
   {
+   "id": "ark:take-the-a-train",
+   "title": {
+    "en": "Take the “A” Train",
+    "ru": "Take the “A” Train",
+    "uk": "Take the “A” Train"
+   },
+   "creator": {
+    "en": "Duke Ellington Orchestra",
+    "ru": "Оркестр Дюка Эллингтона",
+    "uk": "Оркестр Дюка Еллінгтона"
+   },
+   "year": 1941
+  },
+  {
+   "id": "ark:la-vie-en-rose",
+   "title": {
+    "en": "La Vie en rose",
+    "ru": "La Vie en rose",
+    "uk": "La Vie en rose"
+   },
+   "creator": {
+    "en": "Édith Piaf",
+    "ru": "Эдит Пиаф",
+    "uk": "Едіт Піаф"
+   },
+   "year": 1947
+  },
+  {
    "id": "ark:barco-negro",
    "title": {
     "en": "Barco Negro",
@@ -138,6 +250,20 @@
     "en": "Ravi Shankar",
     "ru": "Рави Шанкар",
     "uk": "Раві Шанкар"
+   },
+   "year": 1956
+  },
+  {
+   "id": "ark:heartbreak-hotel",
+   "title": {
+    "en": "Heartbreak Hotel",
+    "ru": "Heartbreak Hotel",
+    "uk": "Heartbreak Hotel"
+   },
+   "creator": {
+    "en": "Elvis Presley",
+    "ru": "Элвис Пресли",
+    "uk": "Елвіс Преслі"
    },
    "year": 1956
   },
@@ -221,6 +347,34 @@
    "id": "Q169226"
   },
   {
+   "id": "Q640397",
+   "title": {
+    "en": "Are You Experienced",
+    "ru": "Are You Experienced",
+    "uk": "Are You Experienced"
+   },
+   "creator": {
+    "en": "The Jimi Hendrix Experience",
+    "ru": "The Jimi Hendrix Experience",
+    "uk": "The Jimi Hendrix Experience"
+   },
+   "year": 1967
+  },
+  {
+   "id": "ark:respect",
+   "title": {
+    "en": "Respect",
+    "ru": "Respect",
+    "uk": "Respect"
+   },
+   "creator": {
+    "en": "Aretha Franklin",
+    "ru": "Арета Франклин",
+    "uk": "Арета Франклін"
+   },
+   "year": 1967
+  },
+  {
    "id": "Q901648",
    "title": {
     "en": "What's Going On",
@@ -235,7 +389,63 @@
    "year": 1971
   },
   {
+   "id": "ark:gracias-a-la-vida",
+   "title": {
+    "en": "Gracias a la vida",
+    "ru": "Gracias a la vida",
+    "uk": "Gracias a la vida"
+   },
+   "creator": {
+    "en": "Mercedes Sosa",
+    "ru": "Мерседес Соса",
+    "uk": "Мерседес Соса"
+   },
+   "year": 1971
+  },
+  {
+   "id": "Q201940",
+   "title": {
+    "en": "Led Zeppelin IV",
+    "ru": "Led Zeppelin IV",
+    "uk": "Led Zeppelin IV"
+   },
+   "creator": {
+    "en": "Led Zeppelin",
+    "ru": "Led Zeppelin",
+    "uk": "Led Zeppelin"
+   },
+   "year": 1971
+  },
+  {
    "id": "Q150901"
+  },
+  {
+   "id": "ark:entre-dos-aguas",
+   "title": {
+    "en": "Entre dos aguas",
+    "ru": "Entre dos aguas",
+    "uk": "Entre dos aguas"
+   },
+   "creator": {
+    "en": "Paco de Lucía",
+    "ru": "Пако де Лусия",
+    "uk": "Пако де Лусія"
+   },
+   "year": 1973
+  },
+  {
+   "id": "Q193477",
+   "title": {
+    "en": "A Night at the Opera",
+    "ru": "A Night at the Opera",
+    "uk": "A Night at the Opera"
+   },
+   "creator": {
+    "en": "Queen",
+    "ru": "Queen",
+    "uk": "Queen"
+   },
+   "year": 1975
   },
   {
    "id": "ark:zombie",
@@ -248,6 +458,20 @@
     "en": "Fela Kuti & Africa 70",
     "ru": "Фела Кути и Africa 70",
     "uk": "Фела Куті і Africa 70"
+   },
+   "year": 1976
+  },
+  {
+   "id": "ark:arrival-abba",
+   "title": {
+    "en": "Arrival",
+    "ru": "Arrival",
+    "uk": "Arrival"
+   },
+   "creator": {
+    "en": "ABBA",
+    "ru": "ABBA",
+    "uk": "ABBA"
    },
    "year": 1976
   },
@@ -295,6 +519,132 @@
   },
   {
    "id": "Q44320"
+  },
+  {
+   "id": "ark:mustt-mustt",
+   "title": {
+    "en": "Mustt Mustt",
+    "ru": "Mustt Mustt",
+    "uk": "Mustt Mustt"
+   },
+   "creator": {
+    "en": "Nusrat Fateh Ali Khan",
+    "ru": "Нусрат Фатех Али Хан",
+    "uk": "Нусрат Фатех Алі Хан"
+   },
+   "year": 1990
+  },
+  {
+   "id": "Q17444",
+   "title": {
+    "en": "Nevermind",
+    "ru": "Nevermind",
+    "uk": "Nevermind"
+   },
+   "creator": {
+    "en": "Nirvana",
+    "ru": "Nirvana",
+    "uk": "Nirvana"
+   },
+   "year": 1991
+  },
+  {
+   "id": "ark:talking-timbuktu",
+   "title": {
+    "en": "Talking Timbuktu",
+    "ru": "Talking Timbuktu",
+    "uk": "Talking Timbuktu"
+   },
+   "creator": {
+    "en": "Ali Farka Touré & Ry Cooder",
+    "ru": "Али Фарка Туре и Рай Кудер",
+    "uk": "Алі Фарка Туре і Рай Кудер"
+   },
+   "year": 1994
+  },
+  {
+   "id": "Q202996",
+   "title": {
+    "en": "OK Computer",
+    "ru": "OK Computer",
+    "uk": "OK Computer"
+   },
+   "creator": {
+    "en": "Radiohead",
+    "ru": "Radiohead",
+    "uk": "Radiohead"
+   },
+   "year": 1997
+  },
+  {
+   "id": "ark:buena-vista",
+   "title": {
+    "en": "Buena Vista Social Club",
+    "ru": "Buena Vista Social Club",
+    "uk": "Buena Vista Social Club"
+   },
+   "creator": {
+    "en": "Buena Vista Social Club",
+    "ru": "Buena Vista Social Club",
+    "uk": "Buena Vista Social Club"
+   },
+   "year": 1997
+  },
+  {
+   "id": "ark:discovery",
+   "title": {
+    "en": "Discovery",
+    "ru": "Discovery",
+    "uk": "Discovery"
+   },
+   "creator": {
+    "en": "Daft Punk",
+    "ru": "Daft Punk",
+    "uk": "Daft Punk"
+   },
+   "year": 2001
+  },
+  {
+   "id": "Q155169",
+   "title": {
+    "en": "21",
+    "ru": "21",
+    "uk": "21"
+   },
+   "creator": {
+    "en": "Adele",
+    "ru": "Адель",
+    "uk": "Адель"
+   },
+   "year": 2011
+  },
+  {
+   "id": "ark:to-pimp-a-butterfly",
+   "title": {
+    "en": "To Pimp a Butterfly",
+    "ru": "To Pimp a Butterfly",
+    "uk": "To Pimp a Butterfly"
+   },
+   "creator": {
+    "en": "Kendrick Lamar",
+    "ru": "Кендрик Ламар",
+    "uk": "Кендрік Ламар"
+   },
+   "year": 2015
+  },
+  {
+   "id": "ark:lemonade",
+   "title": {
+    "en": "Lemonade",
+    "ru": "Lemonade",
+    "uk": "Lemonade"
+   },
+   "creator": {
+    "en": "Beyoncé",
+    "ru": "Бейонсе",
+    "uk": "Бейонсе"
+   },
+   "year": 2016
   }
  ],
  "classical": [
@@ -355,6 +705,34 @@
    "year": 1607
   },
   {
+   "id": "ark:miserere-allegri",
+   "title": {
+    "en": "Miserere",
+    "ru": "Miserere",
+    "uk": "Miserere"
+   },
+   "creator": {
+    "en": "Gregorio Allegri",
+    "ru": "Грегорио Аллегри",
+    "uk": "Ґреґоріо Аллеґрі"
+   },
+   "year": 1638
+  },
+  {
+   "id": "ark:dido-aeneas",
+   "title": {
+    "en": "Dido and Aeneas",
+    "ru": "Дидона и Эней",
+    "uk": "Дідона та Еней"
+   },
+   "creator": {
+    "en": "Henry Purcell",
+    "ru": "Генри Пёрселл",
+    "uk": "Генрі Перселл"
+   },
+   "year": 1689
+  },
+  {
    "id": "openopus:9664",
    "title": {
     "en": "Brandenburg Concerto No. 2 in F major, BWV 1047",
@@ -409,6 +787,34 @@
     "uk": "Вольфганг Амадей Моцарт"
    },
    "year": 1791
+  },
+  {
+   "id": "ark:creation-haydn",
+   "title": {
+    "en": "The Creation",
+    "ru": "Сотворение мира",
+    "uk": "Створення світу"
+   },
+   "creator": {
+    "en": "Joseph Haydn",
+    "ru": "Йозеф Гайдн",
+    "uk": "Йозеф Гайдн"
+   },
+   "year": 1798
+  },
+  {
+   "id": "ark:barber-seville",
+   "title": {
+    "en": "The Barber of Seville",
+    "ru": "Севильский цирюльник",
+    "uk": "Севільський цирульник"
+   },
+   "creator": {
+    "en": "Gioachino Rossini",
+    "ru": "Джоаккино Россини",
+    "uk": "Джоаккіно Россіні"
+   },
+   "year": 1816
   },
   {
    "id": "openopus:20766",
@@ -467,6 +873,20 @@
    "year": 1853
   },
   {
+   "id": "openopus:18889",
+   "title": {
+    "en": "The Blue Danube, Op. 314",
+    "ru": "На прекрасном голубом Дунае, op. 314",
+    "uk": "На прекрасному блакитному Дунаї, op. 314"
+   },
+   "creator": {
+    "en": "Johann Strauss II",
+    "ru": "Иоганн Штраус (сын)",
+    "uk": "Йоганн Штраус (син)"
+   },
+   "year": 1867
+  },
+  {
    "id": "openopus:15735",
    "title": {
     "en": "Die Walküre",
@@ -495,6 +915,48 @@
    "year": 1874
   },
   {
+   "id": "ark:vltava",
+   "title": {
+    "en": "Vltava (The Moldau)",
+    "ru": "Влтава",
+    "uk": "Влтава"
+   },
+   "creator": {
+    "en": "Bedřich Smetana",
+    "ru": "Бедржих Сметана",
+    "uk": "Бедржих Сметана"
+   },
+   "year": 1874
+  },
+  {
+   "id": "ark:carmen",
+   "title": {
+    "en": "Carmen",
+    "ru": "Кармен",
+    "uk": "Кармен"
+   },
+   "creator": {
+    "en": "Georges Bizet",
+    "ru": "Жорж Бизе",
+    "uk": "Жорж Бізе"
+   },
+   "year": 1875
+  },
+  {
+   "id": "ark:peer-gynt",
+   "title": {
+    "en": "Peer Gynt",
+    "ru": "Пер Гюнт",
+    "uk": "Пер Ґюнт"
+   },
+   "creator": {
+    "en": "Edvard Grieg",
+    "ru": "Эдвард Григ",
+    "uk": "Едвард Ґріґ"
+   },
+   "year": 1876
+  },
+  {
    "id": "openopus:7525",
    "title": {
     "en": "Swan Lake",
@@ -507,6 +969,34 @@
     "uk": "Петро Ілліч Чайковський"
    },
    "year": 1877
+  },
+  {
+   "id": "ark:scheherazade",
+   "title": {
+    "en": "Scheherazade",
+    "ru": "Шехеразада",
+    "uk": "Шехерезада"
+   },
+   "creator": {
+    "en": "Nikolai Rimsky-Korsakov",
+    "ru": "Николай Римский-Корсаков",
+    "uk": "Микола Римський-Корсаков"
+   },
+   "year": 1888
+  },
+  {
+   "id": "ark:natalka-poltavka",
+   "title": {
+    "en": "Natalka Poltavka",
+    "ru": "Наталка Полтавка",
+    "uk": "Наталка Полтавка"
+   },
+   "creator": {
+    "en": "Mykola Lysenko",
+    "ru": "Николай Лысенко",
+    "uk": "Микола Лисенко"
+   },
+   "year": 1889
   },
   {
    "id": "openopus:22368",
@@ -537,6 +1027,20 @@
    "year": 1894
   },
   {
+   "id": "ark:enigma",
+   "title": {
+    "en": "Enigma Variations",
+    "ru": "Вариации «Энигма»",
+    "uk": "Варіації «Енігма»"
+   },
+   "creator": {
+    "en": "Edward Elgar",
+    "ru": "Эдуард Элгар",
+    "uk": "Едвард Елгар"
+   },
+   "year": 1899
+  },
+  {
    "id": "Q210224",
    "title": {
     "en": "Piano Concerto No. 2 in C minor, Op. 18",
@@ -549,6 +1053,20 @@
     "uk": "Сергій Рахманінов"
    },
    "year": 1901
+  },
+  {
+   "id": "openopus:16529",
+   "title": {
+    "en": "Madama Butterfly",
+    "ru": "Мадам Баттерфляй",
+    "uk": "Мадам Баттерфляй"
+   },
+   "creator": {
+    "en": "Giacomo Puccini",
+    "ru": "Джакомо Пуччини",
+    "uk": "Джакомо Пуччіні"
+   },
+   "year": 1904
   },
   {
    "id": "openopus:22505",
@@ -577,6 +1095,20 @@
     "uk": "Микола Леонтович"
    },
    "year": 1916
+  },
+  {
+   "id": "ark:planets",
+   "title": {
+    "en": "The Planets",
+    "ru": "Планеты",
+    "uk": "Планети"
+   },
+   "creator": {
+    "en": "Gustav Holst",
+    "ru": "Густав Холст",
+    "uk": "Густав Голст"
+   },
+   "year": 1918
   },
   {
    "id": "openopus:15562",
@@ -621,6 +1153,48 @@
    "year": 1936
   },
   {
+   "id": "Q346715",
+   "title": {
+    "en": "Adagio for Strings",
+    "ru": "Адажио для струнных",
+    "uk": "Адажіо для струнних"
+   },
+   "creator": {
+    "en": "Samuel Barber",
+    "ru": "Сэмюел Барбер",
+    "uk": "Семюел Барбер"
+   },
+   "year": 1936
+  },
+  {
+   "id": "ark:carmina-burana",
+   "title": {
+    "en": "Carmina Burana",
+    "ru": "Carmina Burana",
+    "uk": "Carmina Burana"
+   },
+   "creator": {
+    "en": "Carl Orff",
+    "ru": "Карл Орф",
+    "uk": "Карл Орф"
+   },
+   "year": 1937
+  },
+  {
+   "id": "ark:bachianas-5",
+   "title": {
+    "en": "Bachianas Brasileiras No. 5",
+    "ru": "Бразильская бахиана № 5",
+    "uk": "Бразильська бахіана № 5"
+   },
+   "creator": {
+    "en": "Heitor Villa-Lobos",
+    "ru": "Эйтор Вила-Лобос",
+    "uk": "Ейтор Віла-Лобос"
+   },
+   "year": 1938
+  },
+  {
    "id": "ark:shostakovich-7",
    "title": {
     "en": "Symphony No. 7 “Leningrad”",
@@ -635,6 +1209,62 @@
    "year": 1941
   },
   {
+   "id": "ark:quartet-end-of-time",
+   "title": {
+    "en": "Quartet for the End of Time",
+    "ru": "Квартет на конец времени",
+    "uk": "Квартет на кінець часу"
+   },
+   "creator": {
+    "en": "Olivier Messiaen",
+    "ru": "Оливье Мессиан",
+    "uk": "Олів'є Мессіан"
+   },
+   "year": 1941
+  },
+  {
+   "id": "ark:young-persons-guide",
+   "title": {
+    "en": "The Young Person's Guide to the Orchestra",
+    "ru": "Путеводитель по оркестру для юных слушателей",
+    "uk": "Путівник оркестром для юних слухачів"
+   },
+   "creator": {
+    "en": "Benjamin Britten",
+    "ru": "Бенджамин Бриттен",
+    "uk": "Бенджамін Бріттен"
+   },
+   "year": 1946
+  },
+  {
+   "id": "ark:november-steps",
+   "title": {
+    "en": "November Steps",
+    "ru": "November Steps",
+    "uk": "November Steps"
+   },
+   "creator": {
+    "en": "Tōru Takemitsu",
+    "ru": "Тору Такэмицу",
+    "uk": "Тору Такеміцу"
+   },
+   "year": 1967
+  },
+  {
+   "id": "ark:gorecki-3",
+   "title": {
+    "en": "Symphony No. 3 “Symphony of Sorrowful Songs”",
+    "ru": "Симфония № 3 «Симфония печальных песен»",
+    "uk": "Симфонія № 3 «Симфонія скорботних пісень»"
+   },
+   "creator": {
+    "en": "Henryk Górecki",
+    "ru": "Хенрик Гурецкий",
+    "uk": "Генрик Гурецький"
+   },
+   "year": 1976
+  },
+  {
    "id": "ark:spiegel-im-spiegel",
    "title": {
     "en": "Spiegel im Spiegel",
@@ -647,6 +1277,76 @@
     "uk": "Арво Пярт"
    },
    "year": 1978
+  },
+  {
+   "id": "ark:skoryk-melody",
+   "title": {
+    "en": "Melody",
+    "ru": "Мелодия",
+    "uk": "Мелодія"
+   },
+   "creator": {
+    "en": "Myroslav Skoryk",
+    "ru": "Мирослав Скорик",
+    "uk": "Мирослав Скорик"
+   },
+   "year": 1982
+  },
+  {
+   "id": "ark:the-mission",
+   "title": {
+    "en": "The Mission",
+    "ru": "Миссия",
+    "uk": "Місія"
+   },
+   "creator": {
+    "en": "Ennio Morricone",
+    "ru": "Эннио Морриконе",
+    "uk": "Енніо Морріконе"
+   },
+   "year": 1986
+  },
+  {
+   "id": "ark:schindler-theme",
+   "title": {
+    "en": "Theme from Schindler's List",
+    "ru": "Тема из «Списка Шиндлера»",
+    "uk": "Тема зі «Списку Шиндлера»"
+   },
+   "creator": {
+    "en": "John Williams",
+    "ru": "Джон Уильямс",
+    "uk": "Джон Вільямс"
+   },
+   "year": 1993
+  },
+  {
+   "id": "ark:armed-man",
+   "title": {
+    "en": "The Armed Man: A Mass for Peace",
+    "ru": "Вооружённый человек: месса за мир",
+    "uk": "Озброєна людина: меса за мир"
+   },
+   "creator": {
+    "en": "Karl Jenkins",
+    "ru": "Карл Дженкинс",
+    "uk": "Карл Дженкінс"
+   },
+   "year": 2000
+  },
+  {
+   "id": "ark:nature-of-daylight",
+   "title": {
+    "en": "On the Nature of Daylight",
+    "ru": "On the Nature of Daylight",
+    "uk": "On the Nature of Daylight"
+   },
+   "creator": {
+    "en": "Max Richter",
+    "ru": "Макс Рихтер",
+    "uk": "Макс Ріхтер"
+   },
+   "year": 2004
   }
  ],
  "films": [
@@ -679,6 +1379,20 @@
    "year": 1902
   },
   {
+   "id": "ark:nosferatu",
+   "title": {
+    "en": "Nosferatu",
+    "ru": "Носферату. Симфония ужаса",
+    "uk": "Носферату. Симфонія жаху"
+   },
+   "creator": {
+    "en": "F. W. Murnau",
+    "ru": "Фридрих Вильгельм Мурнау",
+    "uk": "Фрідріх Вільгельм Мурнау"
+   },
+   "year": 1922
+  },
+  {
    "id": "ark:potemkin",
    "title": {
     "en": "Battleship Potemkin",
@@ -693,6 +1407,20 @@
    "year": 1925
   },
   {
+   "id": "ark:the-general",
+   "title": {
+    "en": "The General",
+    "ru": "Генерал",
+    "uk": "Генерал"
+   },
+   "creator": {
+    "en": "Buster Keaton",
+    "ru": "Бастер Китон",
+    "uk": "Бастер Кітон"
+   },
+   "year": 1926
+  },
+  {
    "id": "ark:metropolis",
    "title": {
     "en": "Metropolis",
@@ -705,6 +1433,20 @@
     "uk": "Фріц Ланг"
    },
    "year": 1927
+  },
+  {
+   "id": "ark:man-with-camera",
+   "title": {
+    "en": "Man with a Movie Camera",
+    "ru": "Человек с киноаппаратом",
+    "uk": "Людина з кіноапаратом"
+   },
+   "creator": {
+    "en": "Dziga Vertov",
+    "ru": "Дзига Вертов",
+    "uk": "Дзиґа Вертов"
+   },
+   "year": 1929
   },
   {
    "id": "ark:earth-dovzhenko",
@@ -749,6 +1491,20 @@
    "year": 1937
   },
   {
+   "id": "ark:grand-illusion",
+   "title": {
+    "en": "Grand Illusion",
+    "ru": "Великая иллюзия",
+    "uk": "Велика ілюзія"
+   },
+   "creator": {
+    "en": "Jean Renoir",
+    "ru": "Жан Ренуар",
+    "uk": "Жан Ренуар"
+   },
+   "year": 1937
+  },
+  {
    "id": "ark:wizard-of-oz",
    "title": {
     "en": "The Wizard of Oz",
@@ -764,6 +1520,20 @@
   },
   {
    "id": "Q24815"
+  },
+  {
+   "id": "Q132689",
+   "title": {
+    "en": "Casablanca",
+    "ru": "Касабланка",
+    "uk": "Касабланка"
+   },
+   "creator": {
+    "en": "Michael Curtiz",
+    "ru": "Майкл Кёртис",
+    "uk": "Майкл Кертіс"
+   },
+   "year": 1942
   },
   {
    "id": "ark:bicycle-thieves",
@@ -828,6 +1598,48 @@
    "id": "Q2345"
   },
   {
+   "id": "Q202548",
+   "title": {
+    "en": "Vertigo",
+    "ru": "Головокружение",
+    "uk": "Запаморочення"
+   },
+   "creator": {
+    "en": "Alfred Hitchcock",
+    "ru": "Альфред Хичкок",
+    "uk": "Альфред Гічкок"
+   },
+   "year": 1958
+  },
+  {
+   "id": "ark:400-blows",
+   "title": {
+    "en": "The 400 Blows",
+    "ru": "Четыреста ударов",
+    "uk": "Чотириста ударів"
+   },
+   "creator": {
+    "en": "François Truffaut",
+    "ru": "Франсуа Трюффо",
+    "uk": "Франсуа Трюффо"
+   },
+   "year": 1959
+  },
+  {
+   "id": "Q190086",
+   "title": {
+    "en": "Some Like It Hot",
+    "ru": "В джазе только девушки",
+    "uk": "У джазі тільки дівчата"
+   },
+   "creator": {
+    "en": "Billy Wilder",
+    "ru": "Билли Уайлдер",
+    "uk": "Біллі Вайлдер"
+   },
+   "year": 1959
+  },
+  {
    "id": "Q228186"
   },
   {
@@ -845,6 +1657,20 @@
    "year": 1963
   },
   {
+   "id": "ark:shadows-forgotten-ancestors",
+   "title": {
+    "en": "Shadows of Forgotten Ancestors",
+    "ru": "Тени забытых предков",
+    "uk": "Тіні забутих предків"
+   },
+   "creator": {
+    "en": "Sergei Parajanov",
+    "ru": "Сергей Параджанов",
+    "uk": "Сергій Параджанов"
+   },
+   "year": 1965
+  },
+  {
    "id": "ark:andrei-rublev",
    "title": {
     "en": "Andrei Rublev",
@@ -859,16 +1685,114 @@
    "year": 1966
   },
   {
+   "id": "Q41483",
+   "title": {
+    "en": "The Good, the Bad and the Ugly",
+    "ru": "Хороший, плохой, злой",
+    "uk": "Хороший, поганий, злий"
+   },
+   "creator": {
+    "en": "Sergio Leone",
+    "ru": "Серджо Леоне",
+    "uk": "Серджо Леоне"
+   },
+   "year": 1966
+  },
+  {
    "id": "Q103474"
   },
   {
    "id": "Q47703"
   },
   {
+   "id": "Q171669",
+   "title": {
+    "en": "One Flew Over the Cuckoo's Nest",
+    "ru": "Пролетая над гнездом кукушки",
+    "uk": "Політ над гніздом зозулі"
+   },
+   "creator": {
+    "en": "Miloš Forman",
+    "ru": "Милош Форман",
+    "uk": "Мілош Форман"
+   },
+   "year": 1975
+  },
+  {
+   "id": "ark:hedgehog-fog",
+   "title": {
+    "en": "Hedgehog in the Fog",
+    "ru": "Ёжик в тумане",
+    "uk": "Їжачок у тумані"
+   },
+   "creator": {
+    "en": "Yuri Norstein",
+    "ru": "Юрий Норштейн",
+    "uk": "Юрій Норштейн"
+   },
+   "year": 1975
+  },
+  {
    "id": "Q17738"
   },
   {
+   "id": "Q91540",
+   "title": {
+    "en": "Back to the Future",
+    "ru": "Назад в будущее",
+    "uk": "Назад у майбутнє"
+   },
+   "creator": {
+    "en": "Robert Zemeckis",
+    "ru": "Роберт Земекис",
+    "uk": "Роберт Земекіс"
+   },
+   "year": 1985
+  },
+  {
    "id": "Q483941"
+  },
+  {
+   "id": "Q172241",
+   "title": {
+    "en": "The Shawshank Redemption",
+    "ru": "Побег из Шоушенка",
+    "uk": "Втеча з Шоушенка"
+   },
+   "creator": {
+    "en": "Frank Darabont",
+    "ru": "Фрэнк Дарабонт",
+    "uk": "Френк Дарабонт"
+   },
+   "year": 1994
+  },
+  {
+   "id": "ark:lion-king",
+   "title": {
+    "en": "The Lion King",
+    "ru": "Король Лев",
+    "uk": "Король Лев"
+   },
+   "creator": {
+    "en": "Roger Allers, Rob Minkoff",
+    "ru": "Роджер Аллерс, Роб Минкофф",
+    "uk": "Роджер Аллерс, Роб Мінкофф"
+   },
+   "year": 1994
+  },
+  {
+   "id": "ark:to-live",
+   "title": {
+    "en": "To Live",
+    "ru": "Жить",
+    "uk": "Жити"
+   },
+   "creator": {
+    "en": "Zhang Yimou",
+    "ru": "Чжан Имоу",
+    "uk": "Чжан Імоу"
+   },
+   "year": 1994
   },
   {
    "id": "ark:toy-story",
@@ -885,6 +1809,62 @@
    "year": 1995
   },
   {
+   "id": "Q19355",
+   "title": {
+    "en": "Life Is Beautiful",
+    "ru": "Жизнь прекрасна",
+    "uk": "Життя прекрасне"
+   },
+   "creator": {
+    "en": "Roberto Benigni",
+    "ru": "Роберто Бениньи",
+    "uk": "Роберто Беніньї"
+   },
+   "year": 1997
+  },
+  {
+   "id": "Q44578",
+   "title": {
+    "en": "Titanic",
+    "ru": "Титаник",
+    "uk": "Титанік"
+   },
+   "creator": {
+    "en": "James Cameron",
+    "ru": "Джеймс Кэмерон",
+    "uk": "Джеймс Камерон"
+   },
+   "year": 1997
+  },
+  {
+   "id": "Q83495",
+   "title": {
+    "en": "The Matrix",
+    "ru": "Матрица",
+    "uk": "Матриця"
+   },
+   "creator": {
+    "en": "Lana Wachowski, Lilly Wachowski",
+    "ru": "Лана Вачовски, Лилли Вачовски",
+    "uk": "Лана Вачовскі, Ліллі Вачовскі"
+   },
+   "year": 1999
+  },
+  {
+   "id": "ark:in-the-mood-for-love",
+   "title": {
+    "en": "In the Mood for Love",
+    "ru": "Любовное настроение",
+    "uk": "Любовний настрій"
+   },
+   "creator": {
+    "en": "Wong Kar-wai",
+    "ru": "Вонг Кар-вай",
+    "uk": "Вонг Карвай"
+   },
+   "year": 2000
+  },
+  {
    "id": "Q155653",
    "title": {
     "en": "Spirited Away",
@@ -899,7 +1879,77 @@
    "year": 2001
   },
   {
+   "id": "ark:amelie",
+   "title": {
+    "en": "Amélie",
+    "ru": "Амели",
+    "uk": "Амелі"
+   },
+   "creator": {
+    "en": "Jean-Pierre Jeunet",
+    "ru": "Жан-Пьер Жёне",
+    "uk": "Жан-П'єр Жене"
+   },
+   "year": 2001
+  },
+  {
    "id": "Q131074"
+  },
+  {
+   "id": "ark:wall-e",
+   "title": {
+    "en": "WALL-E",
+    "ru": "ВАЛЛ-И",
+    "uk": "ВОЛЛ-І"
+   },
+   "creator": {
+    "en": "Andrew Stanton",
+    "ru": "Эндрю Стэнтон",
+    "uk": "Ендрю Стентон"
+   },
+   "year": 2008
+  },
+  {
+   "id": "ark:a-separation",
+   "title": {
+    "en": "A Separation",
+    "ru": "Развод Надера и Симин",
+    "uk": "Розлучення Надера і Симін"
+   },
+   "creator": {
+    "en": "Asghar Farhadi",
+    "ru": "Асгар Фархади",
+    "uk": "Асгар Фархаді"
+   },
+   "year": 2011
+  },
+  {
+   "id": "Q13417189",
+   "title": {
+    "en": "Interstellar",
+    "ru": "Интерстеллар",
+    "uk": "Інтерстеллар"
+   },
+   "creator": {
+    "en": "Christopher Nolan",
+    "ru": "Кристофер Нолан",
+    "uk": "Крістофер Нолан"
+   },
+   "year": 2014
+  },
+  {
+   "id": "Q61448040",
+   "title": {
+    "en": "Parasite",
+    "ru": "Паразиты",
+    "uk": "Паразити"
+   },
+   "creator": {
+    "en": "Bong Joon-ho",
+    "ru": "Пон Джун Хо",
+    "uk": "Пон Джун Хо"
+   },
+   "year": 2019
   }
  ],
  "books": [
@@ -932,6 +1982,34 @@
    "year": null
   },
   {
+   "id": "ark:aesop",
+   "title": {
+    "en": "Aesop's Fables",
+    "ru": "Басни Эзопа",
+    "uk": "Байки Езопа"
+   },
+   "creator": {
+    "en": "Aesop",
+    "ru": "Эзоп",
+    "uk": "Езоп"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:analects",
+   "title": {
+    "en": "The Analects",
+    "ru": "Беседы и суждения",
+    "uk": "Лунь юй (Бесіди та судження)"
+   },
+   "creator": {
+    "en": "Confucius",
+    "ru": "Конфуций",
+    "uk": "Конфуцій"
+   },
+   "year": null
+  },
+  {
    "id": "ark:oedipus",
    "title": {
     "en": "Oedipus Rex",
@@ -960,6 +2038,20 @@
    "year": null
   },
   {
+   "id": "ark:republic",
+   "title": {
+    "en": "The Republic",
+    "ru": "Государство",
+    "uk": "Держава"
+   },
+   "creator": {
+    "en": "Plato",
+    "ru": "Платон",
+    "uk": "Платон"
+   },
+   "year": null
+  },
+  {
    "id": "ark:mahabharata",
    "title": {
     "en": "Mahabharata",
@@ -970,6 +2062,20 @@
     "en": "Vyasa (tradition)",
     "ru": "Вьяса (предание)",
     "uk": "В'яса (переказ)"
+   },
+   "year": null
+  },
+  {
+   "id": "Q60220",
+   "title": {
+    "en": "Aeneid",
+    "ru": "Энеида",
+    "uk": "Енеїда"
+   },
+   "creator": {
+    "en": "Virgil",
+    "ru": "Вергилий",
+    "uk": "Вергілій"
    },
    "year": null
   },
@@ -998,6 +2104,34 @@
     "en": "Murasaki Shikibu",
     "ru": "Мурасаки Сикибу",
     "uk": "Мурасакі Сікібу"
+   },
+   "year": null
+  },
+  {
+   "id": "Q47504",
+   "title": {
+    "en": "The Tale of Igor's Campaign",
+    "ru": "Слово о полку Игореве",
+    "uk": "Слово о полку Ігоревім"
+   },
+   "creator": {
+    "en": "Kyivan Rus",
+    "ru": "Киевская Русь",
+    "uk": "Київська Русь"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:masnavi",
+   "title": {
+    "en": "Masnavi",
+    "ru": "Маснави",
+    "uk": "Маснаві"
+   },
+   "creator": {
+    "en": "Rumi",
+    "ru": "Джалаладдин Руми",
+    "uk": "Джалаледдін Румі"
    },
    "year": null
   },
@@ -1050,6 +2184,20 @@
    "year": 1719
   },
   {
+   "id": "ark:gulliver",
+   "title": {
+    "en": "Gulliver's Travels",
+    "ru": "Путешествия Гулливера",
+    "uk": "Мандри Гуллівера"
+   },
+   "creator": {
+    "en": "Jonathan Swift",
+    "ru": "Джонатан Свифт",
+    "uk": "Джонатан Свіфт"
+   },
+   "year": 1726
+  },
+  {
    "id": "ark:faust",
    "title": {
     "en": "Faust",
@@ -1064,10 +2212,52 @@
    "year": 1808
   },
   {
+   "id": "ark:grimm",
+   "title": {
+    "en": "Grimms' Fairy Tales",
+    "ru": "Сказки братьев Гримм",
+    "uk": "Казки братів Грімм"
+   },
+   "creator": {
+    "en": "Brothers Grimm",
+    "ru": "Братья Гримм",
+    "uk": "Брати Грімм"
+   },
+   "year": 1812
+  },
+  {
    "id": "Q170583"
   },
   {
    "id": "Q50948"
+  },
+  {
+   "id": "ark:dikanka",
+   "title": {
+    "en": "Evenings on a Farm Near Dikanka",
+    "ru": "Вечера на хуторе близ Диканьки",
+    "uk": "Вечори на хуторі біля Диканьки"
+   },
+   "creator": {
+    "en": "Nikolai Gogol",
+    "ru": "Николай Гоголь",
+    "uk": "Микола Гоголь"
+   },
+   "year": 1831
+  },
+  {
+   "id": "ark:andersen",
+   "title": {
+    "en": "Andersen's Fairy Tales",
+    "ru": "Сказки Андерсена",
+    "uk": "Казки Андерсена"
+   },
+   "creator": {
+    "en": "Hans Christian Andersen",
+    "ru": "Ганс Христиан Андерсен",
+    "uk": "Ганс Крістіан Андерсен"
+   },
+   "year": 1835
   },
   {
    "id": "ark:kobzar",
@@ -1084,6 +2274,20 @@
    "year": 1840
   },
   {
+   "id": "Q62879",
+   "title": {
+    "en": "A Christmas Carol",
+    "ru": "Рождественская песнь в прозе",
+    "uk": "Різдвяна пісня в прозі"
+   },
+   "creator": {
+    "en": "Charles Dickens",
+    "ru": "Чарльз Диккенс",
+    "uk": "Чарльз Діккенс"
+   },
+   "year": 1843
+  },
+  {
    "id": "Q180736"
   },
   {
@@ -1096,13 +2300,97 @@
    "id": "Q161531"
   },
   {
+   "id": "Q183565",
+   "title": {
+    "en": "Twenty Thousand Leagues Under the Sea",
+    "ru": "Двадцать тысяч льё под водой",
+    "uk": "Двадцять тисяч льє під водою"
+   },
+   "creator": {
+    "en": "Jules Verne",
+    "ru": "Жюль Верн",
+    "uk": "Жуль Верн"
+   },
+   "year": 1870
+  },
+  {
    "id": "Q215410"
+  },
+  {
+   "id": "ark:cherry-orchard",
+   "title": {
+    "en": "The Cherry Orchard",
+    "ru": "Вишнёвый сад",
+    "uk": "Вишневий сад"
+   },
+   "creator": {
+    "en": "Anton Chekhov",
+    "ru": "Антон Чехов",
+    "uk": "Антон Чехов"
+   },
+   "year": 1904
+  },
+  {
+   "id": "ark:forest-song",
+   "title": {
+    "en": "The Forest Song",
+    "ru": "Лесная песня",
+    "uk": "Лісова пісня"
+   },
+   "creator": {
+    "en": "Lesya Ukrainka",
+    "ru": "Леся Украинка",
+    "uk": "Леся Українка"
+   },
+   "year": 1911
+  },
+  {
+   "id": "Q207332",
+   "title": {
+    "en": "All Quiet on the Western Front",
+    "ru": "На Западном фронте без перемен",
+    "uk": "На Західному фронті без змін"
+   },
+   "creator": {
+    "en": "Erich Maria Remarque",
+    "ru": "Эрих Мария Ремарк",
+    "uk": "Еріх Марія Ремарк"
+   },
+   "year": 1929
+  },
+  {
+   "id": "Q74287",
+   "title": {
+    "en": "The Hobbit",
+    "ru": "Хоббит, или Туда и обратно",
+    "uk": "Гобіт, або Туди і звідти"
+   },
+   "creator": {
+    "en": "J. R. R. Tolkien",
+    "ru": "Джон Р. Р. Толкин",
+    "uk": "Джон Р. Р. Толкін"
+   },
+   "year": 1937
   },
   {
    "id": "Q25338"
   },
   {
    "id": "Q208460"
+  },
+  {
+   "id": "Q202009",
+   "title": {
+    "en": "Fahrenheit 451",
+    "ru": "451 градус по Фаренгейту",
+    "uk": "451 градус за Фаренгейтом"
+   },
+   "creator": {
+    "en": "Ray Bradbury",
+    "ru": "Рэй Брэдбери",
+    "uk": "Рей Бредбері"
+   },
+   "year": 1953
   },
   {
    "id": "ark:things-fall-apart",
@@ -1119,7 +2407,119 @@
    "year": 1958
   },
   {
+   "id": "Q212340",
+   "title": {
+    "en": "To Kill a Mockingbird",
+    "ru": "Убить пересмешника",
+    "uk": "Убити пересмішника"
+   },
+   "creator": {
+    "en": "Harper Lee",
+    "ru": "Харпер Ли",
+    "uk": "Гарпер Лі"
+   },
+   "year": 1960
+  },
+  {
    "id": "Q178869"
+  },
+  {
+   "id": "Q172850",
+   "title": {
+    "en": "The Name of the Rose",
+    "ru": "Имя розы",
+    "uk": "Ім'я троянди"
+   },
+   "creator": {
+    "en": "Umberto Eco",
+    "ru": "Умберто Эко",
+    "uk": "Умберто Еко"
+   },
+   "year": 1980
+  },
+  {
+   "id": "ark:beloved",
+   "title": {
+    "en": "Beloved",
+    "ru": "Возлюбленная",
+    "uk": "Кохана"
+   },
+   "creator": {
+    "en": "Toni Morrison",
+    "ru": "Тони Моррисон",
+    "uk": "Тоні Моррісон"
+   },
+   "year": 1987
+  },
+  {
+   "id": "ark:norwegian-wood",
+   "title": {
+    "en": "Norwegian Wood",
+    "ru": "Норвежский лес",
+    "uk": "Норвезький ліс"
+   },
+   "creator": {
+    "en": "Haruki Murakami",
+    "ru": "Харуки Мураками",
+    "uk": "Харукі Муракамі"
+   },
+   "year": 1987
+  },
+  {
+   "id": "Q43361",
+   "title": {
+    "en": "Harry Potter and the Philosopher's Stone",
+    "ru": "Гарри Поттер и философский камень",
+    "uk": "Гаррі Поттер і філософський камінь"
+   },
+   "creator": {
+    "en": "J. K. Rowling",
+    "ru": "Джоан Роулинг",
+    "uk": "Джоан Ролінг"
+   },
+   "year": 1997
+  },
+  {
+   "id": "ark:never-let-me-go",
+   "title": {
+    "en": "Never Let Me Go",
+    "ru": "Не отпускай меня",
+    "uk": "Не відпускай мене"
+   },
+   "creator": {
+    "en": "Kazuo Ishiguro",
+    "ru": "Кадзуо Исигуро",
+    "uk": "Кадзуо Ісіґуро"
+   },
+   "year": 2005
+  },
+  {
+   "id": "ark:the-road",
+   "title": {
+    "en": "The Road",
+    "ru": "Дорога",
+    "uk": "Дорога"
+   },
+   "creator": {
+    "en": "Cormac McCarthy",
+    "ru": "Кормак Маккарти",
+    "uk": "Кормак Маккарті"
+   },
+   "year": 2006
+  },
+  {
+   "id": "ark:sapiens",
+   "title": {
+    "en": "Sapiens: A Brief History of Humankind",
+    "ru": "Sapiens. Краткая история человечества",
+    "uk": "Sapiens. Людина розумна. Коротка історія людства"
+   },
+   "creator": {
+    "en": "Yuval Noah Harari",
+    "ru": "Юваль Ной Харари",
+    "uk": "Юваль Ной Харарі"
+   },
+   "year": 2011
   }
  ]
 }

@@ -1,6 +1,34 @@
 [
  {
   "creator": {
+   "en": "Aboriginal songs of Arnhem Land, Australia",
+   "ru": "Песни аборигенов Арнемленда, Австралия",
+   "uk": "Пісні аборигенів Арнемленду, Австралія"
+  },
+  "id": "ark:morning-star",
+  "title": {
+   "en": "Morning Star and Devil Bird",
+   "ru": "«Утренняя звезда» и «Птица-дьявол»",
+   "uk": "«Ранкова зоря» і «Птах-диявол»"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Navajo tradition",
+   "ru": "Традиция навахо",
+   "uk": "Традиція навахо"
+  },
+  "id": "ark:navajo-night-chant",
+  "title": {
+   "en": "Night Chant",
+   "ru": "Ночное песнопение",
+   "uk": "Нічний спів"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Japanese shakuhachi flute, Gorō Yamaguchi",
    "ru": "Японская флейта сякухати, Горо Ямагути",
    "uk": "Японська флейта сякухаті, Ґоро Ямаґуті"
@@ -71,6 +99,62 @@
  },
  {
   "creator": {
+   "en": "Lorenzo Barcelata and the Mariachi México",
+   "ru": "Лоренсо Барселата и «Мариачи Мехико»",
+   "uk": "Лоренсо Барселата і «Маріачі Мехіко»"
+  },
+  "id": "ark:el-cascabel",
+  "title": {
+   "en": "El Cascabel",
+   "ru": "El Cascabel",
+   "uk": "El Cascabel"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Valya Balkanska, Bulgaria",
+   "ru": "Валя Балканска, Болгария",
+   "uk": "Валя Балканська, Болгарія"
+  },
+  "id": "ark:izlel-delyo",
+  "title": {
+   "en": "Izlel e Delyo Haydutin",
+   "ru": "Излел е Дельо хайдутин",
+   "uk": "Ізлел є Дельо гайдутин"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Ukrainian kobzars",
+   "ru": "Украинские кобзари",
+   "uk": "Українські кобзарі"
+  },
+  "id": "ark:duma-marusia",
+  "title": {
+   "en": "Duma about Marusia Bohuslavka",
+   "ru": "Дума о Марусе Богуславке",
+   "uk": "Дума про Марусю Богуславку"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Daniel Alomía Robles, Peru",
+   "ru": "Даниэль Аломия Роблес, Перу",
+   "uk": "Даніель Аломія Роблес, Перу"
+  },
+  "id": "ark:el-condor-pasa",
+  "title": {
+   "en": "El Cóndor Pasa",
+   "ru": "El Cóndor Pasa",
+   "uk": "El Cóndor Pasa"
+  },
+  "year": 1913
+ },
+ {
+  "creator": {
    "en": "Blind Willie Johnson",
    "ru": "Блайнд Вилли Джонсон",
    "uk": "Блайнд Віллі Джонсон"
@@ -113,6 +197,34 @@
  },
  {
   "creator": {
+   "en": "Duke Ellington Orchestra",
+   "ru": "Оркестр Дюка Эллингтона",
+   "uk": "Оркестр Дюка Еллінгтона"
+  },
+  "id": "ark:take-the-a-train",
+  "title": {
+   "en": "Take the “A” Train",
+   "ru": "Take the “A” Train",
+   "uk": "Take the “A” Train"
+  },
+  "year": 1941
+ },
+ {
+  "creator": {
+   "en": "Édith Piaf",
+   "ru": "Эдит Пиаф",
+   "uk": "Едіт Піаф"
+  },
+  "id": "ark:la-vie-en-rose",
+  "title": {
+   "en": "La Vie en rose",
+   "ru": "La Vie en rose",
+   "uk": "La Vie en rose"
+  },
+  "year": 1947
+ },
+ {
+  "creator": {
    "en": "Amália Rodrigues",
    "ru": "Амалия Родригеш",
    "uk": "Амалія Родріґеш"
@@ -136,6 +248,20 @@
    "en": "Three Ragas",
    "ru": "Three Ragas",
    "uk": "Three Ragas"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
+   "en": "Elvis Presley",
+   "ru": "Элвис Пресли",
+   "uk": "Елвіс Преслі"
+  },
+  "id": "ark:heartbreak-hotel",
+  "title": {
+   "en": "Heartbreak Hotel",
+   "ru": "Heartbreak Hotel",
+   "uk": "Heartbreak Hotel"
   },
   "year": 1956
  },
@@ -253,6 +379,34 @@
  },
  {
   "creator": {
+   "en": "The Jimi Hendrix Experience",
+   "ru": "The Jimi Hendrix Experience",
+   "uk": "The Jimi Hendrix Experience"
+  },
+  "id": "Q640397",
+  "title": {
+   "en": "Are You Experienced",
+   "ru": "Are You Experienced",
+   "uk": "Are You Experienced"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Aretha Franklin",
+   "ru": "Арета Франклин",
+   "uk": "Арета Франклін"
+  },
+  "id": "ark:respect",
+  "title": {
+   "en": "Respect",
+   "ru": "Respect",
+   "uk": "Respect"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
    "en": "Marvin Gaye",
    "ru": "Марвин Гэй",
    "uk": "Марвін Гей"
@@ -262,6 +416,34 @@
    "en": "What's Going On",
    "ru": "What's Going On",
    "uk": "What's Going On"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Mercedes Sosa",
+   "ru": "Мерседес Соса",
+   "uk": "Мерседес Соса"
+  },
+  "id": "ark:gracias-a-la-vida",
+  "title": {
+   "en": "Gracias a la vida",
+   "ru": "Gracias a la vida",
+   "uk": "Gracias a la vida"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Led Zeppelin",
+   "ru": "Led Zeppelin",
+   "uk": "Led Zeppelin"
+  },
+  "id": "Q201940",
+  "title": {
+   "en": "Led Zeppelin IV",
+   "ru": "Led Zeppelin IV",
+   "uk": "Led Zeppelin IV"
   },
   "year": 1971
  },
@@ -281,6 +463,34 @@
  },
  {
   "creator": {
+   "en": "Paco de Lucía",
+   "ru": "Пако де Лусия",
+   "uk": "Пако де Лусія"
+  },
+  "id": "ark:entre-dos-aguas",
+  "title": {
+   "en": "Entre dos aguas",
+   "ru": "Entre dos aguas",
+   "uk": "Entre dos aguas"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Queen",
+   "ru": "Queen",
+   "uk": "Queen"
+  },
+  "id": "Q193477",
+  "title": {
+   "en": "A Night at the Opera",
+   "ru": "A Night at the Opera",
+   "uk": "A Night at the Opera"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
    "en": "Fela Kuti & Africa 70",
    "ru": "Фела Кути и Africa 70",
    "uk": "Фела Куті і Africa 70"
@@ -290,6 +500,20 @@
    "en": "Zombie",
    "ru": "Zombie",
    "uk": "Zombie"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "ABBA",
+   "ru": "ABBA",
+   "uk": "ABBA"
+  },
+  "id": "ark:arrival-abba",
+  "title": {
+   "en": "Arrival",
+   "ru": "Arrival",
+   "uk": "Arrival"
   },
   "year": 1976
  },
@@ -348,5 +572,131 @@
    "uk": "Thriller"
   },
   "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Nusrat Fateh Ali Khan",
+   "ru": "Нусрат Фатех Али Хан",
+   "uk": "Нусрат Фатех Алі Хан"
+  },
+  "id": "ark:mustt-mustt",
+  "title": {
+   "en": "Mustt Mustt",
+   "ru": "Mustt Mustt",
+   "uk": "Mustt Mustt"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
+   "en": "Nirvana",
+   "ru": "Nirvana",
+   "uk": "Nirvana"
+  },
+  "id": "Q17444",
+  "title": {
+   "en": "Nevermind",
+   "ru": "Nevermind",
+   "uk": "Nevermind"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Ali Farka Touré & Ry Cooder",
+   "ru": "Али Фарка Туре и Рай Кудер",
+   "uk": "Алі Фарка Туре і Рай Кудер"
+  },
+  "id": "ark:talking-timbuktu",
+  "title": {
+   "en": "Talking Timbuktu",
+   "ru": "Talking Timbuktu",
+   "uk": "Talking Timbuktu"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Radiohead",
+   "ru": "Radiohead",
+   "uk": "Radiohead"
+  },
+  "id": "Q202996",
+  "title": {
+   "en": "OK Computer",
+   "ru": "OK Computer",
+   "uk": "OK Computer"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Buena Vista Social Club",
+   "ru": "Buena Vista Social Club",
+   "uk": "Buena Vista Social Club"
+  },
+  "id": "ark:buena-vista",
+  "title": {
+   "en": "Buena Vista Social Club",
+   "ru": "Buena Vista Social Club",
+   "uk": "Buena Vista Social Club"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Daft Punk",
+   "ru": "Daft Punk",
+   "uk": "Daft Punk"
+  },
+  "id": "ark:discovery",
+  "title": {
+   "en": "Discovery",
+   "ru": "Discovery",
+   "uk": "Discovery"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Adele",
+   "ru": "Адель",
+   "uk": "Адель"
+  },
+  "id": "Q155169",
+  "title": {
+   "en": "21",
+   "ru": "21",
+   "uk": "21"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Kendrick Lamar",
+   "ru": "Кендрик Ламар",
+   "uk": "Кендрік Ламар"
+  },
+  "id": "ark:to-pimp-a-butterfly",
+  "title": {
+   "en": "To Pimp a Butterfly",
+   "ru": "To Pimp a Butterfly",
+   "uk": "To Pimp a Butterfly"
+  },
+  "year": 2015
+ },
+ {
+  "creator": {
+   "en": "Beyoncé",
+   "ru": "Бейонсе",
+   "uk": "Бейонсе"
+  },
+  "id": "ark:lemonade",
+  "title": {
+   "en": "Lemonade",
+   "ru": "Lemonade",
+   "uk": "Lemonade"
+  },
+  "year": 2016
  }
 ]

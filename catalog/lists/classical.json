@@ -57,6 +57,34 @@
  },
  {
   "creator": {
+   "en": "Gregorio Allegri",
+   "ru": "Грегорио Аллегри",
+   "uk": "Ґреґоріо Аллеґрі"
+  },
+  "id": "ark:miserere-allegri",
+  "title": {
+   "en": "Miserere",
+   "ru": "Miserere",
+   "uk": "Miserere"
+  },
+  "year": 1638
+ },
+ {
+  "creator": {
+   "en": "Henry Purcell",
+   "ru": "Генри Пёрселл",
+   "uk": "Генрі Перселл"
+  },
+  "id": "ark:dido-aeneas",
+  "title": {
+   "en": "Dido and Aeneas",
+   "ru": "Дидона и Эней",
+   "uk": "Дідона та Еней"
+  },
+  "year": 1689
+ },
+ {
+  "creator": {
    "en": "Johann Sebastian Bach",
    "ru": "Иоганн Себастьян Бах",
    "uk": "Йоганн Себастьян Бах"
@@ -110,6 +138,34 @@
    "uk": "Чарівна флейта, K. 620"
   },
   "year": 1791
+ },
+ {
+  "creator": {
+   "en": "Joseph Haydn",
+   "ru": "Йозеф Гайдн",
+   "uk": "Йозеф Гайдн"
+  },
+  "id": "ark:creation-haydn",
+  "title": {
+   "en": "The Creation",
+   "ru": "Сотворение мира",
+   "uk": "Створення світу"
+  },
+  "year": 1798
+ },
+ {
+  "creator": {
+   "en": "Gioachino Rossini",
+   "ru": "Джоаккино Россини",
+   "uk": "Джоаккіно Россіні"
+  },
+  "id": "ark:barber-seville",
+  "title": {
+   "en": "The Barber of Seville",
+   "ru": "Севильский цирюльник",
+   "uk": "Севільський цирульник"
+  },
+  "year": 1816
  },
  {
   "creator": {
@@ -169,6 +225,20 @@
  },
  {
   "creator": {
+   "en": "Johann Strauss II",
+   "ru": "Иоганн Штраус (сын)",
+   "uk": "Йоганн Штраус (син)"
+  },
+  "id": "openopus:18889",
+  "title": {
+   "en": "The Blue Danube, Op. 314",
+   "ru": "На прекрасном голубом Дунае, op. 314",
+   "uk": "На прекрасному блакитному Дунаї, op. 314"
+  },
+  "year": 1867
+ },
+ {
+  "creator": {
    "en": "Richard Wagner",
    "ru": "Рихард Вагнер",
    "uk": "Ріхард Вагнер"
@@ -197,6 +267,48 @@
  },
  {
   "creator": {
+   "en": "Bedřich Smetana",
+   "ru": "Бедржих Сметана",
+   "uk": "Бедржих Сметана"
+  },
+  "id": "ark:vltava",
+  "title": {
+   "en": "Vltava (The Moldau)",
+   "ru": "Влтава",
+   "uk": "Влтава"
+  },
+  "year": 1874
+ },
+ {
+  "creator": {
+   "en": "Georges Bizet",
+   "ru": "Жорж Бизе",
+   "uk": "Жорж Бізе"
+  },
+  "id": "ark:carmen",
+  "title": {
+   "en": "Carmen",
+   "ru": "Кармен",
+   "uk": "Кармен"
+  },
+  "year": 1875
+ },
+ {
+  "creator": {
+   "en": "Edvard Grieg",
+   "ru": "Эдвард Григ",
+   "uk": "Едвард Ґріґ"
+  },
+  "id": "ark:peer-gynt",
+  "title": {
+   "en": "Peer Gynt",
+   "ru": "Пер Гюнт",
+   "uk": "Пер Ґюнт"
+  },
+  "year": 1876
+ },
+ {
+  "creator": {
    "en": "Pyotr Ilyich Tchaikovsky",
    "ru": "Пётр Ильич Чайковский",
    "uk": "Петро Ілліч Чайковський"
@@ -208,6 +320,34 @@
    "uk": "Лебедине озеро"
   },
   "year": 1877
+ },
+ {
+  "creator": {
+   "en": "Nikolai Rimsky-Korsakov",
+   "ru": "Николай Римский-Корсаков",
+   "uk": "Микола Римський-Корсаков"
+  },
+  "id": "ark:scheherazade",
+  "title": {
+   "en": "Scheherazade",
+   "ru": "Шехеразада",
+   "uk": "Шехерезада"
+  },
+  "year": 1888
+ },
+ {
+  "creator": {
+   "en": "Mykola Lysenko",
+   "ru": "Николай Лысенко",
+   "uk": "Микола Лисенко"
+  },
+  "id": "ark:natalka-poltavka",
+  "title": {
+   "en": "Natalka Poltavka",
+   "ru": "Наталка Полтавка",
+   "uk": "Наталка Полтавка"
+  },
+  "year": 1889
  },
  {
   "creator": {
@@ -239,6 +379,20 @@
  },
  {
   "creator": {
+   "en": "Edward Elgar",
+   "ru": "Эдуард Элгар",
+   "uk": "Едвард Елгар"
+  },
+  "id": "ark:enigma",
+  "title": {
+   "en": "Enigma Variations",
+   "ru": "Вариации «Энигма»",
+   "uk": "Варіації «Енігма»"
+  },
+  "year": 1899
+ },
+ {
+  "creator": {
    "en": "Sergei Rachmaninoff",
    "ru": "Сергей Рахманинов",
    "uk": "Сергій Рахманінов"
@@ -250,6 +404,20 @@
    "uk": "Концерт для фортепіано № 2 до мінор, op. 18"
   },
   "year": 1901
+ },
+ {
+  "creator": {
+   "en": "Giacomo Puccini",
+   "ru": "Джакомо Пуччини",
+   "uk": "Джакомо Пуччіні"
+  },
+  "id": "openopus:16529",
+  "title": {
+   "en": "Madama Butterfly",
+   "ru": "Мадам Баттерфляй",
+   "uk": "Мадам Баттерфляй"
+  },
+  "year": 1904
  },
  {
   "creator": {
@@ -278,6 +446,20 @@
    "uk": "Щедрик"
   },
   "year": 1916
+ },
+ {
+  "creator": {
+   "en": "Gustav Holst",
+   "ru": "Густав Холст",
+   "uk": "Густав Голст"
+  },
+  "id": "ark:planets",
+  "title": {
+   "en": "The Planets",
+   "ru": "Планеты",
+   "uk": "Планети"
+  },
+  "year": 1918
  },
  {
   "creator": {
@@ -323,6 +505,48 @@
  },
  {
   "creator": {
+   "en": "Samuel Barber",
+   "ru": "Сэмюел Барбер",
+   "uk": "Семюел Барбер"
+  },
+  "id": "Q346715",
+  "title": {
+   "en": "Adagio for Strings",
+   "ru": "Адажио для струнных",
+   "uk": "Адажіо для струнних"
+  },
+  "year": 1936
+ },
+ {
+  "creator": {
+   "en": "Carl Orff",
+   "ru": "Карл Орф",
+   "uk": "Карл Орф"
+  },
+  "id": "ark:carmina-burana",
+  "title": {
+   "en": "Carmina Burana",
+   "ru": "Carmina Burana",
+   "uk": "Carmina Burana"
+  },
+  "year": 1937
+ },
+ {
+  "creator": {
+   "en": "Heitor Villa-Lobos",
+   "ru": "Эйтор Вила-Лобос",
+   "uk": "Ейтор Віла-Лобос"
+  },
+  "id": "ark:bachianas-5",
+  "title": {
+   "en": "Bachianas Brasileiras No. 5",
+   "ru": "Бразильская бахиана № 5",
+   "uk": "Бразильська бахіана № 5"
+  },
+  "year": 1938
+ },
+ {
+  "creator": {
    "en": "Dmitri Shostakovich",
    "ru": "Дмитрий Шостакович",
    "uk": "Дмитро Шостакович"
@@ -337,6 +561,62 @@
  },
  {
   "creator": {
+   "en": "Olivier Messiaen",
+   "ru": "Оливье Мессиан",
+   "uk": "Олів'є Мессіан"
+  },
+  "id": "ark:quartet-end-of-time",
+  "title": {
+   "en": "Quartet for the End of Time",
+   "ru": "Квартет на конец времени",
+   "uk": "Квартет на кінець часу"
+  },
+  "year": 1941
+ },
+ {
+  "creator": {
+   "en": "Benjamin Britten",
+   "ru": "Бенджамин Бриттен",
+   "uk": "Бенджамін Бріттен"
+  },
+  "id": "ark:young-persons-guide",
+  "title": {
+   "en": "The Young Person's Guide to the Orchestra",
+   "ru": "Путеводитель по оркестру для юных слушателей",
+   "uk": "Путівник оркестром для юних слухачів"
+  },
+  "year": 1946
+ },
+ {
+  "creator": {
+   "en": "Tōru Takemitsu",
+   "ru": "Тору Такэмицу",
+   "uk": "Тору Такеміцу"
+  },
+  "id": "ark:november-steps",
+  "title": {
+   "en": "November Steps",
+   "ru": "November Steps",
+   "uk": "November Steps"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Henryk Górecki",
+   "ru": "Хенрик Гурецкий",
+   "uk": "Генрик Гурецький"
+  },
+  "id": "ark:gorecki-3",
+  "title": {
+   "en": "Symphony No. 3 “Symphony of Sorrowful Songs”",
+   "ru": "Симфония № 3 «Симфония печальных песен»",
+   "uk": "Симфонія № 3 «Симфонія скорботних пісень»"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "Arvo Pärt",
    "ru": "Арво Пярт",
    "uk": "Арво Пярт"
@@ -348,5 +628,75 @@
    "uk": "Spiegel im Spiegel (Дзеркало в дзеркалі)"
   },
   "year": 1978
+ },
+ {
+  "creator": {
+   "en": "Myroslav Skoryk",
+   "ru": "Мирослав Скорик",
+   "uk": "Мирослав Скорик"
+  },
+  "id": "ark:skoryk-melody",
+  "title": {
+   "en": "Melody",
+   "ru": "Мелодия",
+   "uk": "Мелодія"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Ennio Morricone",
+   "ru": "Эннио Морриконе",
+   "uk": "Енніо Морріконе"
+  },
+  "id": "ark:the-mission",
+  "title": {
+   "en": "The Mission",
+   "ru": "Миссия",
+   "uk": "Місія"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "John Williams",
+   "ru": "Джон Уильямс",
+   "uk": "Джон Вільямс"
+  },
+  "id": "ark:schindler-theme",
+  "title": {
+   "en": "Theme from Schindler's List",
+   "ru": "Тема из «Списка Шиндлера»",
+   "uk": "Тема зі «Списку Шиндлера»"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Karl Jenkins",
+   "ru": "Карл Дженкинс",
+   "uk": "Карл Дженкінс"
+  },
+  "id": "ark:armed-man",
+  "title": {
+   "en": "The Armed Man: A Mass for Peace",
+   "ru": "Вооружённый человек: месса за мир",
+   "uk": "Озброєна людина: меса за мир"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Max Richter",
+   "ru": "Макс Рихтер",
+   "uk": "Макс Ріхтер"
+  },
+  "id": "ark:nature-of-daylight",
+  "title": {
+   "en": "On the Nature of Daylight",
+   "ru": "On the Nature of Daylight",
+   "uk": "On the Nature of Daylight"
+  },
+  "year": 2004
  }
 ]

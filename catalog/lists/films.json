@@ -29,6 +29,20 @@
  },
  {
   "creator": {
+   "en": "F. W. Murnau",
+   "ru": "Фридрих Вильгельм Мурнау",
+   "uk": "Фрідріх Вільгельм Мурнау"
+  },
+  "id": "ark:nosferatu",
+  "title": {
+   "en": "Nosferatu",
+   "ru": "Носферату. Симфония ужаса",
+   "uk": "Носферату. Симфонія жаху"
+  },
+  "year": 1922
+ },
+ {
+  "creator": {
    "en": "Sergei Eisenstein",
    "ru": "Сергей Эйзенштейн",
    "uk": "Сергій Ейзенштейн"
@@ -43,6 +57,20 @@
  },
  {
   "creator": {
+   "en": "Buster Keaton",
+   "ru": "Бастер Китон",
+   "uk": "Бастер Кітон"
+  },
+  "id": "ark:the-general",
+  "title": {
+   "en": "The General",
+   "ru": "Генерал",
+   "uk": "Генерал"
+  },
+  "year": 1926
+ },
+ {
+  "creator": {
    "en": "Fritz Lang",
    "ru": "Фриц Ланг",
    "uk": "Фріц Ланг"
@@ -54,6 +82,20 @@
    "uk": "Метрополіс"
   },
   "year": 1927
+ },
+ {
+  "creator": {
+   "en": "Dziga Vertov",
+   "ru": "Дзига Вертов",
+   "uk": "Дзиґа Вертов"
+  },
+  "id": "ark:man-with-camera",
+  "title": {
+   "en": "Man with a Movie Camera",
+   "ru": "Человек с киноаппаратом",
+   "uk": "Людина з кіноапаратом"
+  },
+  "year": 1929
  },
  {
   "creator": {
@@ -99,6 +141,20 @@
  },
  {
   "creator": {
+   "en": "Jean Renoir",
+   "ru": "Жан Ренуар",
+   "uk": "Жан Ренуар"
+  },
+  "id": "ark:grand-illusion",
+  "title": {
+   "en": "Grand Illusion",
+   "ru": "Великая иллюзия",
+   "uk": "Велика ілюзія"
+  },
+  "year": 1937
+ },
+ {
+  "creator": {
    "en": "Victor Fleming",
    "ru": "Виктор Флеминг",
    "uk": "Віктор Флемінг"
@@ -124,6 +180,20 @@
    "uk": "Громадянин Кейн"
   },
   "year": 1941
+ },
+ {
+  "creator": {
+   "en": "Michael Curtiz",
+   "ru": "Майкл Кёртис",
+   "uk": "Майкл Кертіс"
+  },
+  "id": "Q132689",
+  "title": {
+   "en": "Casablanca",
+   "ru": "Касабланка",
+   "uk": "Касабланка"
+  },
+  "year": 1942
  },
  {
   "creator": {
@@ -211,6 +281,48 @@
  },
  {
   "creator": {
+   "en": "Alfred Hitchcock",
+   "ru": "Альфред Хичкок",
+   "uk": "Альфред Гічкок"
+  },
+  "id": "Q202548",
+  "title": {
+   "en": "Vertigo",
+   "ru": "Головокружение",
+   "uk": "Запаморочення"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "François Truffaut",
+   "ru": "Франсуа Трюффо",
+   "uk": "Франсуа Трюффо"
+  },
+  "id": "ark:400-blows",
+  "title": {
+   "en": "The 400 Blows",
+   "ru": "Четыреста ударов",
+   "uk": "Чотириста ударів"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Billy Wilder",
+   "ru": "Билли Уайлдер",
+   "uk": "Біллі Вайлдер"
+  },
+  "id": "Q190086",
+  "title": {
+   "en": "Some Like It Hot",
+   "ru": "В джазе только девушки",
+   "uk": "У джазі тільки дівчата"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
    "en": "David Lean",
    "ru": "Дэвид Лин",
    "uk": "Девід Лін"
@@ -239,6 +351,20 @@
  },
  {
   "creator": {
+   "en": "Sergei Parajanov",
+   "ru": "Сергей Параджанов",
+   "uk": "Сергій Параджанов"
+  },
+  "id": "ark:shadows-forgotten-ancestors",
+  "title": {
+   "en": "Shadows of Forgotten Ancestors",
+   "ru": "Тени забытых предков",
+   "uk": "Тіні забутих предків"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
    "en": "Andrei Tarkovsky",
    "ru": "Андрей Тарковский",
    "uk": "Андрій Тарковський"
@@ -248,6 +374,20 @@
    "en": "Andrei Rublev",
    "ru": "Андрей Рублёв",
    "uk": "Андрій Рубльов"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "Sergio Leone",
+   "ru": "Серджо Леоне",
+   "uk": "Серджо Леоне"
+  },
+  "id": "Q41483",
+  "title": {
+   "en": "The Good, the Bad and the Ugly",
+   "ru": "Хороший, плохой, злой",
+   "uk": "Хороший, поганий, злий"
   },
   "year": 1966
  },
@@ -281,6 +421,34 @@
  },
  {
   "creator": {
+   "en": "Miloš Forman",
+   "ru": "Милош Форман",
+   "uk": "Мілош Форман"
+  },
+  "id": "Q171669",
+  "title": {
+   "en": "One Flew Over the Cuckoo's Nest",
+   "ru": "Пролетая над гнездом кукушки",
+   "uk": "Політ над гніздом зозулі"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Yuri Norstein",
+   "ru": "Юрий Норштейн",
+   "uk": "Юрій Норштейн"
+  },
+  "id": "ark:hedgehog-fog",
+  "title": {
+   "en": "Hedgehog in the Fog",
+   "ru": "Ёжик в тумане",
+   "uk": "Їжачок у тумані"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
    "en": "George Lucas",
    "ru": "Джордж Лукас",
    "uk": "Джордж Лукас"
@@ -292,6 +460,20 @@
    "uk": "Зоряні війни: Епізод IV — Нова надія"
   },
   "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Robert Zemeckis",
+   "ru": "Роберт Земекис",
+   "uk": "Роберт Земекіс"
+  },
+  "id": "Q91540",
+  "title": {
+   "en": "Back to the Future",
+   "ru": "Назад в будущее",
+   "uk": "Назад у майбутнє"
+  },
+  "year": 1985
  },
  {
   "creator": {
@@ -309,6 +491,48 @@
  },
  {
   "creator": {
+   "en": "Frank Darabont",
+   "ru": "Фрэнк Дарабонт",
+   "uk": "Френк Дарабонт"
+  },
+  "id": "Q172241",
+  "title": {
+   "en": "The Shawshank Redemption",
+   "ru": "Побег из Шоушенка",
+   "uk": "Втеча з Шоушенка"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Roger Allers, Rob Minkoff",
+   "ru": "Роджер Аллерс, Роб Минкофф",
+   "uk": "Роджер Аллерс, Роб Мінкофф"
+  },
+  "id": "ark:lion-king",
+  "title": {
+   "en": "The Lion King",
+   "ru": "Король Лев",
+   "uk": "Король Лев"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Zhang Yimou",
+   "ru": "Чжан Имоу",
+   "uk": "Чжан Імоу"
+  },
+  "id": "ark:to-live",
+  "title": {
+   "en": "To Live",
+   "ru": "Жить",
+   "uk": "Жити"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
    "en": "John Lasseter",
    "ru": "Джон Лассетер",
    "uk": "Джон Лассетер"
@@ -320,6 +544,62 @@
    "uk": "Історія іграшок"
   },
   "year": 1995
+ },
+ {
+  "creator": {
+   "en": "Roberto Benigni",
+   "ru": "Роберто Бениньи",
+   "uk": "Роберто Беніньї"
+  },
+  "id": "Q19355",
+  "title": {
+   "en": "Life Is Beautiful",
+   "ru": "Жизнь прекрасна",
+   "uk": "Життя прекрасне"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "James Cameron",
+   "ru": "Джеймс Кэмерон",
+   "uk": "Джеймс Камерон"
+  },
+  "id": "Q44578",
+  "title": {
+   "en": "Titanic",
+   "ru": "Титаник",
+   "uk": "Титанік"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Lana Wachowski, Lilly Wachowski",
+   "ru": "Лана Вачовски, Лилли Вачовски",
+   "uk": "Лана Вачовскі, Ліллі Вачовскі"
+  },
+  "id": "Q83495",
+  "title": {
+   "en": "The Matrix",
+   "ru": "Матрица",
+   "uk": "Матриця"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
+   "en": "Wong Kar-wai",
+   "ru": "Вонг Кар-вай",
+   "uk": "Вонг Карвай"
+  },
+  "id": "ark:in-the-mood-for-love",
+  "title": {
+   "en": "In the Mood for Love",
+   "ru": "Любовное настроение",
+   "uk": "Любовний настрій"
+  },
+  "year": 2000
  },
  {
   "creator": {
@@ -337,6 +617,20 @@
  },
  {
   "creator": {
+   "en": "Jean-Pierre Jeunet",
+   "ru": "Жан-Пьер Жёне",
+   "uk": "Жан-П'єр Жене"
+  },
+  "id": "ark:amelie",
+  "title": {
+   "en": "Amélie",
+   "ru": "Амели",
+   "uk": "Амелі"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
    "en": "Peter Jackson",
    "ru": "Питер Джексон",
    "uk": "Пітер Джексон"
@@ -348,5 +642,61 @@
    "uk": "Володар перснів: Повернення короля"
   },
   "year": 2003
+ },
+ {
+  "creator": {
+   "en": "Andrew Stanton",
+   "ru": "Эндрю Стэнтон",
+   "uk": "Ендрю Стентон"
+  },
+  "id": "ark:wall-e",
+  "title": {
+   "en": "WALL-E",
+   "ru": "ВАЛЛ-И",
+   "uk": "ВОЛЛ-І"
+  },
+  "year": 2008
+ },
+ {
+  "creator": {
+   "en": "Asghar Farhadi",
+   "ru": "Асгар Фархади",
+   "uk": "Асгар Фархаді"
+  },
+  "id": "ark:a-separation",
+  "title": {
+   "en": "A Separation",
+   "ru": "Развод Надера и Симин",
+   "uk": "Розлучення Надера і Симін"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Christopher Nolan",
+   "ru": "Кристофер Нолан",
+   "uk": "Крістофер Нолан"
+  },
+  "id": "Q13417189",
+  "title": {
+   "en": "Interstellar",
+   "ru": "Интерстеллар",
+   "uk": "Інтерстеллар"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "Bong Joon-ho",
+   "ru": "Пон Джун Хо",
+   "uk": "Пон Джун Хо"
+  },
+  "id": "Q61448040",
+  "title": {
+   "en": "Parasite",
+   "ru": "Паразиты",
+   "uk": "Паразити"
+  },
+  "year": 2019
  }
 ]

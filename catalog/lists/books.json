@@ -29,6 +29,34 @@
  },
  {
   "creator": {
+   "en": "Aesop",
+   "ru": "Эзоп",
+   "uk": "Езоп"
+  },
+  "id": "ark:aesop",
+  "title": {
+   "en": "Aesop's Fables",
+   "ru": "Басни Эзопа",
+   "uk": "Байки Езопа"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Confucius",
+   "ru": "Конфуций",
+   "uk": "Конфуцій"
+  },
+  "id": "ark:analects",
+  "title": {
+   "en": "The Analects",
+   "ru": "Беседы и суждения",
+   "uk": "Лунь юй (Бесіди та судження)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Sophocles",
    "ru": "Софокл",
    "uk": "Софокл"
@@ -57,6 +85,20 @@
  },
  {
   "creator": {
+   "en": "Plato",
+   "ru": "Платон",
+   "uk": "Платон"
+  },
+  "id": "ark:republic",
+  "title": {
+   "en": "The Republic",
+   "ru": "Государство",
+   "uk": "Держава"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Vyasa (tradition)",
    "ru": "Вьяса (предание)",
    "uk": "В'яса (переказ)"
@@ -66,6 +108,20 @@
    "en": "Mahabharata",
    "ru": "Махабхарата",
    "uk": "Магабгарата"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Virgil",
+   "ru": "Вергилий",
+   "uk": "Вергілій"
+  },
+  "id": "Q60220",
+  "title": {
+   "en": "Aeneid",
+   "ru": "Энеида",
+   "uk": "Енеїда"
   },
   "year": null
  },
@@ -94,6 +150,34 @@
    "en": "The Tale of Genji",
    "ru": "Повесть о Гэндзи",
    "uk": "Повість про Ґендзі"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Kyivan Rus",
+   "ru": "Киевская Русь",
+   "uk": "Київська Русь"
+  },
+  "id": "Q47504",
+  "title": {
+   "en": "The Tale of Igor's Campaign",
+   "ru": "Слово о полку Игореве",
+   "uk": "Слово о полку Ігоревім"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Rumi",
+   "ru": "Джалаладдин Руми",
+   "uk": "Джалаледдін Румі"
+  },
+  "id": "ark:masnavi",
+  "title": {
+   "en": "Masnavi",
+   "ru": "Маснави",
+   "uk": "Маснаві"
   },
   "year": null
  },
@@ -169,6 +253,20 @@
  },
  {
   "creator": {
+   "en": "Jonathan Swift",
+   "ru": "Джонатан Свифт",
+   "uk": "Джонатан Свіфт"
+  },
+  "id": "ark:gulliver",
+  "title": {
+   "en": "Gulliver's Travels",
+   "ru": "Путешествия Гулливера",
+   "uk": "Мандри Гуллівера"
+  },
+  "year": 1726
+ },
+ {
+  "creator": {
    "en": "Johann Wolfgang von Goethe",
    "ru": "Иоганн Вольфганг Гёте",
    "uk": "Йоганн Вольфганг Гете"
@@ -180,6 +278,20 @@
    "uk": "Фауст"
   },
   "year": 1808
+ },
+ {
+  "creator": {
+   "en": "Brothers Grimm",
+   "ru": "Братья Гримм",
+   "uk": "Брати Грімм"
+  },
+  "id": "ark:grimm",
+  "title": {
+   "en": "Grimms' Fairy Tales",
+   "ru": "Сказки братьев Гримм",
+   "uk": "Казки братів Грімм"
+  },
+  "year": 1812
  },
  {
   "creator": {
@@ -211,6 +323,34 @@
  },
  {
   "creator": {
+   "en": "Nikolai Gogol",
+   "ru": "Николай Гоголь",
+   "uk": "Микола Гоголь"
+  },
+  "id": "ark:dikanka",
+  "title": {
+   "en": "Evenings on a Farm Near Dikanka",
+   "ru": "Вечера на хуторе близ Диканьки",
+   "uk": "Вечори на хуторі біля Диканьки"
+  },
+  "year": 1831
+ },
+ {
+  "creator": {
+   "en": "Hans Christian Andersen",
+   "ru": "Ганс Христиан Андерсен",
+   "uk": "Ганс Крістіан Андерсен"
+  },
+  "id": "ark:andersen",
+  "title": {
+   "en": "Andersen's Fairy Tales",
+   "ru": "Сказки Андерсена",
+   "uk": "Казки Андерсена"
+  },
+  "year": 1835
+ },
+ {
+  "creator": {
    "en": "Taras Shevchenko",
    "ru": "Тарас Шевченко",
    "uk": "Тарас Шевченко"
@@ -222,6 +362,20 @@
    "uk": "Кобзар"
   },
   "year": 1840
+ },
+ {
+  "creator": {
+   "en": "Charles Dickens",
+   "ru": "Чарльз Диккенс",
+   "uk": "Чарльз Діккенс"
+  },
+  "id": "Q62879",
+  "title": {
+   "en": "A Christmas Carol",
+   "ru": "Рождественская песнь в прозе",
+   "uk": "Різдвяна пісня в прозі"
+  },
+  "year": 1843
  },
  {
   "creator": {
@@ -281,6 +435,20 @@
  },
  {
   "creator": {
+   "en": "Jules Verne",
+   "ru": "Жюль Верн",
+   "uk": "Жуль Верн"
+  },
+  "id": "Q183565",
+  "title": {
+   "en": "Twenty Thousand Leagues Under the Sea",
+   "ru": "Двадцать тысяч льё под водой",
+   "uk": "Двадцять тисяч льє під водою"
+  },
+  "year": 1870
+ },
+ {
+  "creator": {
    "en": "Mark Twain",
    "ru": "Марк Твен",
    "uk": "Марк Твен"
@@ -292,6 +460,62 @@
    "uk": "Пригоди Гекльберрі Фінна"
   },
   "year": 1884
+ },
+ {
+  "creator": {
+   "en": "Anton Chekhov",
+   "ru": "Антон Чехов",
+   "uk": "Антон Чехов"
+  },
+  "id": "ark:cherry-orchard",
+  "title": {
+   "en": "The Cherry Orchard",
+   "ru": "Вишнёвый сад",
+   "uk": "Вишневий сад"
+  },
+  "year": 1904
+ },
+ {
+  "creator": {
+   "en": "Lesya Ukrainka",
+   "ru": "Леся Украинка",
+   "uk": "Леся Українка"
+  },
+  "id": "ark:forest-song",
+  "title": {
+   "en": "The Forest Song",
+   "ru": "Лесная песня",
+   "uk": "Лісова пісня"
+  },
+  "year": 1911
+ },
+ {
+  "creator": {
+   "en": "Erich Maria Remarque",
+   "ru": "Эрих Мария Ремарк",
+   "uk": "Еріх Марія Ремарк"
+  },
+  "id": "Q207332",
+  "title": {
+   "en": "All Quiet on the Western Front",
+   "ru": "На Западном фронте без перемен",
+   "uk": "На Західному фронті без змін"
+  },
+  "year": 1929
+ },
+ {
+  "creator": {
+   "en": "J. R. R. Tolkien",
+   "ru": "Джон Р. Р. Толкин",
+   "uk": "Джон Р. Р. Толкін"
+  },
+  "id": "Q74287",
+  "title": {
+   "en": "The Hobbit",
+   "ru": "Хоббит, или Туда и обратно",
+   "uk": "Гобіт, або Туди і звідти"
+  },
+  "year": 1937
  },
  {
   "creator": {
@@ -323,6 +547,20 @@
  },
  {
   "creator": {
+   "en": "Ray Bradbury",
+   "ru": "Рэй Брэдбери",
+   "uk": "Рей Бредбері"
+  },
+  "id": "Q202009",
+  "title": {
+   "en": "Fahrenheit 451",
+   "ru": "451 градус по Фаренгейту",
+   "uk": "451 градус за Фаренгейтом"
+  },
+  "year": 1953
+ },
+ {
+  "creator": {
    "en": "Chinua Achebe",
    "ru": "Чинуа Ачебе",
    "uk": "Чинуа Ачебе"
@@ -337,6 +575,20 @@
  },
  {
   "creator": {
+   "en": "Harper Lee",
+   "ru": "Харпер Ли",
+   "uk": "Гарпер Лі"
+  },
+  "id": "Q212340",
+  "title": {
+   "en": "To Kill a Mockingbird",
+   "ru": "Убить пересмешника",
+   "uk": "Убити пересмішника"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
    "en": "Gabriel García Márquez",
    "ru": "Габриель Гарсиа Маркес",
    "uk": "Ґабрієль Ґарсія Маркес"
@@ -348,5 +600,103 @@
    "uk": "Сто років самотності"
   },
   "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Umberto Eco",
+   "ru": "Умберто Эко",
+   "uk": "Умберто Еко"
+  },
+  "id": "Q172850",
+  "title": {
+   "en": "The Name of the Rose",
+   "ru": "Имя розы",
+   "uk": "Ім'я троянди"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
+   "en": "Toni Morrison",
+   "ru": "Тони Моррисон",
+   "uk": "Тоні Моррісон"
+  },
+  "id": "ark:beloved",
+  "title": {
+   "en": "Beloved",
+   "ru": "Возлюбленная",
+   "uk": "Кохана"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Haruki Murakami",
+   "ru": "Харуки Мураками",
+   "uk": "Харукі Муракамі"
+  },
+  "id": "ark:norwegian-wood",
+  "title": {
+   "en": "Norwegian Wood",
+   "ru": "Норвежский лес",
+   "uk": "Норвезький ліс"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "J. K. Rowling",
+   "ru": "Джоан Роулинг",
+   "uk": "Джоан Ролінг"
+  },
+  "id": "Q43361",
+  "title": {
+   "en": "Harry Potter and the Philosopher's Stone",
+   "ru": "Гарри Поттер и философский камень",
+   "uk": "Гаррі Поттер і філософський камінь"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Kazuo Ishiguro",
+   "ru": "Кадзуо Исигуро",
+   "uk": "Кадзуо Ісіґуро"
+  },
+  "id": "ark:never-let-me-go",
+  "title": {
+   "en": "Never Let Me Go",
+   "ru": "Не отпускай меня",
+   "uk": "Не відпускай мене"
+  },
+  "year": 2005
+ },
+ {
+  "creator": {
+   "en": "Cormac McCarthy",
+   "ru": "Кормак Маккарти",
+   "uk": "Кормак Маккарті"
+  },
+  "id": "ark:the-road",
+  "title": {
+   "en": "The Road",
+   "ru": "Дорога",
+   "uk": "Дорога"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Yuval Noah Harari",
+   "ru": "Юваль Ной Харари",
+   "uk": "Юваль Ной Харарі"
+  },
+  "id": "ark:sapiens",
+  "title": {
+   "en": "Sapiens: A Brief History of Humankind",
+   "ru": "Sapiens. Краткая история человечества",
+   "uk": "Sapiens. Людина розумна. Коротка історія людства"
+  },
+  "year": 2011
  }
 ]
