@@ -7,21 +7,21 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "78fb331"
 tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 11 (+4 args)"
-last_session: 02
+last_session: 03
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_03_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_04_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "S03: Pack 3 (экраны Mac) + Pack 4 (покупка) — docs/sessions/SESSION_03_KICKOFF.md"
-  - "Ждёт Di-kairos: название (D-003 п. 6), вид экранов, граница бесплатного режима и цена, модели без фильтров (docs/PLAN.md §5)"
+  - "S04: Pack 4 (StoreKit 2) → перевод ru/uk → Pack 5 — docs/sessions/SESSION_04_KICKOFF.md"
+  - "Ждёт Di-kairos: название (кандидат «Цифровой ковчег»), граница бесплатного режима и цена, модели без фильтров (docs/PLAN.md §5)"
   - "«Списки» = «Цифровой ковчег» (D-007): состав 4×50 ждёт утверждения Di-kairos; название приложения — кандидат «Цифровой ковчег»"
   - "Дедлайн выкладки Mac: 2026-12-13 (старт + 14)"
 ---
@@ -37,4 +37,7 @@ S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтв
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
 S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
 «Списки» перенесены в 1.1 (D-005).
+S03 (2026-12-04): Pack 3 — экраны Mac (Мой Mac, План, Загрузки, Проверка, Списки) на английском; реальная загрузка
+медицинского архива на внешний диск сверена по SHA-256. «Списки» вернулись в 1.0 (D-006) и стали «Цифровым ковчегом»
+4×50 (D-007); свои позиции и PDF в полной версии (D-008). Pack 4 (покупка) и перевод ru/uk — в S04.
 HEAD `78fb331` (feat(lists): own items and printable Digital Ark PDF in the full version (D-008)).
