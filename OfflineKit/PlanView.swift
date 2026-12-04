@@ -250,7 +250,8 @@ struct UnlockSection: View {
                     run { try await model.purchases.purchase() == .pending ? String(localized: "Waiting for approval. The full version unlocks once the purchase is approved.") : nil }
                 }
                 .buttonStyle(.borderedProminent)
-                .disabled(busy || model.purchases.displayPrice == nil)
+                // Цена не загрузилась — кнопка всё равно жива: purchase() повторит загрузку, сбой покажет строкой
+                .disabled(busy)
                 Button("Restore Purchases") {
                     run {
                         try await model.purchases.restore()
