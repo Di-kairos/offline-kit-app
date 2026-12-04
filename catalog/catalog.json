@@ -11,9 +11,9 @@
    "rank": 1,
    "license": "Apache-2.0",
    "why": {
-    "en": "Light build of a general-purpose model for Macs with 16 GB.",
-    "ru": "Лёгкая версия универсальной модели для Mac с памятью 16 ГБ.",
-    "uk": "Легка версія універсальної моделі для Mac з пам'яттю 16 ГБ."
+    "en": "Answers questions, explains, helps with writing. A light build that leaves memory for your other apps.",
+    "ru": "Отвечает на вопросы, объясняет, помогает с текстами. Облегчённая версия — оставляет память другим программам.",
+    "uk": "Відповідає на запитання, пояснює, допомагає з текстами. Полегшена версія — залишає пам'ять іншим програмам."
    },
    "runtime": "lmstudio",
    "revision": "f45bda5639cf187cd5f127a5484813f5f1e3a6ad",
@@ -30,9 +30,9 @@
    "rank": 2,
    "license": "Apache-2.0",
    "why": {
-    "en": "The same model in a fuller 8-bit build; fits Macs with 24 GB.",
-    "ru": "Та же модель в более полной 8-битной сборке; подходит Mac с 24 ГБ.",
-    "uk": "Та сама модель у повнішій 8-бітній збірці; підходить Mac з 24 ГБ."
+    "en": "The same model in a more precise build: answers more accurately, takes twice the disk space.",
+    "ru": "Та же модель в более точной версии: отвечает точнее, занимает вдвое больше места.",
+    "uk": "Та сама модель у точнішій версії: відповідає точніше, займає вдвічі більше місця."
    },
    "runtime": "lmstudio",
    "revision": "f74b9a78b9c0347e0f765d9cce7ed08a80079f33",
@@ -49,9 +49,9 @@
    "rank": 3,
    "license": "Apache-2.0",
    "why": {
-    "en": "Larger model that uses 4B of its 26B parameters per answer; for Macs with 32-64 GB.",
-    "ru": "Модель крупнее: на каждый ответ работают 4 млрд параметров из 26; для Mac с 32-64 ГБ.",
-    "uk": "Більша модель: на кожну відповідь працюють 4 млрд параметрів із 26; для Mac з 32-64 ГБ."
+    "en": "Smarter and knows more than the smaller models.",
+    "ru": "Умнее и знает больше, чем модели поменьше.",
+    "uk": "Розумніша й знає більше, ніж менші моделі."
    },
    "runtime": "lmstudio",
    "revision": "79290e197d238113e50abe4cbd4731b65288f88e",
@@ -68,9 +68,9 @@
    "rank": 4,
    "license": "Apache-2.0",
    "why": {
-    "en": "The largest model in the set, for Macs with 96 GB or more.",
-    "ru": "Самая крупная модель набора, для Mac с памятью от 96 ГБ.",
-    "uk": "Найбільша модель набору, для Mac з пам'яттю від 96 ГБ."
+    "en": "The strongest model in the set: best at reasoning through hard questions.",
+    "ru": "Самая сильная модель набора: лучше всех разбирает сложные вопросы.",
+    "uk": "Найсильніша модель набору: найкраще розбирає складні запитання."
    },
    "runtime": "lmstudio",
    "revision": "81e5ac3ad0af6efb1298a8e8c7a10ed2990c137b",
