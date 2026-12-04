@@ -6,247 +6,232 @@
     "bindings" : [ {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q210224"
+        "value" : "http://www.wikidata.org/entity/Q21998360"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Piano Concerto No. 2"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q217766"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Symphony No. 25"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q226936"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Symphony No. 36"
+        "value" : "Ballet de la Merlaison"
       },
       "d" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
         "type" : "literal",
-        "value" : "1783-01-01T00:00:00Z"
+        "value" : "1635-03-15T00:00:00Z"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q144314"
+        "value" : "http://www.wikidata.org/entity/Q583884"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Zaide"
+        "value" : "Le Poisson doré"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q146730"
+        "value" : "http://www.wikidata.org/entity/Q722394"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Piano Sonata No. 29"
+        "value" : "Aschenbrödel"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3209945"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leda, the Swiss Milkmaid"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3222100"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Blue Dahlia"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3222268"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Le Diable boiteux"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3230579"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Les Animaux modèles"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3342523"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nobilissima Visione"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3428667"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "La Revue de Cuisine"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4191669"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Flore et Zéphire"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4458204"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Titania"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5043820"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Carnaval"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5058823"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cendrillon"
       },
       "d" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
         "type" : "literal",
-        "value" : "1817-01-01T00:00:00Z"
+        "value" : "1904-01-01T00:00:00Z"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q163138"
+        "value" : "http://www.wikidata.org/entity/Q5221033"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "The Creation"
+        "value" : "Danse des petits cygnes"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5292866"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Don Juan"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5292866"
+      },
+      "title" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Don Juan"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5659712"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Harnasie"
       },
       "d" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
         "type" : "literal",
-        "value" : "1796-01-01T00:00:00Z"
+        "value" : "1931-03-31T00:00:00Z"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q182268"
+        "value" : "http://www.wikidata.org/entity/Q7849454"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Land of Hope and Glory"
+        "value" : "Tschaikovsky Pas de Deux"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q471810"
+        "value" : "http://www.wikidata.org/entity/Q7997182"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Der Schauspieldirektor"
+        "value" : "Who Cares?"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q511538"
+        "value" : "http://www.wikidata.org/entity/Q17060447"
       },
       "title" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Symphony No. 9"
+        "value" : "The Enchanted Forest"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18210208"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Winter Dreams"
       },
       "d" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
         "type" : "literal",
-        "value" : "1828-01-01T00:00:00Z"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q785991"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "La finta giardiniera"
-      },
-      "d" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
-        "type" : "literal",
-        "value" : "1774-01-01T00:00:00Z"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q991701"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Piano Sonata No. 16"
-      },
-      "d" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
-        "type" : "literal",
-        "value" : "1788-06-26T00:00:00Z"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q240240"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Symphony No. 5"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q285976"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Night on Bald Mountain"
-      },
-      "d" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
-        "type" : "literal",
-        "value" : "1867-06-23T00:00:00Z"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q303508"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "The Planets"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1144182"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "The Stars and Stripes Forever"
-      },
-      "d" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
-        "type" : "literal",
-        "value" : "1896-12-25T00:00:00Z"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1147529"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Music for the Royal Fireworks"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1160066"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "It's a Long Way to Tipperary"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1231722"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Dixie"
-      },
-      "d" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
-        "type" : "literal",
-        "value" : "1859-04-04T00:00:00Z"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1352178"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Va, pensiero"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1657305"
-      },
-      "title" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Santa Claus Is Coming to Town"
+        "value" : "1991-01-01T00:00:00Z"
       }
     } ]
   }

@@ -6,382 +6,382 @@
     "bindings" : [ {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q144314"
+        "value" : "http://www.wikidata.org/entity/Q5221033"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
+        "value" : "Pyotr Ilyich Tchaikovsky"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q217766"
+        "value" : "http://www.wikidata.org/entity/Q7849454"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
+        "value" : "Pyotr Ilyich Tchaikovsky"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q226936"
+        "value" : "http://www.wikidata.org/entity/Q18210208"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
+        "value" : "Pyotr Ilyich Tchaikovsky"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q471810"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q785991"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q991701"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q144314"
+        "value" : "http://www.wikidata.org/entity/Q5221033"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
+        "value" : "Pjotr Iljitsj Tsjaikovski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q217766"
+        "value" : "http://www.wikidata.org/entity/Q7849454"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
+        "value" : "Pjotr Iljitsj Tsjaikovski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q226936"
+        "value" : "http://www.wikidata.org/entity/Q18210208"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
+        "value" : "Pjotr Iljitsj Tsjaikovski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q471810"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q785991"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q991701"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Wolfgang Amadeus Mozart"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1147529"
+        "value" : "http://www.wikidata.org/entity/Q5043820"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "George Frideric Handel"
+        "value" : "Robert Schumann"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q240240"
+        "value" : "http://www.wikidata.org/entity/Q5043820"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Gustav Mahler"
+        "value" : "Robert Schumann"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q146730"
+        "value" : "http://www.wikidata.org/entity/Q722394"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Ludwig van Beethoven"
+        "value" : "Johann Strauss II"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q146730"
+        "value" : "http://www.wikidata.org/entity/Q722394"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Ludwig van Beethoven"
+        "value" : "Johann Strauss jr."
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1147529"
+        "value" : "http://www.wikidata.org/entity/Q5058823"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pauline Viardot"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3230579"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Francis Poulenc"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3230579"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Georg Friedrich Händel"
+        "value" : "Francis Poulenc"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q240240"
+        "value" : "http://www.wikidata.org/entity/Q3428667"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Gustav Mahler"
+        "value" : "Bohuslav Martinů"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1352178"
+        "value" : "http://www.wikidata.org/entity/Q5292866"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christoph Willibald von Gluck"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5292866"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Giuseppe Verdi"
+        "value" : "Christoph Willibald von Gluck"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q163138"
+        "value" : "http://www.wikidata.org/entity/Q3342523"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Joseph Haydn"
+        "value" : "Paul Hindemith"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q163138"
+        "value" : "http://www.wikidata.org/entity/Q3342523"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Joseph Haydn"
+        "value" : "Paul Hindemith"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q511538"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Franz Schubert"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q511538"
+        "value" : "http://www.wikidata.org/entity/Q3428667"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Franz Schubert"
+        "value" : "Bohuslav Martinů"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q210224"
+        "value" : "http://www.wikidata.org/entity/Q5659712"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Sergei Rachmaninoff"
+        "value" : "Karol Szymanowski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q285976"
+        "value" : "http://www.wikidata.org/entity/Q5659712"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Modest Petrovich Mussorgsky"
+        "value" : "Karol Szymanowski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q182268"
+        "value" : "http://www.wikidata.org/entity/Q3209945"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Edward Elgar"
+        "value" : "Adalbert Gyrowetz"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q182268"
+        "value" : "http://www.wikidata.org/entity/Q5058823"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Edward Elgar"
+        "value" : "Pauline Viardot"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q210224"
+        "value" : "http://www.wikidata.org/entity/Q7997182"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "George Gershwin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7997182"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Sergei Rachmaninov"
+        "value" : "George Gershwin"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q285976"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Modest Petrovich Mussorgsky"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1352178"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Giuseppe Verdi"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1657305"
+        "value" : "http://www.wikidata.org/entity/Q17060447"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "J. Fred Coots"
+        "value" : "Riccardo Drigo"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1231722"
+        "value" : "http://www.wikidata.org/entity/Q722394"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Dan Emmett"
+        "value" : "Josef Bayer"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1144182"
+        "value" : "http://www.wikidata.org/entity/Q21998360"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Louis XIII of France"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3222100"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cesare Pugni"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4458204"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cesare Pugni"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3222100"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "John Philip Sousa"
+        "value" : "Cesare Pugni"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1160066"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Jack Judge"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1657305"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "J. Fred Coots"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q303508"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Gustav Holst"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q303508"
+        "value" : "http://www.wikidata.org/entity/Q3209945"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Gustav Holst"
+        "value" : "Adalbert Gyrowetz"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q1144182"
+        "value" : "http://www.wikidata.org/entity/Q583884"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "John Philip Sousa"
+        "value" : "Ludwig Minkus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q583884"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ludwig Minkus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17060447"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Riccardo Drigo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4458204"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Cesare Pugni"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3222268"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Casimir Gide"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4191669"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cesare Bossi"
       }
     } ]
   }

@@ -1,24 +1,14 @@
 {
   "head" : {
-    "vars" : [ "item", "a" ]
+    "vars" : [ "item", "authorLabel" ]
   },
   "results" : {
     "bindings" : [ {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q123397"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Plato"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q184222"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Franz Kafka"
@@ -26,10 +16,40 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184222"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Franz Kafka"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123397"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Πλάτων"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q180736"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Victor Hugo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180736"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Victor Hugo"
       }
@@ -38,7 +58,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q183157"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Fyodor Dostoyevsky"
@@ -46,29 +66,59 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q11831"
+        "value" : "http://www.wikidata.org/entity/Q178869"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Brothers Grimm"
+        "value" : "Gabriel García Márquez"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q174596"
+        "value" : "http://www.wikidata.org/entity/Q178869"
       },
-      "a" : {
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Gabriel García Márquez"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29478"
+      },
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Herman Melville"
+        "value" : "Johann Wolfgang von Goethe"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29478"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Johann Wolfgang von Goethe"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123397"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Plato"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q6511"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "James Joyce"
@@ -76,39 +126,29 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q6911"
+        "value" : "http://www.wikidata.org/entity/Q6511"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Anne Frank"
+        "value" : "James Joyce"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q164974"
+        "value" : "http://www.wikidata.org/entity/Q174596"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Charles Dickens"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q131719"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Niccolò Machiavelli"
+        "value" : "Herman Melville"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q161531"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Leo Tolstoy"
@@ -116,9 +156,169 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q174596"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Herman Melville"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164974"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Charles Dickens"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131107"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131115"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164974"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Charles Dickens"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81689"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dan Brown"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81689"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Dan Brown"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131719"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Niccolò Machiavelli"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134425"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Laozi"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43361"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46751"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46758"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46887"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47209"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47598"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80817"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. K. Rowling"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q58784"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Karl Marx"
@@ -126,9 +326,119 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58784"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Karl Marx"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26505"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ernest Hemingway"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131719"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Niccolò Machiavelli"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185118"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robert Louis Stevenson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q163297"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Albert Camus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q163297"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Albert Camus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26505"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ernest Hemingway"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170583"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jane Austen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q82464"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Oscar Wilde"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185118"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Robert Louis Stevenson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11831"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brothers Grimm"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q131107"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -138,7 +448,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q131115"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -146,79 +456,39 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q185118"
+        "value" : "http://www.wikidata.org/entity/Q170583"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Robert Louis Stevenson"
+        "value" : "Jane Austen"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q134425"
+        "value" : "http://www.wikidata.org/entity/Q199774"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Laozi"
+        "value" : "Friedrich Nietzsche"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q178869"
+        "value" : "http://www.wikidata.org/entity/Q82464"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Gabriel García Márquez"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q179021"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Paulo Coelho"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q81689"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Dan Brown"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q29478"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Johann Wolfgang von Goethe"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q163297"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Albert Camus"
+        "value" : "Oscar Wilde"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q43361"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -228,7 +498,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q46751"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -238,7 +508,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q46758"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -248,7 +518,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q46887"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -258,7 +528,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q47209"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -268,7 +538,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q47598"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -278,7 +548,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q80817"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. K. Rowling"
@@ -286,119 +556,19 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q199774"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Friedrich Nietzsche"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q170583"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Jane Austen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q26505"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Ernest Hemingway"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q483034"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Daniel Defoe"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q181488"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Jonathan Swift"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q183883"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "J. D. Salinger"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q202975"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Emily Brontë"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q19871"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Samuel Beckett"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q82464"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Oscar Wilde"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q214371"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "F. Scott Fitzgerald"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q48244"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Hitler"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q140527"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Alexandre Dumas"
@@ -406,10 +576,110 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19871"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Samuel Beckett"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199774"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Friedrich Nietzsche"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q179021"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paulo Coelho"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q179021"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulo Coelho"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6911"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anne Frank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6911"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Anne Frank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140527"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Alejandro Dumas"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483034"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel Defoe"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48244"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hitler"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q130924"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Elias Lönnrot"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130924"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Elias Lönnrot"
       }
@@ -418,7 +688,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q8065468"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Carlo Collodi"
@@ -426,19 +696,9 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q150827"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Mary Shelley"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q45735"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "E. B. White"
@@ -446,20 +706,60 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q47228"
+        "value" : "http://www.wikidata.org/entity/Q483034"
       },
-      "a" : {
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Daniel Defoe"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181488"
+      },
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Vātsyāyana"
+        "value" : "Jonathan Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8065468"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Carlo Collodi"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q70784"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wu Cheng'en"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181488"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Jonathan Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q70784"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Wu Cheng'en"
       }
@@ -468,7 +768,67 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q209719"
       },
-      "a" : {
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nathan"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1975029"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nathan"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45735"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "E. B. White"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47228"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vātsyāyana"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150827"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mary Shelley"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150827"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Mary Shelley"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q209719"
+      },
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Gad"
@@ -478,7 +838,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q1975029"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Gad"
@@ -488,10 +848,80 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q155980"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Ben Sira"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1975029"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Samuel"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183883"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. D. Salinger"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183883"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. D. Salinger"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202975"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Emily Brontë"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202975"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Emily Brontë"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214371"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "F. Scott Fitzgerald"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214371"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "F. Scott Fitzgerald"
       }
     } ]
   }

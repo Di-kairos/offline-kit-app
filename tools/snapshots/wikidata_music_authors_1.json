@@ -6,22 +6,12 @@
     "bindings" : [ {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q208521"
+        "value" : "http://www.wikidata.org/entity/Q13172"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Pink Floyd"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q210122"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Pink Floyd"
+        "value" : "Linkin Park"
       }
     }, {
       "item" : {
@@ -146,6 +136,36 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207438"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Led Zeppelin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q209539"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Led Zeppelin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210809"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Led Zeppelin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q13172"
       },
       "authorLabel" : {
@@ -156,12 +176,52 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q13172"
+        "value" : "http://www.wikidata.org/entity/Q208521"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Linkin Park"
+        "value" : "Pink Floyd"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210122"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Pink Floyd"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207438"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Led Zeppelin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q209539"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Led Zeppelin"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210809"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Led Zeppelin"
       }
     }, {
       "item" : {
@@ -266,32 +326,12 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q207438"
+        "value" : "http://www.wikidata.org/entity/Q222001"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Led Zeppelin"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q209539"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Led Zeppelin"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q210809"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Led Zeppelin"
+        "value" : "Nirvana"
       }
     }, {
       "item" : {
@@ -306,12 +346,12 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q222001"
+        "value" : "http://www.wikidata.org/entity/Q270690"
       },
       "authorLabel" : {
-        "xml:lang" : "en",
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Nirvana"
+        "value" : "Guns N' Roses"
       }
     }, {
       "item" : {
@@ -336,112 +376,12 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q155593"
+        "value" : "http://www.wikidata.org/entity/Q270690"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q224641"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q275828"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q275834"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q300447"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q390295"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q19345"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Britney Spears"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q190911"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Britney Spears"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q207438"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Led Zeppelin"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q209539"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Led Zeppelin"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q210809"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Led Zeppelin"
+        "value" : "Guns N' Roses"
       }
     }, {
       "item" : {
@@ -502,86 +442,6 @@
         "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Queen"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q270690"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Guns N' Roses"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q270690"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Guns N' Roses"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q151657"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Metallica"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q213516"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Metallica"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q214973"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Metallica"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q151657"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Metallica"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q213516"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Metallica"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q214973"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Metallica"
       }
     }, {
       "item" : {
@@ -616,6 +476,66 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q385122"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842214"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q845783"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q858750"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17544553"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37814092"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Swift"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q155169"
       },
       "authorLabel" : {
@@ -686,82 +606,92 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q385122"
+        "value" : "http://www.wikidata.org/entity/Q151657"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Taylor Swift"
+        "value" : "Metallica"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q842214"
+        "value" : "http://www.wikidata.org/entity/Q213516"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Taylor Swift"
+        "value" : "Metallica"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q845783"
+        "value" : "http://www.wikidata.org/entity/Q214973"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Taylor Swift"
+        "value" : "Metallica"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q858750"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Taylor Swift"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q17544553"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Taylor Swift"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q37814092"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Taylor Swift"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q155715"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "AC/DC"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q155715"
+        "value" : "http://www.wikidata.org/entity/Q151657"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
+        "value" : "Metallica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213516"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Metallica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214973"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Metallica"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155715"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
         "value" : "AC/DC"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19345"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Britney Spears"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q190911"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Britney Spears"
       }
     }, {
       "item" : {
@@ -786,6 +716,76 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155715"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "AC/DC"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155593"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q224641"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275828"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275834"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q300447"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q390295"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Queen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q186188"
       },
       "authorLabel" : {
@@ -802,76 +802,6 @@
         "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Katy Perry"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q151714"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Green Day"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q207502"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Green Day"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q212665"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "The Doors"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q214134"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "The Doors"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q217203"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "The Doors"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q664873"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Basshunter"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q664873"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Basshunter"
       }
     }, {
       "item" : {
@@ -916,6 +846,56 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212665"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Doors"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214134"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Doors"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q217203"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Doors"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q151714"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Green Day"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207502"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Green Day"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q151714"
       },
       "authorLabel" : {
@@ -936,6 +916,16 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q664873"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Basshunter"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q212863"
       },
       "authorLabel" : {
@@ -952,6 +942,16 @@
         "xml:lang" : "mul",
         "type" : "literal",
         "value" : "The Beach Boys"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q664873"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Basshunter"
       }
     } ]
   }

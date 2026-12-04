@@ -6,6 +6,56 @@
     "bindings" : [ {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189540"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Akira Kurosawa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q571032"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Quentin Tarantino"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q571032"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Quentin Tarantino"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80379"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80379"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q42047"
       },
       "authorLabel" : {
@@ -56,82 +106,32 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q571032"
+        "value" : "http://www.wikidata.org/entity/Q205028"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Quentin Tarantino"
+        "value" : "Jon Favreau"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q571032"
+        "value" : "http://www.wikidata.org/entity/Q205028"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Quentin Tarantino"
+        "value" : "Jon Favreau"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q189540"
+        "value" : "http://www.wikidata.org/entity/Q183555"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Akira Kurosawa"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q184255"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Clint Eastwood"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q184255"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Clint Eastwood"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q190956"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Miloš Forman"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q180214"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Darren Aronofsky"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q180214"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Darren Aronofsky"
+        "value" : "Rob Marshall"
       }
     }, {
       "item" : {
@@ -152,6 +152,46 @@
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Alejandro González Iñárritu"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184255"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Clint Eastwood"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q190956"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Miloš Forman"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23010088"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jon Watts"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23010088"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Jon Watts"
       }
     }, {
       "item" : {
@@ -176,76 +216,6 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q160071"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Catherine Hardwicke"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q188845"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Barry Levinson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q184605"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Roland Emmerich"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q184605"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Roland Emmerich"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q188845"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Barry Levinson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q205028"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Jon Favreau"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q205028"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Jon Favreau"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q183555"
       },
       "authorLabel" : {
@@ -276,32 +246,42 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q185888"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "David Fincher"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q190908"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "David Fincher"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q842306"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Hamilton Luske"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184605"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Roland Emmerich"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184605"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Roland Emmerich"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184255"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Clint Eastwood"
       }
     }, {
       "item" : {
@@ -312,16 +292,6 @@
         "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Hamilton Luske"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q183555"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Rob Marshall"
       }
     }, {
       "item" : {
@@ -356,12 +326,42 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23010088"
+        "value" : "http://www.wikidata.org/entity/Q185888"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "David Fincher"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q190908"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "David Fincher"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180214"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Darren Aronofsky"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q180214"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Jon Watts"
+        "value" : "Darren Aronofsky"
       }
     }, {
       "item" : {
@@ -376,12 +376,12 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23010088"
+        "value" : "http://www.wikidata.org/entity/Q160071"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Jon Watts"
+        "value" : "Catherine Hardwicke"
       }
     } ]
   }

@@ -1,10 +1,80 @@
 [
  {
+  "author": "James Cameron",
+  "qid": "Q44578",
+  "sitelinks": 139,
+  "title": "Titanic",
+  "year": 1997
+ },
+ {
+  "author": "Robert Zemeckis",
+  "qid": "Q134773",
+  "sitelinks": 138,
+  "title": "Forrest Gump",
+  "year": 1994
+ },
+ {
+  "author": "Francis Ford Coppola",
+  "qid": "Q47703",
+  "sitelinks": 133,
+  "title": "The Godfather",
+  "year": 1972
+ },
+ {
+  "author": "James Cameron",
+  "qid": "Q24871",
+  "sitelinks": 122,
+  "title": "Avatar",
+  "year": 2009
+ },
+ {
+  "author": "Lana Wachowski",
+  "qid": "Q83495",
+  "sitelinks": 114,
+  "title": "The Matrix",
+  "year": 1999
+ },
+ {
+  "author": "Ridley Scott",
+  "qid": "Q128518",
+  "sitelinks": 108,
+  "title": "Gladiator",
+  "year": 2000
+ },
+ {
+  "author": "Quentin Tarantino",
+  "qid": "Q104123",
+  "sitelinks": 107,
+  "title": "Pulp Fiction",
+  "year": 1994
+ },
+ {
   "author": "Michael Curtiz",
   "qid": "Q132689",
   "sitelinks": 107,
   "title": "Casablanca",
   "year": 1942
+ },
+ {
+  "author": "Christopher Nolan",
+  "qid": "Q163872",
+  "sitelinks": 107,
+  "title": "The Dark Knight",
+  "year": 2008
+ },
+ {
+  "author": "Frank Darabont",
+  "qid": "Q172241",
+  "sitelinks": 107,
+  "title": "The Shawshank Redemption",
+  "year": 1994
+ },
+ {
+  "author": "Robert Zemeckis",
+  "qid": "Q91540",
+  "sitelinks": 103,
+  "title": "Back to the Future",
+  "year": 1985
  },
  {
   "author": "Jonathan Demme",
@@ -14,10 +84,38 @@
   "year": 1991
  },
  {
+  "author": "David Fincher",
+  "qid": "Q190050",
+  "sitelinks": 102,
+  "title": "Fight Club",
+  "year": 1999
+ },
+ {
   "author": "Steven Spielberg",
   "qid": "Q483941",
   "sitelinks": 102,
   "title": "Schindler's List",
+  "year": 1993
+ },
+ {
+  "author": "James Cameron",
+  "qid": "Q162255",
+  "sitelinks": 100,
+  "title": "The Terminator",
+  "year": 1984
+ },
+ {
+  "author": "Chris Columbus",
+  "qid": "Q102438",
+  "sitelinks": 99,
+  "title": "Harry Potter and the Philosopher's Stone",
+  "year": 2001
+ },
+ {
+  "author": "Steven Spielberg",
+  "qid": "Q167726",
+  "sitelinks": 99,
+  "title": "Jurassic Park",
   "year": 1993
  },
  {
@@ -35,6 +133,20 @@
   "year": 2014
  },
  {
+  "author": "George Cukor",
+  "qid": "Q2875",
+  "sitelinks": 97,
+  "title": "Gone with the Wind",
+  "year": 1939
+ },
+ {
+  "author": "George Lucas",
+  "qid": "Q17738",
+  "sitelinks": 97,
+  "title": "Star Wars: Episode IV – A New Hope",
+  "year": 1977
+ },
+ {
   "author": "Christopher Nolan",
   "qid": "Q25188",
   "sitelinks": 97,
@@ -42,11 +154,53 @@
   "year": 2010
  },
  {
+  "author": "Peter Jackson",
+  "qid": "Q127367",
+  "sitelinks": 97,
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001
+ },
+ {
+  "author": "Joss Whedon",
+  "qid": "Q182218",
+  "sitelinks": 96,
+  "title": "The Avengers",
+  "year": 2012
+ },
+ {
   "author": "Sergio Leone",
   "qid": "Q41483",
   "sitelinks": 95,
   "title": "The Good, the Bad and the Ugly",
   "year": 1966
+ },
+ {
+  "author": "Chris Columbus",
+  "qid": "Q102244",
+  "sitelinks": 94,
+  "title": "Harry Potter and the Chamber of Secrets",
+  "year": 2002
+ },
+ {
+  "author": "Peter Jackson",
+  "qid": "Q131074",
+  "sitelinks": 93,
+  "title": "The Lord of the Rings: The Return of the King",
+  "year": 2003
+ },
+ {
+  "author": "Mel Gibson",
+  "qid": "Q162729",
+  "sitelinks": 92,
+  "title": "Braveheart",
+  "year": 1995
+ },
+ {
+  "author": "James Cameron",
+  "qid": "Q170564",
+  "sitelinks": 92,
+  "title": "Terminator 2: Judgment Day",
+  "year": 1991
  },
  {
   "author": "George Lucas",
@@ -63,11 +217,67 @@
   "year": 2019
  },
  {
+  "author": "Gore Verbinski",
+  "qid": "Q46717",
+  "sitelinks": 90,
+  "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": 2003
+ },
+ {
+  "author": "Mike Newell",
+  "qid": "Q102225",
+  "sitelinks": 90,
+  "title": "Harry Potter and the Goblet of Fire",
+  "year": 2005
+ },
+ {
+  "author": "Alfonso Cuarón",
+  "qid": "Q102448",
+  "sitelinks": 90,
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "year": 2004
+ },
+ {
   "author": "Stanley Kubrick",
   "qid": "Q103474",
   "sitelinks": 90,
   "title": "2001: A Space Odyssey",
   "year": 1968
+ },
+ {
+  "author": "Danny Boyle",
+  "qid": "Q125076",
+  "sitelinks": 90,
+  "title": "Slumdog Millionaire",
+  "year": 2008
+ },
+ {
+  "author": "David Yates",
+  "qid": "Q102235",
+  "sitelinks": 89,
+  "title": "Harry Potter and the Order of the Phoenix",
+  "year": 2007
+ },
+ {
+  "author": "David Yates",
+  "qid": "Q161687",
+  "sitelinks": 89,
+  "title": "Harry Potter and the Half-Blood Prince",
+  "year": 2009
+ },
+ {
+  "author": "Peter Jackson",
+  "qid": "Q164963",
+  "sitelinks": 88,
+  "title": "The Lord of the Rings: The Two Towers",
+  "year": 2002
+ },
+ {
+  "author": "Ron Howard",
+  "qid": "Q164103",
+  "sitelinks": 87,
+  "title": "A Beautiful Mind",
+  "year": 2001
  },
  {
   "author": "Steven Spielberg",
@@ -84,11 +294,53 @@
   "year": 2005
  },
  {
+  "author": "Peter Weir",
+  "qid": "Q106316",
+  "sitelinks": 86,
+  "title": "Dead Poets Society",
+  "year": 1989
+ },
+ {
+  "author": "Francis Ford Coppola",
+  "qid": "Q184768",
+  "sitelinks": 86,
+  "title": "The Godfather Part II",
+  "year": 1974
+ },
+ {
+  "author": "Anthony Russo",
+  "qid": "Q23780914",
+  "sitelinks": 86,
+  "title": "Avengers: Infinity War",
+  "year": 2018
+ },
+ {
+  "author": "Gore Verbinski",
+  "qid": "Q54274",
+  "sitelinks": 85,
+  "title": "Pirates of the Caribbean: At World's End",
+  "year": 2007
+ },
+ {
   "author": "Ang Lee",
   "qid": "Q160618",
   "sitelinks": 85,
   "title": "Brokeback Mountain",
   "year": 2005
+ },
+ {
+  "author": "Christopher Nolan",
+  "qid": "Q166262",
+  "sitelinks": 85,
+  "title": "Batman Begins",
+  "year": 2005
+ },
+ {
+  "author": "Francis Ford Coppola",
+  "qid": "Q182692",
+  "sitelinks": 85,
+  "title": "Apocalypse Now",
+  "year": 1979
  },
  {
   "author": "Ridley Scott",
@@ -98,11 +350,46 @@
   "year": 1982
  },
  {
+  "author": "Orson Welles",
+  "qid": "Q24815",
+  "sitelinks": 84,
+  "title": "Citizen Kane",
+  "year": 1941
+ },
+ {
+  "author": "Gore Verbinski",
+  "qid": "Q161087",
+  "sitelinks": 84,
+  "title": "Pirates of the Caribbean: Dead Man's Chest",
+  "year": 2006
+ },
+ {
+  "author": "Irvin Kershner",
+  "qid": "Q181795",
+  "sitelinks": 84,
+  "title": "Star Wars: Episode V – The Empire Strikes Back",
+  "year": 1980
+ },
+ {
+  "author": "Jon Favreau",
+  "qid": "Q192724",
+  "sitelinks": 84,
+  "title": "Iron Man",
+  "year": 2008
+ },
+ {
   "author": "Sam Raimi",
   "qid": "Q484442",
   "sitelinks": 84,
   "title": "Spider-Man",
   "year": 2002
+ },
+ {
+  "author": "Ridley Scott",
+  "qid": "Q103569",
+  "sitelinks": 83,
+  "title": "Alien",
+  "year": 1979
  },
  {
   "author": "Zack Snyder",
@@ -112,129 +399,24 @@
   "year": 2006
  },
  {
-  "author": "George Lucas",
-  "qid": "Q181069",
+  "author": "David Yates",
+  "qid": "Q161678",
+  "sitelinks": 83,
+  "title": "Harry Potter and the Deathly Hallows – Part 1",
+  "year": 2010
+ },
+ {
+  "author": "Richard Marquand",
+  "qid": "Q181803",
+  "sitelinks": 83,
+  "title": "Star Wars: Episode VI – Return of the Jedi",
+  "year": 1983
+ },
+ {
+  "author": "Chris Columbus",
+  "qid": "Q105031",
   "sitelinks": 82,
-  "title": "Star Wars: Episode II – Attack of the Clones",
-  "year": 2002
- },
- {
-  "author": "Bong Joon-ho",
-  "qid": "Q61448040",
-  "sitelinks": 82,
-  "title": "Parasite",
-  "year": 2019
- },
- {
-  "author": "Charlie Chaplin",
-  "qid": "Q109116",
-  "sitelinks": 81,
-  "title": "The Great Dictator",
-  "year": 1940
- },
- {
-  "author": "Roberto Benigni",
-  "qid": "Q19355",
-  "sitelinks": 80,
-  "title": "Life Is Beautiful",
-  "year": 1997
- },
- {
-  "author": "Steven Spielberg",
-  "qid": "Q174284",
-  "sitelinks": 80,
-  "title": "Raiders of the Lost Ark",
-  "year": 1981
- },
- {
-  "author": "Roman Polanski",
-  "qid": "Q150804",
-  "sitelinks": 78,
-  "title": "The Pianist",
-  "year": 2002
- },
- {
-  "author": "Alfred Hitchcock",
-  "qid": "Q163038",
-  "sitelinks": 78,
-  "title": "Psycho",
-  "year": 1960
- },
- {
-  "author": "David Lean",
-  "qid": "Q228186",
-  "sitelinks": 78,
-  "title": "Lawrence of Arabia",
-  "year": 1962
- },
- {
-  "author": "Jean-Pierre Jeunet",
-  "qid": "Q484048",
-  "sitelinks": 78,
-  "title": "Amélie",
-  "year": 2001
- },
- {
-  "author": "Todd Phillips",
-  "qid": "Q42759035",
-  "sitelinks": 77,
-  "title": "Joker",
-  "year": 2019
- },
- {
-  "author": "Terence Young",
-  "qid": "Q102754",
-  "sitelinks": 76,
-  "title": "Dr. No",
-  "year": 1962
- },
- {
-  "author": "Catherine Hardwicke",
-  "qid": "Q160071",
-  "sitelinks": 74,
-  "title": "Twilight",
-  "year": 2008
- },
- {
-  "author": "Darren Aronofsky",
-  "qid": "Q180214",
-  "sitelinks": 74,
-  "title": "Black Swan",
-  "year": 2010
- },
- {
-  "author": "David Fincher",
-  "qid": "Q185888",
-  "sitelinks": 74,
-  "title": "The Social Network",
-  "year": 2010
- },
- {
-  "author": "Akira Kurosawa",
-  "qid": "Q189540",
-  "sitelinks": 74,
-  "title": "Seven Samurai",
-  "year": 1954
- },
- {
-  "author": "Jon Favreau",
-  "qid": "Q205028",
-  "sitelinks": 74,
-  "title": "Iron Man 2",
-  "year": 2010
- },
- {
-  "author": "Quentin Tarantino",
-  "qid": "Q571032",
-  "sitelinks": 74,
-  "title": "Django Unchained",
-  "year": 2012
- },
- {
-  "author": "Bill Roberts",
-  "qid": "Q842306",
-  "sitelinks": 74,
-  "title": "Saludos Amigos",
-  "year": 1942
+  "title": "Home Alone",
+  "year": 1990
  }
 ]

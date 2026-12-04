@@ -1,6 +1,6 @@
 {
   "head" : {
-    "vars" : [ "item", "a" ]
+    "vars" : [ "item", "authorLabel" ]
   },
   "results" : {
     "bindings" : [ {
@@ -8,7 +8,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q15228"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "J. R. R. Tolkien"
@@ -18,8 +18,28 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q74287"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. R. R. Tolkien"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15228"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "J. R. R. Tolkien"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q74287"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "J. R. R. Tolkien"
       }
@@ -28,7 +48,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q165318"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Fyodor Dostoyevsky"
@@ -36,10 +56,30 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40185"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Dante Alighieri"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q60220"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Virgil"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60220"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Virgil"
       }
@@ -48,7 +88,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q25338"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Antoine de Saint-Exupéry"
@@ -56,19 +96,9 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q40185"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Dante Alighieri"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q11859"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Hans Christian Andersen"
@@ -76,9 +106,49 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11859"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Hans Christian Andersen"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40185"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dante Alighieri"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q480"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Miguel de Cervantes"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q480"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Miguel de Cervantes Saavedra"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q8275"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Homer"
@@ -88,7 +158,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q35160"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Homer"
@@ -96,9 +166,19 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25338"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Antoine de Saint-Exupéry"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q208460"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "George Orwell"
@@ -108,7 +188,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q1396889"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "George Orwell"
@@ -116,19 +196,29 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q480"
+        "value" : "http://www.wikidata.org/entity/Q40591"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Miguel de Cervantes"
+        "value" : "Karl Marx"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40591"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Karl Marx"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q9184"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Moses"
@@ -138,7 +228,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q34990"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Moses"
@@ -146,19 +236,39 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q107388"
+        "value" : "http://www.wikidata.org/entity/Q147787"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Mark the Evangelist"
+        "value" : "Leo Tolstoy"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208460"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "George Orwell"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1396889"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "George Orwell"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q48203"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -168,7 +278,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q51613"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -178,7 +288,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q80355"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -188,7 +298,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q123808"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -198,7 +308,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q128620"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -208,7 +318,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q131104"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Paul the Apostle"
@@ -216,9 +326,89 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48203"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51613"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80355"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123808"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128620"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131104"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Paulos"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107388"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark the Evangelist"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8269"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Murasaki Shikibu"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q40591"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Friedrich Engels"
@@ -226,19 +416,19 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q4579"
+        "value" : "http://www.wikidata.org/entity/Q8269"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Solomon"
+        "value" : "Murasaki Shikibu"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q39939"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Luke the Evangelist"
@@ -248,7 +438,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q40309"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Luke the Evangelist"
@@ -256,29 +446,29 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q92640"
+        "value" : "http://www.wikidata.org/entity/Q8276"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Lewis Carroll"
+        "value" : "वेदव्यास"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q147787"
+        "value" : "http://www.wikidata.org/entity/Q46802"
       },
-      "a" : {
-        "xml:lang" : "en",
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Leo Tolstoy"
+        "value" : "वेदव्यास"
       }
     }, {
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q8279"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Abu-Mansur Daqiqi"
@@ -288,7 +478,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q37293"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Valmiki"
@@ -298,7 +488,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q8258"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "various authors"
@@ -308,7 +498,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q19786"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "various authors"
@@ -318,7 +508,7 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q727413"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "various authors"
@@ -326,9 +516,39 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40591"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Friedrich Engels"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4579"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Solomon"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37293"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "वाल्मीकि"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q42040"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "John of Patmos"
@@ -336,19 +556,9 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q8269"
-      },
-      "a" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Murasaki Shikibu"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q8265"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Cao Xueqin"
@@ -356,9 +566,29 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92640"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lewis Carroll"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92640"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Lewis Carroll"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q8276"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Vyasa"
@@ -368,10 +598,30 @@
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q46802"
       },
-      "a" : {
+      "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Vyasa"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8279"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ferdowsi"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8279"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ferdowsi"
       }
     } ]
   }

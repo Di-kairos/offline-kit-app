@@ -11,8 +11,10 @@
 
 Отбор: по числу языковых разделов Википедии (wikibase:sitelinks), по убыванию;
 при равенстве — по числовому QID по возрастанию.
-Классика: композитор (P86) родился до 1900 (P569), ни один композитор не родился
-позже; государственные гимны (P31 Q23691) исключены.
+Классика: экземпляр одной из форм (симфония, опера, концерт, балет, соната,
+фортепианная соната, струнный квартет, оратория, симфоническая поэма);
+композитор (P86) родился до 1900 (P569), ни один композитор не родился позже.
+Метки: en, при её отсутствии mul (часть названий в Wikidata только в mul).
 """
 import argparse
 import glob
@@ -51,12 +53,12 @@ CUTOFF_1900 = '"1900-01-01T00:00:00Z"^^xsd:dateTime'
 LISTS = {
     "music": ("wd:Q482994", "", "wdt:P577", "wdt:P175"),  # album; дата публ.; исполнитель
     "classical": (
-        "wd:Q105543609",  # musical work/composition
-        "?item wdt:P86 ?composer . ?composer wdt:P569 ?birth .\n"
+        "?form",  # формы — VALUES ниже
+        "VALUES ?form { wd:Q9734 wd:Q1344 wd:Q9748 wd:Q15079786 wd:Q131269 wd:Q1546995 wd:Q11487510 wd:Q85477 wd:Q271802 }\n"
+        "  ?item wdt:P86 ?composer . ?composer wdt:P569 ?birth .\n"
         f"  FILTER(?birth < {CUTOFF_1900})\n"
         "  FILTER NOT EXISTS { ?item wdt:P86 ?c2 . ?c2 wdt:P569 ?b2 .\n"
-        f"    FILTER(?b2 >= {CUTOFF_1900}) }}\n"
-        "  FILTER NOT EXISTS { ?item wdt:P31 wd:Q23691 . }",  # государственный гимн
+        f"    FILTER(?b2 >= {CUTOFF_1900}) }}",
         "wdt:P571",  # inception
         "wdt:P86",  # композитор
     ),
@@ -86,7 +88,7 @@ def labels_query(qids, date_prop):
         "SELECT ?item ?title (MIN(?date) AS ?d) WHERE {\n"
         f"  {values_clause(qids)}\n"
         "  ?item rdfs:label ?title .\n"
-        "  FILTER(LANG(?title) = \"en\")\n"
+        "  FILTER(LANG(?title) IN (\"en\", \"mul\"))\n"
         f"  OPTIONAL {{ ?item {date_prop} ?date . }}\n"
         "}\n"
         "GROUP BY ?item ?title\n"
@@ -201,8 +203,8 @@ def build_one(name):
             if qid not in stage1:
                 continue
             m = meta.setdefault(qid, {"title": None, "author": None, "year": None})
-            title = b["title"]["value"]
-            m["title"] = title if m["title"] is None else min(m["title"], title)
+            key = (0 if b["title"].get("xml:lang") == "en" else 1, b["title"]["value"])   # en, затем mul
+            m["title"] = key if m["title"] is None else min(m["title"], key)
             if "d" in b:
                 y = year_of(b["d"]["value"])
                 if y is not None:
@@ -223,7 +225,7 @@ def build_one(name):
     rows = [
         {
             "qid": qid,
-            "title": meta[qid]["title"],
+            "title": meta[qid]["title"][1],
             "author": meta[qid]["author"],
             "year": meta[qid]["year"],
             "sitelinks": sl,

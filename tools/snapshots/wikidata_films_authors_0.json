@@ -6,6 +6,186 @@
     "bindings" : [ {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103474"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stanley Kubrick"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103474"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Stanley Kubrick"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104123"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Quentin Tarantino"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104123"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Quentin Tarantino"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165817"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Steven Spielberg"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q167726"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Steven Spielberg"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483941"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Steven Spielberg"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q162729"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mel Gibson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133654"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jonathan Demme"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q162729"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Mel Gibson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24871"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44578"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q162255"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170564"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24871"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44578"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q162255"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170564"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "James Cameron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q165817"
       },
       "authorLabel" : {
@@ -32,136 +212,6 @@
         "xml:lang" : "en",
         "type" : "literal",
         "value" : "Steven Spielberg"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q165817"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Steven Spielberg"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q167726"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Steven Spielberg"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q483941"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Steven Spielberg"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q103474"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Stanley Kubrick"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q103474"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Stanley Kubrick"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q127367"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Peter Jackson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q131074"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Peter Jackson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q164963"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Peter Jackson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q127367"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Peter Jackson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q131074"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Peter Jackson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q164963"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Peter Jackson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q104123"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Quentin Tarantino"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q104123"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Quentin Tarantino"
       }
     }, {
       "item" : {
@@ -206,116 +256,6 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q162729"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Mel Gibson"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q24871"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q44578"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q162255"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q170564"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q24871"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q44578"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q162255"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q170564"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "James Cameron"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q132689"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Michael Curtiz"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q132689"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Michael Curtiz"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q102448"
       },
       "authorLabel" : {
@@ -332,16 +272,6 @@
         "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Alfonso Cuarón"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q133654"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Jonathan Demme"
       }
     }, {
       "item" : {
@@ -402,16 +332,6 @@
         "xml:lang" : "mul",
         "type" : "literal",
         "value" : "George Lucas"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q133654"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Jonathan Demme"
       }
     }, {
       "item" : {
@@ -450,6 +370,126 @@
       },
       "authorLabel" : {
         "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Francis Ford Coppola"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133654"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Jonathan Demme"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127367"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131074"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164963"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127367"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131074"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164963"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Peter Jackson"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2875"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Victor Fleming"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2875"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Victor Fleming"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47703"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Francis Ford Coppola"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182692"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Francis Ford Coppola"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184768"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
         "type" : "literal",
         "value" : "Francis Ford Coppola"
       }
@@ -486,92 +526,32 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q128518"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Ridley Scott"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q184843"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Ridley Scott"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q2875"
+        "value" : "http://www.wikidata.org/entity/Q160618"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "George Cukor"
+        "value" : "Ang Lee"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q162729"
+        "value" : "http://www.wikidata.org/entity/Q102244"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Mel Gibson"
+        "value" : "Chris Columbus"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q47703"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Francis Ford Coppola"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q182692"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Francis Ford Coppola"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q184768"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Francis Ford Coppola"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q125076"
+        "value" : "http://www.wikidata.org/entity/Q102438"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Danny Boyle"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q125076"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Danny Boyle"
+        "value" : "Chris Columbus"
       }
     }, {
       "item" : {
@@ -606,96 +586,6 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q102244"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Chris Columbus"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q102438"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Chris Columbus"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q102244"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Chris Columbus"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q102438"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Chris Columbus"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q164103"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Ron Howard"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q164103"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Ron Howard"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q2875"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Victor Fleming"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q2875"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Victor Fleming"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q160618"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "Ang Lee"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q91540"
       },
       "authorLabel" : {
@@ -716,6 +606,46 @@
     }, {
       "item" : {
         "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102244"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Chris Columbus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102438"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Chris Columbus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164103"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ron Howard"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q164103"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ron Howard"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q172241"
       },
       "authorLabel" : {
@@ -726,92 +656,72 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23780914"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Anthony Russo"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23781155"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Anthony Russo"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23780914"
+        "value" : "http://www.wikidata.org/entity/Q132689"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Joe Russo"
+        "value" : "Michael Curtiz"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23781155"
+        "value" : "http://www.wikidata.org/entity/Q132689"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Michael Curtiz"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128518"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ridley Scott"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184843"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ridley Scott"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46717"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Joe Russo"
+        "value" : "Gore Verbinski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23780914"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Joe Russo"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q23781155"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Joe Russo"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q160618"
-      },
-      "authorLabel" : {
-        "xml:lang" : "mul",
-        "type" : "literal",
-        "value" : "Ang Lee"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q41483"
+        "value" : "http://www.wikidata.org/entity/Q54274"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Sergio Leone"
+        "value" : "Gore Verbinski"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q41483"
+        "value" : "http://www.wikidata.org/entity/Q172241"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Sergio Leone"
+        "value" : "Frank Darabont"
       }
     }, {
       "item" : {
@@ -866,32 +776,132 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q172241"
+        "value" : "http://www.wikidata.org/entity/Q125076"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Danny Boyle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125076"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "Frank Darabont"
+        "value" : "Danny Boyle"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q46717"
+        "value" : "http://www.wikidata.org/entity/Q2875"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Gore Verbinski"
+        "value" : "George Cukor"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q54274"
+        "value" : "http://www.wikidata.org/entity/Q102235"
       },
       "authorLabel" : {
         "xml:lang" : "en",
         "type" : "literal",
-        "value" : "Gore Verbinski"
+        "value" : "David Yates"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q161687"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "David Yates"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102235"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "David Yates"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q161687"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "David Yates"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23780914"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Anthony Russo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23781155"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Anthony Russo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23780914"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joe Russo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23781155"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joe Russo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23780914"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Joe Russo"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23781155"
+      },
+      "authorLabel" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Joe Russo"
       }
     }, {
       "item" : {
@@ -926,42 +936,32 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q102235"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "David Yates"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q161687"
-      },
-      "authorLabel" : {
-        "xml:lang" : "en",
-        "type" : "literal",
-        "value" : "David Yates"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q102235"
+        "value" : "http://www.wikidata.org/entity/Q160618"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "David Yates"
+        "value" : "Ang Lee"
       }
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q161687"
+        "value" : "http://www.wikidata.org/entity/Q41483"
+      },
+      "authorLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sergio Leone"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41483"
       },
       "authorLabel" : {
         "xml:lang" : "mul",
         "type" : "literal",
-        "value" : "David Yates"
+        "value" : "Sergio Leone"
       }
     }, {
       "item" : {

@@ -536,7 +536,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q484442"
+        "value" : "http://www.wikidata.org/entity/Q161087"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -546,7 +546,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q161087"
+        "value" : "http://www.wikidata.org/entity/Q484442"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -646,7 +646,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q232009"
+        "value" : "http://www.wikidata.org/entity/Q109116"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -656,7 +656,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q109116"
+        "value" : "http://www.wikidata.org/entity/Q232009"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -726,7 +726,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q47221"
+        "value" : "http://www.wikidata.org/entity/Q4941"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -736,7 +736,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q4941"
+        "value" : "http://www.wikidata.org/entity/Q47221"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -756,7 +756,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q208263"
+        "value" : "http://www.wikidata.org/entity/Q275120"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -766,7 +766,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q275120"
+        "value" : "http://www.wikidata.org/entity/Q208263"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -796,16 +796,6 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q228186"
-      },
-      "sitelinks" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
-        "type" : "literal",
-        "value" : "78"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q105598"
       },
       "sitelinks" : {
@@ -816,7 +806,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q217020"
+        "value" : "http://www.wikidata.org/entity/Q228186"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -826,7 +816,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q484048"
+        "value" : "http://www.wikidata.org/entity/Q217020"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -867,6 +857,16 @@
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q180098"
+      },
+      "sitelinks" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "78"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484048"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -926,7 +926,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q208108"
+        "value" : "http://www.wikidata.org/entity/Q270470"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -946,7 +946,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q270470"
+        "value" : "http://www.wikidata.org/entity/Q208108"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -996,7 +996,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q80379"
+        "value" : "http://www.wikidata.org/entity/Q188845"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1006,7 +1006,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q188845"
+        "value" : "http://www.wikidata.org/entity/Q80379"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1066,16 +1066,6 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q205028"
-      },
-      "sitelinks" : {
-        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
-        "type" : "literal",
-        "value" : "74"
-      }
-    }, {
-      "item" : {
-        "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q189540"
       },
       "sitelinks" : {
@@ -1086,7 +1076,7 @@
     }, {
       "item" : {
         "type" : "uri",
-        "value" : "http://www.wikidata.org/entity/Q571032"
+        "value" : "http://www.wikidata.org/entity/Q205028"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1107,6 +1097,16 @@
       "item" : {
         "type" : "uri",
         "value" : "http://www.wikidata.org/entity/Q180214"
+      },
+      "sitelinks" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "74"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q571032"
       },
       "sitelinks" : {
         "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
