@@ -56,7 +56,7 @@ struct PlanView: View {
             Text(noModelText(reason)).foregroundStyle(.secondary)
         case .model(let m, let status, let lighter, let stronger):
             VStack(alignment: .leading, spacing: 4) {
-                Text("\(m.name) · \(formatBytes(m.sizeBytes)) · runs in LM Studio").font(.headline)
+                Text("\(m.title?.current ?? m.name) · \(formatBytes(m.sizeBytes)) · runs in LM Studio").font(.headline)
                 Text(m.why.current)
                 if let t = m.tested {
                     Text("Tested on \(t.machine), \(t.date).").font(.callout).foregroundStyle(.secondary)

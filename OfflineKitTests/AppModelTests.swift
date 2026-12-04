@@ -57,6 +57,7 @@ private func offlineCatalogs() -> CatalogStore {
     let plan = try #require(try m.plan?.get())
     guard case .model(let model, .included, _, _) = plan.model else { Issue.record("no model: \(plan.model)"); return }
     #expect(model.minMemoryBytes <= 24 << 30)
+    #expect(model.title != nil)
     #expect(plan.archives.first?.entry.category == .medicine)
     #expect(plan.archives.first?.status == .included)
 }

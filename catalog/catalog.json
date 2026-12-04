@@ -4,6 +4,7 @@
   {
    "id": "gemma-4-12b-it-mlx-4bit",
    "name": "gemma-4-12B",
+   "title": {"en": "Gemma 4 — light", "ru": "Gemma 4 — лёгкая", "uk": "Gemma 4 — легка"},
    "hfURL": "https://huggingface.co/lmstudio-community/gemma-4-12B-it-MLX-4bit",
    "variant": "MLX 4bit",
    "sizeBytes": 6773394640,
@@ -23,6 +24,7 @@
   {
    "id": "gemma-4-12b-it-mlx-8bit",
    "name": "gemma-4-12B",
+   "title": {"en": "Gemma 4 — precise", "ru": "Gemma 4 — точная", "uk": "Gemma 4 — точна"},
    "hfURL": "https://huggingface.co/lmstudio-community/gemma-4-12B-it-MLX-8bit",
    "variant": "MLX 8bit",
    "sizeBytes": 12748557851,
@@ -42,6 +44,7 @@
   {
    "id": "gemma-4-26b-a4b-it-mlx-4bit",
    "name": "gemma-4-26B-A4B",
+   "title": {"en": "Gemma 4 — large", "ru": "Gemma 4 — большая", "uk": "Gemma 4 — велика"},
    "hfURL": "https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit",
    "variant": "MLX 4bit",
    "sizeBytes": 15641261763,
@@ -61,6 +64,7 @@
   {
    "id": "gpt-oss-120b-mxfp4-q8",
    "name": "gpt-oss-120b",
+   "title": {"en": "gpt-oss — maximum", "ru": "gpt-oss — максимальная", "uk": "gpt-oss — максимальна"},
    "hfURL": "https://huggingface.co/mlx-community/gpt-oss-120b-MXFP4-Q8",
    "variant": "MLX MXFP4-Q8",
    "sizeBytes": 63414991226,

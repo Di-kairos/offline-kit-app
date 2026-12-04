@@ -21,7 +21,10 @@ public struct ModelTest: Codable, Sendable, Equatable {
 
 public struct ModelEntry: Codable, Sendable, Equatable, Identifiable {
     public var id: String
+    /// Точное имя для поиска в LM Studio (шаги установки).
     public var name: String
+    /// Имя для экрана, напр. «Gemma 4 — лёгкая». Необязательное: старые каталоги без него читаются, на экране тогда `name`.
+    public var title: Localized?
     public var runtime: ModelRuntime
     public var hfURL: URL
     public var revision: String
