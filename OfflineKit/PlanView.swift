@@ -43,6 +43,7 @@ struct PlanView: View {
                 LinkRow(title: "Organic Maps — offline maps and routes", url: Links.organicMaps)
                 LinkRow(title: "Kiwix for iPhone — read the same archives", url: Links.kiwixIOS)
             }
+            Section { DownloadKitButton() }
             if !model.purchases.isUnlocked { UnlockSection() }
         }
         .formStyle(.grouped)

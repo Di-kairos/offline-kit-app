@@ -13,6 +13,11 @@ public struct OPDSEntry: Sendable, Equatable {
     public var meta4URL: URL
     /// `length` из OPDS — округлён вверх до КиБ (факт D-003), только для плана. Точный размер — из meta4.
     public var approxSizeBytes: Bytes
+
+    public init(name: String, flavour: String, language: String, issued: Date, meta4URL: URL, approxSizeBytes: Bytes) {
+        self.name = name; self.flavour = flavour; self.language = language; self.issued = issued
+        self.meta4URL = meta4URL; self.approxSizeBytes = approxSizeBytes
+    }
 }
 
 /// Выбор выпуска: ключ (`name`, `flavour`); внутри — самый свежий `issued`; равенство → больший `meta4URL`
@@ -38,6 +43,11 @@ public struct PinnedRelease: Codable, Sendable, Equatable {
     /// `Last-Modified` первого ответа 206; идёт в `If-Range`. Пишется в `.part.json` СРАЗУ после заголовков ответа,
     /// до тела (факт D-003: иначе убитый процесс его теряет). У всех зеркал одинаков и равен meta4 `<mtime>`.
     public var lastModified: String?
+
+    public init(taskID: UUID, fileName: String, sizeBytes: Bytes, sha256: String, mirrors: [URL], lastModified: String? = nil) {
+        self.taskID = taskID; self.fileName = fileName; self.sizeBytes = sizeBytes; self.sha256 = sha256
+        self.mirrors = mirrors; self.lastModified = lastModified
+    }
 }
 
 public enum KiwixError: Error, Sendable, Equatable {

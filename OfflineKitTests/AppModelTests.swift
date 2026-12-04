@@ -74,3 +74,15 @@ private func offlineCatalogs() -> CatalogStore {
     m.toggle(try #require(try m.plan?.get().archives.first))
     #expect(try m.plan?.get().archives.first?.status == .included)
 }
+
+@MainActor @Test func freeModeDownloadsOnlyOneMedicalArchive() async throws {
+    let store = StubPurchaseStore()
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs(), purchases: store)
+    m.load()
+    m.manual = .init(memoryGB: 24, arch: .arm64, freeGB: 300)
+    m.resetBudget()
+    await m.loadCatalog()
+    #expect(m.archivesToDownload.map(\.category) == [.medicine])
+    _ = try await store.purchase()
+    #expect(m.archivesToDownload.count > 1)
+}

@@ -37,6 +37,7 @@ struct RootView: View {
             switch selection ?? .myMac {
             case .myMac: MyMacView()
             case .plan: PlanView()
+            case .downloads: DownloadsView()
             case let s: ContentUnavailableView(s.title, systemImage: s.symbol)
             }
         }

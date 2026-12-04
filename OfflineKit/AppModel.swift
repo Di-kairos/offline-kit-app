@@ -28,13 +28,16 @@ final class AppModel {
     var language = Locale.current.language.languageCode?.identifier(.alpha3) ?? "eng"
 
     let purchases: any PurchaseStore
+    let downloads: DownloadQueue
     private let scanner: HardwareScanning
     private let folders: FolderAccessStoring
     private let catalogs: CatalogLoading
     private let planner: Planning = RulePlanner()
 
     init(scanner: HardwareScanning = SysctlScanner(), folders: FolderAccessStoring = BookmarkFolderStore(),
-         catalogs: CatalogLoading = AppModel.defaultCatalogStore(), purchases: any PurchaseStore = StubPurchaseStore()) {
+         catalogs: CatalogLoading = AppModel.defaultCatalogStore(), purchases: any PurchaseStore = StubPurchaseStore(),
+         downloads: DownloadQueue? = nil) {
+        self.downloads = downloads ?? DownloadQueue(folders: folders)
         self.scanner = scanner
         self.folders = folders
         self.catalogs = catalogs
@@ -60,6 +63,13 @@ final class AppModel {
         return planner.plan(PlanInput(hardware: hardware, archiveVolume: archive, modelVolume: model,
                                       archiveBudget: budget, language: language, catalog: catalog,
                                       liveSizes: [:], overrides: overrides))
+    }
+
+    /// Что качаем по кнопке: бесплатно — один медицинский архив, с покупкой — все включённые (SPEC §8).
+    var archivesToDownload: [KiwixEntry] {
+        guard case .success(let plan)? = plan else { return [] }
+        let included = plan.archives.filter { $0.status == .included }.map(\.entry)
+        return purchases.isUnlocked ? included : Array(included.filter { $0.category == .medicine }.prefix(1))
     }
 
     /// Галочка архива: выключить включённый или вернуть выключенный.
