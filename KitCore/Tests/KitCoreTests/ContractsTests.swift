@@ -51,3 +51,13 @@ private func vol(total: Bytes, free: Bytes) -> VolumeInfo {
     #expect(e.flavour == .none)
     #expect(e.id == "superuser.com_en_all")
 }
+
+@MainActor @Test func stubPurchaseUnlocksOnlyOnPurchased() async throws {
+    let store = StubPurchaseStore()
+    store.nextOutcome = .pending
+    #expect(try await store.purchase() == .pending)
+    #expect(!store.isUnlocked)
+    store.nextOutcome = .purchased
+    #expect(try await store.purchase() == .purchased)
+    #expect(store.isUnlocked)
+}
