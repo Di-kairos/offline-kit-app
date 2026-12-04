@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "78fb331"
-tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 11 (+4 args)"
+head: "2fb164e"
+tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 14 (+4 args)"
 last_session: 03
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -40,4 +40,5 @@ S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузч
 S03 (2026-12-04): Pack 3 — экраны Mac (Мой Mac, План, Загрузки, Проверка, Списки) на английском; реальная загрузка
 медицинского архива на внешний диск сверена по SHA-256. «Списки» вернулись в 1.0 (D-006) и стали «Цифровым ковчегом»
 4×50 (D-007); свои позиции и PDF в полной версии (D-008). Pack 4 (покупка) и перевод ru/uk — в S04.
-HEAD `78fb331` (feat(lists): own items and printable Digital Ark PDF in the full version (D-008)).
+S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты на `StoreKit/OfflineKit.storekit`.
+HEAD `2fb164e` (feat(purchase): StoreKit 2 unlock.full — verified entitlements, updates listener, restore, refund (Pack 4)).
