@@ -244,7 +244,8 @@ struct UnlockSection: View {
 
     var body: some View {
         Section("Full version") {
-            Text("Edit the plan, download the whole kit in one queue, save the plan, use the Check section and the full Lists — with your own additions and a printable PDF. One-time purchase.")
+            Text("Choose the archives you want and download them in one queue. Edit and save your plan, run the offline Check, and add your own titles to the Digital Ark with a printable PDF.")
+            Text("One-time purchase. No subscription.").foregroundStyle(.secondary)
             HStack {
                 Button(model.purchases.displayPrice.map { "Unlock for \($0)" } ?? String(localized: "Unlock")) {
                     run { try await model.purchases.purchase() == .pending ? String(localized: "Waiting for approval. The full version unlocks once the purchase is approved.") : nil }
