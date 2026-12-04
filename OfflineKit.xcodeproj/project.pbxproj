@@ -19,6 +19,7 @@
 		A2281F6286CE4F30D7C50236 /* KitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CBC357751865251A2E950D1 /* KitCore */; };
 		BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */; };
 		C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */; };
+		C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */; };
 		CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E141BA3CC01E2BFA686191CD /* DownloadsView.swift */; };
 		CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F63C1659FA03D510D46CD1F /* AppModel.swift */; };
 		E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 474F3B8DFFE7EDB912CADCE7 /* catalog.json */; };
@@ -43,6 +44,7 @@
 		4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueueTests.swift; sourceTree = "<group>"; };
 		4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanMarkdownTests.swift; sourceTree = "<group>"; };
 		4FD30CCB0CE4192C32811243 /* lists */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lists; path = catalog/lists; sourceTree = SOURCE_ROOT; };
+		5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArkPDF.swift; sourceTree = "<group>"; };
 		5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsTests.swift; sourceTree = "<group>"; };
 		5F63C1659FA03D510D46CD1F /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueue.swift; sourceTree = "<group>"; };
@@ -74,6 +76,7 @@
 			isa = PBXGroup;
 			children = (
 				5F63C1659FA03D510D46CD1F /* AppModel.swift */,
+				5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */,
 				A042EC837954DD2FAF7FDB91 /* CheckView.swift */,
 				610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */,
 				E141BA3CC01E2BFA686191CD /* DownloadsView.swift */,
@@ -247,6 +250,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */,
+				C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */,
 				1FC35F9B1372CFA5DA9E854B /* CheckView.swift in Sources */,
 				C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */,
 				CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */,

@@ -243,7 +243,7 @@ struct UnlockSection: View {
 
     var body: some View {
         Section("Full version") {
-            Text("Edit the plan, download the whole kit in one queue, save the plan and use the Check section. One-time purchase.")
+            Text("Edit the plan, download the whole kit in one queue, save the plan, use the Check section and the full Lists — with your own additions and a printable PDF. One-time purchase.")
             HStack {
                 Button(model.purchases.displayPrice.map { "Unlock for \($0)" } ?? String(localized: "Unlock")) {
                     busy = true

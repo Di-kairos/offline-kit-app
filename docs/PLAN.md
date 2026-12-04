@@ -93,7 +93,7 @@ store/ site/             Pack 6, по образцу ../notebook-pdf
 ### Pack 2 — данные (S02, параллельно с Pack 1, Haiku ×3)
 | Задача | Результат | Проверка |
 |---|---|---|
-| 2a Списки | `tools/build_lists.py` + снимки Wikidata и Open Opus + `tools/lists_pick.json` → `catalog/lists/{music,classical,films,books}.json`, по 25 строк (D-006) | из сохранённого снимка скрипт даёт тот же файл; у каждой строки id источника; состав утверждён Di-kairos |
+| 2a Списки | `tools/build_lists.py` + снимки Wikidata и Open Opus + `tools/lists_pick.json` → `catalog/lists/{music,classical,films,books}.json`, по 50 строк (D-006, D-007); свои позиции и PDF — D-008 | из сохранённого снимка скрипт даёт тот же файл; у каждой строки id источника; состав утверждён Di-kairos |
 | 2b Архивы | `tools/kiwix_check.py` + отчёт по разделу `kiwix` в `catalog.json` | каждое имя найдено в OPDS, у выпуска есть meta4 с SHA-256, лицензия записана и разрешает коммерческое использование |
 | 2c Модели | проверка раздела `models` в `catalog.json` | страница Hugging Face открывается, лицензия и `gated` записаны, размер совпадает |
 
