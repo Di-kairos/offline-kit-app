@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "2fb164e"
+head: "16a5614"
 tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 14 (+4 args)"
 last_session: 03
 last_reviewed: 2026-12-04
@@ -41,4 +41,5 @@ S03 (2026-12-04): Pack 3 — экраны Mac (Мой Mac, План, Загру�
 медицинского архива на внешний диск сверена по SHA-256. «Списки» вернулись в 1.0 (D-006) и стали «Цифровым ковчегом»
 4×50 (D-007); свои позиции и PDF в полной версии (D-008). Pack 4 (покупка) и перевод ru/uk — в S04.
 S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты на `StoreKit/OfflineKit.storekit`.
-HEAD `2fb164e` (feat(purchase): StoreKit 2 unlock.full — verified entitlements, updates listener, restore, refund (Pack 4)).
+Черновик листинга App Store по воронке (`store/listing-en.md`, два прохода Codex + research) ждёт Di-kairos.
+HEAD `16a5614` (docs(store): App Store listing draft by funnel stage, reviewed twice by Codex; precise unlock copy).
