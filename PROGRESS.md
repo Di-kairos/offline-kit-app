@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "ab195a8"
+head: "d741e47"
 tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 10/10 (+4 args)"
 last_session: 02
 last_reviewed: 2026-12-04
@@ -37,4 +37,4 @@ S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтв
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
 S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
 «Списки» перенесены в 1.1 (D-005).
-HEAD `ab195a8` (feat(lists): Lists back in 1.0 — 4×25 curated from Wikidata and Open Opus, Lists screen (D-006)).
+HEAD `d741e47` (feat(lists): swap 11 picks after cross-check with critics' lists).
