@@ -7,21 +7,22 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "156a60c"
 tests: "swift test KitCore 98/98"
-last_session: 01
-last_reviewed: 2026-11-30
+last_session: 02
+last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_02_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_03_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "S02: Pack 1 (KitCore, Sonnet ×4) + Pack 2 (данные, Haiku ×3) — docs/sessions/SESSION_02_KICKOFF.md"
-  - "Ждёт Di-kairos: название (D-003 п. 6), вид экранов, граница бесплатного режима и цена, модели без фильтров, «Списки» в 1.0 или 1.1 (docs/PLAN.md §5)"
+  - "S03: Pack 3 (экраны Mac) + Pack 4 (покупка) — docs/sessions/SESSION_03_KICKOFF.md"
+  - "Ждёт Di-kairos: название (D-003 п. 6), вид экранов, граница бесплатного режима и цена, модели без фильтров (docs/PLAN.md §5)"
+  - "«Списки» — 1.1 (D-005), черновик в ветке pack2a-fixes"
   - "Дедлайн выкладки Mac: 2026-12-13 (старт + 14)"
 ---
 
@@ -34,4 +35,6 @@ next_actions:
 S00 (2026-11-29): фундамент, спецификация и план сборки после аудита Codex (D-002).
 S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтвердил скан, bookmark, загрузку по SPEC §6, OPDS, сон (D-003);
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
+S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
+«Списки» перенесены в 1.1 (D-005).
 HEAD `156a60c` (fix(kitcore): disown .part after post-verify substitution so resume never truncates it).
