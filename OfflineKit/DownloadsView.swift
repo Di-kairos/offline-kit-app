@@ -58,12 +58,22 @@ struct DownloadKitButton: View {
         if model.isManual {
             Text("Downloads are for this Mac. Turn off “Planning for another computer” on My Mac.")
                 .foregroundStyle(.secondary)
-        } else if model.chosenVolume == nil {
+        } else if let v = model.chosenVolume {
+            HStack {
+                Text("Disk: \(v.name) · \(formatBytes(v.availableBytes)) free · \(formatBytes(model.budget)) set aside")
+                    .foregroundStyle(.secondary).monospacedDigit()
+                Spacer()
+                ChooseDiskButton()
+            }
+        } else {
             HStack {
                 Text("Choose a disk or folder for the kit first.").foregroundStyle(.secondary)
                 Spacer()
                 ChooseDiskButton()
             }
+        }
+        if model.isManual || model.chosenVolume == nil {
+            EmptyView()   // причина уже написана выше
         } else if case .failure? = model.plan {
             Text("Not enough space is set aside for the kit. Increase it on My Mac.").foregroundStyle(.secondary)
         } else if !entries.isEmpty && pending.isEmpty {
