@@ -1,17 +1,59 @@
 [
  {
   "creator": {
-   "en": "Johann Sebastian Bach",
-   "ru": "Иоганн Себастьян Бах",
-   "uk": "Йоганн Себастьян Бах"
+   "en": "Medieval church singing",
+   "ru": "Средневековое церковное пение",
+   "uk": "Середньовічний церковний спів"
   },
-  "id": "openopus:28101",
+  "id": "ark:gregorian-chant",
   "title": {
-   "en": "Toccata and Fugue in D minor, BWV 565",
-   "ru": "Токката и фуга ре минор, BWV 565",
-   "uk": "Токата і фуга ре мінор, BWV 565"
+   "en": "Gregorian chant",
+   "ru": "Григорианский хорал",
+   "uk": "Григоріанський хорал"
   },
   "year": null
+ },
+ {
+  "creator": {
+   "en": "Hildegard of Bingen",
+   "ru": "Хильдегарда Бингенская",
+   "uk": "Гільдеґарда Бінґенська"
+  },
+  "id": "ark:ordo-virtutum",
+  "title": {
+   "en": "Ordo Virtutum",
+   "ru": "Ordo Virtutum (Действо о добродетелях)",
+   "uk": "Ordo Virtutum (Дійство про чесноти)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Giovanni Pierluigi da Palestrina",
+   "ru": "Джованни Пьерлуиджи да Палестрина",
+   "uk": "Джованні П'єрлуїджі да Палестрина"
+  },
+  "id": "ark:missa-papae-marcelli",
+  "title": {
+   "en": "Missa Papae Marcelli",
+   "ru": "Месса папы Марцелла",
+   "uk": "Меса папи Марцелла"
+  },
+  "year": 1567
+ },
+ {
+  "creator": {
+   "en": "Claudio Monteverdi",
+   "ru": "Клаудио Монтеверди",
+   "uk": "Клаудіо Монтеверді"
+  },
+  "id": "ark:lorfeo",
+  "title": {
+   "en": "L'Orfeo",
+   "ru": "Орфей",
+   "uk": "Орфей"
+  },
+  "year": 1607
  },
  {
   "creator": {
@@ -19,13 +61,13 @@
    "ru": "Иоганн Себастьян Бах",
    "uk": "Йоганн Себастьян Бах"
   },
-  "id": "openopus:9688",
+  "id": "openopus:9664",
   "title": {
-   "en": "Brandenburg Concerto No. 3 in G major, BWV 1048",
-   "ru": "Бранденбургский концерт № 3 соль мажор, BWV 1048",
-   "uk": "Бранденбурзький концерт № 3 соль мажор, BWV 1048"
+   "en": "Brandenburg Concerto No. 2 in F major, BWV 1047",
+   "ru": "Бранденбургский концерт № 2 фа мажор, BWV 1047",
+   "uk": "Бранденбурзький концерт № 2 фа мажор, BWV 1047"
   },
-  "year": null
+  "year": 1721
  },
  {
   "creator": {
@@ -39,7 +81,7 @@
    "ru": "Времена года",
    "uk": "Пори року"
   },
-  "year": null
+  "year": 1725
  },
  {
   "creator": {
@@ -53,21 +95,7 @@
    "ru": "Мессия, HWV 56",
    "uk": "Месія, HWV 56"
   },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Franz Joseph Haydn",
-   "ru": "Йозеф Гайдн",
-   "uk": "Йозеф Гайдн"
-  },
-  "id": "openopus:25919",
-  "title": {
-   "en": "Symphony No. 94 in G major, “Surprise”",
-   "ru": "Симфония № 94 соль мажор «Сюрприз»",
-   "uk": "Симфонія № 94 соль мажор «Сюрприз»"
-  },
-  "year": null
+  "year": 1742
  },
  {
   "creator": {
@@ -75,69 +103,13 @@
    "ru": "Вольфганг Амадей Моцарт",
    "uk": "Вольфганг Амадей Моцарт"
   },
-  "id": "openopus:23610",
+  "id": "openopus:23566",
   "title": {
-   "en": "Eine kleine Nachtmusik, K. 525",
-   "ru": "Маленькая ночная серенада, K. 525",
-   "uk": "Маленька нічна серенада, K. 525"
+   "en": "The Magic Flute, K. 620",
+   "ru": "Волшебная флейта, K. 620",
+   "uk": "Чарівна флейта, K. 620"
   },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Wolfgang Amadeus Mozart",
-   "ru": "Вольфганг Амадей Моцарт",
-   "uk": "Вольфганг Амадей Моцарт"
-  },
-  "id": "openopus:23646",
-  "title": {
-   "en": "Requiem in D minor, K. 626",
-   "ru": "Реквием ре минор, K. 626",
-   "uk": "Реквієм ре мінор, K. 626"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Ludwig van Beethoven",
-   "ru": "Людвиг ван Бетховен",
-   "uk": "Людвіг ван Бетховен"
-  },
-  "id": "openopus:16406",
-  "title": {
-   "en": "Symphony No. 5 in C minor, Op. 67",
-   "ru": "Симфония № 5 до минор, op. 67",
-   "uk": "Симфонія № 5 до мінор, op. 67"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Ludwig van Beethoven",
-   "ru": "Людвиг ван Бетховен",
-   "uk": "Людвіг ван Бетховен"
-  },
-  "id": "openopus:16238",
-  "title": {
-   "en": "Symphony No. 9 in D minor, Op. 125, “Choral”",
-   "ru": "Симфония № 9 ре минор, op. 125",
-   "uk": "Симфонія № 9 ре мінор, op. 125"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Ludwig van Beethoven",
-   "ru": "Людвиг ван Бетховен",
-   "uk": "Людвіг ван Бетховен"
-  },
-  "id": "openopus:16375",
-  "title": {
-   "en": "Piano Sonata No. 14, “Moonlight”",
-   "ru": "Соната для фортепиано № 14 «Лунная»",
-   "uk": "Соната для фортепіано № 14 «Місячна»"
-  },
-  "year": null
+  "year": 1791
  },
  {
   "creator": {
@@ -151,7 +123,21 @@
    "ru": "Симфония № 8 си минор «Неоконченная»",
    "uk": "Симфонія № 8 сі мінор «Незакінчена»"
   },
-  "year": null
+  "year": 1822
+ },
+ {
+  "creator": {
+   "en": "Ludwig van Beethoven",
+   "ru": "Людвиг ван Бетховен",
+   "uk": "Людвіг ван Бетховен"
+  },
+  "id": "openopus:16238",
+  "title": {
+   "en": "Symphony No. 9 in D minor, Op. 125, “Choral”",
+   "ru": "Симфония № 9 ре минор, op. 125",
+   "uk": "Симфонія № 9 ре мінор, op. 125"
+  },
+  "year": 1824
  },
  {
   "creator": {
@@ -165,63 +151,7 @@
    "ru": "Ноктюрны, op. 9",
    "uk": "Ноктюрни, op. 9"
   },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Felix Mendelssohn",
-   "ru": "Феликс Мендельсон",
-   "uk": "Фелікс Мендельсон"
-  },
-  "id": "openopus:16609",
-  "title": {
-   "en": "Violin Concerto in E minor, Op. 64",
-   "ru": "Концерт для скрипки ми минор, op. 64",
-   "uk": "Концерт для скрипки мі мінор, op. 64"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Sergei Rachmaninoff",
-   "ru": "Сергей Рахманинов",
-   "uk": "Сергій Рахманінов"
-  },
-  "id": "Q210224",
-  "title": {
-   "en": "Piano Concerto No. 2 in C minor, Op. 18",
-   "ru": "Концерт для фортепиано № 2 до минор, op. 18",
-   "uk": "Концерт для фортепіано № 2 до мінор, op. 18"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Johannes Brahms",
-   "ru": "Иоганнес Брамс",
-   "uk": "Йоганнес Брамс"
-  },
-  "id": "openopus:7680",
-  "title": {
-   "en": "Hungarian Dances",
-   "ru": "Венгерские танцы",
-   "uk": "Угорські танці"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Johann Strauss Jr",
-   "ru": "Иоганн Штраус (сын)",
-   "uk": "Йоганн Штраус (син)"
-  },
-  "id": "openopus:18889",
-  "title": {
-   "en": "The Blue Danube, Op. 314",
-   "ru": "На прекрасном голубом Дунае, op. 314",
-   "uk": "На прекрасному блакитному Дунаї, op. 314"
-  },
-  "year": null
+  "year": 1832
  },
  {
   "creator": {
@@ -235,7 +165,7 @@
    "ru": "Травиата",
    "uk": "Травіата"
   },
-  "year": null
+  "year": 1853
  },
  {
   "creator": {
@@ -249,21 +179,21 @@
    "ru": "Валькирия",
    "uk": "Валькірія"
   },
-  "year": null
+  "year": 1870
  },
  {
   "creator": {
-   "en": "Giacomo Puccini",
-   "ru": "Джакомо Пуччини",
-   "uk": "Джакомо Пуччіні"
+   "en": "Modest Mussorgsky",
+   "ru": "Модест Мусоргский",
+   "uk": "Модест Мусоргський"
   },
-  "id": "openopus:16525",
+  "id": "ark:pictures-exhibition",
   "title": {
-   "en": "La bohème",
-   "ru": "Богема",
-   "uk": "Богема"
+   "en": "Pictures at an Exhibition",
+   "ru": "Картинки с выставки",
+   "uk": "Картинки з виставки"
   },
-  "year": null
+  "year": 1874
  },
  {
   "creator": {
@@ -277,21 +207,7 @@
    "ru": "Лебединое озеро",
    "uk": "Лебедине озеро"
   },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Pyotr Ilyich Tchaikovsky",
-   "ru": "Пётр Ильич Чайковский",
-   "uk": "Петро Ілліч Чайковський"
-  },
-  "id": "openopus:7640",
-  "title": {
-   "en": "Piano Concerto No. 1 in B-flat minor, Op. 23",
-   "ru": "Концерт для фортепиано № 1 си-бемоль минор, op. 23",
-   "uk": "Концерт для фортепіано № 1 сі-бемоль мінор, op. 23"
-  },
-  "year": null
+  "year": 1877
  },
  {
   "creator": {
@@ -305,35 +221,35 @@
    "ru": "Симфония № 9 ми минор «Из Нового Света»",
    "uk": "Симфонія № 9 мі мінор «З Нового світу»"
   },
-  "year": null
+  "year": 1893
  },
  {
   "creator": {
-   "en": "Samuel Barber",
-   "ru": "Сэмюел Барбер",
-   "uk": "Семюел Барбер"
+   "en": "Claude Debussy",
+   "ru": "Клод Дебюсси",
+   "uk": "Клод Дебюссі"
   },
-  "id": "Q346715",
+  "id": "openopus:13215",
   "title": {
-   "en": "Adagio for Strings",
-   "ru": "Адажио для струнных",
-   "uk": "Адажіо для струнних"
+   "en": "Prelude to the Afternoon of a Faun",
+   "ru": "Прелюдия «Послеполуденный отдых фавна»",
+   "uk": "Прелюдія «Пообідній відпочинок фавна»"
   },
-  "year": null
+  "year": 1894
  },
  {
   "creator": {
-   "en": "Maurice Ravel",
-   "ru": "Морис Равель",
-   "uk": "Моріс Равель"
+   "en": "Sergei Rachmaninoff",
+   "ru": "Сергей Рахманинов",
+   "uk": "Сергій Рахманінов"
   },
-  "id": "openopus:5044",
+  "id": "Q210224",
   "title": {
-   "en": "Boléro",
-   "ru": "Болеро",
-   "uk": "Болеро"
+   "en": "Piano Concerto No. 2 in C minor, Op. 18",
+   "ru": "Концерт для фортепиано № 2 до минор, op. 18",
+   "uk": "Концерт для фортепіано № 2 до мінор, op. 18"
   },
-  "year": null
+  "year": 1901
  },
  {
   "creator": {
@@ -347,6 +263,90 @@
    "ru": "Весна священная",
    "uk": "Весна священна"
   },
-  "year": null
+  "year": 1913
+ },
+ {
+  "creator": {
+   "en": "Mykola Leontovych",
+   "ru": "Николай Леонтович",
+   "uk": "Микола Леонтович"
+  },
+  "id": "ark:shchedryk",
+  "title": {
+   "en": "Shchedryk (Carol of the Bells)",
+   "ru": "Щедрик",
+   "uk": "Щедрик"
+  },
+  "year": 1916
+ },
+ {
+  "creator": {
+   "en": "George Gershwin",
+   "ru": "Джордж Гершвин",
+   "uk": "Джордж Ґершвін"
+  },
+  "id": "openopus:15562",
+  "title": {
+   "en": "Rhapsody in Blue",
+   "ru": "Рапсодия в стиле блюз",
+   "uk": "Рапсодія в стилі блюз"
+  },
+  "year": 1924
+ },
+ {
+  "creator": {
+   "en": "Maurice Ravel",
+   "ru": "Морис Равель",
+   "uk": "Моріс Равель"
+  },
+  "id": "openopus:5044",
+  "title": {
+   "en": "Boléro",
+   "ru": "Болеро",
+   "uk": "Болеро"
+  },
+  "year": 1928
+ },
+ {
+  "creator": {
+   "en": "Sergei Prokofiev",
+   "ru": "Сергей Прокофьев",
+   "uk": "Сергій Прокоф'єв"
+  },
+  "id": "ark:peter-wolf",
+  "title": {
+   "en": "Peter and the Wolf",
+   "ru": "Петя и волк",
+   "uk": "Петрик і вовк"
+  },
+  "year": 1936
+ },
+ {
+  "creator": {
+   "en": "Dmitri Shostakovich",
+   "ru": "Дмитрий Шостакович",
+   "uk": "Дмитро Шостакович"
+  },
+  "id": "ark:shostakovich-7",
+  "title": {
+   "en": "Symphony No. 7 “Leningrad”",
+   "ru": "Симфония № 7 «Ленинградская»",
+   "uk": "Симфонія № 7 «Ленінградська»"
+  },
+  "year": 1941
+ },
+ {
+  "creator": {
+   "en": "Arvo Pärt",
+   "ru": "Арво Пярт",
+   "uk": "Арво Пярт"
+  },
+  "id": "ark:spiegel-im-spiegel",
+  "title": {
+   "en": "Spiegel im Spiegel",
+   "ru": "Spiegel im Spiegel (Зеркало в зеркале)",
+   "uk": "Spiegel im Spiegel (Дзеркало в дзеркалі)"
+  },
+  "year": 1978
  }
 ]

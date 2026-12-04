@@ -1,45 +1,129 @@
 [
  {
   "creator": {
-   "en": "Miguel de Cervantes",
-   "ru": "Мигель де Сервантес",
-   "uk": "Мігель де Сервантес"
+   "en": "Ancient Mesopotamia",
+   "ru": "Древняя Месопотамия",
+   "uk": "Стародавня Месопотамія"
   },
-  "id": "Q480",
+  "id": "ark:gilgamesh",
   "title": {
-   "en": "Don Quixote",
-   "ru": "Дон Кихот",
-   "uk": "Дон Кіхот"
+   "en": "Epic of Gilgamesh",
+   "ru": "Эпос о Гильгамеше",
+   "uk": "Епос про Гільгамеша"
   },
-  "year": 1605
+  "year": null
  },
  {
   "creator": {
-   "en": "Antoine de Saint-Exupéry",
-   "ru": "Антуан де Сент-Экзюпери",
-   "uk": "Антуан де Сент-Екзюпері"
+   "en": "Homer",
+   "ru": "Гомер",
+   "uk": "Гомер"
   },
-  "id": "Q25338",
+  "id": "ark:odyssey",
   "title": {
-   "en": "The Little Prince",
-   "ru": "Маленький принц",
-   "uk": "Маленький принц"
+   "en": "Odyssey",
+   "ru": "Одиссея",
+   "uk": "Одіссея"
   },
-  "year": 1943
+  "year": null
  },
  {
   "creator": {
-   "en": "Harper Lee",
-   "ru": "Харпер Ли",
-   "uk": "Гарпер Лі"
+   "en": "Sophocles",
+   "ru": "Софокл",
+   "uk": "Софокл"
   },
-  "id": "Q212340",
+  "id": "ark:oedipus",
   "title": {
-   "en": "To Kill a Mockingbird",
-   "ru": "Убить пересмешника",
-   "uk": "Убити пересмішника"
+   "en": "Oedipus Rex",
+   "ru": "Царь Эдип",
+   "uk": "Цар Едіп"
   },
-  "year": 1960
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Laozi",
+   "ru": "Лао-цзы",
+   "uk": "Лао-цзи"
+  },
+  "id": "ark:tao-te-ching",
+  "title": {
+   "en": "Tao Te Ching",
+   "ru": "Дао дэ цзин",
+   "uk": "Дао де цзін"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Vyasa (tradition)",
+   "ru": "Вьяса (предание)",
+   "uk": "В'яса (переказ)"
+  },
+  "id": "ark:mahabharata",
+  "title": {
+   "en": "Mahabharata",
+   "ru": "Махабхарата",
+   "uk": "Магабгарата"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Arabic folk tales",
+   "ru": "Арабские народные сказки",
+   "uk": "Арабські народні казки"
+  },
+  "id": "ark:1001-nights",
+  "title": {
+   "en": "One Thousand and One Nights",
+   "ru": "Тысяча и одна ночь",
+   "uk": "Тисяча і одна ніч"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Murasaki Shikibu",
+   "ru": "Мурасаки Сикибу",
+   "uk": "Мурасакі Сікібу"
+  },
+  "id": "ark:genji",
+  "title": {
+   "en": "The Tale of Genji",
+   "ru": "Повесть о Гэндзи",
+   "uk": "Повість про Ґендзі"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Dante Alighieri",
+   "ru": "Данте Алигьери",
+   "uk": "Данте Аліг'єрі"
+  },
+  "id": "ark:divine-comedy",
+  "title": {
+   "en": "The Divine Comedy",
+   "ru": "Божественная комедия",
+   "uk": "Божественна комедія"
+  },
+  "year": 1320
+ },
+ {
+  "creator": {
+   "en": "Wu Cheng'en",
+   "ru": "У Чэнъэнь",
+   "uk": "У Ченьень"
+  },
+  "id": "ark:journey-west",
+  "title": {
+   "en": "Journey to the West",
+   "ru": "Путешествие на Запад",
+   "uk": "Подорож на Захід"
+  },
+  "year": 1592
  },
  {
   "creator": {
@@ -57,143 +141,45 @@
  },
  {
   "creator": {
-   "en": "George Orwell",
-   "ru": "Джордж Оруэлл",
-   "uk": "Джордж Орвелл"
+   "en": "Miguel de Cervantes",
+   "ru": "Мигель де Сервантес",
+   "uk": "Мігель де Сервантес"
   },
-  "id": "Q208460",
+  "id": "Q480",
   "title": {
-   "en": "Nineteen Eighty-Four",
-   "ru": "1984",
-   "uk": "1984"
+   "en": "Don Quixote",
+   "ru": "Дон Кихот",
+   "uk": "Дон Кіхот"
   },
-  "year": 1949
+  "year": 1605
  },
  {
   "creator": {
-   "en": "Lewis Carroll",
-   "ru": "Льюис Кэрролл",
-   "uk": "Льюїс Керрол"
+   "en": "Daniel Defoe",
+   "ru": "Даниэль Дефо",
+   "uk": "Данієль Дефо"
   },
-  "id": "Q92640",
+  "id": "ark:robinson-crusoe",
   "title": {
-   "en": "Alice's Adventures in Wonderland",
-   "ru": "Алиса в Стране чудес",
-   "uk": "Аліса у Дивокраї"
+   "en": "Robinson Crusoe",
+   "ru": "Робинзон Крузо",
+   "uk": "Робінзон Крузо"
   },
-  "year": 1865
+  "year": 1719
  },
  {
   "creator": {
-   "en": "J. R. R. Tolkien",
-   "ru": "Джон Рональд Руэл Толкин",
-   "uk": "Джон Рональд Руел Толкін"
+   "en": "Johann Wolfgang von Goethe",
+   "ru": "Иоганн Вольфганг Гёте",
+   "uk": "Йоганн Вольфганг Гете"
   },
-  "id": "Q74287",
+  "id": "ark:faust",
   "title": {
-   "en": "The Hobbit",
-   "ru": "Хоббит, или Туда и обратно",
-   "uk": "Гобіт, або Туди і Звідти"
+   "en": "Faust",
+   "ru": "Фауст",
+   "uk": "Фауст"
   },
-  "year": 1937
- },
- {
-  "creator": {
-   "en": "Leo Tolstoy",
-   "ru": "Лев Николаевич Толстой",
-   "uk": "Толстой Лев Миколайович"
-  },
-  "id": "Q147787",
-  "title": {
-   "en": "Anna Karenina",
-   "ru": "Анна Каренина",
-   "uk": "Анна Кареніна"
-  },
-  "year": 1877
- },
- {
-  "creator": {
-   "en": "Leo Tolstoy",
-   "ru": "Лев Николаевич Толстой",
-   "uk": "Толстой Лев Миколайович"
-  },
-  "id": "Q161531",
-  "title": {
-   "en": "War and Peace",
-   "ru": "Война и мир",
-   "uk": "Війна і мир"
-  },
-  "year": 1869
- },
- {
-  "creator": {
-   "en": "Fyodor Dostoyevsky",
-   "ru": "Фёдор Михайлович Достоевский",
-   "uk": "Достоєвський Федір Михайлович"
-  },
-  "id": "Q165318",
-  "title": {
-   "en": "Crime and Punishment",
-   "ru": "Преступление и наказание",
-   "uk": "Злочин і кара"
-  },
-  "year": 1866
- },
- {
-  "creator": {
-   "en": "Fyodor Dostoyevsky",
-   "ru": "Фёдор Михайлович Достоевский",
-   "uk": "Достоєвський Федір Михайлович"
-  },
-  "id": "Q183157",
-  "title": {
-   "en": "The Brothers Karamazov",
-   "ru": "Братья Карамазовы",
-   "uk": "Брати Карамазови"
-  },
-  "year": 1880
- },
- {
-  "creator": {
-   "en": "Gabriel García Márquez",
-   "ru": "Габриель Гарсиа Маркес",
-   "uk": "Ґабрієль Ґарсія Маркес"
-  },
-  "id": "Q178869",
-  "title": {
-   "en": "One Hundred Years of Solitude",
-   "ru": "Сто лет одиночества",
-   "uk": "Сто років самотності"
-  },
-  "year": 1967
- },
- {
-  "creator": {
-   "en": "Ernest Hemingway",
-   "ru": "Эрнест Хемингуэй",
-   "uk": "Ернест Гемінґвей"
-  },
-  "id": "Q26505",
-  "title": {
-   "en": "The Old Man and the Sea",
-   "ru": "Старик и море",
-   "uk": "Старий і море"
-  },
-  "year": 1952
- },
- {
-  "creator": {
-   "en": "Herman Melville",
-   "ru": "Герман Мелвилл",
-   "uk": "Герман Мелвілл"
-  },
-  "id": "Q174596",
-  "title": {
-   "en": "Moby-Dick",
-   "ru": "Моби Дик",
-   "uk": "Мобі Дік"
-  },
-  "year": 1851
+  "year": 1808
  },
  {
   "creator": {
@@ -211,17 +197,31 @@
  },
  {
   "creator": {
-   "en": "Alexandre Dumas",
-   "ru": "Александр Дюма",
-   "uk": "Александр Дюма"
+   "en": "Alexander Pushkin",
+   "ru": "Александр Сергеевич Пушкин",
+   "uk": "Пушкін Олександр Сергійович"
   },
-  "id": "Q140527",
+  "id": "Q50948",
   "title": {
-   "en": "The Three Musketeers",
-   "ru": "Три мушкетёра",
-   "uk": "Три мушкетери"
+   "en": "Eugene Onegin",
+   "ru": "Евгений Онегин",
+   "uk": "Євгеній Онєгін"
   },
-  "year": 1844
+  "year": 1825
+ },
+ {
+  "creator": {
+   "en": "Taras Shevchenko",
+   "ru": "Тарас Шевченко",
+   "uk": "Тарас Шевченко"
+  },
+  "id": "ark:kobzar",
+  "title": {
+   "en": "Kobzar",
+   "ru": "Кобзарь",
+   "uk": "Кобзар"
+  },
+  "year": 1840
  },
  {
   "creator": {
@@ -239,59 +239,45 @@
  },
  {
   "creator": {
-   "en": "Charles Dickens",
-   "ru": "Чарльз Диккенс",
-   "uk": "Чарлз Діккенс"
+   "en": "Lewis Carroll",
+   "ru": "Льюис Кэрролл",
+   "uk": "Льюїс Керрол"
   },
-  "id": "Q164974",
+  "id": "Q92640",
   "title": {
-   "en": "Oliver Twist",
-   "ru": "Приключения Оливера Твиста",
-   "uk": "Пригоди Олівера Твіста"
+   "en": "Alice's Adventures in Wonderland",
+   "ru": "Алиса в Стране чудес",
+   "uk": "Аліса у Дивокраї"
   },
-  "year": 1839
+  "year": 1865
  },
  {
   "creator": {
-   "en": "Franz Kafka",
-   "ru": "Франц Кафка",
-   "uk": "Франц Кафка"
+   "en": "Fyodor Dostoyevsky",
+   "ru": "Фёдор Михайлович Достоевский",
+   "uk": "Достоєвський Федір Михайлович"
   },
-  "id": "Q184222",
+  "id": "Q165318",
   "title": {
-   "en": "The Metamorphosis",
-   "ru": "Превращение",
-   "uk": "Перевтілення"
+   "en": "Crime and Punishment",
+   "ru": "Преступление и наказание",
+   "uk": "Злочин і кара"
   },
-  "year": 1915
+  "year": 1866
  },
  {
   "creator": {
-   "en": "F. Scott Fitzgerald",
-   "ru": "Фрэнсис Скотт Фицджеральд",
-   "uk": "Френсіс Скотт Фіцджеральд"
+   "en": "Leo Tolstoy",
+   "ru": "Лев Николаевич Толстой",
+   "uk": "Толстой Лев Миколайович"
   },
-  "id": "Q214371",
+  "id": "Q161531",
   "title": {
-   "en": "The Great Gatsby",
-   "ru": "Великий Гэтсби",
-   "uk": "Великий Гетсбі"
+   "en": "War and Peace",
+   "ru": "Война и мир",
+   "uk": "Війна і мир"
   },
-  "year": 1925
- },
- {
-  "creator": {
-   "en": "Charlotte Brontë",
-   "ru": "Шарлотта Бронте",
-   "uk": "Шарлотта Бронте"
-  },
-  "id": "Q182961",
-  "title": {
-   "en": "Jane Eyre",
-   "ru": "Джейн Эйр",
-   "uk": "Джейн Ейр"
-  },
-  "year": 1847
+  "year": 1869
  },
  {
   "creator": {
@@ -309,44 +295,58 @@
  },
  {
   "creator": {
-   "en": "Oscar Wilde",
-   "ru": "Оскар Уайльд",
-   "uk": "Оскар Вайлд"
+   "en": "Antoine de Saint-Exupéry",
+   "ru": "Антуан де Сент-Экзюпери",
+   "uk": "Антуан де Сент-Екзюпері"
   },
-  "id": "Q82464",
+  "id": "Q25338",
   "title": {
-   "en": "The Picture of Dorian Gray",
-   "ru": "Портрет Дориана Грея",
-   "uk": "Портрет Доріана Грея"
+   "en": "The Little Prince",
+   "ru": "Маленький принц",
+   "uk": "Маленький принц"
   },
-  "year": 1890
+  "year": 1943
  },
  {
   "creator": {
-   "en": "Mikhail Bulgakov",
-   "ru": "Михаил Афанасьевич Булгаков",
-   "uk": "Михайло Булгаков"
+   "en": "George Orwell",
+   "ru": "Джордж Оруэлл",
+   "uk": "Джордж Орвелл"
   },
-  "id": "Q188538",
+  "id": "Q208460",
   "title": {
-   "en": "The Master and Margarita",
-   "ru": "Мастер и Маргарита",
-   "uk": "Майстер і Маргарита"
+   "en": "Nineteen Eighty-Four",
+   "ru": "1984",
+   "uk": "1984"
   },
-  "year": 1928
+  "year": 1949
  },
  {
   "creator": {
-   "en": "Alexander Pushkin",
-   "ru": "Александр Сергеевич Пушкин",
-   "uk": "Пушкін Олександр Сергійович"
+   "en": "Chinua Achebe",
+   "ru": "Чинуа Ачебе",
+   "uk": "Чинуа Ачебе"
   },
-  "id": "Q50948",
+  "id": "ark:things-fall-apart",
   "title": {
-   "en": "Eugene Onegin",
-   "ru": "Евгений Онегин",
-   "uk": "Євгеній Онєгін"
+   "en": "Things Fall Apart",
+   "ru": "И пришло разрушение",
+   "uk": "Усе розпадається"
   },
-  "year": 1825
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Gabriel García Márquez",
+   "ru": "Габриель Гарсиа Маркес",
+   "uk": "Ґабрієль Ґарсія Маркес"
+  },
+  "id": "Q178869",
+  "title": {
+   "en": "One Hundred Years of Solitude",
+   "ru": "Сто лет одиночества",
+   "uk": "Сто років самотності"
+  },
+  "year": 1967
  }
 ]

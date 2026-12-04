@@ -1,26 +1,224 @@
 {
- "_comment": "Окончательный состав «Списков» (D-006). Порядок = порядок на экране. Утверждает Di-kairos. Правки title/creator перекрывают данные источника.",
+ "_comment": "«Цифровой ковчег» (D-007): культура всех эпох и континентов для тех, кто останется без интернета. По 25, от древнего к новому, одно произведение на автора. Порядок = порядок на экране. Утверждает Di-kairos. id: QID Wikidata, openopus:<id> или ark:<slug> (вне Wikidata). Ручные title/creator/year перекрывают данные источника.",
  "music": [
   {
+   "id": "ark:tsuru-no-sugomori",
+   "title": {
+    "en": "Tsuru no Sugomori (Cranes in Their Nest)",
+    "ru": "Цуру-но сугомори (Журавли в гнезде)",
+    "uk": "Цуру-но суґоморі (Журавлі в гнізді)"
+   },
+   "creator": {
+    "en": "Japanese shakuhachi flute, Gorō Yamaguchi",
+    "ru": "Японская флейта сякухати, Горо Ямагути",
+    "uk": "Японська флейта сякухаті, Ґоро Ямаґуті"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:liu-shui",
+   "title": {
+    "en": "Flowing Streams (Liu Shui)",
+    "ru": "Текущие воды (Лю шуй)",
+    "uk": "Плинні води (Лю шуй)"
+   },
+   "creator": {
+    "en": "Chinese guqin, Guan Pinghu",
+    "ru": "Китайский цинь, Гуань Пинху",
+    "uk": "Китайський цінь, Ґуань Пінху"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:puspawarna",
+   "title": {
+    "en": "Puspawarna (Kinds of Flowers)",
+    "ru": "Пуспаварна (Виды цветов)",
+    "uk": "Пуспаварна (Види квітів)"
+   },
+   "creator": {
+    "en": "Javanese court gamelan",
+    "ru": "Яванский придворный гамелан",
+    "uk": "Яванський придворний гамелан"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:chakrulo",
+   "title": {
+    "en": "Chakrulo",
+    "ru": "Чакруло",
+    "uk": "Чакруло"
+   },
+   "creator": {
+    "en": "Georgian polyphonic choir",
+    "ru": "Грузинское многоголосие",
+    "uk": "Грузинське багатоголосся"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:mugham",
+   "title": {
+    "en": "Mugham",
+    "ru": "Мугам",
+    "uk": "Мугам"
+   },
+   "creator": {
+    "en": "Azerbaijani tradition, Kamil Jalilov",
+    "ru": "Азербайджанская традиция, Камиль Джалилов",
+    "uk": "Азербайджанська традиція, Каміль Джалілов"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:dark-was-the-night",
+   "title": {
+    "en": "Dark Was the Night, Cold Was the Ground",
+    "ru": "Dark Was the Night, Cold Was the Ground",
+    "uk": "Dark Was the Night, Cold Was the Ground"
+   },
+   "creator": {
+    "en": "Blind Willie Johnson",
+    "ru": "Блайнд Вилли Джонсон",
+    "uk": "Блайнд Віллі Джонсон"
+   },
+   "year": 1927
+  },
+  {
+   "id": "ark:west-end-blues",
+   "title": {
+    "en": "West End Blues",
+    "ru": "West End Blues",
+    "uk": "West End Blues"
+   },
+   "creator": {
+    "en": "Louis Armstrong",
+    "ru": "Луи Армстронг",
+    "uk": "Луї Армстронг"
+   },
+   "year": 1928
+  },
+  {
+   "id": "ark:strange-fruit",
+   "title": {
+    "en": "Strange Fruit",
+    "ru": "Strange Fruit",
+    "uk": "Strange Fruit"
+   },
+   "creator": {
+    "en": "Billie Holiday",
+    "ru": "Билли Холидей",
+    "uk": "Біллі Голідей"
+   },
+   "year": 1939
+  },
+  {
+   "id": "ark:barco-negro",
+   "title": {
+    "en": "Barco Negro",
+    "ru": "Barco Negro",
+    "uk": "Barco Negro"
+   },
+   "creator": {
+    "en": "Amália Rodrigues",
+    "ru": "Амалия Родригеш",
+    "uk": "Амалія Родріґеш"
+   },
+   "year": 1955
+  },
+  {
+   "id": "ark:three-ragas",
+   "title": {
+    "en": "Three Ragas",
+    "ru": "Three Ragas",
+    "uk": "Three Ragas"
+   },
+   "creator": {
+    "en": "Ravi Shankar",
+    "ru": "Рави Шанкар",
+    "uk": "Раві Шанкар"
+   },
+   "year": 1956
+  },
+  {
+   "id": "ark:johnny-b-goode",
+   "title": {
+    "en": "Johnny B. Goode",
+    "ru": "Johnny B. Goode",
+    "uk": "Johnny B. Goode"
+   },
+   "creator": {
+    "en": "Chuck Berry",
+    "ru": "Чак Берри",
+    "uk": "Чак Беррі"
+   },
+   "year": 1958
+  },
+  {
+   "id": "Q283221"
+  },
+  {
+   "id": "ark:adios-nonino",
+   "title": {
+    "en": "Adiós Nonino",
+    "ru": "Adiós Nonino",
+    "uk": "Adiós Nonino"
+   },
+   "creator": {
+    "en": "Astor Piazzolla",
+    "ru": "Астор Пьяццолла",
+    "uk": "Астор П'яццолла"
+   },
+   "year": 1959
+  },
+  {
+   "id": "ark:enta-omri",
+   "title": {
+    "en": "Enta Omri (You Are My Life)",
+    "ru": "Энта Омри (Ты — моя жизнь)",
+    "uk": "Ента Омрі (Ти — моє життя)"
+   },
+   "creator": {
+    "en": "Umm Kulthum",
+    "ru": "Умм Кульсум",
+    "uk": "Умм Кульсум"
+   },
+   "year": 1964
+  },
+  {
+   "id": "ark:getz-gilberto",
+   "title": {
+    "en": "Getz/Gilberto",
+    "ru": "Getz/Gilberto",
+    "uk": "Getz/Gilberto"
+   },
+   "creator": {
+    "en": "Stan Getz, João Gilberto",
+    "ru": "Стэн Гетц, Жуан Жилберту",
+    "uk": "Стен Ґетц, Жуан Жілберту"
+   },
+   "year": 1964
+  },
+  {
+   "id": "ark:a-love-supreme",
+   "title": {
+    "en": "A Love Supreme",
+    "ru": "A Love Supreme",
+    "uk": "A Love Supreme"
+   },
+   "creator": {
+    "en": "John Coltrane",
+    "ru": "Джон Колтрейн",
+    "uk": "Джон Колтрейн"
+   },
+   "year": 1965
+  },
+  {
+   "id": "Q217211"
+  },
+  {
    "id": "Q169226"
-  },
-  {
-   "id": "Q193477"
-  },
-  {
-   "id": "Q44320"
-  },
-  {
-   "id": "Q150901"
-  },
-  {
-   "id": "Q17444"
-  },
-  {
-   "id": "Q187507"
-  },
-  {
-   "id": "Q201949"
   },
   {
    "id": "Q901648",
@@ -37,126 +235,138 @@
    "year": 1971
   },
   {
-   "id": "Q201940",
-   "creator": {
-    "en": "Led Zeppelin",
-    "ru": "Led Zeppelin",
-    "uk": "Led Zeppelin"
-   }
+   "id": "Q150901"
   },
   {
-   "id": "Q202996"
-  },
-  {
-   "id": "Q212863"
-  },
-  {
-   "id": "Q155715"
-  },
-  {
-   "id": "Q155169"
-  },
-  {
-   "id": "Q270690"
-  },
-  {
-   "id": "Q152873"
-  },
-  {
-   "id": "Q695405",
+   "id": "ark:zombie",
    "title": {
-    "en": "Rumours",
-    "ru": "Rumours",
-    "uk": "Rumours"
+    "en": "Zombie",
+    "ru": "Zombie",
+    "uk": "Zombie"
    },
    "creator": {
-    "en": "Fleetwood Mac",
-    "ru": "Fleetwood Mac",
-    "uk": "Fleetwood Mac"
-   },
-   "year": 1977
-  },
-  {
-   "id": "Q845040",
-   "title": {
-    "en": "Songs in the Key of Life",
-    "ru": "Songs in the Key of Life",
-    "uk": "Songs in the Key of Life"
-   },
-   "creator": {
-    "en": "Stevie Wonder",
-    "ru": "Стиви Уандер",
-    "uk": "Стіві Вандер"
+    "en": "Fela Kuti & Africa 70",
+    "ru": "Фела Кути и Africa 70",
+    "uk": "Фела Куті і Africa 70"
    },
    "year": 1976
   },
   {
-   "id": "Q271787"
-  },
-  {
-   "id": "Q283221"
-  },
-  {
-   "id": "Q217211"
-  },
-  {
-   "id": "Q156670"
-  },
-  {
-   "id": "Q682846",
-   "creator": {
-    "en": "David Bowie",
-    "ru": "Дэвид Боуи",
-    "uk": "Девід Бові"
-   }
-  },
-  {
-   "id": "Q217248"
-  },
-  {
-   "id": "Q173643"
-  },
-  {
-   "id": "Q253004",
+   "id": "ark:trans-europe-express",
    "title": {
-    "en": "Purple Rain",
-    "ru": "Purple Rain",
-    "uk": "Purple Rain"
+    "en": "Trans-Europe Express",
+    "ru": "Trans-Europe Express",
+    "uk": "Trans-Europe Express"
    },
    "creator": {
-    "en": "Prince and the Revolution",
-    "ru": "Принс и The Revolution",
-    "uk": "Прінс і The Revolution"
+    "en": "Kraftwerk",
+    "ru": "Kraftwerk",
+    "uk": "Kraftwerk"
    },
-   "year": 1984
+   "year": 1977
+  },
+  {
+   "id": "ark:exodus",
+   "title": {
+    "en": "Exodus",
+    "ru": "Exodus",
+    "uk": "Exodus"
+   },
+   "creator": {
+    "en": "Bob Marley & The Wailers",
+    "ru": "Боб Марли и The Wailers",
+    "uk": "Боб Марлі і The Wailers"
+   },
+   "year": 1977
+  },
+  {
+   "id": "ark:the-message",
+   "title": {
+    "en": "The Message",
+    "ru": "The Message",
+    "uk": "The Message"
+   },
+   "creator": {
+    "en": "Grandmaster Flash and the Furious Five",
+    "ru": "Grandmaster Flash and the Furious Five",
+    "uk": "Grandmaster Flash and the Furious Five"
+   },
+   "year": 1982
+  },
+  {
+   "id": "Q44320"
   }
  ],
  "classical": [
   {
-   "id": "openopus:28101",
+   "id": "ark:gregorian-chant",
    "title": {
-    "en": "Toccata and Fugue in D minor, BWV 565",
-    "ru": "Токката и фуга ре минор, BWV 565",
-    "uk": "Токата і фуга ре мінор, BWV 565"
+    "en": "Gregorian chant",
+    "ru": "Григорианский хорал",
+    "uk": "Григоріанський хорал"
    },
    "creator": {
-    "en": "Johann Sebastian Bach",
-    "ru": "Иоганн Себастьян Бах",
-    "uk": "Йоганн Себастьян Бах"
-   }
+    "en": "Medieval church singing",
+    "ru": "Средневековое церковное пение",
+    "uk": "Середньовічний церковний спів"
+   },
+   "year": null
   },
   {
-   "id": "openopus:9688",
+   "id": "ark:ordo-virtutum",
    "title": {
-    "en": "Brandenburg Concerto No. 3 in G major, BWV 1048",
-    "ru": "Бранденбургский концерт № 3 соль мажор, BWV 1048",
-    "uk": "Бранденбурзький концерт № 3 соль мажор, BWV 1048"
+    "en": "Ordo Virtutum",
+    "ru": "Ordo Virtutum (Действо о добродетелях)",
+    "uk": "Ordo Virtutum (Дійство про чесноти)"
+   },
+   "creator": {
+    "en": "Hildegard of Bingen",
+    "ru": "Хильдегарда Бингенская",
+    "uk": "Гільдеґарда Бінґенська"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:missa-papae-marcelli",
+   "title": {
+    "en": "Missa Papae Marcelli",
+    "ru": "Месса папы Марцелла",
+    "uk": "Меса папи Марцелла"
+   },
+   "creator": {
+    "en": "Giovanni Pierluigi da Palestrina",
+    "ru": "Джованни Пьерлуиджи да Палестрина",
+    "uk": "Джованні П'єрлуїджі да Палестрина"
+   },
+   "year": 1567
+  },
+  {
+   "id": "ark:lorfeo",
+   "title": {
+    "en": "L'Orfeo",
+    "ru": "Орфей",
+    "uk": "Орфей"
+   },
+   "creator": {
+    "en": "Claudio Monteverdi",
+    "ru": "Клаудио Монтеверди",
+    "uk": "Клаудіо Монтеверді"
+   },
+   "year": 1607
+  },
+  {
+   "id": "openopus:9664",
+   "title": {
+    "en": "Brandenburg Concerto No. 2 in F major, BWV 1047",
+    "ru": "Бранденбургский концерт № 2 фа мажор, BWV 1047",
+    "uk": "Бранденбурзький концерт № 2 фа мажор, BWV 1047"
    },
    "creator": {
     "en": "Johann Sebastian Bach",
     "ru": "Иоганн Себастьян Бах",
     "uk": "Йоганн Себастьян Бах"
-   }
+   },
+   "year": 1721
   },
   {
    "id": "openopus:28102",
@@ -169,7 +379,8 @@
     "en": "Antonio Vivaldi",
     "ru": "Антонио Вивальди",
     "uk": "Антоніо Вівальді"
-   }
+   },
+   "year": 1725
   },
   {
    "id": "openopus:28083",
@@ -182,85 +393,22 @@
     "en": "George Frideric Handel",
     "ru": "Георг Фридрих Гендель",
     "uk": "Георг Фрідріх Гендель"
-   }
-  },
-  {
-   "id": "openopus:25919",
-   "title": {
-    "en": "Symphony No. 94 in G major, “Surprise”",
-    "ru": "Симфония № 94 соль мажор «Сюрприз»",
-    "uk": "Симфонія № 94 соль мажор «Сюрприз»"
    },
-   "creator": {
-    "en": "Franz Joseph Haydn",
-    "ru": "Йозеф Гайдн",
-    "uk": "Йозеф Гайдн"
-   }
+   "year": 1742
   },
   {
-   "id": "openopus:23610",
+   "id": "openopus:23566",
    "title": {
-    "en": "Eine kleine Nachtmusik, K. 525",
-    "ru": "Маленькая ночная серенада, K. 525",
-    "uk": "Маленька нічна серенада, K. 525"
+    "en": "The Magic Flute, K. 620",
+    "ru": "Волшебная флейта, K. 620",
+    "uk": "Чарівна флейта, K. 620"
    },
    "creator": {
     "en": "Wolfgang Amadeus Mozart",
     "ru": "Вольфганг Амадей Моцарт",
     "uk": "Вольфганг Амадей Моцарт"
-   }
-  },
-  {
-   "id": "openopus:23646",
-   "title": {
-    "en": "Requiem in D minor, K. 626",
-    "ru": "Реквием ре минор, K. 626",
-    "uk": "Реквієм ре мінор, K. 626"
    },
-   "creator": {
-    "en": "Wolfgang Amadeus Mozart",
-    "ru": "Вольфганг Амадей Моцарт",
-    "uk": "Вольфганг Амадей Моцарт"
-   }
-  },
-  {
-   "id": "openopus:16406",
-   "title": {
-    "en": "Symphony No. 5 in C minor, Op. 67",
-    "ru": "Симфония № 5 до минор, op. 67",
-    "uk": "Симфонія № 5 до мінор, op. 67"
-   },
-   "creator": {
-    "en": "Ludwig van Beethoven",
-    "ru": "Людвиг ван Бетховен",
-    "uk": "Людвіг ван Бетховен"
-   }
-  },
-  {
-   "id": "openopus:16238",
-   "title": {
-    "en": "Symphony No. 9 in D minor, Op. 125, “Choral”",
-    "ru": "Симфония № 9 ре минор, op. 125",
-    "uk": "Симфонія № 9 ре мінор, op. 125"
-   },
-   "creator": {
-    "en": "Ludwig van Beethoven",
-    "ru": "Людвиг ван Бетховен",
-    "uk": "Людвіг ван Бетховен"
-   }
-  },
-  {
-   "id": "openopus:16375",
-   "title": {
-    "en": "Piano Sonata No. 14, “Moonlight”",
-    "ru": "Соната для фортепиано № 14 «Лунная»",
-    "uk": "Соната для фортепіано № 14 «Місячна»"
-   },
-   "creator": {
-    "en": "Ludwig van Beethoven",
-    "ru": "Людвиг ван Бетховен",
-    "uk": "Людвіг ван Бетховен"
-   }
+   "year": 1791
   },
   {
    "id": "openopus:20766",
@@ -273,7 +421,22 @@
     "en": "Franz Schubert",
     "ru": "Франц Шуберт",
     "uk": "Франц Шуберт"
-   }
+   },
+   "year": 1822
+  },
+  {
+   "id": "openopus:16238",
+   "title": {
+    "en": "Symphony No. 9 in D minor, Op. 125, “Choral”",
+    "ru": "Симфония № 9 ре минор, op. 125",
+    "uk": "Симфонія № 9 ре мінор, op. 125"
+   },
+   "creator": {
+    "en": "Ludwig van Beethoven",
+    "ru": "Людвиг ван Бетховен",
+    "uk": "Людвіг ван Бетховен"
+   },
+   "year": 1824
   },
   {
    "id": "openopus:17109",
@@ -286,20 +449,92 @@
     "en": "Frédéric Chopin",
     "ru": "Фредерик Шопен",
     "uk": "Фридерик Шопен"
-   }
+   },
+   "year": 1832
   },
   {
-   "id": "openopus:16609",
+   "id": "openopus:2678",
    "title": {
-    "en": "Violin Concerto in E minor, Op. 64",
-    "ru": "Концерт для скрипки ми минор, op. 64",
-    "uk": "Концерт для скрипки мі мінор, op. 64"
+    "en": "La traviata",
+    "ru": "Травиата",
+    "uk": "Травіата"
    },
    "creator": {
-    "en": "Felix Mendelssohn",
-    "ru": "Феликс Мендельсон",
-    "uk": "Фелікс Мендельсон"
-   }
+    "en": "Giuseppe Verdi",
+    "ru": "Джузеппе Верди",
+    "uk": "Джузеппе Верді"
+   },
+   "year": 1853
+  },
+  {
+   "id": "openopus:15735",
+   "title": {
+    "en": "Die Walküre",
+    "ru": "Валькирия",
+    "uk": "Валькірія"
+   },
+   "creator": {
+    "en": "Richard Wagner",
+    "ru": "Рихард Вагнер",
+    "uk": "Ріхард Вагнер"
+   },
+   "year": 1870
+  },
+  {
+   "id": "ark:pictures-exhibition",
+   "title": {
+    "en": "Pictures at an Exhibition",
+    "ru": "Картинки с выставки",
+    "uk": "Картинки з виставки"
+   },
+   "creator": {
+    "en": "Modest Mussorgsky",
+    "ru": "Модест Мусоргский",
+    "uk": "Модест Мусоргський"
+   },
+   "year": 1874
+  },
+  {
+   "id": "openopus:7525",
+   "title": {
+    "en": "Swan Lake",
+    "ru": "Лебединое озеро",
+    "uk": "Лебедине озеро"
+   },
+   "creator": {
+    "en": "Pyotr Ilyich Tchaikovsky",
+    "ru": "Пётр Ильич Чайковский",
+    "uk": "Петро Ілліч Чайковський"
+   },
+   "year": 1877
+  },
+  {
+   "id": "openopus:22368",
+   "title": {
+    "en": "Symphony No. 9 in E minor, “From the New World”",
+    "ru": "Симфония № 9 ми минор «Из Нового Света»",
+    "uk": "Симфонія № 9 мі мінор «З Нового світу»"
+   },
+   "creator": {
+    "en": "Antonín Dvořák",
+    "ru": "Антонин Дворжак",
+    "uk": "Антонін Дворжак"
+   },
+   "year": 1893
+  },
+  {
+   "id": "openopus:13215",
+   "title": {
+    "en": "Prelude to the Afternoon of a Faun",
+    "ru": "Прелюдия «Послеполуденный отдых фавна»",
+    "uk": "Прелюдія «Пообідній відпочинок фавна»"
+   },
+   "creator": {
+    "en": "Claude Debussy",
+    "ru": "Клод Дебюсси",
+    "uk": "Клод Дебюссі"
+   },
+   "year": 1894
   },
   {
    "id": "Q210224",
@@ -313,138 +548,7 @@
     "ru": "Сергей Рахманинов",
     "uk": "Сергій Рахманінов"
    },
-   "year": null
-  },
-  {
-   "id": "openopus:7680",
-   "title": {
-    "en": "Hungarian Dances",
-    "ru": "Венгерские танцы",
-    "uk": "Угорські танці"
-   },
-   "creator": {
-    "en": "Johannes Brahms",
-    "ru": "Иоганнес Брамс",
-    "uk": "Йоганнес Брамс"
-   }
-  },
-  {
-   "id": "openopus:18889",
-   "title": {
-    "en": "The Blue Danube, Op. 314",
-    "ru": "На прекрасном голубом Дунае, op. 314",
-    "uk": "На прекрасному блакитному Дунаї, op. 314"
-   },
-   "creator": {
-    "en": "Johann Strauss Jr",
-    "ru": "Иоганн Штраус (сын)",
-    "uk": "Йоганн Штраус (син)"
-   }
-  },
-  {
-   "id": "openopus:2678",
-   "title": {
-    "en": "La traviata",
-    "ru": "Травиата",
-    "uk": "Травіата"
-   },
-   "creator": {
-    "en": "Giuseppe Verdi",
-    "ru": "Джузеппе Верди",
-    "uk": "Джузеппе Верді"
-   }
-  },
-  {
-   "id": "openopus:15735",
-   "title": {
-    "en": "Die Walküre",
-    "ru": "Валькирия",
-    "uk": "Валькірія"
-   },
-   "creator": {
-    "en": "Richard Wagner",
-    "ru": "Рихард Вагнер",
-    "uk": "Ріхард Вагнер"
-   }
-  },
-  {
-   "id": "openopus:16525",
-   "title": {
-    "en": "La bohème",
-    "ru": "Богема",
-    "uk": "Богема"
-   },
-   "creator": {
-    "en": "Giacomo Puccini",
-    "ru": "Джакомо Пуччини",
-    "uk": "Джакомо Пуччіні"
-   }
-  },
-  {
-   "id": "openopus:7525",
-   "title": {
-    "en": "Swan Lake",
-    "ru": "Лебединое озеро",
-    "uk": "Лебедине озеро"
-   },
-   "creator": {
-    "en": "Pyotr Ilyich Tchaikovsky",
-    "ru": "Пётр Ильич Чайковский",
-    "uk": "Петро Ілліч Чайковський"
-   }
-  },
-  {
-   "id": "openopus:7640",
-   "title": {
-    "en": "Piano Concerto No. 1 in B-flat minor, Op. 23",
-    "ru": "Концерт для фортепиано № 1 си-бемоль минор, op. 23",
-    "uk": "Концерт для фортепіано № 1 сі-бемоль мінор, op. 23"
-   },
-   "creator": {
-    "en": "Pyotr Ilyich Tchaikovsky",
-    "ru": "Пётр Ильич Чайковский",
-    "uk": "Петро Ілліч Чайковський"
-   }
-  },
-  {
-   "id": "openopus:22368",
-   "title": {
-    "en": "Symphony No. 9 in E minor, “From the New World”",
-    "ru": "Симфония № 9 ми минор «Из Нового Света»",
-    "uk": "Симфонія № 9 мі мінор «З Нового світу»"
-   },
-   "creator": {
-    "en": "Antonín Dvořák",
-    "ru": "Антонин Дворжак",
-    "uk": "Антонін Дворжак"
-   }
-  },
-  {
-   "id": "Q346715",
-   "title": {
-    "en": "Adagio for Strings",
-    "ru": "Адажио для струнных",
-    "uk": "Адажіо для струнних"
-   },
-   "creator": {
-    "en": "Samuel Barber",
-    "ru": "Сэмюел Барбер",
-    "uk": "Семюел Барбер"
-   },
-   "year": null
-  },
-  {
-   "id": "openopus:5044",
-   "title": {
-    "en": "Boléro",
-    "ru": "Болеро",
-    "uk": "Болеро"
-   },
-   "creator": {
-    "en": "Maurice Ravel",
-    "ru": "Морис Равель",
-    "uk": "Моріс Равель"
-   }
+   "year": 1901
   },
   {
    "id": "openopus:22505",
@@ -457,51 +561,328 @@
     "en": "Igor Stravinsky",
     "ru": "Игорь Стравинский",
     "uk": "Ігор Стравінський"
-   }
+   },
+   "year": 1913
+  },
+  {
+   "id": "ark:shchedryk",
+   "title": {
+    "en": "Shchedryk (Carol of the Bells)",
+    "ru": "Щедрик",
+    "uk": "Щедрик"
+   },
+   "creator": {
+    "en": "Mykola Leontovych",
+    "ru": "Николай Леонтович",
+    "uk": "Микола Леонтович"
+   },
+   "year": 1916
+  },
+  {
+   "id": "openopus:15562",
+   "title": {
+    "en": "Rhapsody in Blue",
+    "ru": "Рапсодия в стиле блюз",
+    "uk": "Рапсодія в стилі блюз"
+   },
+   "creator": {
+    "en": "George Gershwin",
+    "ru": "Джордж Гершвин",
+    "uk": "Джордж Ґершвін"
+   },
+   "year": 1924
+  },
+  {
+   "id": "openopus:5044",
+   "title": {
+    "en": "Boléro",
+    "ru": "Болеро",
+    "uk": "Болеро"
+   },
+   "creator": {
+    "en": "Maurice Ravel",
+    "ru": "Морис Равель",
+    "uk": "Моріс Равель"
+   },
+   "year": 1928
+  },
+  {
+   "id": "ark:peter-wolf",
+   "title": {
+    "en": "Peter and the Wolf",
+    "ru": "Петя и волк",
+    "uk": "Петрик і вовк"
+   },
+   "creator": {
+    "en": "Sergei Prokofiev",
+    "ru": "Сергей Прокофьев",
+    "uk": "Сергій Прокоф'єв"
+   },
+   "year": 1936
+  },
+  {
+   "id": "ark:shostakovich-7",
+   "title": {
+    "en": "Symphony No. 7 “Leningrad”",
+    "ru": "Симфония № 7 «Ленинградская»",
+    "uk": "Симфонія № 7 «Ленінградська»"
+   },
+   "creator": {
+    "en": "Dmitri Shostakovich",
+    "ru": "Дмитрий Шостакович",
+    "uk": "Дмитро Шостакович"
+   },
+   "year": 1941
+  },
+  {
+   "id": "ark:spiegel-im-spiegel",
+   "title": {
+    "en": "Spiegel im Spiegel",
+    "ru": "Spiegel im Spiegel (Зеркало в зеркале)",
+    "uk": "Spiegel im Spiegel (Дзеркало в дзеркалі)"
+   },
+   "creator": {
+    "en": "Arvo Pärt",
+    "ru": "Арво Пярт",
+    "uk": "Арво Пярт"
+   },
+   "year": 1978
   }
  ],
  "films": [
   {
-   "id": "Q47703"
+   "id": "ark:arrival-train",
+   "title": {
+    "en": "The Arrival of a Train at La Ciotat",
+    "ru": "Прибытие поезда на вокзал Ла-Сьота",
+    "uk": "Прибуття потяга на вокзал Ла-Сьота"
+   },
+   "creator": {
+    "en": "Auguste and Louis Lumière",
+    "ru": "Огюст и Луи Люмьер",
+    "uk": "Оґюст і Луї Люм'єр"
+   },
+   "year": 1896
   },
   {
-   "id": "Q134773"
+   "id": "ark:trip-to-the-moon",
+   "title": {
+    "en": "A Trip to the Moon",
+    "ru": "Путешествие на Луну",
+    "uk": "Подорож на Місяць"
+   },
+   "creator": {
+    "en": "Georges Méliès",
+    "ru": "Жорж Мельес",
+    "uk": "Жорж Мельєс"
+   },
+   "year": 1902
   },
   {
-   "id": "Q483941"
+   "id": "ark:potemkin",
+   "title": {
+    "en": "Battleship Potemkin",
+    "ru": "Броненосец «Потёмкин»",
+    "uk": "Броненосець «Потьомкін»"
+   },
+   "creator": {
+    "en": "Sergei Eisenstein",
+    "ru": "Сергей Эйзенштейн",
+    "uk": "Сергій Ейзенштейн"
+   },
+   "year": 1925
   },
   {
-   "id": "Q91540"
+   "id": "ark:metropolis",
+   "title": {
+    "en": "Metropolis",
+    "ru": "Метрополис",
+    "uk": "Метрополіс"
+   },
+   "creator": {
+    "en": "Fritz Lang",
+    "ru": "Фриц Ланг",
+    "uk": "Фріц Ланг"
+   },
+   "year": 1927
   },
   {
-   "id": "Q83495"
+   "id": "ark:earth-dovzhenko",
+   "title": {
+    "en": "Earth",
+    "ru": "Земля",
+    "uk": "Земля"
+   },
+   "creator": {
+    "en": "Oleksandr Dovzhenko",
+    "ru": "Александр Довженко",
+    "uk": "Олександр Довженко"
+   },
+   "year": 1930
   },
   {
-   "id": "Q172241"
+   "id": "ark:modern-times",
+   "title": {
+    "en": "Modern Times",
+    "ru": "Новые времена",
+    "uk": "Нові часи"
+   },
+   "creator": {
+    "en": "Charlie Chaplin",
+    "ru": "Чарли Чаплин",
+    "uk": "Чарлі Чаплін"
+   },
+   "year": 1936
   },
   {
-   "id": "Q131074"
+   "id": "ark:snow-white",
+   "title": {
+    "en": "Snow White and the Seven Dwarfs",
+    "ru": "Белоснежка и семь гномов",
+    "uk": "Білосніжка і семеро гномів"
+   },
+   "creator": {
+    "en": "Walt Disney",
+    "ru": "Уолт Дисней",
+    "uk": "Волт Дісней"
+   },
+   "year": 1937
   },
   {
-   "id": "Q132689"
+   "id": "ark:wizard-of-oz",
+   "title": {
+    "en": "The Wizard of Oz",
+    "ru": "Волшебник страны Оз",
+    "uk": "Чарівник країни Оз"
+   },
+   "creator": {
+    "en": "Victor Fleming",
+    "ru": "Виктор Флеминг",
+    "uk": "Віктор Флемінг"
+   },
+   "year": 1939
   },
   {
-   "id": "Q13417189"
+   "id": "Q24815"
   },
   {
-   "id": "Q17738"
+   "id": "ark:bicycle-thieves",
+   "title": {
+    "en": "Bicycle Thieves",
+    "ru": "Похитители велосипедов",
+    "uk": "Викрадачі велосипедів"
+   },
+   "creator": {
+    "en": "Vittorio De Sica",
+    "ru": "Витторио Де Сика",
+    "uk": "Вітторіо Де Сіка"
+   },
+   "year": 1948
   },
   {
-   "id": "Q41483"
+   "id": "ark:tokyo-story",
+   "title": {
+    "en": "Tokyo Story",
+    "ru": "Токийская повесть",
+    "uk": "Токійська повість"
+   },
+   "creator": {
+    "en": "Yasujirō Ozu",
+    "ru": "Ясудзиро Одзу",
+    "uk": "Ясудзіро Одзу"
+   },
+   "year": 1953
   },
   {
-   "id": "Q2875"
+   "id": "Q189540"
+  },
+  {
+   "id": "ark:pather-panchali",
+   "title": {
+    "en": "Pather Panchali",
+    "ru": "Песнь дороги",
+    "uk": "Пісня дороги"
+   },
+   "creator": {
+    "en": "Satyajit Ray",
+    "ru": "Сатьяджит Рай",
+    "uk": "Сатьяджит Рай"
+   },
+   "year": 1955
+  },
+  {
+   "id": "ark:seventh-seal",
+   "title": {
+    "en": "The Seventh Seal",
+    "ru": "Седьмая печать",
+    "uk": "Сьома печать"
+   },
+   "creator": {
+    "en": "Ingmar Bergman",
+    "ru": "Ингмар Бергман",
+    "uk": "Інгмар Бергман"
+   },
+   "year": 1957
+  },
+  {
+   "id": "Q2345"
+  },
+  {
+   "id": "Q228186"
+  },
+  {
+   "id": "ark:8-and-a-half",
+   "title": {
+    "en": "8½",
+    "ru": "Восемь с половиной",
+    "uk": "Вісім з половиною"
+   },
+   "creator": {
+    "en": "Federico Fellini",
+    "ru": "Федерико Феллини",
+    "uk": "Федеріко Фелліні"
+   },
+   "year": 1963
+  },
+  {
+   "id": "ark:andrei-rublev",
+   "title": {
+    "en": "Andrei Rublev",
+    "ru": "Андрей Рублёв",
+    "uk": "Андрій Рубльов"
+   },
+   "creator": {
+    "en": "Andrei Tarkovsky",
+    "ru": "Андрей Тарковский",
+    "uk": "Андрій Тарковський"
+   },
+   "year": 1966
   },
   {
    "id": "Q103474"
   },
   {
-   "id": "Q61448040"
+   "id": "Q47703"
+  },
+  {
+   "id": "Q17738"
+  },
+  {
+   "id": "Q483941"
+  },
+  {
+   "id": "ark:toy-story",
+   "title": {
+    "en": "Toy Story",
+    "ru": "История игрушек",
+    "uk": "Історія іграшок"
+   },
+   "creator": {
+    "en": "John Lasseter",
+    "ru": "Джон Лассетер",
+    "uk": "Джон Лассетер"
+   },
+   "year": 1995
   },
   {
    "id": "Q155653",
@@ -518,111 +899,227 @@
    "year": 2001
   },
   {
-   "id": "Q189540"
-  },
-  {
-   "id": "Q19355"
-  },
-  {
-   "id": "Q228186"
-  },
-  {
-   "id": "Q24815"
-  },
-  {
-   "id": "Q109116"
-  },
-  {
-   "id": "Q2345"
-  },
-  {
-   "id": "Q171669"
-  },
-  {
-   "id": "Q190086"
-  },
-  {
-   "id": "Q167726"
-  },
-  {
-   "id": "Q44578"
+   "id": "Q131074"
   }
  ],
  "books": [
   {
-   "id": "Q480"
+   "id": "ark:gilgamesh",
+   "title": {
+    "en": "Epic of Gilgamesh",
+    "ru": "Эпос о Гильгамеше",
+    "uk": "Епос про Гільгамеша"
+   },
+   "creator": {
+    "en": "Ancient Mesopotamia",
+    "ru": "Древняя Месопотамия",
+    "uk": "Стародавня Месопотамія"
+   },
+   "year": null
   },
   {
-   "id": "Q25338"
+   "id": "ark:odyssey",
+   "title": {
+    "en": "Odyssey",
+    "ru": "Одиссея",
+    "uk": "Одіссея"
+   },
+   "creator": {
+    "en": "Homer",
+    "ru": "Гомер",
+    "uk": "Гомер"
+   },
+   "year": null
   },
   {
-   "id": "Q212340"
+   "id": "ark:oedipus",
+   "title": {
+    "en": "Oedipus Rex",
+    "ru": "Царь Эдип",
+    "uk": "Цар Едіп"
+   },
+   "creator": {
+    "en": "Sophocles",
+    "ru": "Софокл",
+    "uk": "Софокл"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:tao-te-ching",
+   "title": {
+    "en": "Tao Te Ching",
+    "ru": "Дао дэ цзин",
+    "uk": "Дао де цзін"
+   },
+   "creator": {
+    "en": "Laozi",
+    "ru": "Лао-цзы",
+    "uk": "Лао-цзи"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:mahabharata",
+   "title": {
+    "en": "Mahabharata",
+    "ru": "Махабхарата",
+    "uk": "Магабгарата"
+   },
+   "creator": {
+    "en": "Vyasa (tradition)",
+    "ru": "Вьяса (предание)",
+    "uk": "В'яса (переказ)"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:1001-nights",
+   "title": {
+    "en": "One Thousand and One Nights",
+    "ru": "Тысяча и одна ночь",
+    "uk": "Тисяча і одна ніч"
+   },
+   "creator": {
+    "en": "Arabic folk tales",
+    "ru": "Арабские народные сказки",
+    "uk": "Арабські народні казки"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:genji",
+   "title": {
+    "en": "The Tale of Genji",
+    "ru": "Повесть о Гэндзи",
+    "uk": "Повість про Ґендзі"
+   },
+   "creator": {
+    "en": "Murasaki Shikibu",
+    "ru": "Мурасаки Сикибу",
+    "uk": "Мурасакі Сікібу"
+   },
+   "year": null
+  },
+  {
+   "id": "ark:divine-comedy",
+   "title": {
+    "en": "The Divine Comedy",
+    "ru": "Божественная комедия",
+    "uk": "Божественна комедія"
+   },
+   "creator": {
+    "en": "Dante Alighieri",
+    "ru": "Данте Алигьери",
+    "uk": "Данте Аліг'єрі"
+   },
+   "year": 1320
+  },
+  {
+   "id": "ark:journey-west",
+   "title": {
+    "en": "Journey to the West",
+    "ru": "Путешествие на Запад",
+    "uk": "Подорож на Захід"
+   },
+   "creator": {
+    "en": "Wu Cheng'en",
+    "ru": "У Чэнъэнь",
+    "uk": "У Ченьень"
+   },
+   "year": 1592
   },
   {
    "id": "Q41567"
   },
   {
-   "id": "Q208460"
+   "id": "Q480"
   },
   {
-   "id": "Q92640"
+   "id": "ark:robinson-crusoe",
+   "title": {
+    "en": "Robinson Crusoe",
+    "ru": "Робинзон Крузо",
+    "uk": "Робінзон Крузо"
+   },
+   "creator": {
+    "en": "Daniel Defoe",
+    "ru": "Даниэль Дефо",
+    "uk": "Данієль Дефо"
+   },
+   "year": 1719
   },
   {
-   "id": "Q74287"
-  },
-  {
-   "id": "Q147787"
-  },
-  {
-   "id": "Q161531"
-  },
-  {
-   "id": "Q165318"
-  },
-  {
-   "id": "Q183157"
-  },
-  {
-   "id": "Q178869"
-  },
-  {
-   "id": "Q26505"
-  },
-  {
-   "id": "Q174596"
+   "id": "ark:faust",
+   "title": {
+    "en": "Faust",
+    "ru": "Фауст",
+    "uk": "Фауст"
+   },
+   "creator": {
+    "en": "Johann Wolfgang von Goethe",
+    "ru": "Иоганн Вольфганг Гёте",
+    "uk": "Йоганн Вольфганг Гете"
+   },
+   "year": 1808
   },
   {
    "id": "Q170583"
   },
   {
-   "id": "Q140527"
+   "id": "Q50948"
+  },
+  {
+   "id": "ark:kobzar",
+   "title": {
+    "en": "Kobzar",
+    "ru": "Кобзарь",
+    "uk": "Кобзар"
+   },
+   "creator": {
+    "en": "Taras Shevchenko",
+    "ru": "Тарас Шевченко",
+    "uk": "Тарас Шевченко"
+   },
+   "year": 1840
   },
   {
    "id": "Q180736"
   },
   {
-   "id": "Q164974"
+   "id": "Q92640"
   },
   {
-   "id": "Q184222"
+   "id": "Q165318"
   },
   {
-   "id": "Q214371"
-  },
-  {
-   "id": "Q182961"
+   "id": "Q161531"
   },
   {
    "id": "Q215410"
   },
   {
-   "id": "Q82464"
+   "id": "Q25338"
   },
   {
-   "id": "Q188538"
+   "id": "Q208460"
   },
   {
-   "id": "Q50948"
+   "id": "ark:things-fall-apart",
+   "title": {
+    "en": "Things Fall Apart",
+    "ru": "И пришло разрушение",
+    "uk": "Усе розпадається"
+   },
+   "creator": {
+    "en": "Chinua Achebe",
+    "ru": "Чинуа Ачебе",
+    "uk": "Чинуа Ачебе"
+   },
+   "year": 1958
+  },
+  {
+   "id": "Q178869"
   }
  ]
 }

@@ -16,7 +16,7 @@ enum MediaList: String, CaseIterable, Identifiable {
 
     var title: LocalizedStringKey {
         switch self {
-        case .music: "Music"
+        case .music: "World Music"
         case .classical: "Classical"
         case .films: "Films"
         case .books: "Books"
