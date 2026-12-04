@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "bec2830"
-tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 8/8"
+head: "ab195a8"
+tests: "swift test KitCore 99/99; xcodebuild test OfflineKit 10/10 (+4 args)"
 last_session: 02
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -22,7 +22,7 @@ links:
 next_actions:
   - "S03: Pack 3 (экраны Mac) + Pack 4 (покупка) — docs/sessions/SESSION_03_KICKOFF.md"
   - "Ждёт Di-kairos: название (D-003 п. 6), вид экранов, граница бесплатного режима и цена, модели без фильтров (docs/PLAN.md §5)"
-  - "«Списки» — 1.1 (D-005), черновик в ветке pack2a-fixes"
+  - "«Списки» в 1.0 (D-006): состав 4×25 ждёт утверждения Di-kairos (tools/lists_pick.json)"
   - "Дедлайн выкладки Mac: 2026-12-13 (старт + 14)"
 ---
 
@@ -37,4 +37,4 @@ S01 (2026-11-29): Pack 0 закрыт — spike в песочнице подтв
 контракты KitCore и решения по остаткам Codex (D-004); кандидаты названия ждут выбора.
 S02 (2026-12-04): Pack 1 (KitCore) и 2b/2c в `main`, ревью загрузчика в Codex закрыто, `swift test` 98/98;
 «Списки» перенесены в 1.1 (D-005).
-HEAD `bec2830` (feat(app): Check screen with offline checklist and Save Plan as Markdown (full version)).
+HEAD `ab195a8` (feat(lists): Lists back in 1.0 — 4×25 curated from Wikidata and Open Opus, Lists screen (D-006)).
