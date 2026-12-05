@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "e5bddb8"
-tests: "swift test KitCore 98/98; xcodebuild test OfflineKit 11"
+head: "41602d9"
+tests: "swift test KitCore 98/98; xcodebuild test OfflineKit 13"
 last_session: 03
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -43,4 +43,5 @@ S03 (2026-12-04): Pack 3 — экраны Mac (Мой Mac, План, Загру�
 S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты на `StoreKit/OfflineKit.storekit`.
 Черновик листинга App Store по воронке (`store/listing-en.md`, два прохода Codex + research) ждёт Di-kairos.
 S04: исследование спроса с коллегами → D-009: приложение бесплатное целиком, покупка удалена.
-HEAD `e5bddb8` (feat: make the app free in full — remove the unlock.full purchase (D-009)).
+D-010: открытый код MIT, обмен коллекцией файлом, таблица CSV.
+HEAD `41602d9` (feat(lists): export and import the collection as a file, save the Ark as a CSV table; MIT license and public README (D-010)).
