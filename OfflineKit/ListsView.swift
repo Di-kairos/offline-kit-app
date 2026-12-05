@@ -1,5 +1,5 @@
 // «Списки» = «Цифровой ковчег» (SPEC §3, D-006, D-007, D-008): только названия и авторы, галочка «уже есть».
-// Источников скачивания нет. Данные — catalog/lists/*.json в бандле; свои позиции и PDF — в полной версии (D-008).
+// Источников скачивания нет. Данные — catalog/lists/*.json в бандле; свои позиции, PDF (D-008), обмен файлом (D-010).
 import SwiftUI
 import UniformTypeIdentifiers
 import KitCore
@@ -79,6 +79,60 @@ enum OwnItems {
     }
 }
 
+/// Коллекция файлом (D-010): свои позиции и галочки «уже есть» — чтобы передать на другой Mac или другому человеку.
+struct ArkCollection: Codable, Equatable {
+    static let format = "digital-ark-collection"
+    var format = ArkCollection.format
+    var version = 1
+    var own: [String: [MediaItem]]
+    var have: [String]
+
+    static func decode(_ data: Data) -> ArkCollection? {
+        guard let c = try? JSONDecoder().decode(ArkCollection.self, from: data), c.format == format else { return nil }
+        return c
+    }
+
+    func encoded() -> Data {
+        let e = JSONEncoder()
+        e.outputFormatting = [.prettyPrinted, .sortedKeys]
+        return (try? e.encode(self)) ?? Data()
+    }
+
+    /// Импорт добавляет, ничего не стирает: позиция с тем же id заменяется, новые — в конец; неизвестные списки
+    /// пропускаются. Возвращает сколько позиций и галочек прибавилось.
+    func merged(into own: [String: [MediaItem]], have: Set<String>)
+        -> (own: [String: [MediaItem]], have: Set<String>, added: Int, checked: Int) {
+        var out = own, added = 0
+        for list in MediaList.allCases {
+            for item in self.own[list.rawValue] ?? [] where item.id.hasPrefix("own:") && !item.title.en.isEmpty {
+                var mine = out[list.rawValue] ?? []
+                if let i = mine.firstIndex(where: { $0.id == item.id }) { mine[i] = item } else { mine.append(item); added += 1 }
+                out[list.rawValue] = mine
+            }
+        }
+        let newHave = have.union(self.have)
+        return (out, newHave, added, newHave.count - have.count)
+    }
+}
+
+/// Таблица ковчега (D-010) для Google Sheets, Numbers, Excel: без аккаунтов и соединений — файл CSV (RFC 4180).
+enum ArkCSV {
+    static func render(_ sections: [(MediaList, [MediaItem])], have: Set<String>) -> Data {
+        func cell(_ v: String) -> String {
+            v.contains(where: { ",\"\n\r".contains($0) }) ? "\"" + v.replacingOccurrences(of: "\"", with: "\"\"") + "\"" : v
+        }
+        var rows = [["List", "Title", "Creator", "Year", "Have", "Added by me"]]
+        for (list, items) in sections {
+            for i in items {
+                rows.append([list.rawValue, i.title.current, i.creator?.current ?? "", i.year.map(String.init) ?? "",
+                             have.contains(i.id) ? "yes" : "", i.id.hasPrefix("own:") ? "yes" : ""])
+            }
+        }
+        // BOM — чтобы Excel узнал UTF-8 (кириллица); Sheets и Numbers его пропускают.
+        return Data(("\u{FEFF}" + rows.map { $0.map(cell).joined(separator: ",") }.joined(separator: "\r\n") + "\r\n").utf8)
+    }
+}
+
 struct ListsView: View {
     @Environment(AppModel.self) private var model
     @State private var list: MediaList = .music
@@ -88,7 +142,9 @@ struct ListsView: View {
     /// Редактируемая своя позиция; новая — с пустым названием.
     @State private var editing: MediaItem?
     @State private var exporting = false
-    @State private var pdf = PDFFile(data: Data())
+    @State private var file = ExportFile(data: Data(), type: .pdf)
+    @State private var importing = false
+    @State private var note: String?
 
     var body: some View {
         let own = OwnItems.decode(ownData)
@@ -133,10 +189,27 @@ struct ListsView: View {
             }
             Section {
                 HStack {
-                    Text("All four lists on paper: works without a computer or electricity.")
+                    Text("All four lists on paper or as a table.")
                     Spacer()
+                    Button("Save as Table…") {
+                        file = ExportFile(data: ArkCSV.render(sections(own), have: have), type: .commaSeparatedText)
+                        exporting = true
+                    }
+                    .help("A CSV file for Google Sheets, Numbers or Excel")
                     Button("Save Ark as PDF…") { exportPDF(own: own, have: have) }
                 }
+            }
+            Section {
+                HStack {
+                    Text("Your titles and checkmarks as a file: move them to another Mac or share them.")
+                    Spacer()
+                    Button("Import…") { importing = true }
+                    Button("Export…") {
+                        file = ExportFile(data: ArkCollection(own: own, have: have.sorted()).encoded(), type: .json)
+                        exporting = true
+                    }
+                }
+                if let note { Text(note).foregroundStyle(.secondary) }
             }
         }
         .formStyle(.grouped)
@@ -144,8 +217,10 @@ struct ListsView: View {
         .sheet(item: $editing) { item in
             OwnItemSheet(item: item) { save($0, replacing: item.id) }
         }
-        .fileExporter(isPresented: $exporting, document: pdf, contentType: .pdf,
-                      defaultFilename: String(localized: "Digital Ark")) { _ in }
+        .fileExporter(isPresented: $exporting, document: file, contentType: file.type,
+                      defaultFilename: file.type == .json ? String(localized: "Digital Ark collection")
+                                                          : String(localized: "Digital Ark")) { _ in }
+        .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { importCollection($0) }
     }
 
     /// Добавить (`replacing` пустой), заменить или удалить (`new == nil`) свою позицию текущего списка.
@@ -161,10 +236,28 @@ struct ListsView: View {
         ownData = OwnItems.encode(all)
     }
 
+    private func sections(_ own: [String: [MediaItem]]) -> [(MediaList, [MediaItem])] {
+        MediaList.allCases.map { ($0, OwnItems.merged($0.load(), own[$0.rawValue] ?? [])) }
+    }
+
     private func exportPDF(own: [String: [MediaItem]], have: Set<String>) {
-        let sections = MediaList.allCases.map { ($0, OwnItems.merged($0.load(), own[$0.rawValue] ?? [])) }
-        pdf = PDFFile(data: ArkPDF.render(sections, have: have, date: .now))
+        file = ExportFile(data: ArkPDF.render(sections(own), have: have, date: .now), type: .pdf)
         exporting = true
+    }
+
+    private func importCollection(_ result: Result<URL, Error>) {
+        guard case .success(let url) = result else { return }
+        let scoped = url.startAccessingSecurityScopedResource()
+        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        guard let data = try? Data(contentsOf: url), let c = ArkCollection.decode(data) else {
+            note = String(localized: "This file isn't a Digital Ark collection.")
+            return
+        }
+        let have = Set(haveRaw.split(separator: "\n").map(String.init))
+        let r = c.merged(into: OwnItems.decode(ownData), have: have)
+        ownData = OwnItems.encode(r.own)
+        haveRaw = r.have.sorted().joined(separator: "\n")
+        note = String(localized: "Added \(r.added) titles and \(r.checked) checkmarks.")
     }
 
     private func subtitle(_ item: MediaItem) -> String? {
@@ -220,11 +313,14 @@ struct OwnItemSheet: View {
     }
 }
 
-/// Обёртка для `fileExporter`.
-struct PDFFile: FileDocument {
-    static let readableContentTypes: [UTType] = [.pdf]
+/// Обёртка для `fileExporter`: PDF, таблица CSV или JSON коллекции — один экспортёр на экран.
+struct ExportFile: FileDocument {
+    static let readableContentTypes: [UTType] = [.pdf, .json, .commaSeparatedText]
     var data: Data
-    init(data: Data) { self.data = data }
-    init(configuration: ReadConfiguration) throws { data = configuration.file.regularFileContents ?? Data() }
+    var type: UTType
+    init(data: Data, type: UTType) { self.data = data; self.type = type }
+    init(configuration: ReadConfiguration) throws {
+        data = configuration.file.regularFileContents ?? Data(); type = configuration.contentType
+    }
     func fileWrapper(configuration: WriteConfiguration) throws -> FileWrapper { FileWrapper(regularFileWithContents: data) }
 }
