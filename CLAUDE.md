@@ -21,7 +21,7 @@
 `02-experiments/offline-kit-app/PLAN.md`.
 **Контент:** публичный гайд Di-kairos `/Volumes/X10 Pro/projects/offline-kit/` (таблица «память → модель», `full-kit.md`,
 `kiwix.txt`) — первоисточник каталога.
-**Repo:** github.com/Di-kairos/offline-kit-app (private)
+**Repo:** github.com/Di-kairos/offline-kit-app (public, MIT — D-010)
 **Критерий успеха:** не деньги — приложение в App Store помогает людям собрать офлайн-набор (D-009). KILL по доходу
 отменён; денежный критерий niche-lab (D-023) к проекту не применяется.
 
