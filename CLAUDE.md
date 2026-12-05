@@ -16,14 +16,14 @@
 как у paranoid-tools). Точная формулировка и список соединений — `docs/SPEC.md` §7.
 **Списки медиа — только названия произведений**, без источников скачивания. Списки свои или из открытых данных
 (Wikidata, MusicBrainz — CC0); чужие подборки целиком не копируем.
-**Цена:** бесплатная загрузка + разовая покупка внутри (niche-lab D-023); граница и цена — `docs/SPEC.md` §8.
+**Цена:** бесплатно целиком, без покупок внутри — проект ради помощи людям (D-009, `docs/SPEC.md` §8).
 **Откуда:** niche-lab `/Volumes/X10 Pro/NEW PROJECTS/` — D-026, D-027, `01-directions/offline-kit.data/CHECK.md`,
 `02-experiments/offline-kit-app/PLAN.md`.
 **Контент:** публичный гайд Di-kairos `/Volumes/X10 Pro/projects/offline-kit/` (таблица «память → модель», `full-kit.md`,
 `kiwix.txt`) — первоисточник каталога.
 **Repo:** github.com/Di-kairos/offline-kit-app (private)
-**Критерий успеха:** proceeds ≥ $1 в App Store Connect за 30 дней с выхода. Нет — KILL, пост-мортем в niche-lab
-`02-experiments/offline-kit-app/RESULT.md`.
+**Критерий успеха:** не деньги — приложение в App Store помогает людям собрать офлайн-набор (D-009). KILL по доходу
+отменён; денежный критерий niche-lab (D-023) к проекту не применяется.
 
 ## 1. Stack
 

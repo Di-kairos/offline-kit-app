@@ -27,7 +27,6 @@ final class AppModel {
     /// ISO 639-3 языка системы; архивов на нём нет — планировщик берёт eng.
     var language = Locale.current.language.languageCode?.identifier(.alpha3) ?? "eng"
 
-    let purchases: any PurchaseStore
     let downloads: DownloadQueue
     private let scanner: HardwareScanning
     private let folders: FolderAccessStoring
@@ -35,13 +34,12 @@ final class AppModel {
     private let planner: Planning = RulePlanner()
 
     init(scanner: HardwareScanning = SysctlScanner(), folders: FolderAccessStoring = BookmarkFolderStore(),
-         catalogs: CatalogLoading = AppModel.defaultCatalogStore(), purchases: any PurchaseStore = StoreKitPurchaseStore(),
+         catalogs: CatalogLoading = AppModel.defaultCatalogStore(),
          downloads: DownloadQueue? = nil) {
         self.downloads = downloads ?? DownloadQueue(folders: folders)
         self.scanner = scanner
         self.folders = folders
         self.catalogs = catalogs
-        self.purchases = purchases
     }
 
     /// Встроенный каталог из бандла + last-good в Application Support (контейнер песочницы).
@@ -65,11 +63,10 @@ final class AppModel {
                                       liveSizes: [:], overrides: overrides))
     }
 
-    /// Что качаем по кнопке: бесплатно — один медицинский архив, с покупкой — все включённые (SPEC §8).
+    /// Что качаем по кнопке: все включённые архивы плана (SPEC §8: приложение бесплатное целиком).
     var archivesToDownload: [KiwixEntry] {
         guard case .success(let plan)? = plan else { return [] }
-        let included = plan.archives.filter { $0.status == .included }.map(\.entry)
-        return purchases.isUnlocked ? included : Array(included.filter { $0.category == .medicine }.prefix(1))
+        return plan.archives.filter { $0.status == .included }.map(\.entry)
     }
 
     /// Галочка архива: выключить включённый или вернуть выключенный.

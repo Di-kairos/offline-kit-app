@@ -90,14 +90,10 @@ struct ListsView: View {
     @State private var exporting = false
     @State private var pdf = PDFFile(data: Data())
 
-    /// Без покупки видна только начальная часть каждого списка (SPEC §8).
-    static let previewCount = 5
-
     var body: some View {
         let own = OwnItems.decode(ownData)
         let items = OwnItems.merged(list.load(), own[list.rawValue] ?? [])
         let have = Set(haveRaw.split(separator: "\n").map(String.init))
-        let unlocked = model.purchases.isUnlocked
         Form {
             Section {
                 Picker("List", selection: $list) {
@@ -109,7 +105,7 @@ struct ListsView: View {
                 Text(list.hint).foregroundStyle(.secondary)
             }
             Section {
-                ForEach(unlocked ? items : Array(items.prefix(Self.previewCount))) { item in
+                ForEach(items) { item in
                     Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { mark(item.id, $0, have) })) {
                         VStack(alignment: .leading, spacing: 2) {
                             if item.id.hasPrefix("own:") {
@@ -123,9 +119,8 @@ struct ListsView: View {
                         }
                     }
                     .toggleStyle(.checkbox)
-                    .disabled(!unlocked)
                     .contextMenu {
-                        if unlocked && item.id.hasPrefix("own:") {
+                        if item.id.hasPrefix("own:") {
                             Button("Edit…") { editing = item }
                             Button("Delete", role: .destructive) { save(nil, replacing: item.id) }
                         }
@@ -134,20 +129,14 @@ struct ListsView: View {
             } header: {
                 Text("Have \(items.filter { have.contains($0.id) }.count) of \(items.count)")
             } footer: {
-                if unlocked {
-                    Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
-                }
+                Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
             }
-            if unlocked {
-                Section {
-                    HStack {
-                        Text("All four lists on paper: works without a computer or electricity.")
-                        Spacer()
-                        Button("Save Ark as PDF…") { exportPDF(own: own, have: have) }
-                    }
+            Section {
+                HStack {
+                    Text("All four lists on paper: works without a computer or electricity.")
+                    Spacer()
+                    Button("Save Ark as PDF…") { exportPDF(own: own, have: have) }
                 }
-            } else {
-                UnlockSection()
             }
         }
         .formStyle(.grouped)

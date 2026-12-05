@@ -75,14 +75,13 @@ func offlineCatalogs() -> CatalogStore {
     #expect(try m.plan?.get().archives.first?.status == .included)
 }
 
-@MainActor @Test func freeModeDownloadsOnlyOneMedicalArchive() async throws {
-    let store = StubPurchaseStore()
-    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs(), purchases: store)
+@MainActor @Test func downloadButtonQueuesEveryIncludedArchive() async throws {
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs())
     m.load()
     m.manual = .init(memoryGB: 24, arch: .arm64, freeGB: 300)
     m.resetBudget()
     await m.loadCatalog()
-    #expect(m.archivesToDownload.map(\.category) == [.medicine])
-    _ = try await store.purchase()
-    #expect(m.archivesToDownload.count > 1)
+    let included = try #require(try m.plan?.get().archives.filter { $0.status == .included })
+    #expect(included.count > 1)
+    #expect(m.archivesToDownload.map(\.id) == included.map(\.entry.id))
 }

@@ -35,7 +35,7 @@ struct DownloadsView: View {
     }
 }
 
-/// Кнопка «Скачать»: бесплатно — медицинский архив, с покупкой — весь набор.
+/// Кнопка «Скачать»: весь набор из плана.
 struct DownloadKitButton: View {
     @Environment(AppModel.self) private var model
 
@@ -43,7 +43,7 @@ struct DownloadKitButton: View {
         let entries = model.archivesToDownload
         let pending = entries.filter { e in !model.downloads.items.contains { $0.entryID == e.id } }
         HStack {
-            Button(model.purchases.isUnlocked ? "Download the Kit" : "Download the Medical Archive") {
+            Button("Download the Kit") {
                 Task { await model.downloads.add(pending) }
             }
             .disabled(pending.isEmpty || model.downloads.isAdding)

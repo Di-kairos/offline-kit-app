@@ -10,7 +10,6 @@ struct OfflineKitApp: App {
             RootView()
                 .environment(model)
                 .task {
-                    await model.purchases.refresh()
                     model.load()
                     await model.loadCatalog()
                     await model.downloads.start()

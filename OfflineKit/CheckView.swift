@@ -1,4 +1,4 @@
-// «Проверка»: выключи Wi‑Fi и проверь три вещи; «Сохранить план» (SPEC §3). Только в полной версии (SPEC §8).
+// «Проверка»: выключи Wi‑Fi и проверь три вещи; «Сохранить план» (SPEC §3).
 import SwiftUI
 import KitCore
 
@@ -12,26 +12,22 @@ struct CheckView: View {
 
     var body: some View {
         Form {
-            if model.purchases.isUnlocked {
-                Section {
-                    Text("Turn off Wi‑Fi and check each item.")
-                    Toggle("An article opens in Kiwix", isOn: $kiwixOK).toggleStyle(.checkbox)
-                    Toggle("The AI model answers in LM Studio", isOn: $aiOK).toggleStyle(.checkbox)
-                    Toggle("A route builds in Organic Maps on the phone", isOn: $phoneOK).toggleStyle(.checkbox)
-                } footer: {
-                    if kiwixOK && aiOK && phoneOK {
-                        Label("The kit is ready", systemImage: "checkmark.seal.fill").font(.headline)
-                    }
+            Section {
+                Text("Turn off Wi‑Fi and check each item.")
+                Toggle("An article opens in Kiwix", isOn: $kiwixOK).toggleStyle(.checkbox)
+                Toggle("The AI model answers in LM Studio", isOn: $aiOK).toggleStyle(.checkbox)
+                Toggle("A route builds in Organic Maps on the phone", isOn: $phoneOK).toggleStyle(.checkbox)
+            } footer: {
+                if kiwixOK && aiOK && phoneOK {
+                    Label("The kit is ready", systemImage: "checkmark.seal.fill").font(.headline)
                 }
-                Section {
-                    HStack {
-                        Text("A copy of the plan as a text file: model, archives, links.")
-                        Spacer()
-                        Button("Save Plan…") { prepareExport() }.disabled(markdown == nil)
-                    }
+            }
+            Section {
+                HStack {
+                    Text("A copy of the plan as a text file: model, archives, links.")
+                    Spacer()
+                    Button("Save Plan…") { prepareExport() }.disabled(markdown == nil)
                 }
-            } else {
-                UnlockSection()
             }
         }
         .formStyle(.grouped)

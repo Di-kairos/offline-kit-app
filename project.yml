@@ -28,8 +28,6 @@ schemes:
         OfflineKit: all
     run:
       config: Debug
-      # Локальная покупка при запуске из Xcode (Pack 4); в сборку не попадает
-      storeKitConfiguration: StoreKit/OfflineKit.storekit
     test:
       config: Debug
       targets:
@@ -80,15 +78,11 @@ targets:
     platform: macOS
     sources:
       - path: OfflineKitTests
-      - path: StoreKit/OfflineKit.storekit
-        buildPhase: resources
     dependencies:
       - target: OfflineKit
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.dikairos.offlinekit.tests
-        # Заголовки StoreKitTest в SDK сами дают deprecation-предупреждения (macOS 15); приложение остаётся строгим
-        SWIFT_TREAT_WARNINGS_AS_ERRORS: NO
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/OfflineKit.app/Contents/MacOS/OfflineKit"
         BUNDLE_LOADER: "$(TEST_HOST)"

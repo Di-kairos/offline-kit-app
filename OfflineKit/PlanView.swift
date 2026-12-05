@@ -34,17 +34,12 @@ struct PlanView: View {
             } header: {
                 let included = plan.archives.filter { $0.status == .included }
                 Text("Knowledge · \(included.count) archives · \(formatBytes(included.reduce(0) { $0 + $1.sizeBytes }))")
-            } footer: {
-                if !model.purchases.isUnlocked {
-                    Text("Editing the plan comes with the full version.").foregroundStyle(.secondary)
-                }
             }
             Section("Phone") {
                 LinkRow(title: "Organic Maps — offline maps and routes", url: Links.organicMaps)
                 LinkRow(title: "Kiwix for iPhone — read the same archives", url: Links.kiwixIOS)
             }
             Section { DownloadKitButton() }
-            if !model.purchases.isUnlocked { UnlockSection() }
         }
         .formStyle(.grouped)
     }
@@ -159,7 +154,7 @@ private struct ArchiveRow: View {
     let archive: PlannedArchive
 
     var body: some View {
-        let editable = model.purchases.isUnlocked && (archive.status == .included || archive.status == .excludedByUser)
+        let editable = (archive.status == .included || archive.status == .excludedByUser)
         HStack {
             Toggle(isOn: Binding(get: { archive.status == .included }, set: { _ in model.toggle(archive) })) {
                 Text(archive.entry.title.current)
@@ -170,7 +165,7 @@ private struct ArchiveRow: View {
             switch archive.status {
             case .doesNotFit:
                 Text("doesn't fit").foregroundStyle(.secondary)
-                if let l = archive.lighterAlternative, model.purchases.isUnlocked {
+                if let l = archive.lighterAlternative {
                     Button(l.flavour == .nopic ? "Without pictures" : "Lighter") { model.useLighter(archive) }
                         .buttonStyle(.link)
                 }
@@ -232,50 +227,6 @@ private struct InstallSteps: View {
             Text(text)
             Spacer()
             trailing()
-        }
-    }
-}
-
-/// Блок покупки (SPEC §8): цена — только из StoreKit.
-struct UnlockSection: View {
-    @Environment(AppModel.self) private var model
-    @State private var busy = false
-    @State private var note: String?
-
-    var body: some View {
-        Section("Full version") {
-            Text("Choose the archives you want and download them in one queue. Edit and save your plan, run the offline Check, and add your own titles to the Digital Ark with a printable PDF.")
-            Text("One-time purchase. No subscription.").foregroundStyle(.secondary)
-            HStack {
-                Button(model.purchases.displayPrice.map { "Unlock for \($0)" } ?? String(localized: "Unlock")) {
-                    run { try await model.purchases.purchase() == .pending ? String(localized: "Waiting for approval. The full version unlocks once the purchase is approved.") : nil }
-                }
-                .buttonStyle(.borderedProminent)
-                // Цена не загрузилась — кнопка всё равно жива: purchase() повторит загрузку, сбой покажет строкой
-                .disabled(busy)
-                Button("Restore Purchases") {
-                    run {
-                        try await model.purchases.restore()
-                        return model.purchases.isUnlocked ? nil : String(localized: "No purchase found for this Apple Account.")
-                    }
-                }
-                .disabled(busy)
-            }
-            if let note { Text(note).foregroundStyle(.secondary) }
-        }
-    }
-
-    /// Отмена — не ошибка (молча); «ждёт одобрения» и сбой — строкой под кнопками.
-    private func run(_ action: @escaping @MainActor () async throws -> String?) {
-        busy = true
-        note = nil
-        Task {
-            do { note = try await action() } catch PurchaseError.productUnavailable {
-                note = String(localized: "The App Store is unavailable. Check the connection and try again.")
-            } catch {
-                note = String(localized: "The purchase didn't go through. Try again.")
-            }
-            busy = false
         }
     }
 }

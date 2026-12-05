@@ -14,11 +14,8 @@
 		56256692B90016FF0C5F0ABE /* PlanMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */; };
 		577E0A1489448C25CA47324D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0C2685AE6A17D5E8987ED1 /* RootView.swift */; };
 		5A86D5F92E34048FFD20A52B /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */; };
-		60B71B4A277FBFE079B7062E /* StoreKitPurchaseStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1C430C4F735EE500AF97E2 /* StoreKitPurchaseStore.swift */; };
 		69E0F88B04FAF17A4C6C5DDF /* PlanMarkdownTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */; };
 		788B4CE03C019F57C7039510 /* ListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF847F95E879F754705E0EA /* ListsView.swift */; };
-		856E020BEF45B3195870AE09 /* OfflineKit.storekit in Resources */ = {isa = PBXBuildFile; fileRef = F21E67A937B8DD8F0C61420C /* OfflineKit.storekit */; };
-		9F003BB92EA841BD611FAF4C /* PurchaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2271E771EB26AFF13F661786 /* PurchaseTests.swift */; };
 		A2281F6286CE4F30D7C50236 /* KitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CBC357751865251A2E950D1 /* KitCore */; };
 		BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */; };
 		C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */; };
@@ -41,7 +38,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		2271E771EB26AFF13F661786 /* PurchaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseTests.swift; sourceTree = "<group>"; };
 		22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanMarkdown.swift; sourceTree = "<group>"; };
 		37F61530C87AE15080320778 /* KitCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = KitCore; path = KitCore; sourceTree = SOURCE_ROOT; };
 		474F3B8DFFE7EDB912CADCE7 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
@@ -55,14 +51,12 @@
 		672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineKitApp.swift; sourceTree = "<group>"; };
 		743F965171B00FAB1D4BB104 /* OfflineKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OfflineKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B0C2685AE6A17D5E8987ED1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		8B1C430C4F735EE500AF97E2 /* StoreKitPurchaseStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitPurchaseStore.swift; sourceTree = "<group>"; };
 		9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
 		A042EC837954DD2FAF7FDB91 /* CheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckView.swift; sourceTree = "<group>"; };
 		AAF847F95E879F754705E0EA /* ListsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsView.swift; sourceTree = "<group>"; };
 		C07D43761EFBEEECEA6E58CF /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
 		D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMacView.swift; sourceTree = "<group>"; };
 		E141BA3CC01E2BFA686191CD /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
-		F21E67A937B8DD8F0C61420C /* OfflineKit.storekit */ = {isa = PBXFileReference; path = OfflineKit.storekit; sourceTree = "<group>"; };
 		FED0D48A668FF0367CCD08A7 /* OfflineKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -92,7 +86,6 @@
 				22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */,
 				C07D43761EFBEEECEA6E58CF /* PlanView.swift */,
 				8B0C2685AE6A17D5E8987ED1 /* RootView.swift */,
-				8B1C430C4F735EE500AF97E2 /* StoreKitPurchaseStore.swift */,
 			);
 			path = OfflineKit;
 			sourceTree = "<group>";
@@ -104,7 +97,6 @@
 				4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */,
 				5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */,
 				4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */,
-				2271E771EB26AFF13F661786 /* PurchaseTests.swift */,
 			);
 			path = OfflineKitTests;
 			sourceTree = "<group>";
@@ -116,7 +108,6 @@
 				1245A2B17410D93C2D4B9F13 /* OfflineKit */,
 				38BCAE3FAD83CE06537AE5BD /* OfflineKitTests */,
 				951EC27A70AB6883D9F94D8F /* Packages */,
-				F21537B924C0006B72B486EC /* StoreKit */,
 				9F8B579DA4FFB9F9CFBE4712 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -147,14 +138,6 @@
 			path = catalog;
 			sourceTree = "<group>";
 		};
-		F21537B924C0006B72B486EC /* StoreKit */ = {
-			isa = PBXGroup;
-			children = (
-				F21E67A937B8DD8F0C61420C /* OfflineKit.storekit */,
-			);
-			path = StoreKit;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -183,7 +166,6 @@
 			buildConfigurationList = 3BBC21789F86341B363585CD /* Build configuration list for PBXNativeTarget "OfflineKitTests" */;
 			buildPhases = (
 				B526014608FFCE625FAC4484 /* Sources */,
-				F78E1E0F88CED97D843F1278 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -249,14 +231,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F78E1E0F88CED97D843F1278 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				856E020BEF45B3195870AE09 /* OfflineKit.storekit in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -268,7 +242,6 @@
 				ED3A71B7D172FCF83639C949 /* DownloadQueueTests.swift in Sources */,
 				F8798C8323287C5EDD2FD7F6 /* ListsTests.swift in Sources */,
 				69E0F88B04FAF17A4C6C5DDF /* PlanMarkdownTests.swift in Sources */,
-				9F003BB92EA841BD611FAF4C /* PurchaseTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -287,7 +260,6 @@
 				56256692B90016FF0C5F0ABE /* PlanMarkdown.swift in Sources */,
 				02006F6D9B126DC8AE02427E /* PlanView.swift in Sources */,
 				577E0A1489448C25CA47324D /* RootView.swift in Sources */,
-				60B71B4A277FBFE079B7062E /* StoreKitPurchaseStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -333,7 +305,6 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.offlinekit.tests;
 				SDKROOT = macosx;
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OfflineKit.app/Contents/MacOS/OfflineKit";
 			};
 			name = Release;
@@ -351,7 +322,6 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.offlinekit.tests;
 				SDKROOT = macosx;
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OfflineKit.app/Contents/MacOS/OfflineKit";
 			};
 			name = Debug;
