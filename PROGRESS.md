@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "e7a7613"
+head: "7f363a3"
 tests: "swift test KitCore 98/98; xcodebuild test OfflineKit 13"
 last_session: 03
 last_reviewed: 2026-12-04
@@ -45,4 +45,4 @@ S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты н
 S04: исследование спроса с коллегами → D-009: приложение бесплатное целиком, покупка удалена.
 D-010: открытый код MIT, обмен коллекцией файлом, таблица CSV.
 Интерфейс ru/uk (String Catalog, 149 строк).
-HEAD `e7a7613` (feat(i18n): Russian and Ukrainian interface — String Catalog, 149 strings; memory size localized).
+HEAD `7f363a3` (feat(privacy): PrivacyInfo.xcprivacy — UserDefaults, disk space, file size via lstat; no tracking, no collected data (Pack 5)).
