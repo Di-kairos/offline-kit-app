@@ -148,3 +148,7 @@ private func tempDir() -> URL {
     #expect(c.models.count == 4 && c.models.allSatisfy { $0.tested == nil && !$0.gated })
     #expect(!c.kiwix.isEmpty)
 }
+
+@Test func extremeRankIsRejectedBeforePlannerSeesIt() throws {
+    expectMalformed(try patched("\"rank\": 1", "\"rank\": \(Int.min)"))
+}

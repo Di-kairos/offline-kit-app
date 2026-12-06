@@ -20,10 +20,10 @@ public struct CatalogStore: CatalogLoading {
         self.builtIn = builtIn
     }
 
-    /// Продакшн-сеть: только статус 200.
+    /// Продакшн-сеть: сессия метаданных, только статус 200.
     public static let urlSessionFetch: Fetch = { url in
-        let (data, response) = try await URLSession.shared.data(from: url)
-        guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
+        let (data, h) = try await NetworkPolicy.fetchMetadata(url)
+        guard h.statusCode == 200 else { throw URLError(.badServerResponse) }
         return data
     }
 
@@ -34,6 +34,11 @@ public struct CatalogStore: CatalogLoading {
             try? data.write(to: lastGoodFile, options: .atomic)
             return (catalog, .remote)
         }
+        return cached()
+    }
+
+    /// Без сети, сразу: last-good → встроенный. Экраны не ждут сеть (запрос каталога может висеть до таймаута).
+    public func cached() -> (Catalog, CatalogSource) {
         if let data = try? Data(contentsOf: lastGoodFile), let catalog = try? validate(data) {
             return (catalog, .lastGood)
         }

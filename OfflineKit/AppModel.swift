@@ -50,6 +50,7 @@ final class AppModel {
     }
 
     func loadCatalog() async {
+        if catalog == nil { catalog = catalogs.cached().0 }   // план сразу, без ожидания сети
         catalog = await catalogs.load().0
     }
 

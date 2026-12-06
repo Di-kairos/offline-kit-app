@@ -100,4 +100,6 @@ public enum CatalogSource: Sendable, Equatable { case remote, lastGood, builtIn 
 public protocol CatalogLoading: Sendable {
     /// Сеть → проверка → сохранение как последней исправной; сбой на любом шаге → lastGood → builtIn. Не бросает.
     func load() async -> (Catalog, CatalogSource)
+    /// Без сети: last-good → встроенный. Не бросает.
+    func cached() -> (Catalog, CatalogSource)
 }

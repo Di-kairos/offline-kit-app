@@ -74,7 +74,7 @@ public struct RulePlanner: Planning {
 
     /// Порядок «лучшая первой»: rank ↓, размер ↑, id ↑ (§4 п. 4).
     private static func better(_ a: ModelEntry, _ b: ModelEntry) -> Bool {
-        (-a.rank, a.sizeBytes, a.id) < (-b.rank, b.sizeBytes, b.id)
+        a.rank != b.rank ? a.rank > b.rank : (a.sizeBytes, a.id) < (b.sizeBytes, b.id)
     }
 
     private func pickModel(_ i: PlanInput, room: Bytes) -> ModelPick {

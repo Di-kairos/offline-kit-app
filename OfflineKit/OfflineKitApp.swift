@@ -11,8 +11,10 @@ struct OfflineKitApp: App {
                 .environment(model)
                 .task {
                     model.load()
+                    // Очередь не ждёт каталог: недокачанное продолжается и при зависшей сети.
+                    async let queue: Void = model.downloads.start()
                     await model.loadCatalog()
-                    await model.downloads.start()
+                    await queue
                 }
         }
         .defaultSize(width: 860, height: 620)

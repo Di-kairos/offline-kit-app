@@ -122,3 +122,31 @@ private final class Locked<T: Sendable>: @unchecked Sendable {
     await #expect(throws: KiwixError.noNetwork) { try await c.releases(name: "x") }
     await #expect(throws: KiwixError.noNetwork) { try await c.pin(entry(), taskID: UUID()) }
 }
+
+@Test func repeatingOPDSPageStopsInsteadOfLooping() async throws {
+    let calls = Locked(0)
+    let c = OPDSClient { url in
+        calls.mutate { $0 += 1 }
+        var xml = String(decoding: try fixture("opds_wikipedia_en_100.xml"), as: UTF8.self)
+        xml = xml.replacingOccurrences(of: #"<totalResults>1</totalResults>"#, with: "<totalResults>999999</totalResults>")
+        return (Data(xml.utf8), url)
+    }
+    let list = try await c.releases(name: "wikipedia_en_100")
+    #expect(list.count == 1)
+    #expect(calls.value == 2)   // вторая страница — та же, новых выпусков нет → стоп
+}
+
+@Test func truncatedOPDSIsRejected() async throws {
+    let data = try fixture("opds_wikipedia_en_100.xml")
+    let c = OPDSClient { url in (data.prefix(data.count * 2 / 3), url) }
+    await #expect(throws: KiwixError.noNetwork) { try await c.releases(name: "wikipedia_en_100") }
+}
+
+@Test func meta4WithTwoFilesIsRejected() async throws {
+    var xml = String(decoding: try fixture(meta4Name), as: UTF8.self)
+    let start = try #require(xml.range(of: "<file")), end = try #require(xml.range(of: "</file>"))
+    xml.insert(contentsOf: String(xml[start.lowerBound..<end.upperBound]), at: end.upperBound)
+    let doubled = Data(xml.utf8)
+    let c = OPDSClient { url in (doubled, url) }
+    await #expect(throws: KiwixError.meta4Invalid("expected one <file>, got 2")) { try await c.pin(entry(), taskID: UUID()) }
+}

@@ -13,23 +13,27 @@ public struct OPDSClient: KiwixResolving {
         self.fetch = fetch
     }
 
-    /// Продакшн-транспорт: URLSession; конечный адрес проверяет вызывающий.
+    /// Продакшн-транспорт: сессия метаданных (переходы проверяются до запроса, тело ограничено).
     public static let urlSessionFetch: KiwixFetch = { url in
-        let (data, resp) = try await URLSession.shared.data(from: url)
-        if let h = resp as? HTTPURLResponse, !(200..<300).contains(h.statusCode) { throw URLError(.badServerResponse) }
-        return (data, resp.url ?? url)
+        let (data, h) = try await NetworkPolicy.fetchMetadata(url)
+        guard (200..<300).contains(h.statusCode) else { throw URLError(.badServerResponse) }
+        return (data, h.url ?? url)
     }
 
     public func releases(name: String) async throws(KiwixError) -> [OPDSEntry] {
         var all: [OPDSEntry] = []
+        var seen = Set<URL>()
         var total = Int.max
-        while all.count < total {
+        // Защита от сервера, который врёт про totalResults или повторяет страницу: не больше 20 страниц,
+        // страница без новых выпусков завершает обход.
+        for _ in 0..<20 where all.count < total {
             var c = URLComponents(url: entriesURL, resolvingAgainstBaseURL: false)!
             c.queryItems = [URLQueryItem(name: "name", value: name), URLQueryItem(name: "start", value: String(all.count))]
-            let page = OPDSParser.parse(try await get(c.url!).0, base: entriesURL)
+            guard let page = OPDSParser.parse(try await get(c.url!).0, base: entriesURL) else { throw .noNetwork }
             total = page.total
-            if page.entries.isEmpty { break }   // защита от цикла, если сервер врёт про totalResults
-            all += page.entries
+            let fresh = page.entries.filter { seen.insert($0.meta4URL).inserted }
+            if fresh.isEmpty { break }
+            all += fresh
         }
         if all.isEmpty { throw .notFound(name: name, flavour: "") }
         return all
@@ -44,6 +48,7 @@ public struct OPDSClient: KiwixResolving {
         let x = XMLParser(data: data)
         x.delegate = p
         guard x.parse() else { throw .meta4Invalid(x.parserError?.localizedDescription ?? "xml") }
+        guard p.files == 1 else { throw .meta4Invalid("expected one <file>, got \(p.files)") }
         guard !p.name.isEmpty, p.size > 0 else { throw .meta4Invalid("name/size") }
         guard !p.sha.isEmpty else { throw .noChecksum }
         let mirrors = p.urls.sorted { $0.0 < $1.0 }.compactMap { URL(string: $0.1) }.filter { $0.scheme == "https" }
@@ -70,12 +75,13 @@ final class OPDSParser: NSObject, XMLParserDelegate {
 
     private init(base: URL) { self.base = base }
 
-    static func parse(_ data: Data, base: URL) -> (entries: [OPDSEntry], total: Int) {
+    /// nil — документ не разобран целиком (оборван или испорчен): частичный результат не принимаем.
+    static func parse(_ data: Data, base: URL) -> (entries: [OPDSEntry], total: Int)? {
         let p = OPDSParser(base: base)
         let x = XMLParser(data: data)
         x.delegate = p
         x.shouldProcessNamespaces = false
-        _ = x.parse()
+        guard x.parse() else { return nil }
         return (p.entries, p.total)
     }
 
@@ -122,12 +128,12 @@ final class OPDSParser: NSObject, XMLParserDelegate {
 /// Разбор meta4: имя файла, размер, SHA-256, зеркала с priority. Читаем только внутри `<file>`
 /// (в `<publisher>` тоже есть `<url>`).
 final class Meta4Parser: NSObject, XMLParserDelegate {
-    var name = "", size: Int64 = 0, sha = "", urls: [(Int, String)] = []
+    var name = "", size: Int64 = 0, sha = "", urls: [(Int, String)] = [], files = 0
     private var text = "", hashType: String?, prio = 999, inFile = false
 
     func parser(_ p: XMLParser, didStartElement e: String, namespaceURI: String?, qualifiedName: String?, attributes a: [String: String] = [:]) {
         text = ""
-        if e == "file" { inFile = true; name = a["name"] ?? "" }
+        if e == "file" { inFile = true; files += 1; name = a["name"] ?? "" }
         if e == "hash" { hashType = a["type"] }
         if e == "url" { prio = Int(a["priority"] ?? "") ?? 999 }
     }

@@ -40,7 +40,46 @@ public enum NetworkPolicy {
         return true
     }
 
+    /// Хосты метаданных: каталог, OPDS, meta4. Переход на другой хост не выполняется (SPEC §7).
+    public static var metadataHosts: Set<String> {
+        meta4Hosts.union([catalogURL.host!, opdsEntriesURL.host!].map { $0.lowercased() })
+    }
+    /// Предел тела ответа метаданных: каталог, страница OPDS, meta4 — килобайты; больше — подмена.
+    public static let maxMetadataBytes = 5 << 20
+
+    /// Сессия для метаданных: каждый переход проверяется ДО запроса; эфемерная, без кэша и куки.
+    public static let metadataSession: URLSession = {
+        let c = URLSessionConfiguration.ephemeral
+        c.timeoutIntervalForRequest = 30
+        c.httpCookieAcceptPolicy = .never
+        return URLSession(configuration: c, delegate: RedirectGuard(), delegateQueue: nil)
+    }()
+
+    /// GET с пределом размера: читает потоком и бросает, как только тело больше `maxMetadataBytes`.
+    public static func fetchMetadata(_ url: URL) async throws -> (Data, HTTPURLResponse) {
+        guard url.scheme == "https", metadataHosts.contains(url.host?.lowercased() ?? "") else { throw URLError(.badURL) }
+        let (bytes, resp) = try await metadataSession.bytes(from: url)
+        guard let h = resp as? HTTPURLResponse else { throw URLError(.badServerResponse) }
+        if h.expectedContentLength > Int64(maxMetadataBytes) { throw URLError(.dataLengthExceedsMaximum) }
+        var data = Data()
+        for try await b in bytes {
+            data.append(b)
+            if data.count > maxMetadataBytes { throw URLError(.dataLengthExceedsMaximum) }
+        }
+        return (data, h)
+    }
+
     public static func isAllowedUserLink(_ url: URL) -> Bool {
         url.scheme == "https" && userLinkHosts.contains(url.host?.lowercased() ?? "")
+    }
+}
+
+/// Переход по редиректу метаданных — только https на хост из `NetworkPolicy.metadataHosts`, не больше `maxRedirects`.
+final class RedirectGuard: NSObject, URLSessionTaskDelegate, Sendable {
+    func urlSession(_ session: URLSession, task: URLSessionTask, willPerformHTTPRedirection response: HTTPURLResponse,
+                    newRequest request: URLRequest) async -> URLRequest? {
+        let u = request.url
+        let ok = u?.scheme == "https" && NetworkPolicy.metadataHosts.contains(u?.host?.lowercased() ?? "")
+        return ok ? request : nil   // nil — ответом остаётся сам 3xx, вызывающий отвергнет его по статусу
     }
 }

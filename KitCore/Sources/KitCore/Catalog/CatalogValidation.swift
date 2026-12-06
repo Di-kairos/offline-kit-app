@@ -3,6 +3,8 @@ import Foundation
 
 /// Предел числа записей (models + kiwix) — защита от раздутого или подменённого файла.
 public let maxCatalogEntries = 500
+/// Предел размера одной записи каталога — 1 ПБ.
+public let maxCatalogSize: Bytes = 1 << 50
 
 /// Только чтобы прочитать версию до полного разбора: каталог новой версии может не лечь в наши типы.
 private struct SchemaProbe: Decodable { var schemaVersion: Int }
@@ -38,11 +40,16 @@ public func validate(_ data: Data) throws(CatalogError) -> Catalog {
 
     for m in catalog.models {
         guard m.sizeBytes > 0, m.minMemoryBytes > 0 else { throw .nonPositiveSize(id: m.id) }
+        // Пределы, при которых суммы по всему каталогу не переполняют Int64 (500 × 1 ПБ < 2^63).
+        guard m.sizeBytes <= maxCatalogSize, m.minMemoryBytes <= maxCatalogSize, (-1_000_000...1_000_000).contains(m.rank) else {
+            throw .malformed("out of range: \(m.id)")
+        }
         guard NetworkPolicy.isAllowedUserLink(m.hfURL) else { throw .linkNotAllowed(m.hfURL.absoluteString) }
         guard !isNonCommercial(m.license) else { throw .disallowedLicense(id: m.id) }
     }
     for k in catalog.kiwix {
         guard k.snapshotSizeBytes > 0 else { throw .nonPositiveSize(id: k.id) }
+        guard k.snapshotSizeBytes <= maxCatalogSize, (-1_000_000...1_000_000).contains(k.priority) else { throw .malformed("out of range: \(k.id)") }
         guard !isNonCommercial(k.license) else { throw .disallowedLicense(id: k.id) }
     }
     return catalog
