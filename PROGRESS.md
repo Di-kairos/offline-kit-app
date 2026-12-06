@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "7f363a3"
+head: "e1e461a"
 tests: "swift test KitCore 98/98; xcodebuild test OfflineKit 13"
 last_session: 03
 last_reviewed: 2026-12-04
@@ -45,4 +45,4 @@ S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты н
 S04: исследование спроса с коллегами → D-009: приложение бесплатное целиком, покупка удалена.
 D-010: открытый код MIT, обмен коллекцией файлом, таблица CSV.
 Интерфейс ru/uk (String Catalog, 149 строк).
-HEAD `7f363a3` (feat(privacy): PrivacyInfo.xcprivacy — UserDefaults, disk space, file size via lstat; no tracking, no collected data (Pack 5)).
+HEAD `e1e461a` (fix(ui): interface audit — slider value for VoiceOver, confirm deleting own titles, clearer collection labels and errors, announce results, report export failure).
