@@ -62,7 +62,7 @@ struct MyMacView: View {
     }
 
     private var memoryLine: String {
-        "\(model.hardware.memoryBytes >> 30) GB"
+        String(localized: "\(model.hardware.memoryBytes >> 30) GB")
     }
 
     static let memorySizes = [8, 16, 18, 24, 32, 36, 48, 64, 96, 128, 192, 256, 512]

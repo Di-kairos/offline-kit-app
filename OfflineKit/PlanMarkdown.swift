@@ -12,7 +12,7 @@ enum PlanMarkdown {
         lines.append(date.formatted(date: .long, time: .omitted))
         lines.append("")
         let chip = hardware.chipName ?? (hardware.arch == .arm64 ? "Apple silicon" : "Intel")
-        lines.append("- Mac: \(chip), \(hardware.memoryBytes >> 30) GB")
+        lines.append("- Mac: \(chip), " + String(localized: "\(hardware.memoryBytes >> 30) GB"))
         lines.append("- " + String(localized: "Disk for the kit: \(archiveVolume.name)"))
         lines.append("")
 

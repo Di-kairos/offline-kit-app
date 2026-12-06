@@ -17,6 +17,7 @@
 		69E0F88B04FAF17A4C6C5DDF /* PlanMarkdownTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */; };
 		788B4CE03C019F57C7039510 /* ListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF847F95E879F754705E0EA /* ListsView.swift */; };
 		A2281F6286CE4F30D7C50236 /* KitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CBC357751865251A2E950D1 /* KitCore */; };
+		B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */; };
 		BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */; };
 		C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */; };
 		C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */; };
@@ -38,6 +39,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanMarkdown.swift; sourceTree = "<group>"; };
 		37F61530C87AE15080320778 /* KitCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = KitCore; path = KitCore; sourceTree = SOURCE_ROOT; };
 		474F3B8DFFE7EDB912CADCE7 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
@@ -81,6 +83,7 @@
 				610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */,
 				E141BA3CC01E2BFA686191CD /* DownloadsView.swift */,
 				AAF847F95E879F754705E0EA /* ListsView.swift */,
+				1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */,
 				D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */,
 				672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */,
 				22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */,
@@ -204,6 +207,8 @@
 			knownRegions = (
 				Base,
 				en,
+				ru,
+				uk,
 			);
 			mainGroup = 6390C76EF81B0DF23BDECEB3;
 			minimizedProjectReferenceProxies = 1;
@@ -226,6 +231,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */,
 				E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */,
 				3F8A7A5D17AE24CF28E1F7C5 /* lists in Resources */,
 			);
