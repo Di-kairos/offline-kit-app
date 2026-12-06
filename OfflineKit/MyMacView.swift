@@ -40,6 +40,9 @@ struct MyMacView: View {
                     }
                     if !model.isManual {
                         ChooseDiskButton()
+                        if model.downloads.hasUnfinished {
+                            Text("Finish or remove the current downloads to change the disk.").foregroundStyle(.secondary)
+                        }
                     }
                     BudgetSlider(budget: $model.budget, available: v.availableBytes)
                 }
@@ -104,6 +107,7 @@ struct ChooseDiskButton: View {
 
     var body: some View {
         Button("Choose Disk…") { picking = true }
+            .disabled(model.downloads.hasUnfinished)
             .fileImporter(isPresented: $picking, allowedContentTypes: [.folder]) { result in
                 if case .success(let url) = result { model.choose(folder: url) }
             }

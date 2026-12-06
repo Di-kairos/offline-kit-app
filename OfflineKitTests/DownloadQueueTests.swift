@@ -78,3 +78,44 @@ private func tempQueueFile() -> URL {
     #expect(second.problem != nil)
     #expect(second.items.count == 1)   // очередь не теряется
 }
+
+@MainActor @Test func userPauseSurvivesRelaunchAndResumeRequeues() async throws {
+    let medicine = try await medicineEntry()
+    let file = tempQueueFile()
+    let first = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: FakeFolders(), file: file)
+    await first.start()
+    await first.add([medicine])
+    first.pause(first.items[0])
+
+    let d = FakeDownloader()
+    let second = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: FakeFolders(), file: file)
+    await second.start()
+    #expect(await d.enqueued.isEmpty)
+    #expect(second.phases[second.items[0].id] == .paused(.user))
+    second.resume(second.items[0])
+    try await Task.sleep(for: .milliseconds(100))
+    #expect(await d.enqueued == [second.items[0].id])
+}
+
+@MainActor @Test func grownArchivesOverLimitAreNotQueued() async throws {
+    let medicine = try await medicineEntry()
+    let d = FakeDownloader()
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: FakeFolders(), file: tempQueueFile())
+    await q.start()
+    await q.add([medicine], limit: 999)   // FakeResolver закрепляет 1000 байт
+    #expect(q.items.isEmpty)
+    #expect(q.problem != nil)
+    #expect(await d.enqueued.isEmpty)
+}
+
+@MainActor @Test func unsavableQueueDoesNotStartTransfer() async throws {
+    let medicine = try await medicineEntry()
+    let d = FakeDownloader()
+    let blocked = URL(fileURLWithPath: "/dev/null/queue.json")   // папку не создать
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: FakeFolders(), file: blocked)
+    await q.start()
+    await q.add([medicine])
+    #expect(q.items.isEmpty)
+    #expect(q.problem != nil)
+    #expect(await d.enqueued.isEmpty)
+}

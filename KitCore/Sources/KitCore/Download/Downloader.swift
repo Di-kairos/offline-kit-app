@@ -233,7 +233,7 @@ public actor Downloader: DownloadManaging {
         func alive() -> Bool { job.token == token }
 
         // п. 6: файл с конечным именем уже есть — сумма совпала = готово, нет = спрашиваем (проверенный .part не трогаем)
-        if let st = FS.lstatInfo(final), !(FS.isReg(st) && st.st_size == 0) {   // пустой файл — остаток плейсхолдера (см. publish)
+        if FS.lstatInfo(final) != nil, !Self.isOwnPlaceholder(final, r.taskID) {   // свой плейсхолдер — остаток (см. publish)
             beginActivity()
             emit(job, .verifying(read: 0, total: r.sizeBytes))
             let h = (try? await hash(final, job, token)) ?? nil
@@ -352,13 +352,18 @@ public actor Downloader: DownloadManaging {
         switch e {
         case EEXIST: return await conflictOnFinal(job, token, final)
         case ENOTSUP, EINVAL:
-            // Том без RENAME_EXCL (exFAT: ENOTSUP). O_EXCL-создание; уже есть ПУСТОЙ обычный файл — остаток плейсхолдера
-            // (терять нечего), непустой — чужой. final после этого НЕ удаляем никогда, при любом отказе .part остаётся.
+            // Том без RENAME_EXCL (exFAT: ENOTSUP). O_EXCL-создание плейсхолдера с меткой этой задачи; уже есть файл —
+            // наш, только если в нём ровно эта метка (остаток прошлой попытки), иначе чужой (даже пустой).
+            // final после этого НЕ удаляем никогда, при любом отказе .part остаётся.
             // ponytail: окно гонки между созданием и rename неустранимо без атомарной замены на таком томе.
+            let marker = Self.placeholderMarker(job.release.taskID)
             let fd = open(final.path, O_WRONLY | O_CREAT | O_EXCL | O_NOFOLLOW, 0o644)
-            if fd >= 0 { close(fd) }
-            else if errno == EEXIST {
-                guard let st = FS.lstatInfo(final), FS.isReg(st), st.st_size == 0 else { return await conflictOnFinal(job, token, final) }
+            if fd >= 0 {
+                let ok = marker.withUnsafeBytes { Darwin.write(fd, $0.baseAddress, $0.count) } == marker.count
+                close(fd)
+                if !ok { return finishKeep(job, .failed(.cannotPublishSafely("placeholder write"))) }
+            } else if errno == EEXIST {
+                guard Self.isOwnPlaceholder(final, job.release.taskID) else { return await conflictOnFinal(job, token, final) }
             } else { return finishKeep(job, .failed(.cannotPublishSafely("placeholder errno \(errno)"))) }
             if Darwin.rename(part.path, final.path) == 0 { FS.unlinkRegular(json); return finish(job, .done(final)) }
             finishKeep(job, .failed(.cannotPublishSafely("rename errno \(errno)")))
@@ -395,6 +400,15 @@ public actor Downloader: DownloadManaging {
         else { return }
         if !keepPart { FS.unlinkRegular(dir.appendingPathComponent(r.fileName + ".part")) }
         FS.unlinkRegular(json)
+    }
+
+    /// Содержимое плейсхолдера на томе без RENAME_EXCL: по нему отличаем свой остаток от чужого файла.
+    static func placeholderMarker(_ id: TaskID) -> Data { Data("offlinekit-placeholder \(id.uuidString)\n".utf8) }
+
+    static func isOwnPlaceholder(_ url: URL, _ id: TaskID) -> Bool {
+        let m = placeholderMarker(id)
+        guard let st = FS.lstatInfo(url), FS.isReg(st), Int(st.st_size) == m.count else { return false }
+        return FS.readRegular(url) == m
     }
 
     struct Hashed: Sendable { var hex: String; var dev: dev_t; var ino: ino_t; var size: Int64 }

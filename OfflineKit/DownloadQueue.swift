@@ -2,6 +2,7 @@
 // Отложенное из ревью S02: очередь переживает выход из приложения; при возобновлении закладка папки
 // разрешается заново, и BookmarkFolderStore.open() сверяет UUID тома (другой диск → differentVolume).
 import Foundation
+import Network
 import Observation
 import KitCore
 
@@ -12,6 +13,8 @@ struct QueueItem: Codable, Identifiable, Equatable {
     var release: PinnedRelease
     /// Готовый файл; nil — ещё не скачан.
     var finished: URL?
+    /// Пауза поставлена пользователем: после перезапуска задача не стартует сама (nil в старых файлах = нет).
+    var pausedByUser: Bool?
 }
 
 @MainActor @Observable
@@ -27,6 +30,12 @@ final class DownloadQueue {
     private let folders: FolderAccessStoring
     private let file: URL
     private var listener: Task<Void, Never>?
+    private var network: NWPathMonitor?
+    /// Стояли на паузе пользователя при запуске — в загрузчик не поставлены.
+    private var notInDownloader: Set<TaskID> = []
+
+    /// Есть незаконченные задачи: пока они есть, диск не меняем — их `.part` лежат в текущей папке.
+    var hasUnfinished: Bool { items.contains { $0.finished == nil } }
 
     init(downloader: any DownloadManaging = Downloader(), resolver: KiwixResolving = OPDSClient(),
          folders: FolderAccessStoring = BookmarkFolderStore(),
@@ -43,36 +52,79 @@ final class DownloadQueue {
         if let data = try? Data(contentsOf: file), let saved = try? JSONDecoder().decode([QueueItem].self, from: data) {
             items = saved
         }
-        let unfinished = items.filter { $0.finished == nil }.map(\.release)
+        for i in items where i.finished == nil && i.pausedByUser == true {
+            phases[i.id] = .paused(.user); notInDownloader.insert(i.id)
+        }
+        let unfinished = items.filter { $0.finished == nil && $0.pausedByUser != true }.map(\.release)
         if !unfinished.isEmpty { await enqueue(unfinished) }
+        watchNetwork()
+    }
+
+    /// Сеть вернулась — продолжаем то, что встало из-за сети (не трогаем паузы пользователя и диска).
+    private func watchNetwork() {
+        let m = NWPathMonitor()
+        m.pathUpdateHandler = { [weak self] path in
+            guard path.status == .satisfied else { return }
+            Task { @MainActor in
+                guard let self else { return }
+                for (id, phase) in self.phases where phase == .paused(.noNetwork) { await self.downloader.resume(id) }
+            }
+        }
+        m.start(queue: .global(qos: .utility))
+        network = m
     }
 
     /// Закрепить выпуски архивов и поставить их в очередь. Уже стоящие в очереди пропускаются.
-    func add(_ entries: [KiwixEntry]) async {
+    /// `limit` — сколько места в бюджете есть под эти архивы: выпуски могли вырасти со времени снимка каталога.
+    func add(_ entries: [KiwixEntry], limit: Bytes? = nil) async {
         isAdding = true
         defer { isAdding = false }
         problem = nil
-        var pinned: [PinnedRelease] = []
+        var added: [QueueItem] = []
         for e in entries where !items.contains(where: { $0.entryID == e.id }) {
             do {
                 let release = try await resolver.pin(latest(e), taskID: UUID())
-                items.append(QueueItem(entryID: e.id, title: e.title, release: release))
-                pinned.append(release)
+                added.append(QueueItem(entryID: e.id, title: e.title, release: release))
             } catch {
                 problem = String(localized: "Couldn't reach the Kiwix library. Check the connection and try again.")
             }
         }
-        save()
-        await enqueue(pinned)
+        let need = added.reduce(0) { $0 + $1.release.sizeBytes }
+        if let limit, need > limit {
+            problem = String(localized: "The archives grew since the catalog: they need \(formatBytes(need)), and \(formatBytes(limit)) is free in the space you set aside. Give the kit more space on My Mac.")
+            return
+        }
+        items += added
+        // Сначала задача на диске, потом передача: иначе после сбоя новый запуск не узнает свой .part.
+        guard save() else {
+            items.removeAll { a in added.contains { $0.id == a.id } }
+            problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.")
+            return
+        }
+        await enqueue(added.map(\.release))
     }
 
-    func pause(_ item: QueueItem) { Task { await downloader.pause(item.id) } }
+    func pause(_ item: QueueItem) {
+        setPausedByUser(item, true)
+        Task { await downloader.pause(item.id) }
+    }
+
     func resume(_ item: QueueItem) {
-        if phases[item.id] == nil {              // после ошибки доступа к папке задачи в загрузчике нет
+        setPausedByUser(item, false)
+        switch phases[item.id] {
+        case _ where notInDownloader.contains(item.id), nil, .failed(.allMirrorsFailed)?, .failed(.folderAccessLost)?:
+            // Задачи в загрузчике нет или она завершена — тот же выпуск с тем же taskID ставится заново, .part докачивается.
+            notInDownloader.remove(item.id)
             Task { await enqueue([item.release]) }
-        } else {
+        default:
             Task { await downloader.resume(item.id) }
         }
+    }
+
+    private func setPausedByUser(_ item: QueueItem, _ on: Bool) {
+        guard let i = items.firstIndex(where: { $0.id == item.id }), (items[i].pausedByUser == true) != on else { return }
+        items[i].pausedByUser = on
+        save()
     }
 
     /// Убрать из очереди. Недокачанный `.part` загрузчик удаляет сам (только свой).
@@ -120,8 +172,12 @@ final class DownloadQueue {
         }
     }
 
-    private func save() {
-        try? FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
-        try? JSONEncoder().encode(items).write(to: file, options: .atomic)
+    @discardableResult
+    private func save() -> Bool {
+        do {
+            try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try JSONEncoder().encode(items).write(to: file, options: .atomic)
+            return true
+        } catch { return false }
     }
 }

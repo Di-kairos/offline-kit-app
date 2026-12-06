@@ -44,9 +44,9 @@ struct DownloadKitButton: View {
         let pending = entries.filter { e in !model.downloads.items.contains { $0.entryID == e.id } }
         HStack {
             Button("Download the Kit") {
-                Task { await model.downloads.add(pending) }
+                Task { await model.downloads.add(pending, limit: model.downloadLimit(for: pending)) }
             }
-            .disabled(pending.isEmpty || model.downloads.isAdding)
+            .disabled(pending.isEmpty || model.downloads.isAdding || model.isManual)
             if model.downloads.isAdding { ProgressView().controlSize(.small) }
             Spacer()
             if !pending.isEmpty {
@@ -135,7 +135,8 @@ private struct DownloadRow: View {
             case .downloading, .queued, .verifying:
                 Button { queue.pause(item) } label: { Image(systemName: "pause.circle") }
                     .buttonStyle(.borderless).accessibilityLabel("Pause").help("Pause")
-            case .paused, .failed(.folderAccessLost), .failed(.allMirrorsFailed), nil:
+            case .paused, .failed(.folderAccessLost), .failed(.allMirrorsFailed), .failed(.foreignFileExists),
+                 .failed(.cannotPublishSafely), nil:
                 Button { queue.resume(item) } label: { Image(systemName: "play.circle") }
                     .buttonStyle(.borderless).accessibilityLabel("Resume").help("Resume")
             default:

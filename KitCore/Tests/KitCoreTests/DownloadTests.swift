@@ -594,15 +594,26 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
 
     // MARK: повторное ревью
 
-    @Test func emptyZimLeftoverIsReusedAsPlaceholder() async throws {
+    @Test func ownPlaceholderLeftoverIsReused() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data)
+        try Downloader.placeholderMarker(rig.release.taskID).write(to: rig.zim)
+        let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
+        #expect(try await rig.run(d) == .done(rig.zim))
+        #expect(bytes(rig.zim) == rig.data)
+        #expect(rig.server.requests.isEmpty)
+    }
+
+    @Test func emptyForeignZimIsNotTakenForPlaceholder() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
         try rig.seedPart(rig.data)
         try Data().write(to: rig.zim)
         let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
-        #expect(try await rig.run(d) == .done(rig.zim))
-        #expect(bytes(rig.zim) == rig.data)
-        #expect(rig.server.requests.isEmpty)
+        #expect(try await rig.run(d) == .failed(.foreignFileExists(rig.release.fileName)))
+        #expect(bytes(rig.zim) == Data())
+        #expect(bytes(rig.part) == rig.data)
     }
 
     @Test func nonEmptyZimBesideVerifiedPartIsForeign() async throws {
@@ -620,13 +631,14 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         let rig = try await Rig.make()
         defer { rig.server.stop() }
         try rig.seedPart(rig.data)
-        try Data().write(to: rig.zim)
+        let marker = Downloader.placeholderMarker(rig.release.taskID)
+        try marker.write(to: rig.zim)
         chmod(rig.folder.url.path, 0o555)   // rename в папке невозможен
         defer { chmod(rig.folder.url.path, 0o755) }
         let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
         let end = try await rig.run(d)
         guard case .failed(.cannotPublishSafely) = end else { Issue.record("got \(String(describing: end))"); return }
-        #expect(exists(rig.zim) && bytes(rig.zim) == Data())   // final не удаляем никогда
+        #expect(exists(rig.zim) && bytes(rig.zim) == marker)   // final не удаляем никогда
         #expect(bytes(rig.part) == rig.data)
     }
 

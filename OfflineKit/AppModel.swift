@@ -69,6 +69,14 @@ final class AppModel {
         return plan.archives.filter { $0.status == .included }.map(\.entry)
     }
 
+    /// Сколько места бюджета есть под эти архивы: их размеры по снимку + свободный остаток бюджета (без запаса).
+    /// Закреплённые выпуски больше — очередь их не ставит (выпуски растут между снимками каталога).
+    func downloadLimit(for entries: [KiwixEntry]) -> Bytes? {
+        guard case .success(let plan)? = plan, let uuid = archiveVolume?.uuid, let budget = plan.budgetBytes[uuid] else { return nil }
+        let slack = budget - (plan.usedBytes[uuid] ?? 0) - (plan.reserveBytes[uuid] ?? 0)
+        return entries.reduce(0) { $0 + $1.snapshotSizeBytes } + max(slack, 0)
+    }
+
     /// Галочка архива: выключить включённый или вернуть выключенный.
     func toggle(_ a: PlannedArchive) {
         if a.status == .excludedByUser { overrides.kiwixOff.remove(a.entry.id) }
@@ -102,7 +110,7 @@ final class AppModel {
         if isManual {
             // ASSUMPTION: для другого компьютера спрашиваем только свободное место; ёмкость тома = свободное,
             // запас в defaultBudget тогда считается от свободного места.
-            let free = Bytes(manual.freeGB) * .gigabyte
+            let free = Bytes(min(max(manual.freeGB, 0), 1_000_000)) * .gigabyte   // до 1 ПБ: без переполнения
             return VolumeInfo(uuid: "manual", name: String(localized: "Other computer"), totalBytes: free,
                               availableBytes: free, maxFileSizeBytes: .max, isSystem: true)
         }
