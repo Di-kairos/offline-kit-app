@@ -23,6 +23,7 @@
 		C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */; };
 		CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E141BA3CC01E2BFA686191CD /* DownloadsView.swift */; };
 		CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F63C1659FA03D510D46CD1F /* AppModel.swift */; };
+		DBE457F496BEE99C907E783E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */; };
 		E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 474F3B8DFFE7EDB912CADCE7 /* catalog.json */; };
 		ED3A71B7D172FCF83639C949 /* DownloadQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */; };
 		F8798C8323287C5EDD2FD7F6 /* ListsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */; };
@@ -41,6 +42,7 @@
 /* Begin PBXFileReference section */
 		1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanMarkdown.swift; sourceTree = "<group>"; };
+		3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		37F61530C87AE15080320778 /* KitCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = KitCore; path = KitCore; sourceTree = SOURCE_ROOT; };
 		474F3B8DFFE7EDB912CADCE7 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
 		4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueueTests.swift; sourceTree = "<group>"; };
@@ -88,6 +90,7 @@
 				672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */,
 				22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */,
 				C07D43761EFBEEECEA6E58CF /* PlanView.swift */,
+				3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */,
 				8B0C2685AE6A17D5E8987ED1 /* RootView.swift */,
 			);
 			path = OfflineKit;
@@ -232,6 +235,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */,
+				DBE457F496BEE99C907E783E /* PrivacyInfo.xcprivacy in Resources */,
 				E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */,
 				3F8A7A5D17AE24CF28E1F7C5 /* lists in Resources */,
 			);
