@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "41602d9"
+head: "e7a7613"
 tests: "swift test KitCore 98/98; xcodebuild test OfflineKit 13"
 last_session: 03
 last_reviewed: 2026-12-04
@@ -44,4 +44,5 @@ S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты н
 Черновик листинга App Store по воронке (`store/listing-en.md`, два прохода Codex + research) ждёт Di-kairos.
 S04: исследование спроса с коллегами → D-009: приложение бесплатное целиком, покупка удалена.
 D-010: открытый код MIT, обмен коллекцией файлом, таблица CSV.
-HEAD `41602d9` (feat(lists): export and import the collection as a file, save the Ark as a CSV table; MIT license and public README (D-010)).
+Интерфейс ru/uk (String Catalog, 149 строк).
+HEAD `e7a7613` (feat(i18n): Russian and Ukrainian interface — String Catalog, 149 strings; memory size localized).
