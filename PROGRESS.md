@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "e1e461a"
-tests: "swift test KitCore 98/98; xcodebuild test OfflineKit 13"
+head: "b6a2f5a"
+tests: "swift test KitCore 103/103; xcodebuild test OfflineKit 17"
 last_session: 03
 last_reviewed: 2026-12-04
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -45,4 +45,5 @@ S04 (2026-12-04): Pack 4 — StoreKit 2 (`StoreKitPurchaseStore`), тесты н
 S04: исследование спроса с коллегами → D-009: приложение бесплатное целиком, покупка удалена.
 D-010: открытый код MIT, обмен коллекцией файлом, таблица CSV.
 Интерфейс ru/uk (String Catalog, 149 строк).
-HEAD `e1e461a` (fix(ui): interface audit — slider value for VoiceOver, confirm deleting own titles, clearer collection labels and errors, announce results, report export failure).
+Pack 5: ревью Codex (17 замечаний) и аудит интерфейса — подтверждённое исправлено; PrivacyInfo.
+HEAD `b6a2f5a` (fix(lists): Codex review — import capped, CSV formulas neutralized, Check without model).
