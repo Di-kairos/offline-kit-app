@@ -87,9 +87,20 @@ struct ArkCollection: Codable, Equatable {
     var own: [String: [MediaItem]]
     var have: [String]
 
+    /// Пределы недоверенного файла: размер, число своих позиций, длина полей.
+    static let maxFileBytes = 1 << 20, maxOwnItems = 2000, maxFieldLength = 300
+
     static func decode(_ data: Data) -> ArkCollection? {
-        guard let c = try? JSONDecoder().decode(ArkCollection.self, from: data), c.format == format else { return nil }
+        guard data.count <= maxFileBytes, let c = try? JSONDecoder().decode(ArkCollection.self, from: data),
+              c.format == format, c.version == 1 else { return nil }
         return c
+    }
+
+    /// Своя позиция годится: id `own:<UUID>`, непустое название, поля не длиннее предела.
+    private static func isValid(_ i: MediaItem) -> Bool {
+        guard i.id.hasPrefix("own:"), UUID(uuidString: String(i.id.dropFirst(4))) != nil, !i.title.en.isEmpty else { return false }
+        let fields = [i.title.en, i.title.ru, i.title.uk, i.creator?.en ?? "", i.creator?.ru ?? "", i.creator?.uk ?? ""]
+        return fields.allSatisfy { $0.count <= maxFieldLength }
     }
 
     func encoded() -> Data {
@@ -98,19 +109,29 @@ struct ArkCollection: Codable, Equatable {
         return (try? e.encode(self)) ?? Data()
     }
 
-    /// Импорт добавляет, ничего не стирает: позиция с тем же id заменяется, новые — в конец; неизвестные списки
-    /// пропускаются. Возвращает сколько позиций и галочек прибавилось.
-    func merged(into own: [String: [MediaItem]], have: Set<String>)
+    /// Импорт добавляет, ничего не стирает: позиция с тем же id в том же списке заменяется, новые — в конец.
+    /// Пропускаются: неизвестные списки, негодные позиции, id из другого списка, всё сверх предела. Галочки — только
+    /// на известные позиции (`known` — id встроенных списков). Возвращает сколько позиций и галочек прибавилось.
+    func merged(into own: [String: [MediaItem]], have: Set<String>, known: Set<String>)
         -> (own: [String: [MediaItem]], have: Set<String>, added: Int, checked: Int) {
         var out = own, added = 0
+        var where_ = [String: String]()   // own id → список
+        for (list, items) in own { for i in items { where_[i.id] = list } }
+        var total = where_.count
         for list in MediaList.allCases {
-            for item in self.own[list.rawValue] ?? [] where item.id.hasPrefix("own:") && !item.title.en.isEmpty {
-                var mine = out[list.rawValue] ?? []
-                if let i = mine.firstIndex(where: { $0.id == item.id }) { mine[i] = item } else { mine.append(item); added += 1 }
-                out[list.rawValue] = mine
+            var mine = out[list.rawValue] ?? []
+            var index = Dictionary(mine.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { a, _ in a })
+            for item in self.own[list.rawValue] ?? [] where Self.isValid(item) {
+                if let other = where_[item.id], other != list.rawValue { continue }
+                if let i = index[item.id] { mine[i] = item; continue }
+                guard total < Self.maxOwnItems else { break }
+                index[item.id] = mine.count; mine.append(item); where_[item.id] = list.rawValue
+                added += 1; total += 1
             }
+            out[list.rawValue] = mine
         }
-        let newHave = have.union(self.have)
+        let valid = known.union(where_.keys)
+        let newHave = have.union(self.have.lazy.filter { valid.contains($0) })
         return (out, newHave, added, newHave.count - have.count)
     }
 }
@@ -118,8 +139,11 @@ struct ArkCollection: Codable, Equatable {
 /// Таблица ковчега (D-010) для Google Sheets, Numbers, Excel: без аккаунтов и соединений — файл CSV (RFC 4180).
 enum ArkCSV {
     static func render(_ sections: [(MediaList, [MediaItem])], have: Set<String>) -> Data {
+        // Каждое поле в кавычках (RFC 4180) — разделители внутри не рвут запись; текст, который редактор принял бы
+        // за формулу (= + - @, табуляция, CR), начинаем с апострофа (рекомендация OWASP для CSV).
         func cell(_ v: String) -> String {
-            v.contains(where: { ",\"\n\r".contains($0) }) ? "\"" + v.replacingOccurrences(of: "\"", with: "\"\"") + "\"" : v
+            let safe = v.first.map { "=+-@\t\r".contains($0) } == true ? "'" + v : v
+            return "\"" + safe.replacingOccurrences(of: "\"", with: "\"\"") + "\""
         }
         var rows = [["List", "Title", "Creator", "Year", "Have", "Added by me"]]
         for (list, items) in sections {
@@ -264,12 +288,14 @@ struct ListsView: View {
         guard case .success(let url) = result else { return }
         let scoped = url.startAccessingSecurityScopedResource()
         defer { if scoped { url.stopAccessingSecurityScopedResource() } }
-        guard let data = try? Data(contentsOf: url), let c = ArkCollection.decode(data) else {
+        let size = (try? url.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? .max
+        guard size <= ArkCollection.maxFileBytes, let data = try? Data(contentsOf: url), let c = ArkCollection.decode(data) else {
             show(String(localized: "This file isn't a Digital Ark collection. Choose a file saved with Export Collection…"))
             return
         }
         let have = Set(haveRaw.split(separator: "\n").map(String.init))
-        let r = c.merged(into: OwnItems.decode(ownData), have: have)
+        let known = Set(MediaList.allCases.flatMap { $0.load().map(\.id) })
+        let r = c.merged(into: OwnItems.decode(ownData), have: have, known: known)
         ownData = OwnItems.encode(r.own)
         haveRaw = r.have.sorted().joined(separator: "\n")
         show(String(localized: "Added \(r.added) titles and \(r.checked) checkmarks."))

@@ -37,17 +37,24 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
 }
 
 @Test func collectionRoundTripsAndImportAddsWithoutErasing() throws {
-    let mine = OwnItems.make(id: "own:a", title: "Mine", creator: "", year: 1990)
-    let theirs = OwnItems.make(id: "own:b", title: "Theirs", creator: "X", year: nil)
-    let edited = OwnItems.make(id: "own:a", title: "Mine, edited", creator: "", year: 1991)
-    let file = ArkCollection(own: ["books": [theirs, edited], "unknown": [theirs]], have: ["own:b", "base1"]).encoded()
+    let a = "own:" + UUID().uuidString, b = "own:" + UUID().uuidString, f = "own:" + UUID().uuidString
+    let mine = OwnItems.make(id: a, title: "Mine", creator: "", year: 1990)
+    let film = OwnItems.make(id: f, title: "Film", creator: "", year: 1990)
+    let theirs = OwnItems.make(id: b, title: "Theirs", creator: "X", year: nil)
+    let edited = OwnItems.make(id: a, title: "Mine, edited", creator: "", year: 1991)
+    let bad = OwnItems.make(id: "own:not-a-uuid", title: "Bad", creator: "", year: nil)
+    let stolen = OwnItems.make(id: f, title: "Same id as a film", creator: "", year: nil)
+    let file = ArkCollection(own: ["books": [theirs, edited, bad, stolen], "unknown": [theirs]],
+                             have: [b, "base1", "nobody"]).encoded()
     let c = try #require(ArkCollection.decode(file))
-    let r = c.merged(into: ["books": [mine], "films": [mine]], have: ["base1", "base2"])
+    let r = c.merged(into: ["books": [mine], "films": [film]], have: ["base2"], known: ["base1", "base2"])
     #expect(r.own["books"]?.map(\.title.en) == ["Mine, edited", "Theirs"])
-    #expect(r.own["films"]?.map(\.id) == ["own:a"])
+    #expect(r.own["films"]?.map(\.id) == [f])
     #expect(r.own["unknown"] == nil)
-    #expect(r.have == ["base1", "base2", "own:b"])
-    #expect(r.added == 1 && r.checked == 1)
+    #expect(r.have == ["base1", "base2", b])
+    #expect(r.added == 1 && r.checked == 2)
+    var newer = try #require(ArkCollection.decode(file)); newer.version = 2
+    #expect(ArkCollection.decode(newer.encoded()) == nil)
     #expect(ArkCollection.decode(Data(#"{"own":{},"have":[]}"#.utf8)) == nil)
 }
 
@@ -58,7 +65,13 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
     #expect(data.prefix(3) == Data([0xEF, 0xBB, 0xBF]))
     let text = try #require(String(data: data.dropFirst(3), encoding: .utf8))
     let lines = text.components(separatedBy: "\r\n")
-    #expect(lines[0] == "List,Title,Creator,Year,Have,Added by me")
-    #expect(lines[1] == #"books,"Say ""Hi"", Bob",,1900,yes,"#)
-    #expect(lines[2] == "books,Mine,Me,,,yes")
+    #expect(lines[0] == #""List","Title","Creator","Year","Have","Added by me""#)
+    #expect(lines[1] == #""books","Say ""Hi"", Bob","","1900","yes","""#)
+    #expect(lines[2] == #""books","Mine","Me","","","yes""#)
+}
+
+@Test func arkCSVNeutralizesFormulas() throws {
+    let formula = OwnItems.make(id: "own:2", title: "=HYPERLINK(\"x\")", creator: "@me", year: nil)
+    let text = try #require(String(data: ArkCSV.render([(.books, [formula])], have: []).dropFirst(3), encoding: .utf8))
+    #expect(text.components(separatedBy: "\r\n")[1] == #""books","'=HYPERLINK(""x"")","'@me","","","yes""#)
 }
