@@ -145,6 +145,8 @@ struct ListsView: View {
     @State private var file = ExportFile(data: Data(), type: .pdf)
     @State private var importing = false
     @State private var note: String?
+    /// Своя позиция, ждущая подтверждения удаления (её нет больше нигде, кроме этого Mac).
+    @State private var deleting: MediaItem?
 
     var body: some View {
         let own = OwnItems.decode(ownData)
@@ -166,6 +168,8 @@ struct ListsView: View {
                         VStack(alignment: .leading, spacing: 2) {
                             if item.id.hasPrefix("own:") {
                                 Label(item.title.current, systemImage: "person.crop.circle").labelStyle(OwnLabel())
+                                    .help("Added by you")
+                                    .accessibilityHint("Added by you")
                             } else {
                                 Text(item.title.current)
                             }
@@ -178,7 +182,7 @@ struct ListsView: View {
                     .contextMenu {
                         if item.id.hasPrefix("own:") {
                             Button("Edit…") { editing = item }
-                            Button("Delete", role: .destructive) { save(nil, replacing: item.id) }
+                            Button("Delete…", role: .destructive) { deleting = item }
                         }
                     }
                 }
@@ -203,8 +207,8 @@ struct ListsView: View {
                 HStack {
                     Text("Your titles and checkmarks as a file: move them to another Mac or share them.")
                     Spacer()
-                    Button("Import…") { importing = true }
-                    Button("Export…") {
+                    Button("Import Collection…") { importing = true }
+                    Button("Export Collection…") {
                         file = ExportFile(data: ArkCollection(own: own, have: have.sorted()).encoded(), type: .json)
                         exporting = true
                     }
@@ -219,7 +223,18 @@ struct ListsView: View {
         }
         .fileExporter(isPresented: $exporting, document: file, contentType: file.type,
                       defaultFilename: file.type == .json ? String(localized: "Digital Ark collection")
-                                                          : String(localized: "Digital Ark")) { _ in }
+                                                          : String(localized: "Digital Ark")) { result in
+            if case .failure = result { show(String(localized: "Couldn't save the file. Try another folder.")) }
+        }
+        .confirmationDialog(String(localized: "Delete “\(deleting?.title.current ?? "")”?"),
+                            isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
+            Button("Delete", role: .destructive) {
+                if let d = deleting { save(nil, replacing: d.id) }
+                deleting = nil
+            }
+        } message: {
+            Text("This title is stored only on this Mac.")
+        }
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { importCollection($0) }
     }
 
@@ -250,14 +265,20 @@ struct ListsView: View {
         let scoped = url.startAccessingSecurityScopedResource()
         defer { if scoped { url.stopAccessingSecurityScopedResource() } }
         guard let data = try? Data(contentsOf: url), let c = ArkCollection.decode(data) else {
-            note = String(localized: "This file isn't a Digital Ark collection.")
+            show(String(localized: "This file isn't a Digital Ark collection. Choose a file saved with Export Collection…"))
             return
         }
         let have = Set(haveRaw.split(separator: "\n").map(String.init))
         let r = c.merged(into: OwnItems.decode(ownData), have: have)
         ownData = OwnItems.encode(r.own)
         haveRaw = r.have.sorted().joined(separator: "\n")
-        note = String(localized: "Added \(r.added) titles and \(r.checked) checkmarks.")
+        show(String(localized: "Added \(r.added) titles and \(r.checked) checkmarks."))
+    }
+
+    /// Итог импорта/сохранения — строкой под кнопками и голосом VoiceOver.
+    private func show(_ text: String) {
+        note = text
+        AccessibilityNotification.Announcement(text).post()
     }
 
     private func subtitle(_ item: MediaItem) -> String? {

@@ -79,8 +79,10 @@ private struct BudgetSlider: View {
                 HStack {
                     Slider(value: gigabytes, in: 0...Double(available / .gigabyte))
                         .frame(minWidth: 200)
+                        .accessibilityValue(formatBytes(budget))
                     Text(formatBytes(budget))
                         .monospacedDigit()
+                        .accessibilityHidden(true)
                         .frame(minWidth: 64, alignment: .trailing)
                 }
             }
