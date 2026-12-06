@@ -49,7 +49,7 @@ public struct OPDSClient: KiwixResolving {
         x.delegate = p
         guard x.parse() else { throw .meta4Invalid(x.parserError?.localizedDescription ?? "xml") }
         guard p.files == 1 else { throw .meta4Invalid("expected one <file>, got \(p.files)") }
-        guard !p.name.isEmpty, p.size > 0 else { throw .meta4Invalid("name/size") }
+        guard !p.name.isEmpty, p.size > 0, p.size <= maxCatalogSize else { throw .meta4Invalid("name/size") }
         guard !p.sha.isEmpty else { throw .noChecksum }
         let mirrors = p.urls.sorted { $0.0 < $1.0 }.compactMap { URL(string: $0.1) }.filter { $0.scheme == "https" }
         guard !mirrors.isEmpty else { throw .meta4Invalid("mirrors") }

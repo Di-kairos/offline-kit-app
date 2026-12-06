@@ -46,7 +46,7 @@ struct DownloadKitButton: View {
             Button("Download the Kit") {
                 Task { await model.downloads.add(pending, limit: model.downloadLimit(for: pending)) }
             }
-            .disabled(pending.isEmpty || model.downloads.isAdding || model.isManual)
+            .disabled(pending.isEmpty || model.downloads.isAdding || model.isManual || model.chosenVolume == nil)
             if model.downloads.isAdding { ProgressView().controlSize(.small) }
             Spacer()
             if !pending.isEmpty {

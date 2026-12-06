@@ -35,7 +35,7 @@ final class DownloadQueue {
     private var notInDownloader: Set<TaskID> = []
 
     /// Есть незаконченные задачи: пока они есть, диск не меняем — их `.part` лежат в текущей папке.
-    var hasUnfinished: Bool { items.contains { $0.finished == nil } }
+    var hasUnfinished: Bool { isAdding || items.contains { $0.finished == nil } }
 
     init(downloader: any DownloadManaging = Downloader(), resolver: KiwixResolving = OPDSClient(),
          folders: FolderAccessStoring = BookmarkFolderStore(),
@@ -80,6 +80,11 @@ final class DownloadQueue {
         isAdding = true
         defer { isAdding = false }
         problem = nil
+        // Папку проверяем до сети: без неё задачи не создаём (иначе очередь заблокировала бы выбор диска).
+        do { try folders.open().close() } catch {
+            problem = String(localized: "Choose a disk for the kit on My Mac first.")
+            return
+        }
         var added: [QueueItem] = []
         for e in entries where !items.contains(where: { $0.entryID == e.id }) {
             do {
@@ -89,7 +94,7 @@ final class DownloadQueue {
                 problem = String(localized: "Couldn't reach the Kiwix library. Check the connection and try again.")
             }
         }
-        let need = added.reduce(0) { $0 + $1.release.sizeBytes }
+        let need = added.reduce(0) { $0 + $1.release.sizeBytes }   // размеры ≤ 1 ПБ (OPDSClient), сумма не переполняется
         if let limit, need > limit {
             problem = String(localized: "The archives grew since the catalog: they need \(formatBytes(need)), and \(formatBytes(limit)) is free in the space you set aside. Give the kit more space on My Mac.")
             return
@@ -114,8 +119,7 @@ final class DownloadQueue {
         switch phases[item.id] {
         case _ where notInDownloader.contains(item.id), nil, .failed(.allMirrorsFailed)?, .failed(.folderAccessLost)?:
             // Задачи в загрузчике нет или она завершена — тот же выпуск с тем же taskID ставится заново, .part докачивается.
-            notInDownloader.remove(item.id)
-            Task { await enqueue([item.release]) }
+            Task { if await enqueue([item.release]) > 0 { notInDownloader.remove(item.id) } }
         default:
             Task { await downloader.resume(item.id) }
         }
@@ -124,11 +128,15 @@ final class DownloadQueue {
     private func setPausedByUser(_ item: QueueItem, _ on: Bool) {
         guard let i = items.firstIndex(where: { $0.id == item.id }), (items[i].pausedByUser == true) != on else { return }
         items[i].pausedByUser = on
-        save()
+        if !save() { problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.") }
     }
 
     /// Убрать из очереди. Недокачанный `.part` загрузчик удаляет сам (только свой).
     func remove(_ item: QueueItem) {
+        if notInDownloader.remove(item.id) != nil, item.finished == nil, let folder = try? folders.open() {
+            Downloader.discard(item.release, in: folder.url)   // задачи нет в загрузчике — его отмена файлы не уберёт
+            folder.close()
+        }
         Task { await downloader.cancel(item.id) }
         items.removeAll { $0.id == item.id }
         phases[item.id] = nil
@@ -143,8 +151,9 @@ final class DownloadQueue {
         return hit
     }
 
-    private func enqueue(_ releases: [PinnedRelease]) async {
-        guard !releases.isEmpty else { return }
+    @discardableResult
+    private func enqueue(_ releases: [PinnedRelease]) async -> Int {
+        guard !releases.isEmpty else { return 0 }
         let folder: FolderAccess
         do { folder = try folders.open() } catch {
             problem = switch error {
@@ -153,7 +162,7 @@ final class DownloadQueue {
                 String(localized: "The disk you chose isn't connected. Connect it to continue the downloads.")
             case .accessDenied: String(localized: "No access to the chosen folder. Choose it again on My Mac.")
             }
-            return
+            return 0
         }
         var queued = 0
         for r in releases {
@@ -162,10 +171,19 @@ final class DownloadQueue {
         }
         // Загрузчик держит доступ, пока у него есть задачи; если ни одна не встала — закрываем сами.
         if queued == 0 { folder.close() }
+        return queued
     }
 
     private func apply(_ id: TaskID, _ phase: DownloadPhase) {
         phases[id] = phase
+        // Сеть могла вернуться раньше, чем пришла эта пауза: событие монитора уже прошло — проверяем сами.
+        if phase == .paused(.noNetwork) {
+            Task { [weak self] in
+                try? await Task.sleep(for: .seconds(5))
+                guard let self, self.phases[id] == .paused(.noNetwork), self.network?.currentPath.status == .satisfied else { return }
+                await self.downloader.resume(id)
+            }
+        }
         if case .done(let url) = phase, let i = items.firstIndex(where: { $0.id == id }) {
             items[i].finished = url
             save()

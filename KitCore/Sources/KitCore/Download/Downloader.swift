@@ -405,11 +405,16 @@ public actor Downloader: DownloadManaging {
     /// Содержимое плейсхолдера на томе без RENAME_EXCL: по нему отличаем свой остаток от чужого файла.
     static func placeholderMarker(_ id: TaskID) -> Data { Data("offlinekit-placeholder \(id.uuidString)\n".utf8) }
 
+    /// Свой плейсхолдер — метка этой задачи или её начало (сбой посреди записи метки оставляет пустой/неполный файл).
     static func isOwnPlaceholder(_ url: URL, _ id: TaskID) -> Bool {
         let m = placeholderMarker(id)
-        guard let st = FS.lstatInfo(url), FS.isReg(st), Int(st.st_size) == m.count else { return false }
-        return FS.readRegular(url) == m
+        guard let st = FS.lstatInfo(url), FS.isReg(st), Int(st.st_size) <= m.count, let d = FS.readRegular(url) else { return false }
+        return m.starts(with: d) && (d.count > 0 || FS.lstatInfo(url.deletingLastPathComponent().appendingPathComponent(url.lastPathComponent + ".part.json")) != nil)
     }
+
+    /// Убрать свои `.part`/`.part.json` задачи, которой нет в загрузчике (снята с паузы удалением после перезапуска).
+    /// Владение проверяется по `.part.json`, как при отмене.
+    public static func discard(_ r: PinnedRelease, in dir: URL) { removeOwn(r, in: dir) }
 
     struct Hashed: Sendable { var hex: String; var dev: dev_t; var ino: ino_t; var size: Int64 }
 

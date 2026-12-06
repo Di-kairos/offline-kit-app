@@ -605,15 +605,23 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         #expect(rig.server.requests.isEmpty)
     }
 
-    @Test func emptyForeignZimIsNotTakenForPlaceholder() async throws {
+    @Test func emptyZimWithoutOwnTaskIsForeign() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
-        try rig.seedPart(rig.data)
-        try Data().write(to: rig.zim)
+        try Data().write(to: rig.zim)   // .part.json этой задачи нет — файл чужой, хоть и пустой
         let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
         #expect(try await rig.run(d) == .failed(.foreignFileExists(rig.release.fileName)))
         #expect(bytes(rig.zim) == Data())
-        #expect(bytes(rig.part) == rig.data)
+    }
+
+    @Test func truncatedOwnMarkerBesideOwnPartIsReused() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        try rig.seedPart(rig.data)
+        try Downloader.placeholderMarker(rig.release.taskID).prefix(5).write(to: rig.zim)   // сбой посреди записи метки
+        let d = downloader { $0.exclRename = { _, _ in errno = ENOTSUP; return -1 } }
+        #expect(try await rig.run(d) == .done(rig.zim))
+        #expect(bytes(rig.zim) == rig.data)
     }
 
     @Test func nonEmptyZimBesideVerifiedPartIsForeign() async throws {

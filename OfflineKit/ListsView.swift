@@ -88,7 +88,8 @@ struct ArkCollection: Codable, Equatable {
     var have: [String]
 
     /// Пределы недоверенного файла: размер, число своих позиций, длина полей.
-    static let maxFileBytes = 1 << 20, maxOwnItems = 2000, maxFieldLength = 300
+    /// Редактор не даёт превысить maxFieldLength и maxOwnItems, поэтому свой экспорт всегда меньше maxFileBytes.
+    static let maxFileBytes = 8 << 20, maxOwnItems = 2000, maxFieldLength = 300
 
     static func decode(_ data: Data) -> ArkCollection? {
         guard data.count <= maxFileBytes, let c = try? JSONDecoder().decode(ArkCollection.self, from: data),
@@ -113,18 +114,19 @@ struct ArkCollection: Codable, Equatable {
     /// Пропускаются: неизвестные списки, негодные позиции, id из другого списка, всё сверх предела. Галочки — только
     /// на известные позиции (`known` — id встроенных списков). Возвращает сколько позиций и галочек прибавилось.
     func merged(into own: [String: [MediaItem]], have: Set<String>, known: Set<String>)
-        -> (own: [String: [MediaItem]], have: Set<String>, added: Int, checked: Int) {
-        var out = own, added = 0
+        -> (own: [String: [MediaItem]], have: Set<String>, added: Int, checked: Int, skipped: Int) {
+        var out = own, added = 0, skipped = 0
         var where_ = [String: String]()   // own id → список
         for (list, items) in own { for i in items { where_[i.id] = list } }
         var total = where_.count
         for list in MediaList.allCases {
             var mine = out[list.rawValue] ?? []
             var index = Dictionary(mine.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { a, _ in a })
-            for item in self.own[list.rawValue] ?? [] where Self.isValid(item) {
-                if let other = where_[item.id], other != list.rawValue { continue }
+            for item in self.own[list.rawValue] ?? [] {
+                guard Self.isValid(item) else { skipped += 1; continue }
+                if let other = where_[item.id], other != list.rawValue { skipped += 1; continue }
                 if let i = index[item.id] { mine[i] = item; continue }
-                guard total < Self.maxOwnItems else { break }
+                guard total < Self.maxOwnItems else { skipped += 1; continue }
                 index[item.id] = mine.count; mine.append(item); where_[item.id] = list.rawValue
                 added += 1; total += 1
             }
@@ -132,7 +134,7 @@ struct ArkCollection: Codable, Equatable {
         }
         let valid = known.union(where_.keys)
         let newHave = have.union(self.have.lazy.filter { valid.contains($0) })
-        return (out, newHave, added, newHave.count - have.count)
+        return (out, newHave, added, newHave.count - have.count, skipped)
     }
 }
 
@@ -145,15 +147,17 @@ enum ArkCSV {
             let safe = v.first.map { "=+-@\t\r".contains($0) } == true ? "'" + v : v
             return "\"" + safe.replacingOccurrences(of: "\"", with: "\"\"") + "\""
         }
-        var rows = [["List", "Title", "Creator", "Year", "Have", "Added by me"]]
+        func number(_ n: Int?) -> String { n.map(String.init) ?? "\"\"" }   // год — проверенное число, без защиты
+        var lines = [["List", "Title", "Creator", "Year", "Have", "Added by me"].map(cell).joined(separator: ",")]
         for (list, items) in sections {
             for i in items {
-                rows.append([list.rawValue, i.title.current, i.creator?.current ?? "", i.year.map(String.init) ?? "",
-                             have.contains(i.id) ? "yes" : "", i.id.hasPrefix("own:") ? "yes" : ""])
+                lines.append([cell(list.rawValue), cell(i.title.current), cell(i.creator?.current ?? ""), number(i.year),
+                              cell(have.contains(i.id) ? "yes" : ""), cell(i.id.hasPrefix("own:") ? "yes" : "")]
+                    .joined(separator: ","))
             }
         }
         // BOM — чтобы Excel узнал UTF-8 (кириллица); Sheets и Numbers его пропускают.
-        return Data(("\u{FEFF}" + rows.map { $0.map(cell).joined(separator: ",") }.joined(separator: "\r\n") + "\r\n").utf8)
+        return Data(("\u{FEFF}" + lines.joined(separator: "\r\n") + "\r\n").utf8)
     }
 }
 
@@ -214,6 +218,7 @@ struct ListsView: View {
                 Text("Have \(items.filter { have.contains($0.id) }.count) of \(items.count)")
             } footer: {
                 Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
+                    .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
             }
             Section {
                 HStack {
@@ -288,8 +293,9 @@ struct ListsView: View {
         guard case .success(let url) = result else { return }
         let scoped = url.startAccessingSecurityScopedResource()
         defer { if scoped { url.stopAccessingSecurityScopedResource() } }
-        let size = (try? url.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? .max
-        guard size <= ArkCollection.maxFileBytes, let data = try? Data(contentsOf: url), let c = ArkCollection.decode(data) else {
+        // Читаем не больше предела + 1 байт из одного дескриптора: файл мог вырасти после проверки размера.
+        let data = (try? FileHandle(forReadingFrom: url)).flatMap { h in defer { try? h.close() }; return try? h.read(upToCount: ArkCollection.maxFileBytes + 1) }
+        guard let data, let c = ArkCollection.decode(data) else {
             show(String(localized: "This file isn't a Digital Ark collection. Choose a file saved with Export Collection…"))
             return
         }
@@ -298,7 +304,8 @@ struct ListsView: View {
         let r = c.merged(into: OwnItems.decode(ownData), have: have, known: known)
         ownData = OwnItems.encode(r.own)
         haveRaw = r.have.sorted().joined(separator: "\n")
-        show(String(localized: "Added \(r.added) titles and \(r.checked) checkmarks."))
+        show(r.skipped == 0 ? String(localized: "Added \(r.added) titles and \(r.checked) checkmarks.")
+                            : String(localized: "Added \(r.added) titles and \(r.checked) checkmarks. Skipped \(r.skipped) that couldn't be read or didn't fit."))
     }
 
     /// Итог импорта/сохранения — строкой под кнопками и голосом VoiceOver.
@@ -351,7 +358,8 @@ struct OwnItemSheet: View {
                                          title: title, creator: creator, year: Int(year.trimmingCharacters(in: .whitespaces))))
                     dismiss()
                 }
-                .disabled(title.trimmingCharacters(in: .whitespaces).isEmpty)
+                .disabled(title.trimmingCharacters(in: .whitespaces).isEmpty
+                          || [title, creator].contains { $0.count > ArkCollection.maxFieldLength })
             }
         }
         .onAppear {

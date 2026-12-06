@@ -74,7 +74,13 @@ final class AppModel {
     /// Закреплённые выпуски больше — очередь их не ставит (выпуски растут между снимками каталога).
     func downloadLimit(for entries: [KiwixEntry]) -> Bytes? {
         guard case .success(let plan)? = plan, let uuid = archiveVolume?.uuid, let budget = plan.budgetBytes[uuid] else { return nil }
-        let slack = budget - (plan.usedBytes[uuid] ?? 0) - (plan.reserveBytes[uuid] ?? 0)
+        // Уже закреплённые задачи плана занимают свой настоящий размер, а не размер из снимка.
+        let snapshot = Dictionary(plan.archives.map { ($0.entry.id, $0.sizeBytes) }, uniquingKeysWith: { a, _ in a })
+        let grown = downloads.items.reduce(Bytes(0)) { sum, i in
+            guard let s = snapshot[i.entryID] else { return sum }
+            return sum + max(i.release.sizeBytes - s, 0)
+        }
+        let slack = budget - (plan.usedBytes[uuid] ?? 0) - (plan.reserveBytes[uuid] ?? 0) - grown
         return entries.reduce(0) { $0 + $1.snapshotSizeBytes } + max(slack, 0)
     }
 
@@ -127,6 +133,7 @@ final class AppModel {
 
     /// Папка из NSOpenPanel: запомнить закладку и прочитать её том.
     func choose(folder url: URL) {
+        guard !downloads.hasUnfinished else { return }   // .part незаконченных задач лежат в текущей папке
         let started = url.startAccessingSecurityScopedResource()
         defer { if started { url.stopAccessingSecurityScopedResource() } }
         do {

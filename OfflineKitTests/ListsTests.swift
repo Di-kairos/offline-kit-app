@@ -52,7 +52,7 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
     #expect(r.own["films"]?.map(\.id) == [f])
     #expect(r.own["unknown"] == nil)
     #expect(r.have == ["base1", "base2", b])
-    #expect(r.added == 1 && r.checked == 2)
+    #expect(r.added == 1 && r.checked == 2 && r.skipped == 2)
     var newer = try #require(ArkCollection.decode(file)); newer.version = 2
     #expect(ArkCollection.decode(newer.encoded()) == nil)
     #expect(ArkCollection.decode(Data(#"{"own":{},"have":[]}"#.utf8)) == nil)
@@ -66,7 +66,7 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
     let text = try #require(String(data: data.dropFirst(3), encoding: .utf8))
     let lines = text.components(separatedBy: "\r\n")
     #expect(lines[0] == #""List","Title","Creator","Year","Have","Added by me""#)
-    #expect(lines[1] == #""books","Say ""Hi"", Bob","","1900","yes","""#)
+    #expect(lines[1] == #""books","Say ""Hi"", Bob","",1900,"yes","""#)
     #expect(lines[2] == #""books","Mine","Me","","","yes""#)
 }
 

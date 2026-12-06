@@ -1,5 +1,6 @@
 // Контракт: куда приложение ходит само и что открывает по ссылке (SPEC §5, §6 п. 2, §7).
 import Foundation
+import os
 
 /// Политика перехода при загрузке. Продакшн — `NetworkPolicy.isAllowedDownloadHop`; тесты 1d на локальном
 /// HTTP-сервере передают свою (localhost/http). Реализация загрузчика берёт её в `init` и проверяет исходный адрес и
@@ -76,10 +77,18 @@ public enum NetworkPolicy {
 
 /// Переход по редиректу метаданных — только https на хост из `NetworkPolicy.metadataHosts`, не больше `maxRedirects`.
 final class RedirectGuard: NSObject, URLSessionTaskDelegate, Sendable {
+    private let hops = OSAllocatedUnfairLock(initialState: [Int: Int]())
+
     func urlSession(_ session: URLSession, task: URLSessionTask, willPerformHTTPRedirection response: HTTPURLResponse,
                     newRequest request: URLRequest) async -> URLRequest? {
+        let n = hops.withLock { $0[task.taskIdentifier, default: 0] += 1; return $0[task.taskIdentifier]! }
         let u = request.url
-        let ok = u?.scheme == "https" && NetworkPolicy.metadataHosts.contains(u?.host?.lowercased() ?? "")
+        let ok = n <= NetworkPolicy.maxRedirects && u?.scheme == "https"
+            && NetworkPolicy.metadataHosts.contains(u?.host?.lowercased() ?? "")
         return ok ? request : nil   // nil — ответом остаётся сам 3xx, вызывающий отвергнет его по статусу
+    }
+
+    func urlSession(_ session: URLSession, task: URLSessionTask, didCompleteWithError error: (any Error)?) {
+        hops.withLock { $0[task.taskIdentifier] = nil }
     }
 }
