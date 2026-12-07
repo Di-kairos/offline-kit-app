@@ -84,36 +84,6 @@
  ],
  "kiwix": [
   {
-   "name": "wikipedia_ru_medicine",
-   "flavour": "maxi",
-   "language": "rus",
-   "category": "medicine",
-   "priority": 0,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikipedia contributors",
-   "title": {
-    "en": "Medical Wikipedia (Russian)",
-    "ru": "Медицинская Википедия (русский)",
-    "uk": "Медична Вікіпедія (російська)"
-   },
-   "snapshotSizeBytes": 320864256
-  },
-  {
-   "name": "wikipedia_ru_medicine",
-   "flavour": "nopic",
-   "language": "rus",
-   "category": "medicine",
-   "priority": 0,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikipedia contributors",
-   "title": {
-    "en": "Medical Wikipedia (Russian)",
-    "ru": "Медицинская Википедия (русский)",
-    "uk": "Медична Вікіпедія (російська)"
-   },
-   "snapshotSizeBytes": 139052032
-  },
-  {
    "name": "wikipedia_uk_medicine",
    "flavour": "maxi",
    "language": "ukr",
@@ -202,51 +172,6 @@
     "uk": "Медична Вікіпедія (англійська)"
    },
    "snapshotSizeBytes": 174351360
-  },
-  {
-   "name": "wikipedia_ru_all",
-   "flavour": "maxi",
-   "language": "rus",
-   "category": "wikipedia",
-   "priority": 10,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikipedia contributors",
-   "title": {
-    "en": "Wikipedia (Russian)",
-    "ru": "Википедия (русский)",
-    "uk": "Вікіпедія (російська)"
-   },
-   "snapshotSizeBytes": 37105728512
-  },
-  {
-   "name": "wikipedia_ru_all",
-   "flavour": "nopic",
-   "language": "rus",
-   "category": "wikipedia",
-   "priority": 10,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikipedia contributors",
-   "title": {
-    "en": "Wikipedia (Russian)",
-    "ru": "Википедия (русский)",
-    "uk": "Вікіпедія (російська)"
-   },
-   "snapshotSizeBytes": 18431043584
-  },
-  {
-   "name": "wikipedia_ru_all",
-   "flavour": "mini",
-   "language": "rus",
-   "category": "wikipedia",
-   "priority": 10,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikipedia contributors",
-   "title": {
-    "en": "Wikipedia (Russian)",
-    "ru": "Википедия (русский)",
-    "uk": "Вікіпедія (російська)"
-   },
-   "snapshotSizeBytes": 5980164096
   },
   {
    "name": "wikipedia_uk_all",
@@ -414,36 +339,6 @@
    "snapshotSizeBytes": 1195599872
   },
   {
-   "name": "wikivoyage_ru_all",
-   "flavour": "maxi",
-   "language": "rus",
-   "category": "howto",
-   "priority": 25,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wikivoyage (Russian)",
-    "ru": "Викигид (русский)",
-    "uk": "Вікімандри (російська)"
-   },
-   "snapshotSizeBytes": 576525312
-  },
-  {
-   "name": "wikivoyage_ru_all",
-   "flavour": "nopic",
-   "language": "rus",
-   "category": "howto",
-   "priority": 25,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wikivoyage (Russian)",
-    "ru": "Викигид (русский)",
-    "uk": "Вікімандри (російська)"
-   },
-   "snapshotSizeBytes": 116107264
-  },
-  {
    "name": "wikivoyage_en_all",
    "flavour": "maxi",
    "language": "eng",
@@ -474,51 +369,6 @@
    "snapshotSizeBytes": 272495616
   },
   {
-   "name": "wikibooks_ru_all",
-   "flavour": "maxi",
-   "language": "rus",
-   "category": "howto",
-   "priority": 27,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wikibooks (Russian)",
-    "ru": "Викиучебник (русский)",
-    "uk": "Вікіпідручник (російська)"
-   },
-   "snapshotSizeBytes": 130569216
-  },
-  {
-   "name": "wikibooks_ru_all",
-   "flavour": "nopic",
-   "language": "rus",
-   "category": "howto",
-   "priority": 27,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wikibooks (Russian)",
-    "ru": "Викиучебник (русский)",
-    "uk": "Вікіпідручник (російська)"
-   },
-   "snapshotSizeBytes": 44231680
-  },
-  {
-   "name": "wiktionary_ru_all",
-   "flavour": "nopic",
-   "language": "rus",
-   "category": "dictionary",
-   "priority": 30,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wiktionary (Russian)",
-    "ru": "Викисловарь (русский)",
-    "uk": "Вікісловник (російська)"
-   },
-   "snapshotSizeBytes": 2146354176
-  },
-  {
    "name": "wiktionary_uk_all",
    "flavour": "nopic",
    "language": "ukr",
@@ -547,51 +397,6 @@
     "uk": "Вікісловник (англійська)"
    },
    "snapshotSizeBytes": 14847562752
-  },
-  {
-   "name": "wikisource_ru_all",
-   "flavour": "maxi",
-   "language": "rus",
-   "category": "books",
-   "priority": 40,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wikisource (Russian)",
-    "ru": "Викитека (русский)",
-    "uk": "Вікіджерела (російська)"
-   },
-   "snapshotSizeBytes": 6796374016
-  },
-  {
-   "name": "wikisource_ru_all",
-   "flavour": "nopic",
-   "language": "rus",
-   "category": "books",
-   "priority": 40,
-   "license": "CC BY-SA 4.0",
-   "rightsHolder": "Wikimedia project contributors",
-   "title": {
-    "en": "Wikisource (Russian)",
-    "ru": "Викитека (русский)",
-    "uk": "Вікіджерела (російська)"
-   },
-   "snapshotSizeBytes": 3816679424
-  },
-  {
-   "name": "gutenberg_ru_all",
-   "flavour": "",
-   "language": "rus",
-   "category": "books",
-   "priority": 41,
-   "license": "Public domain (US)",
-   "rightsHolder": "Project Gutenberg",
-   "title": {
-    "en": "Project Gutenberg: Russian books",
-    "ru": "Project Gutenberg: книги на русском",
-    "uk": "Project Gutenberg: книги російською"
-   },
-   "snapshotSizeBytes": 15877120
   },
   {
    "name": "gutenberg_en_lcc-r",

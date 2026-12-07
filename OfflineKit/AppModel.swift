@@ -27,8 +27,10 @@ final class AppModel {
     var overrides = PlanOverrides()
     /// Галочка «Модели лежат на выбранном диске» (SPEC §3): тогда модель и архивы считаются на одном томе.
     var modelsOnChosenDisk = false
-    /// ISO 639-3 языка системы; архивов на нём нет — планировщик берёт eng.
-    var language = Locale.current.language.languageCode?.identifier(.alpha3) ?? "eng"
+    /// ISO 639-3 языка архивов: интерфейс на украинском (в том числе на системе с русским, D-012) — ukr, иначе язык
+    /// системы; архивов на нём нет — планировщик берёт eng.
+    var language = Bundle.main.preferredLocalizations.first == "uk"
+        ? "ukr" : (Locale.current.language.languageCode?.identifier(.alpha3) ?? "eng")
 
     let downloads: DownloadQueue
     private let scanner: HardwareScanning

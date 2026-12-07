@@ -53,7 +53,7 @@ func offlineCatalogs() -> CatalogStore {
 @MainActor @Test func planFromBundledCatalogForManual24GB() async throws {
     let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs())
     m.load()
-    m.language = "rus"
+    m.language = "ukr"
     m.manual = .init(memoryGB: 24, arch: .arm64, freeGB: 300)
     m.resetBudget()
     await m.loadCatalog()
@@ -102,4 +102,11 @@ func offlineCatalogs() -> CatalogStore {
     again.manual = .init(memoryGB: 16, arch: .arm64, freeGB: 300)
     again.resetBudget()
     #expect(again.budget == 250 * .gigabyte)   // другой компьютер — не запоминается
+}
+
+/// D-012: русских архивов в каталоге нет.
+@Test func bundledCatalogHasNoRussianArchives() async {
+    let (catalog, _) = await offlineCatalogs().load()
+    #expect(!catalog.kiwix.isEmpty)
+    #expect(!catalog.kiwix.contains { $0.language == "rus" })
 }
