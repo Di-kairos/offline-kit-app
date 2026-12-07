@@ -247,10 +247,6 @@ enum Links {
 extension Localized {
     /// Текст на языке интерфейса; нет перевода — английский.
     var current: String {
-        switch Bundle.main.preferredLocalizations.first {
-        case "ru": ru
-        case "uk": uk
-        default: en
-        }
+        Bundle.main.preferredLocalizations.first == "uk" ? uk : en   // интерфейс: uk + en (D-012), ru — только в данных
     }
 }

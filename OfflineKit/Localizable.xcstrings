@@ -3,12 +3,6 @@
   "strings": {
     " · ": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": " · "
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -19,12 +13,6 @@
     },
     "%@ free": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "свободно %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -35,12 +23,6 @@
     },
     "%@ left": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "осталось %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -57,12 +39,6 @@
             "value": "%1$@ of %2$@ · %3$@/s · %4$@"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ из %2$@ · %3$@/с · %4$@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -73,12 +49,6 @@
     },
     "%@ set aside": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "отведено %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -95,12 +65,6 @@
             "value": "%1$@ · %2$@ · runs in LM Studio"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@ · запускается в LM Studio"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -111,12 +75,6 @@
     },
     "%lld GB": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld ГБ"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -133,12 +91,6 @@
             "value": "%1$lld of %2$lld"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$lld из %2$lld"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -149,12 +101,6 @@
     },
     "%lld.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -165,12 +111,6 @@
     },
     "A CSV file for Google Sheets, Numbers or Excel": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Файл CSV для Google Таблиц, Numbers или Excel"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -181,12 +121,6 @@
     },
     "A copy of the plan as a text file: model, archives, links.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Копия плана текстовым файлом: модель, архивы, ссылки."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -197,12 +131,6 @@
     },
     "A different file named %@ is already in the folder. Move it away and try again.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "В папке уже есть другой файл с именем %@. Уберите его и попробуйте снова."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -213,12 +141,6 @@
     },
     "A route builds in Organic Maps on the phone": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Маршрут строится в Organic Maps на телефоне"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -229,12 +151,6 @@
     },
     "AI model": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Модель ИИ"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -245,12 +161,6 @@
     },
     "Add": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добавить"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -261,12 +171,6 @@
     },
     "Add Your Own…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добавить своё…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -283,12 +187,6 @@
             "value": "Added %1$lld titles and %2$lld checkmarks."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добавлено позиций: %1$lld, галочек: %2$lld."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -299,12 +197,6 @@
     },
     "Added %lld titles and %lld checkmarks. Skipped %lld that couldn't be read or didn't fit.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добавлено позиций: %1$lld, галочек: %2$lld. Пропущено записей: %3$lld — не прочитались или не поместились."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -315,12 +207,6 @@
     },
     "Added by you": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добавлено вами"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -331,12 +217,6 @@
     },
     "An article opens in Kiwix": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Статья открывается в Kiwix"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -347,12 +227,6 @@
     },
     "Apple silicon": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Apple silicon"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -363,12 +237,6 @@
     },
     "Author or performer": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Автор или исполнитель"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -379,12 +247,6 @@
     },
     "Books": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Книги"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -395,12 +257,6 @@
     },
     "Cancel": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Отменить"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -411,12 +267,6 @@
     },
     "Chapter name": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Название главы"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -427,12 +277,6 @@
     },
     "Chapters": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Главы"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -443,12 +287,6 @@
     },
     "Check": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Проверка"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -459,12 +297,6 @@
     },
     "Checking the file…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Проверяем файл…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -475,12 +307,6 @@
     },
     "Choose Disk…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Выбрать диск…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -491,12 +317,6 @@
     },
     "Choose a disk for the kit on My Mac first.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сначала выберите диск для набора в разделе «Мой Mac»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -507,12 +327,6 @@
     },
     "Choose a disk or folder for the kit first.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сначала выберите диск или папку для набора."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -523,12 +337,6 @@
     },
     "Cinema from the Lumière brothers to our time.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Кино от братьев Люмьер до наших дней."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -539,12 +347,6 @@
     },
     "Classical": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Классика"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -555,12 +357,6 @@
     },
     "Collected by:": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Собрал(а):"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -571,12 +367,6 @@
     },
     "Contents": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Содержание"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -587,12 +377,6 @@
     },
     "Copy Link": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопировать ссылку"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -603,12 +387,6 @@
     },
     "Copy the model link and paste it into LM Studio's search.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопируйте ссылку на модель и вставьте её в поиск LM Studio."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -619,12 +397,6 @@
     },
     "Couldn't download from any server. Try again later.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось скачать ни с одного сервера. Попробуйте позже."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -635,12 +407,6 @@
     },
     "Couldn't reach the Kiwix library. Check the connection and try again.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Библиотека Kiwix недоступна. Проверьте подключение и попробуйте снова."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -651,12 +417,6 @@
     },
     "Couldn't read this Mac's specs. Enter them below.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось прочитать характеристики этого Mac. Введите их ниже."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -667,12 +427,6 @@
     },
     "Couldn't read this disk. Choose another folder.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось прочитать этот диск. Выберите другую папку."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -683,12 +437,6 @@
     },
     "Couldn't save the download queue. Check free space on the Mac's disk and try again.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось сохранить очередь загрузок. Проверьте свободное место на диске Mac и попробуйте снова."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -699,12 +447,6 @@
     },
     "Couldn't save the file. Try another folder.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось сохранить файл. Попробуйте другую папку."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -715,12 +457,6 @@
     },
     "Create": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Создать"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -731,12 +467,6 @@
     },
     "Delete": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -747,12 +477,6 @@
     },
     "Delete Chapter…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить главу…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -763,12 +487,6 @@
     },
     "Delete the chapter “%@”?": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить главу «%@»?"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -779,12 +497,6 @@
     },
     "Delete “%@”?": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить «%@»?"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -795,12 +507,6 @@
     },
     "Delete…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -811,12 +517,6 @@
     },
     "Device and power to play it:": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Чем воспроизвести и от чего питать:"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -827,12 +527,6 @@
     },
     "Digital Ark": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Цифровой ковчег"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -843,12 +537,6 @@
     },
     "Digital Ark collection": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Коллекция «Цифрового ковчега»"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -859,12 +547,6 @@
     },
     "Disk for the kit": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Диск для набора"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -875,12 +557,6 @@
     },
     "Disk for the kit: %@": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Диск для набора: %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -897,12 +573,6 @@
             "value": "Disk: %1$@ · %2$@ free · %3$@ set aside"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Диск: %1$@ · свободно %2$@ · отведено %3$@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -913,12 +583,6 @@
     },
     "Doesn't fit the space you set aside.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не помещается в отведённое место."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -929,12 +593,6 @@
     },
     "Done": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Готово"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -951,12 +609,6 @@
             "value": "Download %1$@ (%2$@, %3$@)."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скачайте %1$@ (%2$@, %3$@)."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -967,12 +619,6 @@
     },
     "Download the Kit": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скачать набор"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -983,12 +629,6 @@
     },
     "Download the model, load it and ask a question with Wi‑Fi turned off.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скачайте модель, загрузите её и задайте вопрос с выключенным Wi‑Fi."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -999,12 +639,6 @@
     },
     "Downloaded and checked": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скачано и проверено"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1015,12 +649,6 @@
     },
     "Downloads": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Загрузки"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1031,12 +659,6 @@
     },
     "Downloads are for this Mac. Turn off “Planning for another computer” on My Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Загрузки — только для этого Mac. Выключите «План для другого компьютера» в разделе «Мой Mac»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1047,12 +669,6 @@
     },
     "Each list runs from the oldest work to the newest.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Каждый список идёт от самого древнего произведения к новейшему."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1063,12 +679,6 @@
     },
     "Edit…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Изменить…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1079,12 +689,6 @@
     },
     "Everything in the plan is already in the queue.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Всё из плана уже в очереди."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1095,12 +699,6 @@
     },
     "Export Collection…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Экспорт коллекции…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1111,12 +709,6 @@
     },
     "Films": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Фильмы"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1127,12 +719,6 @@
     },
     "Finish or remove the current downloads to change the disk.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Чтобы сменить диск, завершите или уберите текущие загрузки."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1143,12 +729,6 @@
     },
     "For example: Family Archive, Home Videos.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Например: «Семейный архив», «Домашнее видео»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1159,12 +739,6 @@
     },
     "Free space, GB": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Свободно, ГБ"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1181,12 +755,6 @@
             "value": "Have %1$lld of %2$lld"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Есть %1$lld из %2$lld"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1197,12 +765,6 @@
     },
     "Hide": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скрыть"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1213,12 +775,6 @@
     },
     "How to Install": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Как установить"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1229,12 +785,6 @@
     },
     "How to install the AI model": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Как установить модель ИИ"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1245,12 +795,6 @@
     },
     "Import Collection…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Импорт коллекции…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1261,12 +805,6 @@
     },
     "Install LM Studio.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Установите LM Studio."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1277,12 +815,6 @@
     },
     "Install LM Studio: %@": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Установите LM Studio: %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1293,12 +825,6 @@
     },
     "Intel": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Intel"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1309,12 +835,6 @@
     },
     "Its titles are stored only on this Mac and will be deleted with it.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Её позиции хранятся только на этом Mac и удалятся вместе с ней."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1325,12 +845,6 @@
     },
     "Kept at:": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Где хранится:"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1341,12 +855,6 @@
     },
     "Kiwix for iPhone — read the same archives": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kiwix для iPhone — читать те же архивы"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1357,12 +865,6 @@
     },
     "Kiwix published a new version of this archive. Remove it and download again.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kiwix выпустил новую версию этого архива. Удалите его и скачайте снова."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1373,12 +875,6 @@
     },
     "Knowledge": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Знания"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1395,12 +891,6 @@
             "value": "Knowledge · %1$lld archives · %2$@"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Знания · архивов: %1$lld · %2$@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1411,12 +901,6 @@
     },
     "Lighter": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Полегче"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1427,12 +911,6 @@
     },
     "List": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Список"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1443,12 +921,6 @@
     },
     "Lists": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Списки"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1459,12 +931,6 @@
     },
     "Load the model and ask it a question with Wi‑Fi turned off.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Загрузите модель и задайте ей вопрос с выключенным Wi‑Fi."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1475,12 +941,6 @@
     },
     "Lost access to the folder. Connect the disk and resume.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пропал доступ к папке. Подключите диск и продолжите."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1491,12 +951,6 @@
     },
     "Mac": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mac"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1507,12 +961,6 @@
     },
     "Memory": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Память"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1523,12 +971,6 @@
     },
     "Models are on the chosen disk": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Модели лежат на выбранном диске"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1539,12 +981,6 @@
     },
     "My Mac": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Мой Mac"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1555,12 +991,6 @@
     },
     "New Chapter": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Новая глава"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1571,12 +1001,6 @@
     },
     "New Chapter…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Новая глава…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1587,12 +1011,6 @@
     },
     "No access to the chosen folder. Choose it again on My Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Нет доступа к выбранной папке. Выберите её снова в разделе «Мой Mac»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1603,12 +1021,6 @@
     },
     "No model fits the space you set aside. Give it more space on My Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ни одна модель не помещается в отведённое место. Добавьте места в разделе «Мой Mac»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1619,12 +1031,6 @@
     },
     "No tested recommendation for this Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Для этого Mac нет проверенной рекомендации."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1635,12 +1041,6 @@
     },
     "Not enough free space on this disk.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "На этом диске мало свободного места."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1651,12 +1051,6 @@
     },
     "Not enough space": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не хватает места"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1667,12 +1061,6 @@
     },
     "Not enough space is set aside for the kit. Increase it on My Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Для набора отведено мало места. Увеличьте его в разделе «Мой Mac»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1683,12 +1071,6 @@
     },
     "Not enough space on the disk": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "На диске не хватает места"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1699,12 +1081,6 @@
     },
     "Nothing is downloading yet.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пока ничего не скачивается."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1715,12 +1091,6 @@
     },
     "Offline kit plan": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "План офлайн-набора"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1731,12 +1101,6 @@
     },
     "OfflineKit": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OfflineKit"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1747,12 +1111,6 @@
     },
     "One file at a time. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "По одному файлу. Пока идёт загрузка, Mac не уснёт сам; если закрыть крышку, загрузка встанет на паузу и продолжится после пробуждения."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1763,12 +1121,6 @@
     },
     "Open in Kiwix": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Открыть в Kiwix"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1779,12 +1131,6 @@
     },
     "Open this archive's page at Kiwix": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Открыть страницу архива на сайте Kiwix"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1795,12 +1141,6 @@
     },
     "Organic Maps — offline maps and routes": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Organic Maps — офлайн-карты и маршруты"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1811,12 +1151,6 @@
     },
     "Other computer": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Другой компьютер"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1827,12 +1161,6 @@
     },
     "Our Additions": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Наши дополнения"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1843,12 +1171,6 @@
     },
     "Paste this link into LM Studio's search: %@": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Вставьте эту ссылку в поиск LM Studio: %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1859,12 +1181,6 @@
     },
     "Pause": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пауза"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1875,12 +1191,6 @@
     },
     "Paused": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "На паузе"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1891,12 +1201,6 @@
     },
     "Phone": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Телефон"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1907,12 +1211,6 @@
     },
     "Plan": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "План"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1923,12 +1221,6 @@
     },
     "Planning for another computer": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "План для другого компьютера"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1939,12 +1231,6 @@
     },
     "Play with the Music app. Keep the files on your Mac, not only in a streaming library.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Слушайте в приложении «Музыка». Храните файлы на Mac, а не только в стриминговой библиотеке."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1955,12 +1241,6 @@
     },
     "Processor": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Процессор"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1971,12 +1251,6 @@
     },
     "Read the archives in Kiwix.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Читайте архивы в Kiwix."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1987,12 +1261,6 @@
     },
     "Read with the Books app. Public-domain classics are also in the Project Gutenberg archive in your plan.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Читайте в приложении «Книги». Классика из общественного достояния есть и в архиве Project Gutenberg из вашего плана."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2003,12 +1271,6 @@
     },
     "Remove from the queue": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Убрать из очереди"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2019,12 +1281,6 @@
     },
     "Rename Chapter": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Переименовать главу"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2035,12 +1291,6 @@
     },
     "Rename Chapter…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Переименовать главу…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2051,12 +1301,6 @@
     },
     "Reserve": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Запас"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2067,12 +1311,6 @@
     },
     "Resume": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Продолжить"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2083,12 +1321,6 @@
     },
     "Save": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2099,12 +1331,6 @@
     },
     "Save Ark as PDF…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить ковчег в PDF…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2115,12 +1341,6 @@
     },
     "Save Plan…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить план…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2131,12 +1351,6 @@
     },
     "Save as Table…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить таблицей…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2147,12 +1361,6 @@
     },
     "Show Hidden (%lld)": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Показать скрытые (%lld)"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2163,12 +1371,6 @@
     },
     "Show in List": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Вернуть в список"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2179,12 +1381,6 @@
     },
     "Space for the kit": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Место под набор"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2195,12 +1391,6 @@
     },
     "State on %@": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Состояние на %@"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2211,12 +1401,6 @@
     },
     "Stories, myths and ideas from Gilgamesh to today.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Истории, мифы и идеи от Гильгамеша до наших дней."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2227,12 +1411,6 @@
     },
     "Stronger": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Помощнее"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2249,12 +1427,6 @@
             "value": "Tested on %1$@, %2$@."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Проверено на %1$@, %2$@."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2265,12 +1437,6 @@
     },
     "The AI model answers in LM Studio": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Модель ИИ отвечает в LM Studio"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2281,12 +1447,6 @@
     },
     "The archives grew since the catalog: they need %@, and %@ is free in the space you set aside. Give the kit more space on My Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Архивы выросли с выпуска каталога: им нужно %1$@, а в отведённом месте свободно %2$@. Добавьте места в разделе «Мой Mac»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2297,12 +1457,6 @@
     },
     "The disk is disconnected. Connect it to continue.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Диск отключён. Подключите его, чтобы продолжить."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2313,12 +1467,6 @@
     },
     "The disk you chose isn't connected. Connect it or choose a folder again.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Выбранный диск не подключён. Подключите его или выберите папку снова."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2329,12 +1477,6 @@
     },
     "The disk you chose isn't connected. Connect it to continue the downloads.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Выбранный диск не подключён. Подключите его, чтобы продолжить загрузки."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2345,12 +1487,6 @@
     },
     "The file didn't pass the check. Remove it and download again.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Файл не прошёл проверку. Удалите его и скачайте снова."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2361,12 +1497,6 @@
     },
     "The file is too big for this disk's format (FAT32). Choose another disk.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Файл слишком велик для формата этого диска (FAT32). Выберите другой диск."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2377,12 +1507,6 @@
     },
     "The kit is ready": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Набор готов"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2399,12 +1523,6 @@
             "value": "The smallest kit needs %1$@, and %2$@ is set aside. Give it more space on My Mac or choose another disk."
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Самому маленькому набору нужно %1$@, а отведено %2$@. Добавьте места в разделе «Мой Mac» или выберите другой диск."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2415,12 +1533,6 @@
     },
     "The whole Ark on paper or as a table.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Весь ковчег на бумаге или таблицей."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2431,12 +1543,6 @@
     },
     "There's no tested recommendation for this Mac. The plan goes without an AI model.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Для этого Mac нет проверенной рекомендации. План — без модели ИИ."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2447,12 +1553,6 @@
     },
     "This file can't be saved safely on this disk. Choose another disk.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "На этот диск файл нельзя сохранить надёжно. Выберите другой диск."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2463,12 +1563,6 @@
     },
     "This file isn't a Digital Ark collection. Choose a file saved with Export Collection…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Это не файл коллекции «Цифрового ковчега». Выберите файл, сохранённый кнопкой «Экспорт коллекции…»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2479,12 +1573,6 @@
     },
     "This title is stored only on this Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Эта позиция хранится только на этом Mac."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2495,12 +1583,6 @@
     },
     "Title": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Название"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2511,12 +1593,6 @@
     },
     "To keep models on an external disk, change the models folder in LM Studio's settings, then tick “Models are on the chosen disk” in the plan.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Чтобы хранить модели на внешнем диске, смените папку моделей в настройках LM Studio, затем отметьте в плане «Модели лежат на выбранном диске»."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2527,12 +1603,6 @@
     },
     "Traditions, songs and recordings from every continent.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Традиции, песни и записи со всех континентов."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2543,12 +1613,6 @@
     },
     "Turn off Wi‑Fi and check each item.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Выключите Wi‑Fi и проверьте каждый пункт."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2559,12 +1623,6 @@
     },
     "Waiting": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "В очереди"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2575,12 +1633,6 @@
     },
     "Waiting for the network": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ждём сеть"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2591,12 +1643,6 @@
     },
     "Watch with the TV app. Keep the files on your Mac, not only in a streaming library.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Смотрите в приложении TV. Храните файлы на Mac, а не только в стриминговой библиотеке."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2607,12 +1653,6 @@
     },
     "What humanity managed to create": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Что человечество сумело создать"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2623,12 +1663,6 @@
     },
     "Without pictures": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Без картинок"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2639,12 +1673,6 @@
     },
     "World Music": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Музыка мира"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2655,12 +1683,6 @@
     },
     "Write in what your family keeps beyond these lists: title, author, where it is kept.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Впишите, что ещё хранит ваша семья: название, автор, где хранится."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2671,12 +1693,6 @@
     },
     "Written music from medieval chant to living composers.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Музыка от средневековых песнопений до ныне живущих композиторов."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2687,12 +1703,6 @@
     },
     "Year": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Год"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2703,12 +1713,6 @@
     },
     "Your chapters, titles and checkmarks as a file: move them to another Mac or share them.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ваши главы, позиции и галочки файлом: перенесите на другой Mac или поделитесь."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2719,12 +1723,6 @@
     },
     "Your own chapter. Its titles are stored only on this Mac.": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ваша глава. Её позиции хранятся только на этом Mac."
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2735,12 +1733,6 @@
     },
     "doesn't fit": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "не помещается"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2751,12 +1743,6 @@
     },
     "estimating…": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "оцениваем…"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2767,12 +1753,6 @@
     },
     "in the collection on the print date": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "в коллекции на дату печати"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2783,12 +1763,6 @@
     },
     "lmstudio.ai": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "lmstudio.ai"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2799,12 +1773,6 @@
     },
     "not yet — tick it by hand later": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "пока нет — отметьте вручную позже"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -2815,12 +1783,6 @@
     },
     "too big for this disk's format": {
       "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "слишком велик для формата диска"
-          }
-        },
         "uk": {
           "stringUnit": {
             "state": "translated",
