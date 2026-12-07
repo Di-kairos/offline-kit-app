@@ -56,9 +56,9 @@ enum ArkPDF {
     }
 
     @MainActor
-    static func render(_ sections: [(MediaList, [MediaItem])], have: Set<String>, date: Date) -> Data {
+    static func render(_ sections: [(ArkSection, [MediaItem])], have: Set<String>, date: Date) -> Data {
         // Сначала раскладка — чтобы на обложке были номера страниц разделов.
-        var plan: [(MediaList, [MediaItem], Chunk, Bool)] = []
+        var plan: [(ArkSection, [MediaItem], Chunk, Bool)] = []
         var contents: [Contents] = []
         for (list, items) in sections {
             let cs = chunks(items)
@@ -92,7 +92,7 @@ enum ArkPDF {
         return data as Data
     }
 
-    struct Contents { var list: MediaList, have: Int, total: Int, page: Int }
+    struct Contents { var list: ArkSection, have: Int, total: Int, page: Int }
 }
 
 private let secondary = Color(white: 0.25)
@@ -124,10 +124,10 @@ private struct Rule: View {
 }
 
 private struct Footer: View {
-    let section: LocalizedStringKey?, number: Int, of: Int
+    let section: Text?, number: Int, of: Int
     var body: some View {
         HStack {
-            if let section { Text("Digital Ark") + Text(" · ") + Text(section) } else { Text("Digital Ark") }
+            if let section { Text("Digital Ark") + Text(" · ") + section } else { Text("Digital Ark") }
             Spacer()
             Text(verbatim: "\(number) / \(of)").monospacedDigit()
         }
@@ -164,7 +164,7 @@ private struct Cover: View {
             Text("Contents").font(serif(12)).padding(.bottom, 8)
             ForEach(contents, id: \.list) { c in
                 HStack {
-                    Text(c.list.title)
+                    c.list.title
                     Spacer()
                     Text("\(c.have) of \(c.total)").monospacedDigit()
                     Text(verbatim: "\(c.page)").monospacedDigit().frame(width: 30, alignment: .trailing)
@@ -193,18 +193,18 @@ private struct Cover: View {
 }
 
 private struct SectionPage: View {
-    let list: MediaList, count: Int, total: Int, chunk: ArkPDF.Chunk, first: Bool, have: Set<String>
+    let list: ArkSection, count: Int, total: Int, chunk: ArkPDF.Chunk, first: Bool, have: Set<String>
     let number: Int, of: Int
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             VStack(alignment: .leading, spacing: 6) {
                 HStack(alignment: .firstTextBaseline) {
-                    Text(list.title).font(serif(first ? 24 : 14))
+                    list.title.font(serif(first ? 24 : 14))
                     Spacer()
                     if first { Text("\(count) of \(total)").font(serif(11)).monospacedDigit() }
                 }
-                if first { Text(list.blurb).font(serif(10.5)) }
+                if first, let blurb = list.blurb { blurb.font(serif(10.5)) }
                 Rule().padding(.top, 4)
             }
             .frame(height: (first ? ArkPDF.headerHeight : ArkPDF.continuedHeight) - 10, alignment: .top)

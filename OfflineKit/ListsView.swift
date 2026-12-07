@@ -51,6 +51,45 @@ enum MediaList: String, CaseIterable, Identifiable {
     }
 }
 
+/// Своя глава (D-011): «Семейный архив», «Домашнее видео». id `chapter:<UUID>`; её позиции — в `own[id]`.
+struct ArkChapter: Codable, Hashable, Identifiable {
+    var id: String
+    var name: String
+
+    static func make(_ name: String) -> ArkChapter {
+        ArkChapter(id: "chapter:" + UUID().uuidString, name: name.trimmingCharacters(in: .whitespaces))
+    }
+    static func decode(_ data: Data) -> [ArkChapter] { (try? JSONDecoder().decode([ArkChapter].self, from: data)) ?? [] }
+    static func encode(_ chapters: [ArkChapter]) -> Data { (try? JSONEncoder().encode(chapters)) ?? Data() }
+}
+
+/// Раздел ковчега: встроенный список или своя глава. Экран, PDF и таблица работают с разделами одинаково.
+enum ArkSection: Hashable, Identifiable {
+    case list(MediaList), chapter(ArkChapter)
+    var id: String { key }
+
+    /// Ключ в `own`: rawValue списка или id главы.
+    var key: String {
+        switch self { case .list(let l): l.rawValue; case .chapter(let c): c.id }
+    }
+    var title: Text {
+        switch self { case .list(let l): Text(l.title); case .chapter(let c): Text(verbatim: c.name) }
+    }
+    var blurb: Text? {
+        if case .list(let l) = self { Text(l.blurb) } else { nil }
+    }
+    /// Столбец «List» таблицы: встроенные — rawValue (как в D-010), главы — имя.
+    var csvName: String {
+        switch self { case .list(let l): l.rawValue; case .chapter(let c): c.name }
+    }
+
+    /// Позиции раздела: встроенные без скрытых + свои по году.
+    func items(own: [String: [MediaItem]], hidden: Set<String>) -> [MediaItem] {
+        let base = if case .list(let l) = self { l.load().filter { !hidden.contains($0.id) } } else { [MediaItem]() }
+        return OwnItems.merged(base, own[key] ?? [])
+    }
+}
+
 /// Свои позиции (D-008): id `own:<UUID>`, одно название на все языки.
 enum OwnItems {
     static func decode(_ data: Data) -> [String: [MediaItem]] {
@@ -80,21 +119,30 @@ enum OwnItems {
 }
 
 /// Коллекция файлом (D-010): свои позиции и галочки «уже есть» — чтобы передать на другой Mac или другому человеку.
+/// v2 (D-011): ещё свои главы и скрытые встроенные позиции; v1 читается как раньше.
 struct ArkCollection: Codable, Equatable {
     static let format = "digital-ark-collection"
     var format = ArkCollection.format
-    var version = 1
+    var version = 2
     var own: [String: [MediaItem]]
     var have: [String]
+    var chapters: [ArkChapter]? = nil
+    var hidden: [String]? = nil
 
-    /// Пределы недоверенного файла: размер, число своих позиций, длина полей.
-    /// Редактор не даёт превысить maxFieldLength и maxOwnItems, поэтому свой экспорт всегда меньше maxFileBytes.
-    static let maxFileBytes = 8 << 20, maxOwnItems = 2000, maxFieldLength = 300
+    /// Пределы недоверенного файла: размер, число своих позиций и глав, длина полей.
+    /// Редактор не даёт превысить пределы, поэтому свой экспорт всегда меньше maxFileBytes.
+    static let maxFileBytes = 8 << 20, maxOwnItems = 2000, maxFieldLength = 300, maxChapters = 100
 
     static func decode(_ data: Data) -> ArkCollection? {
         guard data.count <= maxFileBytes, let c = try? JSONDecoder().decode(ArkCollection.self, from: data),
-              c.format == format, c.version == 1 else { return nil }
+              c.format == format, c.version == 1 || c.version == 2 else { return nil }
         return c
+    }
+
+    /// Глава годится: id `chapter:<UUID>`, непустое имя не длиннее предела.
+    static func isValid(_ c: ArkChapter) -> Bool {
+        c.id.hasPrefix("chapter:") && UUID(uuidString: String(c.id.dropFirst(8))) != nil
+            && !c.name.trimmingCharacters(in: .whitespaces).isEmpty && c.name.count <= maxFieldLength
     }
 
     /// Своя позиция годится: id `own:<UUID>`, непустое название, поля не длиннее предела.
@@ -110,37 +158,47 @@ struct ArkCollection: Codable, Equatable {
         return (try? e.encode(self)) ?? Data()
     }
 
-    /// Импорт добавляет, ничего не стирает: позиция с тем же id в том же списке заменяется, новые — в конец.
-    /// Пропускаются: неизвестные списки, негодные позиции, id из другого списка, всё сверх предела. Галочки — только
-    /// на известные позиции (`known` — id встроенных списков). Возвращает сколько позиций и галочек прибавилось.
-    func merged(into own: [String: [MediaItem]], have: Set<String>, known: Set<String>)
-        -> (own: [String: [MediaItem]], have: Set<String>, added: Int, checked: Int, skipped: Int) {
+    /// Импорт добавляет, ничего не стирает: глава и позиция с тем же id заменяются, новые — в конец.
+    /// Пропускаются: неизвестные списки, негодные главы и позиции, id из другого списка, всё сверх предела. Галочки и
+    /// скрытие — только на известные позиции (`known` — id встроенных списков). Возвращает сколько прибавилось.
+    func merged(into own: [String: [MediaItem]], have: Set<String>, known: Set<String>,
+                chapters: [ArkChapter] = [], hidden: Set<String> = [])
+        -> (own: [String: [MediaItem]], have: Set<String>, chapters: [ArkChapter], hidden: Set<String>,
+            added: Int, checked: Int, skipped: Int) {
         var out = own, added = 0, skipped = 0
+        var outChapters = chapters
+        for c in self.chapters ?? [] {
+            guard Self.isValid(c) else { skipped += 1; continue }
+            if let i = outChapters.firstIndex(where: { $0.id == c.id }) { outChapters[i] = c; continue }
+            guard outChapters.count < Self.maxChapters else { skipped += 1; continue }
+            outChapters.append(c); added += 1
+        }
         var where_ = [String: String]()   // own id → список
         for (list, items) in own { for i in items { where_[i.id] = list } }
         var total = where_.count
-        for list in MediaList.allCases {
-            var mine = out[list.rawValue] ?? []
+        for key in MediaList.allCases.map(\.rawValue) + outChapters.map(\.id) {
+            var mine = out[key] ?? []
             var index = Dictionary(mine.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { a, _ in a })
-            for item in self.own[list.rawValue] ?? [] {
+            for item in self.own[key] ?? [] {
                 guard Self.isValid(item) else { skipped += 1; continue }
-                if let other = where_[item.id], other != list.rawValue { skipped += 1; continue }
+                if let other = where_[item.id], other != key { skipped += 1; continue }
                 if let i = index[item.id] { mine[i] = item; continue }
                 guard total < Self.maxOwnItems else { skipped += 1; continue }
-                index[item.id] = mine.count; mine.append(item); where_[item.id] = list.rawValue
+                index[item.id] = mine.count; mine.append(item); where_[item.id] = key
                 added += 1; total += 1
             }
-            out[list.rawValue] = mine
+            if !mine.isEmpty || out[key] != nil { out[key] = mine }
         }
         let valid = known.union(where_.keys)
         let newHave = have.union(self.have.lazy.filter { valid.contains($0) })
-        return (out, newHave, added, newHave.count - have.count, skipped)
+        let newHidden = hidden.union((self.hidden ?? []).lazy.filter { known.contains($0) })
+        return (out, newHave, outChapters, newHidden, added, newHave.count - have.count, skipped)
     }
 }
 
 /// Таблица ковчега (D-010) для Google Sheets, Numbers, Excel: без аккаунтов и соединений — файл CSV (RFC 4180).
 enum ArkCSV {
-    static func render(_ sections: [(MediaList, [MediaItem])], have: Set<String>) -> Data {
+    static func render(_ sections: [(ArkSection, [MediaItem])], have: Set<String>) -> Data {
         // Каждое поле в кавычках (RFC 4180) — разделители внутри не рвут запись; текст, который редактор принял бы
         // за формулу (= + - @, табуляция, CR), начинаем с апострофа (рекомендация OWASP для CSV).
         func cell(_ v: String) -> String {
@@ -149,9 +207,9 @@ enum ArkCSV {
         }
         func number(_ n: Int?) -> String { n.map(String.init) ?? "\"\"" }   // год — проверенное число, без защиты
         var lines = [["List", "Title", "Creator", "Year", "Have", "Added by me"].map(cell).joined(separator: ",")]
-        for (list, items) in sections {
+        for (section, items) in sections {
             for i in items {
-                lines.append([cell(list.rawValue), cell(i.title.current), cell(i.creator?.current ?? ""), number(i.year),
+                lines.append([cell(section.csvName), cell(i.title.current), cell(i.creator?.current ?? ""), number(i.year),
                               cell(have.contains(i.id) ? "yes" : ""), cell(i.id.hasPrefix("own:") ? "yes" : "")]
                     .joined(separator: ","))
             }
@@ -163,10 +221,15 @@ enum ArkCSV {
 
 struct ListsView: View {
     @Environment(AppModel.self) private var model
-    @State private var list: MediaList = .music
+    /// Ключ открытого раздела: rawValue списка или id своей главы.
+    @State private var selection = MediaList.music.rawValue
     /// Отмеченные «уже есть», id через перевод строки.
     @AppStorage("lists.have") private var haveRaw = ""
     @AppStorage("lists.own") private var ownData = Data()
+    @AppStorage("lists.chapters") private var chaptersData = Data()
+    /// Скрытые встроенные позиции (D-011), id через перевод строки.
+    @AppStorage("lists.hidden") private var hiddenRaw = ""
+    @State private var showHidden = false
     /// Редактируемая своя позиция; новая — с пустым названием.
     @State private var editing: MediaItem?
     @State private var exporting = false
@@ -175,24 +238,49 @@ struct ListsView: View {
     @State private var note: String?
     /// Своя позиция, ждущая подтверждения удаления (её нет больше нигде, кроме этого Mac).
     @State private var deleting: MediaItem?
+    /// Глава: новая (пустой id) или переименование; имя — в поле алерта.
+    @State private var naming: ArkChapter?
+    @State private var chapterName = ""
+    @State private var deletingChapter: ArkChapter?
 
     var body: some View {
         let own = OwnItems.decode(ownData)
-        let items = OwnItems.merged(list.load(), own[list.rawValue] ?? [])
-        let have = Set(haveRaw.split(separator: "\n").map(String.init))
+        let chapters = ArkChapter.decode(chaptersData)
+        let all = allSections(chapters)
+        let section = all.first { $0.key == selection } ?? .list(.music)
+        let hidden = lines(hiddenRaw)
+        let have = lines(haveRaw)
+        let items = section.items(own: own, hidden: showHidden ? [] : hidden)
+        let visible = items.filter { !hidden.contains($0.id) }
+        let hiddenHere = section.items(own: own, hidden: []).count - section.items(own: own, hidden: hidden).count
         Form {
             Section {
-                Picker("List", selection: $list) {
-                    ForEach(MediaList.allCases) { Text($0.title).tag($0) }
+                HStack {
+                    if all.count <= 6 {
+                        sectionPicker(all).pickerStyle(.segmented)
+                    } else {
+                        sectionPicker(all).pickerStyle(.menu)   // ponytail: много глав — меню вместо сегментов
+                    }
+                    Menu("Chapters") {
+                        Button("New Chapter…") { chapterName = ""; naming = ArkChapter(id: "", name: "") }
+                            .disabled(chapters.count >= ArkCollection.maxChapters)
+                        if case .chapter(let c) = section {
+                            Button("Rename Chapter…") { chapterName = c.name; naming = c }
+                            Button("Delete Chapter…", role: .destructive) { deletingChapter = c }
+                        }
+                    }
+                    .fixedSize()
                 }
-                .pickerStyle(.segmented)
-                .labelsHidden()
             } footer: {
-                Text(list.hint).foregroundStyle(.secondary)
+                switch section {
+                case .list(let l): Text(l.hint).foregroundStyle(.secondary)
+                case .chapter: Text("Your own chapter. Its titles are stored only on this Mac.").foregroundStyle(.secondary)
+                }
             }
             Section {
                 ForEach(items) { item in
-                    Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { mark(item.id, $0, have) })) {
+                    let isHidden = hidden.contains(item.id)
+                    Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { haveRaw = toggled(item.id, $0, have) })) {
                         VStack(alignment: .leading, spacing: 2) {
                             if item.id.hasPrefix("own:") {
                                 Label(item.title.current, systemImage: "person.crop.circle").labelStyle(OwnLabel())
@@ -205,40 +293,57 @@ struct ListsView: View {
                                 Text(line).font(.callout).foregroundStyle(.secondary)
                             }
                         }
+                        .foregroundStyle(isHidden ? .secondary : .primary)
                     }
                     .toggleStyle(.checkbox)
+                    .disabled(isHidden)
                     .contextMenu {
                         if item.id.hasPrefix("own:") {
                             Button("Edit…") { editing = item }
                             Button("Delete…", role: .destructive) { deleting = item }
+                        } else if isHidden {
+                            Button("Show in List") { hiddenRaw = toggled(item.id, false, hidden) }
+                        } else {
+                            Button("Hide") { hiddenRaw = toggled(item.id, true, hidden) }
                         }
                     }
                 }
             } header: {
-                Text("Have \(items.filter { have.contains($0.id) }.count) of \(items.count)")
+                Text("Have \(visible.filter { have.contains($0.id) }.count) of \(visible.count)")
             } footer: {
-                Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
-                    .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
-            }
-            Section {
                 HStack {
-                    Text("All four lists on paper or as a table.")
-                    Spacer()
-                    Button("Save as Table…") {
-                        file = ExportFile(data: ArkCSV.render(sections(own), have: have), type: .commaSeparatedText)
-                        exporting = true
+                    Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
+                        .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
+                    if hiddenHere > 0 || showHidden {
+                        Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(hiddenHere))")) {
+                            showHidden.toggle()
+                        }
                     }
-                    .help("A CSV file for Google Sheets, Numbers or Excel")
-                    Button("Save Ark as PDF…") { exportPDF(own: own, have: have) }
                 }
             }
             Section {
                 HStack {
-                    Text("Your titles and checkmarks as a file: move them to another Mac or share them.")
+                    Text("The whole Ark on paper or as a table.")
+                    Spacer()
+                    Button("Save as Table…") {
+                        file = ExportFile(data: ArkCSV.render(exportSections(own, chapters, hidden), have: have), type: .commaSeparatedText)
+                        exporting = true
+                    }
+                    .help("A CSV file for Google Sheets, Numbers or Excel")
+                    Button("Save Ark as PDF…") {
+                        file = ExportFile(data: ArkPDF.render(exportSections(own, chapters, hidden), have: have, date: .now), type: .pdf)
+                        exporting = true
+                    }
+                }
+            }
+            Section {
+                HStack {
+                    Text("Your chapters, titles and checkmarks as a file: move them to another Mac or share them.")
                     Spacer()
                     Button("Import Collection…") { importing = true }
                     Button("Export Collection…") {
-                        file = ExportFile(data: ArkCollection(own: own, have: have.sorted()).encoded(), type: .json)
+                        file = ExportFile(data: ArkCollection(own: own, have: have.sorted(), chapters: chapters,
+                                                              hidden: hidden.sorted()).encoded(), type: .json)
                         exporting = true
                     }
                 }
@@ -247,6 +352,7 @@ struct ListsView: View {
         }
         .formStyle(.grouped)
         .navigationTitle("Lists")
+        .onChange(of: selection) { showHidden = false }
         .sheet(item: $editing) { item in
             OwnItemSheet(item: item) { save($0, replacing: item.id) }
         }
@@ -264,29 +370,81 @@ struct ListsView: View {
         } message: {
             Text("This title is stored only on this Mac.")
         }
+        .alert(naming?.id.isEmpty == false ? String(localized: "Rename Chapter") : String(localized: "New Chapter"),
+               isPresented: Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })) {
+            TextField("Chapter name", text: $chapterName)
+            Button("Cancel", role: .cancel) { naming = nil }
+            Button(naming?.id.isEmpty == false ? String(localized: "Save") : String(localized: "Create")) {
+                if let c = naming { saveChapter(c, name: chapterName) }
+                naming = nil
+            }
+            .disabled(chapterName.trimmingCharacters(in: .whitespaces).isEmpty || chapterName.count > ArkCollection.maxFieldLength)
+        } message: {
+            Text("For example: Family Archive, Home Videos.")
+        }
+        .confirmationDialog(String(localized: "Delete the chapter “\(deletingChapter?.name ?? "")”?"),
+                            isPresented: Binding(get: { deletingChapter != nil }, set: { if !$0 { deletingChapter = nil } })) {
+            Button("Delete", role: .destructive) {
+                if let c = deletingChapter { deleteChapter(c) }
+                deletingChapter = nil
+            }
+        } message: {
+            Text("Its titles are stored only on this Mac and will be deleted with it.")
+        }
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { importCollection($0) }
     }
 
-    /// Добавить (`replacing` пустой), заменить или удалить (`new == nil`) свою позицию текущего списка.
+    private func sectionPicker(_ all: [ArkSection]) -> some View {
+        Picker("List", selection: $selection) {
+            ForEach(all) { $0.title.tag($0.key) }
+        }
+        .labelsHidden()
+    }
+
+    private func allSections(_ chapters: [ArkChapter]) -> [ArkSection] {
+        MediaList.allCases.map(ArkSection.list) + chapters.map(ArkSection.chapter)
+    }
+
+    /// Добавить (`replacing` пустой), заменить или удалить (`new == nil`) свою позицию открытого раздела.
     private func save(_ new: MediaItem?, replacing id: String) {
         var all = OwnItems.decode(ownData)
-        var mine = all[list.rawValue] ?? []
+        var mine = all[selection] ?? []
         if let i = mine.firstIndex(where: { $0.id == id }) {
             if let new { mine[i] = new } else { mine.remove(at: i) }
         } else if let new {
             mine.append(new)
         }
-        all[list.rawValue] = mine
+        all[selection] = mine
         ownData = OwnItems.encode(all)
     }
 
-    private func sections(_ own: [String: [MediaItem]]) -> [(MediaList, [MediaItem])] {
-        MediaList.allCases.map { ($0, OwnItems.merged($0.load(), own[$0.rawValue] ?? [])) }
+    /// Новая глава (пустой id) или новое имя существующей. Новая сразу открывается.
+    private func saveChapter(_ c: ArkChapter, name: String) {
+        var chapters = ArkChapter.decode(chaptersData)
+        let trimmed = name.trimmingCharacters(in: .whitespaces)
+        if let i = chapters.firstIndex(where: { $0.id == c.id }) {
+            chapters[i].name = trimmed
+        } else {
+            let new = ArkChapter.make(trimmed)
+            chapters.append(new)
+            selection = new.id
+        }
+        chaptersData = ArkChapter.encode(chapters)
     }
 
-    private func exportPDF(own: [String: [MediaItem]], have: Set<String>) {
-        file = ExportFile(data: ArkPDF.render(sections(own), have: have, date: .now), type: .pdf)
-        exporting = true
+    /// Глава уходит вместе со своими позициями и их галочками.
+    private func deleteChapter(_ c: ArkChapter) {
+        var own = OwnItems.decode(ownData)
+        let ids = Set((own.removeValue(forKey: c.id) ?? []).map(\.id))
+        ownData = OwnItems.encode(own)
+        haveRaw = lines(haveRaw).subtracting(ids).sorted().joined(separator: "\n")
+        chaptersData = ArkChapter.encode(ArkChapter.decode(chaptersData).filter { $0.id != c.id })
+        selection = MediaList.music.rawValue
+    }
+
+    private func exportSections(_ own: [String: [MediaItem]], _ chapters: [ArkChapter], _ hidden: Set<String>)
+        -> [(ArkSection, [MediaItem])] {
+        allSections(chapters).map { ($0, $0.items(own: own, hidden: hidden)) }
     }
 
     private func importCollection(_ result: Result<URL, Error>) {
@@ -299,11 +457,13 @@ struct ListsView: View {
             show(String(localized: "This file isn't a Digital Ark collection. Choose a file saved with Export Collection…"))
             return
         }
-        let have = Set(haveRaw.split(separator: "\n").map(String.init))
         let known = Set(MediaList.allCases.flatMap { $0.load().map(\.id) })
-        let r = c.merged(into: OwnItems.decode(ownData), have: have, known: known)
+        let r = c.merged(into: OwnItems.decode(ownData), have: lines(haveRaw), known: known,
+                         chapters: ArkChapter.decode(chaptersData), hidden: lines(hiddenRaw))
         ownData = OwnItems.encode(r.own)
+        chaptersData = ArkChapter.encode(r.chapters)
         haveRaw = r.have.sorted().joined(separator: "\n")
+        hiddenRaw = r.hidden.sorted().joined(separator: "\n")
         show(r.skipped == 0 ? String(localized: "Added \(r.added) titles and \(r.checked) checkmarks.")
                             : String(localized: "Added \(r.added) titles and \(r.checked) checkmarks. Skipped \(r.skipped) that couldn't be read or didn't fit."))
     }
@@ -319,10 +479,13 @@ struct ListsView: View {
         return parts.isEmpty ? nil : parts.joined(separator: " · ")
     }
 
-    private func mark(_ id: String, _ on: Bool, _ have: Set<String>) {
-        var next = have
+    private func lines(_ raw: String) -> Set<String> { Set(raw.split(separator: "\n").map(String.init)) }
+
+    /// Набор id с добавленным или убранным id — строкой для AppStorage.
+    private func toggled(_ id: String, _ on: Bool, _ set: Set<String>) -> String {
+        var next = set
         if on { next.insert(id) } else { next.remove(id) }
-        haveRaw = next.sorted().joined(separator: "\n")
+        return next.sorted().joined(separator: "\n")
     }
 }
 

@@ -329,22 +329,6 @@
         }
       }
     },
-    "All four lists on paper or as a table.": {
-      "localizations": {
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Все четыре списка на бумаге или таблицей."
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Усі чотири списки на папері або таблицею."
-          }
-        }
-      }
-    },
     "An article opens in Kiwix": {
       "localizations": {
         "ru": {
@@ -421,6 +405,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Скасувати"
+          }
+        }
+      }
+    },
+    "Chapter name": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Название главы"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва розділу"
+          }
+        }
+      }
+    },
+    "Chapters": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Главы"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розділи"
           }
         }
       }
@@ -697,6 +713,22 @@
         }
       }
     },
+    "Create": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создать"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Створити"
+          }
+        }
+      }
+    },
     "Delete": {
       "localizations": {
         "ru": {
@@ -709,6 +741,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Видалити"
+          }
+        }
+      }
+    },
+    "Delete Chapter…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить главу…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити розділ…"
+          }
+        }
+      }
+    },
+    "Delete the chapter “%@”?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить главу «%@»?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити розділ «%@»?"
           }
         }
       }
@@ -1077,6 +1141,22 @@
         }
       }
     },
+    "For example: Family Archive, Home Videos.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Например: «Семейный архив», «Домашнее видео»."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Наприклад: «Сімейний архів», «Домашнє відео»."
+          }
+        }
+      }
+    },
     "Free space, GB": {
       "localizations": {
         "ru": {
@@ -1111,6 +1191,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Є %1$lld з %2$lld"
+          }
+        }
+      }
+    },
+    "Hide": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скрыть"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сховати"
           }
         }
       }
@@ -1207,6 +1303,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Intel"
+          }
+        }
+      }
+    },
+    "Its titles are stored only on this Mac and will be deleted with it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Её позиции хранятся только на этом Mac и удалятся вместе с ней."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Його позиції зберігаються лише на цьому Mac і видаляться разом із ним."
           }
         }
       }
@@ -1437,6 +1549,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Мій Mac"
+          }
+        }
+      }
+    },
+    "New Chapter": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новая глава"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новий розділ"
+          }
+        }
+      }
+    },
+    "New Chapter…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новая глава…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новий розділ…"
           }
         }
       }
@@ -1873,6 +2017,38 @@
         }
       }
     },
+    "Rename Chapter": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переименовать главу"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перейменувати розділ"
+          }
+        }
+      }
+    },
+    "Rename Chapter…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переименовать главу…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перейменувати розділ…"
+          }
+        }
+      }
+    },
     "Reserve": {
       "localizations": {
         "ru": {
@@ -1965,6 +2141,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зберегти таблицею…"
+          }
+        }
+      }
+    },
+    "Show Hidden (%lld)": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать скрытые (%lld)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати сховані (%lld)"
+          }
+        }
+      }
+    },
+    "Show in List": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вернуть в список"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повернути до списку"
           }
         }
       }
@@ -2201,6 +2409,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Найменшому набору потрібно %1$@, а відведено %2$@. Додайте місця в розділі «Мій Mac» або виберіть інший диск."
+          }
+        }
+      }
+    },
+    "The whole Ark on paper or as a table.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Весь ковчег на бумаге или таблицей."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Увесь ковчег на папері або таблицею."
           }
         }
       }
@@ -2477,18 +2701,34 @@
         }
       }
     },
-    "Your titles and checkmarks as a file: move them to another Mac or share them.": {
+    "Your chapters, titles and checkmarks as a file: move them to another Mac or share them.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ваши позиции и галочки файлом: перенесите на другой Mac или поделитесь."
+            "value": "Ваши главы, позиции и галочки файлом: перенесите на другой Mac или поделитесь."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ваші позиції та позначки файлом: перенесіть на інший Mac або поділіться."
+            "value": "Ваші розділи, позиції та позначки файлом: перенесіть на інший Mac або поділіться."
+          }
+        }
+      }
+    },
+    "Your own chapter. Its titles are stored only on this Mac.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваша глава. Её позиции хранятся только на этом Mac."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш розділ. Його позиції зберігаються лише на цьому Mac."
           }
         }
       }

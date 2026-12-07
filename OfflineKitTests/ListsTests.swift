@@ -26,7 +26,7 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
 }
 
 @MainActor @Test func arkPDFPaginatesEveryRowOnceWithCoverAndAdditionsPage() throws {
-    let sections = MediaList.allCases.map { ($0, $0.load()) }
+    let sections = MediaList.allCases.map { (ArkSection.list($0), $0.load()) }
     let chunks = sections.map { ArkPDF.chunks($0.1) }
     for (s, c) in zip(sections, chunks) {
         #expect(c.flatMap(\.items).map(\.id) == s.1.map(\.id))   // ни одна строка не потеряна и не повторена
@@ -53,7 +53,7 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
     #expect(r.own["unknown"] == nil)
     #expect(r.have == ["base1", "base2", b])
     #expect(r.added == 1 && r.checked == 2 && r.skipped == 2)
-    var newer = try #require(ArkCollection.decode(file)); newer.version = 2
+    var newer = try #require(ArkCollection.decode(file)); newer.version = 3
     #expect(ArkCollection.decode(newer.encoded()) == nil)
     #expect(ArkCollection.decode(Data(#"{"own":{},"have":[]}"#.utf8)) == nil)
 }
@@ -61,7 +61,7 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
 @Test func arkCSVQuotesCellsAndMarksHaveAndOwn() throws {
     let base = MediaItem(id: "b", title: Localized(en: "Say \"Hi\", Bob", ru: "Say \"Hi\", Bob", uk: "Say \"Hi\", Bob"), creator: nil, year: 1900)
     let own = OwnItems.make(id: "own:1", title: "Mine", creator: "Me", year: nil)
-    let data = ArkCSV.render([(.books, [base, own])], have: ["b"])
+    let data = ArkCSV.render([(.list(.books), [base, own])], have: ["b"])
     #expect(data.prefix(3) == Data([0xEF, 0xBB, 0xBF]))
     let text = try #require(String(data: data.dropFirst(3), encoding: .utf8))
     let lines = text.components(separatedBy: "\r\n")
@@ -72,6 +72,38 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
 
 @Test func arkCSVNeutralizesFormulas() throws {
     let formula = OwnItems.make(id: "own:2", title: "=HYPERLINK(\"x\")", creator: "@me", year: nil)
-    let text = try #require(String(data: ArkCSV.render([(.books, [formula])], have: []).dropFirst(3), encoding: .utf8))
+    let text = try #require(String(data: ArkCSV.render([(.list(.books), [formula])], have: []).dropFirst(3), encoding: .utf8))
     #expect(text.components(separatedBy: "\r\n")[1] == #""books","'=HYPERLINK(""x"")","'@me","","","yes""#)
+}
+
+@Test func collectionV2CarriesChaptersAndHiddenAndStillReadsV1() throws {
+    let family = ArkChapter.make("  Family Archive ")
+    #expect(family.name == "Family Archive")
+    let video = OwnItems.make(id: "own:" + UUID().uuidString, title: "Wedding 1998", creator: "", year: 1998)
+    let badChapter = ArkChapter(id: "chapter:nope", name: "Bad")
+    let file = ArkCollection(own: [family.id: [video], "chapter:" + UUID().uuidString: [video]], have: [video.id],
+                             chapters: [family, badChapter], hidden: ["base1", "nobody"]).encoded()
+    let c = try #require(ArkCollection.decode(file))
+    #expect(c.version == 2)
+    let r = c.merged(into: [:], have: [], known: ["base1"], chapters: [], hidden: [])
+    #expect(r.chapters == [family])
+    #expect(r.own[family.id] == [video])           // позиции главы приехали
+    #expect(r.own.count == 1)                       // позиции неизвестной главы — нет
+    #expect(r.hidden == ["base1"])                  // скрыть можно только известную встроенную
+    #expect(r.have == [video.id])
+    #expect(r.skipped == 1)                         // негодная глава; позиции неизвестных разделов отбрасываются молча, как в v1
+    // v1 без глав читается и сливается как раньше.
+    let v1 = Data(#"{"format":"digital-ark-collection","version":1,"own":{},"have":["base1"]}"#.utf8)
+    let old = try #require(ArkCollection.decode(v1))
+    #expect(old.merged(into: [:], have: [], known: ["base1"]).have == ["base1"])
+}
+
+@Test func hiddenBuiltInLeavesSectionButOwnStays() {
+    let list = MediaList.books, base = list.load()
+    let own = OwnItems.make(id: "own:" + UUID().uuidString, title: "Mine", creator: "", year: nil)
+    let items = ArkSection.list(list).items(own: [list.rawValue: [own]], hidden: [base[0].id])
+    #expect(items.count == base.count)              // одна скрыта, одна своя добавлена
+    #expect(!items.contains { $0.id == base[0].id })
+    #expect(items.last?.id == own.id)
+    #expect(ArkSection.chapter(ArkChapter.make("X")).items(own: [:], hidden: []).isEmpty)
 }
