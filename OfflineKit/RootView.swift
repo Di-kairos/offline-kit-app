@@ -27,7 +27,8 @@ enum AppSection: String, CaseIterable, Identifiable {
 }
 
 struct RootView: View {
-    @State private var selection: AppSection? = .myMac
+    /// Стартовый экран: `-section lists` в аргументах запуска (скриншоты стора, проверки), иначе «Мой Mac».
+    @State private var selection: AppSection? = AppSection(rawValue: UserDefaults.standard.string(forKey: "section") ?? "") ?? .myMac
 
     var body: some View {
         NavigationSplitView {

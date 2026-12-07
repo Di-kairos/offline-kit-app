@@ -179,6 +179,16 @@
         }
       }
     },
+    "Add your own chapter: family archive, home videos, anything you want to keep": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додайте свій розділ: сімейний архів, домашнє відео — усе, що хочете зберегти"
+          }
+        }
+      }
+    },
     "Added %lld titles and %lld checkmarks.": {
       "localizations": {
         "en": {
@@ -265,22 +275,22 @@
         }
       }
     },
+    "Chapter Actions": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дії з розділом"
+          }
+        }
+      }
+    },
     "Chapter name": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Назва розділу"
-          }
-        }
-      }
-    },
-    "Chapters": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Розділи"
           }
         }
       }

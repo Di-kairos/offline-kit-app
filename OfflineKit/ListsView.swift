@@ -261,15 +261,23 @@ struct ListsView: View {
                     } else {
                         sectionPicker(all).pickerStyle(.menu)   // ponytail: много глав — меню вместо сегментов
                     }
-                    Menu("Chapters") {
-                        Button("New Chapter…") { chapterName = ""; naming = ArkChapter(id: "", name: "") }
-                            .disabled(chapters.count >= ArkCollection.maxChapters)
-                        if case .chapter(let c) = section {
+                    Button { chapterName = ""; naming = ArkChapter(id: "", name: "") } label: {
+                        Label("New Chapter…", systemImage: "plus")
+                    }
+                    .disabled(chapters.count >= ArkCollection.maxChapters)
+                    .help("Add your own chapter: family archive, home videos, anything you want to keep")
+                    .fixedSize()
+                    if case .chapter(let c) = section {
+                        Menu {
                             Button("Rename Chapter…") { chapterName = c.name; naming = c }
                             Button("Delete Chapter…", role: .destructive) { deletingChapter = c }
+                        } label: {
+                            Label("Chapter Actions", systemImage: "ellipsis.circle")
                         }
+                        .labelStyle(.iconOnly)
+                        .menuIndicator(.hidden)
+                        .fixedSize()
                     }
-                    .fixedSize()
                 }
             } footer: {
                 switch section {
