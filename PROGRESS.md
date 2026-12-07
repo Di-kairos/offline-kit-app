@@ -7,14 +7,14 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "d0b0ecb"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
-last_session: 04
+last_session: 05
 last_reviewed: 2026-12-07
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_05_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_06_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
@@ -53,5 +53,6 @@ S05: диск вернулся → загрузки продолжаются с�
 D-011: личный ковчег в 1.0 до публикации (Pack 5A). 5A.1 — свои главы, скрыть/вернуть встроенные позиции, коллекция v2.
 D-012: интерфейс — украинский (основной) и английский, русского нет.
 Русские архивы Kiwix убраны (13), язык архивов следует интерфейсу. «+ Новий розділ» вместо меню. 5A.2 — свои файлы в `Digital Ark/<раздел>/` + `collection.json`.
+S05 (2026-12-07): закрыта, отчёт — `progress-report-session05.md`.
 D-013: ковчег — по 100 в списке (черновик +50 — Claude, утверждает Di-kairos). D-014: дизайн «Золотая пластинка» — шаг 1 (тема, экран ковчега).
 HEAD `d0b0ecb` (feat: Golden Record design, step 1).
