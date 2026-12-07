@@ -44,7 +44,7 @@ struct MyMacView: View {
                             Text("Finish or remove the current downloads to change the disk.").foregroundStyle(.secondary)
                         }
                     }
-                    BudgetSlider(budget: $model.budget, available: v.availableBytes)
+                    BudgetSlider(budget: $model.budget, available: max(v.availableBytes, model.budget))
                 }
                 if let problem = model.diskProblem, !model.isManual {
                     Label(problem, systemImage: "exclamationmark.triangle")

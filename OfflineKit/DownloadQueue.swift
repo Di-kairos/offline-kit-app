@@ -74,6 +74,18 @@ final class DownloadQueue {
         network = m
     }
 
+    /// Выбранный диск снова подключён: продолжить вставшее из-за диска и то, что не встало при запуске без диска.
+    /// Паузы пользователя не трогаем.
+    func diskReturned() async {
+        problem = nil
+        for (id, phase) in phases where phase == .paused(.diskMissing) { await downloader.resume(id) }
+        let lost = items.filter { i in
+            guard i.finished == nil, i.pausedByUser != true else { return false }
+            return switch phases[i.id] { case nil, .failed(.folderAccessLost)?: true; default: false }
+        }
+        if await enqueue(lost.map(\.release)) > 0 { for i in lost { notInDownloader.remove(i.id) } }
+    }
+
     /// Закрепить выпуски архивов и поставить их в очередь. Уже стоящие в очереди пропускаются.
     /// `limit` — сколько места в бюджете есть под эти архивы: выпуски могли вырасти со времени снимка каталога.
     func add(_ entries: [KiwixEntry], limit: Bytes? = nil) async {

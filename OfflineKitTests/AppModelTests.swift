@@ -15,6 +15,9 @@ struct FakeScanner: HardwareScanning {
     }
 }
 
+/// Свои UserDefaults на тест: запомненное место не утекает между тестами и в приложение.
+func freshDefaults() -> UserDefaults { UserDefaults(suiteName: "test-\(UUID().uuidString)")! }
+
 struct NoFolders: FolderAccessStoring {
     func save(_ url: URL) throws(FolderAccessError) {}
     func open() throws(FolderAccessError) -> FolderAccess { throw .noBookmark }
@@ -22,7 +25,7 @@ struct NoFolders: FolderAccessStoring {
 
 @MainActor @Test func scannedMacUsesSystemVolumeAndDefaultBudget() {
     let m = AppModel(scanner: FakeScanner(hardware: HardwareProfile(memoryBytes: 64 << 30, arch: .arm64)),
-                     folders: NoFolders())
+                     folders: NoFolders(), defaults: freshDefaults())
     m.load()
     #expect(!m.isManual)
     #expect(m.hardware.memoryBytes == 64 << 30)
@@ -84,4 +87,19 @@ func offlineCatalogs() -> CatalogStore {
     let included = try #require(try m.plan?.get().archives.filter { $0.status == .included })
     #expect(included.count > 1)
     #expect(m.archivesToDownload.map(\.id) == included.map(\.entry.id))
+}
+
+@MainActor @Test func budgetIsRememberedPerVolume() {
+    let defaults = freshDefaults()
+    let hw = HardwareProfile(memoryBytes: 64 << 30, arch: .arm64)
+    let first = AppModel(scanner: FakeScanner(hardware: hw), folders: NoFolders(), defaults: defaults)
+    first.load()
+    first.budget = 320 * .gigabyte   // больше свободных 400 − запас: в бюджете уже скачанные архивы
+    let again = AppModel(scanner: FakeScanner(hardware: hw), folders: NoFolders(), defaults: defaults)
+    again.load()
+    #expect(again.budget == 320 * .gigabyte)
+    again.planForOther = true
+    again.manual = .init(memoryGB: 16, arch: .arm64, freeGB: 300)
+    again.resetBudget()
+    #expect(again.budget == 250 * .gigabyte)   // другой компьютер — не запоминается
 }

@@ -119,3 +119,33 @@ private func tempQueueFile() -> URL {
     #expect(q.problem != nil)
     #expect(await d.enqueued.isEmpty)
 }
+
+/// Диск, который можно «подключить» посреди теста.
+private final class SwitchableFolders: FolderAccessStoring, @unchecked Sendable {
+    var connected = false
+    func save(_ url: URL) throws(FolderAccessError) {}
+    func open() throws(FolderAccessError) -> FolderAccess {
+        guard connected else { throw .unresolvable }
+        return FakeAccess()
+    }
+}
+
+@MainActor @Test func diskReturnedContinuesWhatStalledAtLaunch() async throws {
+    let medicine = try await medicineEntry()
+    let file = tempQueueFile()
+    let first = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: FakeFolders(), file: file)
+    await first.start()
+    await first.add([medicine])
+
+    let folders = SwitchableFolders()
+    let d = FakeDownloader()
+    let second = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: folders, file: file)
+    await second.start()
+    #expect(await d.enqueued.isEmpty)
+    #expect(second.problem != nil)
+
+    folders.connected = true
+    await second.diskReturned()
+    #expect(await d.enqueued == [first.items[0].id])
+    #expect(second.problem == nil)
+}

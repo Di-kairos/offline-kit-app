@@ -59,7 +59,7 @@ func bundledListHas50UniqueRowsWithCreators(_ list: MediaList) {
 }
 
 @Test func arkCSVQuotesCellsAndMarksHaveAndOwn() throws {
-    let base = MediaItem(id: "b", title: Localized(en: "Say \"Hi\", Bob", ru: "x", uk: "x"), creator: nil, year: 1900)
+    let base = MediaItem(id: "b", title: Localized(en: "Say \"Hi\", Bob", ru: "Say \"Hi\", Bob", uk: "Say \"Hi\", Bob"), creator: nil, year: 1900)
     let own = OwnItems.make(id: "own:1", title: "Mine", creator: "Me", year: nil)
     let data = ArkCSV.render([(.books, [base, own])], have: ["b"])
     #expect(data.prefix(3) == Data([0xEF, 0xBB, 0xBF]))

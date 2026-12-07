@@ -1,5 +1,5 @@
 // Состояние окна: железо, выбранный диск, сколько места отдать под набор (SPEC §3 «Мой Mac»).
-import Foundation
+import AppKit
 import Observation
 import KitCore
 
@@ -17,8 +17,11 @@ final class AppModel {
     var planForOther = false
     var manual = ManualInput()
 
-    /// Сколько места отдать под архивы. Сбрасывается на значение по умолчанию при смене тома.
-    var budget: Bytes = 0
+    /// Сколько места отдать под архивы. Запоминается для каждого тома: иначе на маленьком диске скачанные архивы
+    /// съедают свободное место и значение по умолчанию падает до нуля.
+    var budget: Bytes = 0 {
+        didSet { if let id = archiveVolume?.uuid, id != "manual" { defaults.set(budget, forKey: "budget." + id) } }
+    }
 
     private(set) var catalog: Catalog?
     var overrides = PlanOverrides()
@@ -32,14 +35,17 @@ final class AppModel {
     private let folders: FolderAccessStoring
     private let catalogs: CatalogLoading
     private let planner: Planning = RulePlanner()
+    private let defaults: UserDefaults
+    private var mountObservers: [NSObjectProtocol] = []
 
     init(scanner: HardwareScanning = SysctlScanner(), folders: FolderAccessStoring = BookmarkFolderStore(),
          catalogs: CatalogLoading = AppModel.defaultCatalogStore(),
-         downloads: DownloadQueue? = nil) {
+         downloads: DownloadQueue? = nil, defaults: UserDefaults = .standard) {
         self.downloads = downloads ?? DownloadQueue(folders: folders)
         self.scanner = scanner
         self.folders = folders
         self.catalogs = catalogs
+        self.defaults = defaults
     }
 
     /// Встроенный каталог из бандла + last-good в Application Support (контейнер песочницы).
@@ -129,6 +135,24 @@ final class AppModel {
         systemVolume = try? scanner.volume(at: URL(fileURLWithPath: NSHomeDirectory()))
         restoreChosenDisk()
         resetBudget()
+        watchDisks()
+    }
+
+    /// Диск подключили или отключили: обновить выбранный том и баннер; вернулся — продолжить загрузки.
+    private func watchDisks() {
+        guard mountObservers.isEmpty else { return }
+        let center = NSWorkspace.shared.notificationCenter
+        for (name, mounted) in [(NSWorkspace.didMountNotification, true), (NSWorkspace.didUnmountNotification, false)] {
+            mountObservers.append(center.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
+                MainActor.assumeIsolated { self?.disksChanged(mounted: mounted) }
+            })
+        }
+    }
+
+    func disksChanged(mounted: Bool) {
+        restoreChosenDisk()
+        resetBudget()
+        if mounted, chosenVolume != nil { Task { await downloads.diskReturned() } }
     }
 
     /// Папка из NSOpenPanel: запомнить закладку и прочитать её том.
@@ -146,8 +170,12 @@ final class AppModel {
         resetBudget()
     }
 
+    /// Запомненное место для этого тома, иначе значение по умолчанию. Не урезаем до свободного места:
+    /// в нём не учтены уже скачанные архивы набора.
     func resetBudget() {
-        budget = archiveVolume.map(defaultBudget) ?? 0
+        guard let v = archiveVolume else { budget = 0; return }
+        let saved = v.uuid == "manual" ? nil : defaults.object(forKey: "budget." + v.uuid) as? Bytes
+        budget = saved ?? defaultBudget(v)
     }
 
     private func restoreChosenDisk() {
@@ -155,6 +183,7 @@ final class AppModel {
             let access = try folders.open()
             defer { access.close() }
             chosenVolume = try? scanner.volume(at: access.url)
+            diskProblem = nil
         } catch .noBookmark {
             chosenVolume = nil
         } catch {
