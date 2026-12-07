@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>en</string>
+	<string>uk</string>
 	<key>CFBundleDisplayName</key>
 	<string>OfflineKit</string>
 	<key>CFBundleExecutable</key>
@@ -14,9 +14,8 @@
 	<string>6.0</string>
 	<key>CFBundleLocalizations</key>
 	<array>
-		<string>en</string>
-		<string>ru</string>
 		<string>uk</string>
+		<string>en</string>
 	</array>
 	<key>CFBundleName</key>
 	<string>OfflineKit</string>
