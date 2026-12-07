@@ -33,17 +33,22 @@ struct RootView: View {
     var body: some View {
         NavigationSplitView {
             List(AppSection.allCases, selection: $selection) { s in
-                Label(s.title, systemImage: s.symbol)
+                Label { Text(s.title) } icon: { Image(systemName: s.symbol).foregroundStyle(Theme.gold) }
             }
             .navigationSplitViewColumnWidth(min: 170, ideal: 190)
         } detail: {
-            switch selection ?? .myMac {
+            Group {
+                switch selection ?? .myMac {
             case .myMac: MyMacView()
             case .plan: PlanView()
             case .downloads: DownloadsView()
             case .lists: ListsView()
             case .check: CheckView()
+                }
             }
+            .scrollContentBackground(.hidden)   // D-014: формы на тёплой бумаге, а не на сером
+            .background(Theme.paper)
         }
+        .tint(Theme.gold)
     }
 }

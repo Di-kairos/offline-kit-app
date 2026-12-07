@@ -1159,6 +1159,16 @@
         }
       }
     },
+    "Nothing here yet. Add a title or your own files.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тут поки порожньо. Додайте назву або власні файли."
+          }
+        }
+      }
+    },
     "Nothing is downloading yet.": {
       "localizations": {
         "uk": {

@@ -11,6 +11,7 @@
 		14C6DD2862A414DACA82B7E9 /* MyMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */; };
 		1FC35F9B1372CFA5DA9E854B /* CheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A042EC837954DD2FAF7FDB91 /* CheckView.swift */; };
 		3F8A7A5D17AE24CF28E1F7C5 /* lists in Resources */ = {isa = PBXBuildFile; fileRef = 4FD30CCB0CE4192C32811243 /* lists */; };
+		4212DD57C34ADEF614917915 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDADA8030B7675B9BD093E08 /* Theme.swift */; };
 		4F9BD963A6F3477B60A18475 /* ArkFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0771C5102B0C820D4BB474 /* ArkFiles.swift */; };
 		56256692B90016FF0C5F0ABE /* PlanMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */; };
 		577E0A1489448C25CA47324D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0C2685AE6A17D5E8987ED1 /* RootView.swift */; };
@@ -65,6 +66,7 @@
 		CC0771C5102B0C820D4BB474 /* ArkFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArkFiles.swift; sourceTree = "<group>"; };
 		D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMacView.swift; sourceTree = "<group>"; };
 		E141BA3CC01E2BFA686191CD /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
+		EDADA8030B7675B9BD093E08 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		FED0D48A668FF0367CCD08A7 /* OfflineKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -97,6 +99,7 @@
 				C07D43761EFBEEECEA6E58CF /* PlanView.swift */,
 				3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */,
 				8B0C2685AE6A17D5E8987ED1 /* RootView.swift */,
+				EDADA8030B7675B9BD093E08 /* Theme.swift */,
 			);
 			path = OfflineKit;
 			sourceTree = "<group>";
@@ -277,6 +280,7 @@
 				56256692B90016FF0C5F0ABE /* PlanMarkdown.swift in Sources */,
 				02006F6D9B126DC8AE02427E /* PlanView.swift in Sources */,
 				577E0A1489448C25CA47324D /* RootView.swift in Sources */,
+				4212DD57C34ADEF614917915 /* Theme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

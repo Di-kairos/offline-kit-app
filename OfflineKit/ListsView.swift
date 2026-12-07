@@ -81,6 +81,17 @@ enum ArkSection: Hashable, Identifiable {
     var blurb: Text? {
         if case .list(let l) = self { Text(l.blurb) } else { nil }
     }
+    /// Значок карточки раздела (SF Symbols).
+    var symbol: String {
+        switch self {
+        case .list(.music): "music.note"
+        case .list(.classical): "music.quarternote.3"
+        case .list(.films): "film"
+        case .list(.books): "book.closed"
+        case .chapter: "archivebox"
+        }
+    }
+
     /// Папка раздела в `Digital Ark/`: у встроенных — английское имя, у глав — имя главы.
     var folderTitle: String {
         switch self {
@@ -265,99 +276,85 @@ struct ListsView: View {
         let have = lines(haveRaw)
         let items = section.items(own: own, hidden: showHidden ? [] : hidden)
         let visible = items.filter { !hidden.contains($0.id) }
+        let haveCount = visible.filter { have.contains($0.id) }.count
         let hiddenHere = section.items(own: own, hidden: []).count - section.items(own: own, hidden: hidden).count
-        Form {
-            Section {
-                HStack {
-                    if all.count <= 6 {
-                        sectionPicker(all).pickerStyle(.segmented)
-                    } else {
-                        sectionPicker(all).pickerStyle(.menu)   // ponytail: много глав — меню вместо сегментов
-                    }
-                    Button { chapterName = ""; naming = ArkChapter(id: "", name: "") } label: {
-                        Label("New Chapter…", systemImage: "plus")
-                    }
-                    .disabled(chapters.count >= ArkCollection.maxChapters)
-                    .help("Add your own chapter: family archive, home videos, anything you want to keep")
-                    .fixedSize()
-                    if case .chapter(let c) = section {
-                        Menu {
-                            Button("Rename Chapter…") { chapterName = c.name; naming = c }
-                            Button("Delete Chapter…", role: .destructive) { deletingChapter = c }
-                        } label: {
-                            Label("Chapter Actions", systemImage: "ellipsis.circle")
-                        }
-                        .labelStyle(.iconOnly)
-                        .menuIndicator(.hidden)
-                        .fixedSize()
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                HStack(spacing: 12) {
+                    ArkEmblem(size: 34)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Digital Ark").font(Theme.serif(28)).foregroundStyle(Theme.ink)
+                        Text("What humanity managed to create").font(.callout).foregroundStyle(Theme.inkSecondary)
                     }
                 }
-            } footer: {
-                switch section {
-                case .list(let l): Text(l.hint).foregroundStyle(.secondary)
-                case .chapter: Text("Your own chapter. Its titles are stored only on this Mac.").foregroundStyle(.secondary)
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
+                    ForEach(all) { s in
+                        let shown = s.items(own: own, hidden: hidden)
+                        SectionCard(section: s, done: shown.filter { have.contains($0.id) }.count, total: shown.count,
+                                    selected: s.key == section.key) { selection = s.key }
+                    }
+                    AddChapterCard { chapterName = ""; naming = ArkChapter(id: "", name: "") }
+                        .disabled(chapters.count >= ArkCollection.maxChapters)
                 }
-            }
-            Section {
-                ForEach(items) { item in
-                    let isHidden = hidden.contains(item.id)
-                    Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { haveRaw = toggled(item.id, $0, have) })) {
-                        VStack(alignment: .leading, spacing: 2) {
-                            if item.file != nil {
-                                Label(item.title.current, systemImage: "doc").labelStyle(OwnLabel())
-                                    .help("Your file in the Digital Ark folder")
-                                    .accessibilityHint("Your file in the Digital Ark folder")
-                            } else if item.id.hasPrefix("own:") {
-                                Label(item.title.current, systemImage: "person.crop.circle").labelStyle(OwnLabel())
-                                    .help("Added by you")
-                                    .accessibilityHint("Added by you")
-                            } else {
-                                Text(item.title.current)
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack(alignment: .firstTextBaseline) {
+                        section.title.font(Theme.serif(24)).foregroundStyle(Theme.ink)
+                        Spacer()
+                        if case .chapter(let c) = section {
+                            Menu {
+                                Button("Rename Chapter…") { chapterName = c.name; naming = c }
+                                Button("Delete Chapter…", role: .destructive) { deletingChapter = c }
+                            } label: {
+                                Label("Chapter Actions", systemImage: "ellipsis.circle")
                             }
-                            if let line = subtitle(item) {
-                                Text(line).font(.callout).foregroundStyle(.secondary)
-                            }
+                            .labelStyle(.iconOnly)
+                            .menuIndicator(.hidden)
+                            .fixedSize()
                         }
-                        .foregroundStyle(isHidden ? .secondary : .primary)
                     }
-                    .toggleStyle(.checkbox)
-                    .disabled(isHidden)
-                    .contextMenu {
-                        if let file = item.file {
-                            Button("Open") { reveal(file, select: false) }
-                            Button("Show in Finder") { reveal(file, select: true) }
-                            Divider()
+                    Group {
+                        switch section {
+                        case .list(let l): Text(l.hint)
+                        case .chapter: Text("Your own chapter. Its titles are stored only on this Mac.")
                         }
-                        if item.id.hasPrefix("own:") {
-                            Button("Edit…") { editing = item }
-                            Button("Delete…", role: .destructive) { deleting = item }
-                        } else if isHidden {
-                            Button("Show in List") { hiddenRaw = toggled(item.id, false, hidden) }
-                        } else {
-                            Button("Hide") { hiddenRaw = toggled(item.id, true, hidden) }
-                        }
+                    }
+                    .font(.callout).foregroundStyle(Theme.inkSecondary)
+                    HStack(spacing: 12) {
+                        ProgressView(value: Double(haveCount), total: Double(max(visible.count, 1)))
+                            .tint(Theme.gold)
+                        Text("Have \(haveCount) of \(visible.count)").font(.callout.weight(.medium)).monospacedDigit()
+                            .foregroundStyle(Theme.ink).fixedSize()
                     }
                 }
-            } header: {
-                Text("Have \(visible.filter { have.contains($0.id) }.count) of \(visible.count)")
-            } footer: {
-                HStack {
+                LazyVStack(alignment: .leading, spacing: 0) {
+                    ForEach(Array(items.enumerated()), id: \.element.id) { n, item in
+                        if n > 0 { Divider().overlay(Theme.hairline).padding(.leading, 64) }
+                        row(item, number: n + 1, have: have, hidden: hidden)
+                    }
+                    if items.isEmpty {
+                        Text("Nothing here yet. Add a title or your own files.")
+                            .foregroundStyle(Theme.inkSecondary).padding(16)
+                    }
+                }
+                .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
+                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.hairline))
+                HStack(spacing: 10) {
                     Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
                         .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
                     Button("Add Files…") { addFiles(to: section) }
                         .disabled(copying || own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
                         .help("Copy files into the Digital Ark folder on the kit disk")
-                    if copying { ProgressView().controlSize(.small); Text("Copying…").foregroundStyle(.secondary) }
+                    if copying { ProgressView().controlSize(.small); Text("Copying…").foregroundStyle(Theme.inkSecondary) }
+                    Spacer()
                     if hiddenHere > 0 || showHidden {
                         Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(hiddenHere))")) {
                             showHidden.toggle()
                         }
                     }
                 }
-            }
-            Section {
+                Divider().overlay(Theme.hairline)
                 HStack {
-                    Text("The whole Ark on paper or as a table.")
+                    Text("The whole Ark on paper or as a table.").foregroundStyle(Theme.inkSecondary)
                     Spacer()
                     Button("Save as Table…") {
                         file = ExportFile(data: ArkCSV.render(exportSections(own, chapters, hidden), have: have), type: .commaSeparatedText)
@@ -369,10 +366,9 @@ struct ListsView: View {
                         exporting = true
                     }
                 }
-            }
-            Section {
                 HStack {
                     Text("Your chapters, titles and checkmarks as a file: move them to another Mac or share them.")
+                        .foregroundStyle(Theme.inkSecondary)
                     Spacer()
                     Button("Import Collection…") { importing = true }
                     Button("Export Collection…") {
@@ -381,10 +377,13 @@ struct ListsView: View {
                         exporting = true
                     }
                 }
-                if let note { Text(note).foregroundStyle(.secondary) }
+                if let note { Text(note).foregroundStyle(Theme.inkSecondary) }
             }
+            .padding(24)
+            .frame(maxWidth: 900, alignment: .leading)
+            .frame(maxWidth: .infinity)
         }
-        .formStyle(.grouped)
+        .background(Theme.paper)
         .navigationTitle("Lists")
         .onChange(of: selection) { showHidden = false }
         .sheet(item: $editing) { item in
@@ -432,11 +431,54 @@ struct ListsView: View {
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { importCollection($0) }
     }
 
-    private func sectionPicker(_ all: [ArkSection]) -> some View {
-        Picker("List", selection: $selection) {
-            ForEach(all) { $0.title.tag($0.key) }
+    /// Строка: номер, галочка «есть», название и автор; свои — со значком, скрытые — бледнее.
+    private func row(_ item: MediaItem, number: Int, have: Set<String>, hidden: Set<String>) -> some View {
+        let isHidden = hidden.contains(item.id)
+        return HStack(alignment: .firstTextBaseline, spacing: 10) {
+            Text(verbatim: String(format: "%02d", number)).font(.callout).monospacedDigit()
+                .foregroundStyle(Theme.inkSecondary).frame(width: 26, alignment: .trailing)
+                .accessibilityHidden(true)
+            Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { haveRaw = toggled(item.id, $0, have) })) {
+                VStack(alignment: .leading, spacing: 2) {
+                    if item.file != nil {
+                        Label(item.title.current, systemImage: "doc").labelStyle(OwnLabel())
+                            .help("Your file in the Digital Ark folder")
+                            .accessibilityHint("Your file in the Digital Ark folder")
+                    } else if item.id.hasPrefix("own:") {
+                        Label(item.title.current, systemImage: "person.crop.circle").labelStyle(OwnLabel())
+                            .help("Added by you")
+                            .accessibilityHint("Added by you")
+                    } else {
+                        Text(item.title.current)
+                    }
+                    if let line = subtitle(item) {
+                        Text(line).font(.callout).foregroundStyle(Theme.inkSecondary)
+                    }
+                }
+                .foregroundStyle(isHidden ? Theme.inkSecondary : Theme.ink)
+            }
+            .toggleStyle(.checkbox)
+            .tint(Theme.gold)
+            .disabled(isHidden)
+            Spacer(minLength: 0)
         }
-        .labelsHidden()
+        .padding(.vertical, 9).padding(.horizontal, 12)
+        .contentShape(Rectangle())
+        .contextMenu {
+            if let file = item.file {
+                Button("Open") { reveal(file, select: false) }
+                Button("Show in Finder") { reveal(file, select: true) }
+                Divider()
+            }
+            if item.id.hasPrefix("own:") {
+                Button("Edit…") { editing = item }
+                Button("Delete…", role: .destructive) { deleting = item }
+            } else if isHidden {
+                Button("Show in List") { hiddenRaw = toggled(item.id, false, hidden) }
+            } else {
+                Button("Hide") { hiddenRaw = toggled(item.id, true, hidden) }
+            }
+        }
     }
 
     private func allSections(_ chapters: [ArkChapter]) -> [ArkSection] {
@@ -586,6 +628,58 @@ struct ListsView: View {
         var next = set
         if on { next.insert(id) } else { next.remove(id) }
         return next.sorted().joined(separator: "\n")
+    }
+}
+
+/// Карточка раздела: значок, название, кольцо «N из M». Выбранная — золотая рамка.
+private struct SectionCard: View {
+    let section: ArkSection, done: Int, total: Int, selected: Bool
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(alignment: .top) {
+                    Image(systemName: section.symbol).font(.title2).foregroundStyle(Theme.gold)
+                    Spacer()
+                    ProgressRing(done: done, total: total)
+                }
+                section.title.font(.headline).foregroundStyle(Theme.ink).lineLimit(2, reservesSpace: true)
+                Text(verbatim: "\(done) / \(total)").font(.callout).monospacedDigit().foregroundStyle(Theme.inkSecondary)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(selected ? Theme.gold : Theme.hairline, lineWidth: selected ? 2 : 1))
+            .contentShape(RoundedRectangle(cornerRadius: 12))
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(section.title)
+        .accessibilityValue(Text("Have \(done) of \(total)"))
+        .accessibilityAddTraits(selected ? [.isButton, .isSelected] : .isButton)
+    }
+}
+
+/// Пунктирная карточка «+ Свой раздел» — в той же сетке, что и разделы.
+private struct AddChapterCard: View {
+    let action: () -> Void
+    @Environment(\.isEnabled) private var isEnabled
+
+    var body: some View {
+        Button(action: action) {
+            VStack(spacing: 8) {
+                Image(systemName: "plus").font(.title2)
+                Text("New Chapter…").font(.headline).multilineTextAlignment(.center)
+            }
+            .foregroundStyle(Theme.gold)
+            .frame(maxWidth: .infinity, minHeight: 104)
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.gold, style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])))
+            .contentShape(RoundedRectangle(cornerRadius: 12))
+            .opacity(isEnabled ? 1 : 0.45)
+        }
+        .buttonStyle(.plain)
+        .help("Add your own chapter: family archive, home videos, anything you want to keep")
     }
 }
 
