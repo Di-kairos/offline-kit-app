@@ -169,6 +169,16 @@
         }
       }
     },
+    "Add Files…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додати файли…"
+          }
+        }
+      }
+    },
     "Add Your Own…": {
       "localizations": {
         "uk": {
@@ -385,6 +395,16 @@
         }
       }
     },
+    "Copied %lld files to the Digital Ark folder.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопійовано файлів у теку «Digital Ark»: %lld."
+          }
+        }
+      }
+    },
     "Copy Link": {
       "localizations": {
         "uk": {
@@ -395,12 +415,42 @@
         }
       }
     },
+    "Copy files into the Digital Ark folder on the kit disk": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопіювати файли в теку «Digital Ark» на диску набору"
+          }
+        }
+      }
+    },
     "Copy the model link and paste it into LM Studio's search.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Скопіюйте посилання на модель і вставте його в пошук LM Studio."
+          }
+        }
+      }
+    },
+    "Copying…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Копіювання…"
+          }
+        }
+      }
+    },
+    "Couldn't copy the file. Check the kit disk and try again.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося скопіювати файл. Перевірте диск набору й спробуйте ще раз."
           }
         }
       }
@@ -713,6 +763,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Експорт колекції…"
+          }
+        }
+      }
+    },
+    "Files copied, but the list next to them wasn't saved. Check the kit disk.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файли скопійовано, але перелік поруч із ними не збережено. Перевірте диск набору."
           }
         }
       }
@@ -1049,6 +1109,16 @@
         }
       }
     },
+    "Not enough free space on the kit disk for this file.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На диску набору замало місця для цього файлу."
+          }
+        }
+      }
+    },
     "Not enough free space on this disk.": {
       "localizations": {
         "uk": {
@@ -1125,6 +1195,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "По одному файлу. Поки триває завантаження, Mac не засне сам; якщо закрити кришку, завантаження стане на паузу і продовжиться після пробудження."
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити"
           }
         }
       }
@@ -1379,6 +1459,16 @@
         }
       }
     },
+    "Show in Finder": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати у Finder"
+          }
+        }
+      }
+    },
     "Show in List": {
       "localizations": {
         "uk": {
@@ -1465,6 +1555,16 @@
         }
       }
     },
+    "The copy of the file stays in the Digital Ark folder on the kit disk.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Копія файлу залишиться в теці «Digital Ark» на диску набору."
+          }
+        }
+      }
+    },
     "The disk is disconnected. Connect it to continue.": {
       "localizations": {
         "uk": {
@@ -1511,6 +1611,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Файл завеликий для формату цього диска (FAT32). Виберіть інший диск."
+          }
+        }
+      }
+    },
+    "The file isn't in the Digital Ark folder. Connect the kit disk or put the folder back.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файлу немає в теці «Digital Ark». Підключіть диск набору або поверніть теку на місце."
           }
         }
       }
@@ -1727,6 +1837,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ваші розділи, позиції та позначки файлом: перенесіть на інший Mac або поділіться."
+          }
+        }
+      }
+    },
+    "Your file in the Digital Ark folder": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш файл у теці «Digital Ark»"
           }
         }
       }

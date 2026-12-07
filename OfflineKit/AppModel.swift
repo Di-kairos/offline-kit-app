@@ -174,6 +174,9 @@ final class AppModel {
 
     /// Запомненное место для этого тома, иначе значение по умолчанию. Не урезаем до свободного места:
     /// в нём не учтены уже скачанные архивы набора.
+    /// Папка набора — для своих файлов ковчега (D-011). Вызвавший закрывает доступ.
+    func openKitFolder() throws(FolderAccessError) -> FolderAccess { try folders.open() }
+
     func resetBudget() {
         guard let v = archiveVolume else { budget = 0; return }
         let saved = v.uuid == "manual" ? nil : defaults.object(forKey: "budget." + v.uuid) as? Bytes

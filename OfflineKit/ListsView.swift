@@ -1,5 +1,6 @@
 // «Списки» = «Цифровой ковчег» (SPEC §3, D-006, D-007, D-008): только названия и авторы, галочка «уже есть».
 // Источников скачивания нет. Данные — catalog/lists/*.json в бандле; свои позиции, PDF (D-008), обмен файлом (D-010).
+import AppKit
 import SwiftUI
 import UniformTypeIdentifiers
 import KitCore
@@ -9,6 +10,8 @@ struct MediaItem: Codable, Identifiable, Equatable {
     var title: Localized
     var creator: Localized?
     var year: Int?
+    /// Свой файл (D-011): путь относительно `Digital Ark/` в папке набора; nil — только название.
+    var file: String? = nil
 }
 
 enum MediaList: String, CaseIterable, Identifiable {
@@ -78,6 +81,14 @@ enum ArkSection: Hashable, Identifiable {
     var blurb: Text? {
         if case .list(let l) = self { Text(l.blurb) } else { nil }
     }
+    /// Папка раздела в `Digital Ark/`: у встроенных — английское имя, у глав — имя главы.
+    var folderTitle: String {
+        switch self {
+        case .list(let l): ["music": "World Music", "classical": "Classical", "films": "Films", "books": "Books"][l.rawValue] ?? l.rawValue
+        case .chapter(let c): c.name
+        }
+    }
+
     /// Столбец «List» таблицы: встроенные — rawValue (как в D-010), главы — имя.
     var csvName: String {
         switch self { case .list(let l): l.rawValue; case .chapter(let c): c.name }
@@ -100,10 +111,11 @@ enum OwnItems {
         (try? JSONEncoder().encode(items)) ?? Data()
     }
 
-    static func make(id: String = "own:" + UUID().uuidString, title: String, creator: String, year: Int?) -> MediaItem {
+    static func make(id: String = "own:" + UUID().uuidString, title: String, creator: String, year: Int?,
+                     file: String? = nil) -> MediaItem {
         let t = title.trimmingCharacters(in: .whitespaces), c = creator.trimmingCharacters(in: .whitespaces)
         return MediaItem(id: id, title: Localized(en: t, ru: t, uk: t),
-                         creator: c.isEmpty ? nil : Localized(en: c, ru: c, uk: c), year: year)
+                         creator: c.isEmpty ? nil : Localized(en: c, ru: c, uk: c), year: year, file: file)
     }
 
     /// Свои — в общий порядок по году (после ровесников); без года — в конец.
@@ -149,7 +161,7 @@ struct ArkCollection: Codable, Equatable {
     private static func isValid(_ i: MediaItem) -> Bool {
         guard i.id.hasPrefix("own:"), UUID(uuidString: String(i.id.dropFirst(4))) != nil, !i.title.en.isEmpty else { return false }
         let fields = [i.title.en, i.title.ru, i.title.uk, i.creator?.en ?? "", i.creator?.ru ?? "", i.creator?.uk ?? ""]
-        return fields.allSatisfy { $0.count <= maxFieldLength }
+        return fields.allSatisfy { $0.count <= maxFieldLength } && (i.file.map(ArkFiles.isSafe) ?? true)
     }
 
     func encoded() -> Data {
@@ -242,6 +254,7 @@ struct ListsView: View {
     @State private var naming: ArkChapter?
     @State private var chapterName = ""
     @State private var deletingChapter: ArkChapter?
+    @State private var copying = false
 
     var body: some View {
         let own = OwnItems.decode(ownData)
@@ -290,7 +303,11 @@ struct ListsView: View {
                     let isHidden = hidden.contains(item.id)
                     Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { haveRaw = toggled(item.id, $0, have) })) {
                         VStack(alignment: .leading, spacing: 2) {
-                            if item.id.hasPrefix("own:") {
+                            if item.file != nil {
+                                Label(item.title.current, systemImage: "doc").labelStyle(OwnLabel())
+                                    .help("Your file in the Digital Ark folder")
+                                    .accessibilityHint("Your file in the Digital Ark folder")
+                            } else if item.id.hasPrefix("own:") {
                                 Label(item.title.current, systemImage: "person.crop.circle").labelStyle(OwnLabel())
                                     .help("Added by you")
                                     .accessibilityHint("Added by you")
@@ -306,6 +323,11 @@ struct ListsView: View {
                     .toggleStyle(.checkbox)
                     .disabled(isHidden)
                     .contextMenu {
+                        if let file = item.file {
+                            Button("Open") { reveal(file, select: false) }
+                            Button("Show in Finder") { reveal(file, select: true) }
+                            Divider()
+                        }
                         if item.id.hasPrefix("own:") {
                             Button("Edit…") { editing = item }
                             Button("Delete…", role: .destructive) { deleting = item }
@@ -322,6 +344,10 @@ struct ListsView: View {
                 HStack {
                     Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
                         .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
+                    Button("Add Files…") { addFiles(to: section) }
+                        .disabled(copying || own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
+                        .help("Copy files into the Digital Ark folder on the kit disk")
+                    if copying { ProgressView().controlSize(.small); Text("Copying…").foregroundStyle(.secondary) }
                     if hiddenHere > 0 || showHidden {
                         Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(hiddenHere))")) {
                             showHidden.toggle()
@@ -376,7 +402,11 @@ struct ListsView: View {
                 deleting = nil
             }
         } message: {
-            Text("This title is stored only on this Mac.")
+            if deleting?.file != nil {
+                Text("The copy of the file stays in the Digital Ark folder on the kit disk.")
+            } else {
+                Text("This title is stored only on this Mac.")
+            }
         }
         .alert(naming?.id.isEmpty == false ? String(localized: "Rename Chapter") : String(localized: "New Chapter"),
                isPresented: Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })) {
@@ -448,6 +478,68 @@ struct ListsView: View {
         haveRaw = lines(haveRaw).subtracting(ids).sorted().joined(separator: "\n")
         chaptersData = ArkChapter.encode(ArkChapter.decode(chaptersData).filter { $0.id != c.id })
         selection = MediaList.music.rawValue
+    }
+
+    /// Скопировать выбранные файлы в папку раздела; на каждый — своя позиция с именем файла. Затем — опись рядом.
+    private func addFiles(to section: ArkSection) {
+        let panel = NSOpenPanel()
+        panel.allowsMultipleSelection = true
+        panel.canChooseDirectories = false
+        guard panel.runModal() == .OK, !panel.urls.isEmpty else { return }
+        let folder: FolderAccess
+        do { folder = try model.openKitFolder() } catch {
+            show(String(localized: "Choose a disk for the kit on My Mac first.")); return
+        }
+        let urls = panel.urls, key = section.key, title = section.folderTitle
+        copying = true
+        Task {
+            var added: [MediaItem] = [], failure: ArkFiles.Failure?
+            for url in urls {
+                let result = await Task.detached { () -> Result<String, ArkFiles.Failure> in
+                    let scoped = url.startAccessingSecurityScopedResource()
+                    defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+                    return Result { () throws(ArkFiles.Failure) in try ArkFiles.copy(url, into: folder.url, section: title) }
+                }.value
+                switch result {
+                case .success(let path):
+                    added.append(OwnItems.make(title: String(url.deletingPathExtension().lastPathComponent.prefix(ArkCollection.maxFieldLength)),
+                                               creator: "", year: nil, file: path))
+                case .failure(let f): failure = f
+                }
+            }
+            var all = OwnItems.decode(ownData)
+            all[key, default: []] += added
+            ownData = OwnItems.encode(all)
+            let wrote = ArkFiles.writeManifest(manifestData(), in: folder.url)
+            folder.close()
+            copying = false
+            switch failure {
+            case .noSpace?: show(String(localized: "Not enough free space on the kit disk for this file."))
+            case .copyFailed?: show(String(localized: "Couldn't copy the file. Check the kit disk and try again."))
+            case nil where !wrote: show(String(localized: "Files copied, but the list next to them wasn't saved. Check the kit disk."))
+            case nil: show(String(localized: "Copied \(added.count) files to the Digital Ark folder."))
+            }
+        }
+    }
+
+    /// Открыть файл или показать его в Finder. Доступ к папке набора — на время вызова: Finder и приложение
+    /// получают свой доступ к файлу от системы.
+    private func reveal(_ relative: String, select: Bool) {
+        guard let folder = try? model.openKitFolder() else {
+            show(String(localized: "Choose a disk for the kit on My Mac first.")); return
+        }
+        defer { folder.close() }
+        guard let url = ArkFiles.resolve(relative, in: folder.url), FileManager.default.fileExists(atPath: url.path) else {
+            show(String(localized: "The file isn't in the Digital Ark folder. Connect the kit disk or put the folder back."))
+            return
+        }
+        if select { NSWorkspace.shared.activateFileViewerSelecting([url]) } else { NSWorkspace.shared.open(url) }
+    }
+
+    /// Опись = коллекция v2 из текущего состояния.
+    private func manifestData() -> Data {
+        ArkCollection(own: OwnItems.decode(ownData), have: lines(haveRaw).sorted(), chapters: ArkChapter.decode(chaptersData),
+                      hidden: lines(hiddenRaw).sorted()).encoded()
     }
 
     private func exportSections(_ own: [String: [MediaItem]], _ chapters: [ArkChapter], _ hidden: Set<String>)
@@ -526,7 +618,8 @@ struct OwnItemSheet: View {
             ToolbarItem(placement: .confirmationAction) {
                 Button(item.id.isEmpty ? "Add" : "Save") {
                     onSave(OwnItems.make(id: item.id.isEmpty ? "own:" + UUID().uuidString : item.id,
-                                         title: title, creator: creator, year: Int(year.trimmingCharacters(in: .whitespaces))))
+                                         title: title, creator: creator, year: Int(year.trimmingCharacters(in: .whitespaces)),
+                                         file: item.file))
                     dismiss()
                 }
                 .disabled(title.trimmingCharacters(in: .whitespaces).isEmpty
