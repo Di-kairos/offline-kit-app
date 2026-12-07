@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "0640618"
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 19"
+head: "ade92d7"
+tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 21"
 last_session: 04
 last_reviewed: 2026-12-07
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,7 +20,8 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "S05: решения по UX из живых проверок → остаток Pack 5 (сон, первый запуск без сети, macOS 14, печать PDF) — docs/sessions/SESSION_05_KICKOFF.md"
+  - "Pack 5A (D-011): 5A.2 файлы главы → 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
+  - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название «Цифровой ковчег»; финал листинга v4"
   - "Pack 6 (сайт каталога — сейчас 404, privacy URL) — только по «публикуй»"
 ---
@@ -47,4 +48,5 @@ D-010: открытый код MIT, обмен коллекцией файлом
 Pack 5: ревью Codex (17 замечаний) и аудит интерфейса — подтверждённое исправлено; PrivacyInfo.
 Pack 5 живые проверки (Release, песочница, exFAT-образ 8 ГБ): 4 архива скачаны и совпали по SHA-256 с meta4; плейсхолдер на exFAT; kill -9 посреди записи → докачка с 589 МБ; отключение диска → пауза, Resume после подключения; RSS 145 МБ; временных файлов на системном диске нет. Fortress (APFS, USB): wikipedia_ru_all_maxi 37,1 ГБ за ~10 мин (~64 МБ/с), SHA-256 совпал; RSS 161 МБ. S05 (Release, песочница): во время загрузки держится PreventUserIdleSystemSleep «Archive download», после загрузки снят; wikibooks_ru 130 МБ, SHA-256 совпал. Не проверено: закрытая крышка (сон по команде), первый запуск без сети, macOS 14, печать PDF на бумаге.
 S05: диск вернулся → загрузки продолжаются сами; место под набор запоминается для каждого диска; баннер диска обновляется при подключении.
-HEAD `0640618` (feat: downloads continue when the chosen disk returns, kit space remembered per disk).
+D-011: личный ковчег в 1.0 до публикации (Pack 5A). 5A.1 — свои главы, скрыть/вернуть встроенные позиции, коллекция v2.
+HEAD `ade92d7` (feat: personal Ark — own chapters, hide and restore built-in titles, collection v2).
