@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "fcbb26d"
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 17"
+head: "0640618"
+tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 19"
 last_session: 04
 last_reviewed: 2026-12-07
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -46,4 +46,5 @@ D-010: открытый код MIT, обмен коллекцией файлом
 Интерфейс ru/uk (String Catalog, 149 строк).
 Pack 5: ревью Codex (17 замечаний) и аудит интерфейса — подтверждённое исправлено; PrivacyInfo.
 Pack 5 живые проверки (Release, песочница, exFAT-образ 8 ГБ): 4 архива скачаны и совпали по SHA-256 с meta4; плейсхолдер на exFAT; kill -9 посреди записи → докачка с 589 МБ; отключение диска → пауза, Resume после подключения; RSS 145 МБ; временных файлов на системном диске нет. Fortress (APFS, USB): wikipedia_ru_all_maxi 37,1 ГБ за ~10 мин (~64 МБ/с), SHA-256 совпал; RSS 161 МБ. Не проверено: сон, первый запуск без сети, macOS 14.
-HEAD `fcbb26d` (fix: Codex delta review — queue, placeholder, limits).
+S05: диск вернулся → загрузки продолжаются сами; место под набор запоминается для каждого диска; баннер диска обновляется при подключении.
+HEAD `0640618` (feat: downloads continue when the chosen disk returns, kit space remembered per disk).
