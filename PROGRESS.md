@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "ade92d7"
+head: "b51efed"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 21"
 last_session: 04
 last_reviewed: 2026-12-07
@@ -49,4 +49,5 @@ Pack 5: ревью Codex (17 замечаний) и аудит интерфей�
 Pack 5 живые проверки (Release, песочница, exFAT-образ 8 ГБ): 4 архива скачаны и совпали по SHA-256 с meta4; плейсхолдер на exFAT; kill -9 посреди записи → докачка с 589 МБ; отключение диска → пауза, Resume после подключения; RSS 145 МБ; временных файлов на системном диске нет. Fortress (APFS, USB): wikipedia_ru_all_maxi 37,1 ГБ за ~10 мин (~64 МБ/с), SHA-256 совпал; RSS 161 МБ. S05 (Release, песочница): во время загрузки держится PreventUserIdleSystemSleep «Archive download», после загрузки снят; wikibooks_ru 130 МБ, SHA-256 совпал. Не проверено: закрытая крышка (сон по команде), первый запуск без сети, macOS 14, печать PDF на бумаге.
 S05: диск вернулся → загрузки продолжаются сами; место под набор запоминается для каждого диска; баннер диска обновляется при подключении.
 D-011: личный ковчег в 1.0 до публикации (Pack 5A). 5A.1 — свои главы, скрыть/вернуть встроенные позиции, коллекция v2.
-HEAD `ade92d7` (feat: personal Ark — own chapters, hide and restore built-in titles, collection v2).
+D-012: интерфейс — украинский (основной) и английский, русского нет.
+HEAD `b51efed` (feat: interface in Ukrainian and English, Russian removed + Info.plist).
