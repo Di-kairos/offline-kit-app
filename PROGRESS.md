@@ -7,23 +7,22 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "fcbb26d"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 17"
-last_session: 03
-last_reviewed: 2026-12-04
+last_session: 04
+last_reviewed: 2026-12-07
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_04_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_05_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "S04: Pack 4 (StoreKit 2) → перевод ru/uk → Pack 5 — docs/sessions/SESSION_04_KICKOFF.md"
-  - "Ждёт Di-kairos: название (кандидат «Цифровой ковчег»), граница бесплатного режима и цена, модели без фильтров (docs/PLAN.md §5)"
-  - "«Списки» = «Цифровой ковчег» (D-007): состав 4×50 ждёт утверждения Di-kairos; название приложения — кандидат «Цифровой ковчег»"
-  - "Дедлайн выкладки Mac: 2026-12-13 (старт + 14)"
+  - "S05: решения по UX из живых проверок → остаток Pack 5 (сон, первый запуск без сети, macOS 14, печать PDF) — docs/sessions/SESSION_05_KICKOFF.md"
+  - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название «Цифровой ковчег»; финал листинга v4"
+  - "Pack 6 (сайт каталога — сейчас 404, privacy URL) — только по «публикуй»"
 ---
 
 # offline-kit-app — живое состояние
