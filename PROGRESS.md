@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "b51efed"
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 21"
+head: "ab893e1"
+tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 04
 last_reviewed: 2026-12-07
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "Pack 5A (D-011): 5A.2 файлы главы → 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
+  - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название «Цифровой ковчег»; финал листинга v4"
   - "Pack 6 (сайт каталога — сейчас 404, privacy URL) — только по «публикуй»"
@@ -50,4 +50,5 @@ Pack 5 живые проверки (Release, песочница, exFAT-обра�
 S05: диск вернулся → загрузки продолжаются сами; место под набор запоминается для каждого диска; баннер диска обновляется при подключении.
 D-011: личный ковчег в 1.0 до публикации (Pack 5A). 5A.1 — свои главы, скрыть/вернуть встроенные позиции, коллекция v2.
 D-012: интерфейс — украинский (основной) и английский, русского нет.
-HEAD `b51efed` (feat: interface in Ukrainian and English, Russian removed + Info.plist).
+Русские архивы Kiwix убраны (13), язык архивов следует интерфейсу. «+ Новий розділ» вместо меню. 5A.2 — свои файлы в `Digital Ark/<раздел>/` + `collection.json`.
+HEAD `ab893e1` (feat: own files in the Ark — Pack 5A.2).
