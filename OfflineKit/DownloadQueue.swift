@@ -94,7 +94,7 @@ final class DownloadQueue {
         problem = nil
         // Папку проверяем до сети: без неё задачи не создаём (иначе очередь заблокировала бы выбор диска).
         do { try folders.open().close() } catch {
-            problem = String(localized: "Choose a disk for the kit on My Mac first.")
+            problem = String(localized: "Choose a disk for the kit on This Mac first.")
             return
         }
         var added: [QueueItem] = []
@@ -108,7 +108,7 @@ final class DownloadQueue {
         }
         let need = added.reduce(0) { $0 + $1.release.sizeBytes }   // размеры ≤ 1 ПБ (OPDSClient), сумма не переполняется
         if let limit, need > limit {
-            problem = String(localized: "The archives grew since the catalog: they need \(formatBytes(need)), and \(formatBytes(limit)) is free in the space you set aside. Give the kit more space on My Mac.")
+            problem = String(localized: "The archives grew since the catalog: they need \(formatBytes(need)), and \(formatBytes(limit)) is free in the space you set aside. Give the kit more space on This Mac.")
             return
         }
         items += added
@@ -169,10 +169,10 @@ final class DownloadQueue {
         let folder: FolderAccess
         do { folder = try folders.open() } catch {
             problem = switch error {
-            case .noBookmark: String(localized: "Choose a disk for the kit on My Mac first.")
+            case .noBookmark: String(localized: "Choose a disk for the kit on This Mac first.")
             case .differentVolume, .unresolvable:
                 String(localized: "The disk you chose isn't connected. Connect it to continue the downloads.")
-            case .accessDenied: String(localized: "No access to the chosen folder. Choose it again on My Mac.")
+            case .accessDenied: String(localized: "No access to the chosen folder. Choose it again on This Mac.")
             }
             return 0
         }

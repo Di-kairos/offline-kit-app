@@ -111,13 +111,22 @@ struct SectionLabel: View {
 
 /// Главное действие — контур золотом, не заливка (Rubis «Play»: заливные кнопки грубые).
 struct OutlineButtonStyle: ButtonStyle {
-    func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .font(Theme.Font.headline).foregroundStyle(Theme.accent)
-            .padding(.horizontal, 16).padding(.vertical, 8)
-            .overlay(Capsule().strokeBorder(Theme.accent, lineWidth: 1))
-            .contentShape(Capsule())
-            .opacity(configuration.isPressed ? 0.6 : 1)
+    func makeBody(configuration: Configuration) -> some View { OutlineLabel(configuration: configuration) }
+
+    /// Отдельная View: `isEnabled` из окружения доступен только во View, не в самом стиле.
+    private struct OutlineLabel: View {
+        let configuration: Configuration
+        @Environment(\.isEnabled) private var isEnabled
+
+        var body: some View {
+            let color = isEnabled ? Theme.accent : Theme.textTertiary
+            configuration.label
+                .font(Theme.Font.headline).foregroundStyle(color)
+                .padding(.horizontal, 16).padding(.vertical, 8)
+                .overlay(Capsule().strokeBorder(color, lineWidth: 1))
+                .contentShape(Capsule())
+                .opacity(configuration.isPressed ? 0.6 : 1)
+        }
     }
 }
 
@@ -132,6 +141,7 @@ struct Page<Content: View>: View {
             VStack(alignment: .leading, spacing: 28) {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
+                        .accessibilityAddTraits(.isHeader).accessibilityHeading(.h1)
                     Text(subtitle).font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
                 }
                 content
@@ -154,7 +164,7 @@ struct PageSection<Content: View>: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             label.font(Theme.Font.label).tracking(0.8).textCase(.uppercase).foregroundStyle(Theme.textMuted)
-                .accessibilityAddTraits(.isHeader)
+                .accessibilityAddTraits(.isHeader).accessibilityHeading(.h2)
             Rectangle().fill(Theme.strokeHairline).frame(height: 1)
             content.font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
         }
@@ -173,6 +183,7 @@ struct LeaderRow<Value: View>: View {
             value.font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
         }
         .padding(.vertical, 4)
+        .accessibilityElement(children: .combine)
     }
 }
 

@@ -71,7 +71,7 @@ struct RootView: View {
                 case .ark: ListsView()
                 }
             }
-            .navigationSubtitle(s.subtitle)
+            // ASSUMPTION: подзаголовок не дублируем в тулбаре; заголовок оставлен — .toolbar(removing: .title) только с macOS 15
             .scrollContentBackground(.hidden)   // формы на фоне экосистемы, а не на сером
             .background(Theme.bgBase)
         }

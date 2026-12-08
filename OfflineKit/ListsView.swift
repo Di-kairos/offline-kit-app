@@ -541,7 +541,7 @@ struct ListsView: View {
         guard panel.runModal() == .OK, !panel.urls.isEmpty else { return }
         let folder: FolderAccess
         do { folder = try model.openKitFolder() } catch {
-            show(String(localized: "Choose a disk for the kit on My Mac first.")); return
+            show(String(localized: "Choose a disk for the kit on This Mac first.")); return
         }
         let urls = panel.urls, key = section.key, title = section.folderTitle
         copying = true
@@ -579,7 +579,7 @@ struct ListsView: View {
     /// получают свой доступ к файлу от системы.
     private func reveal(_ relative: String, select: Bool) {
         guard let folder = try? model.openKitFolder() else {
-            show(String(localized: "Choose a disk for the kit on My Mac first.")); return
+            show(String(localized: "Choose a disk for the kit on This Mac first.")); return
         }
         defer { folder.close() }
         guard let url = ArkFiles.resolve(relative, in: folder.url), FileManager.default.fileExists(atPath: url.path) else {

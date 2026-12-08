@@ -49,7 +49,7 @@ struct DownloadKitButton: View {
         }
         // Кнопка не должна быть серой без объяснения.
         if model.isManual {
-            Text("Downloads are for this Mac. Turn off “Planning for another computer” on My Mac.")
+            Text("Downloads are for this Mac. Turn off “Planning for another computer” on This Mac.")
                 .foregroundStyle(Theme.textSecondary)
         } else if let v = model.chosenVolume {
             HStack {
@@ -68,7 +68,7 @@ struct DownloadKitButton: View {
         if model.isManual || model.chosenVolume == nil {
             EmptyView()   // причина уже написана выше
         } else if case .failure? = model.plan {
-            Text("Not enough space is set aside for the kit. Increase it on My Mac.").foregroundStyle(Theme.textSecondary)
+            Text("Not enough space is set aside for the kit. Increase it on This Mac.").foregroundStyle(Theme.textSecondary)
         } else if !entries.isEmpty && pending.isEmpty {
             Text("Everything in the plan is already in the queue.").foregroundStyle(Theme.textSecondary)
         }

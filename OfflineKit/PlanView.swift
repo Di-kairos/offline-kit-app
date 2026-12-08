@@ -15,7 +15,7 @@ struct PlanView: View {
                 ContentUnavailableView {
                     Label("Not enough space", systemImage: "externaldrive.badge.exclamationmark")
                 } description: {
-                    Text("The smallest kit needs \(formatBytes(needed)), and \(formatBytes(budget)) is set aside. Give it more space on My Mac or choose another disk.")
+                    Text("The smallest kit needs \(formatBytes(needed)), and \(formatBytes(budget)) is set aside. Give it more space on This Mac or choose another disk.")
                 }
             case .success(let plan):
                 form(plan)
@@ -76,7 +76,7 @@ struct PlanView: View {
     private func noModelText(_ r: NoModelReason) -> LocalizedStringKey {
         switch r {
         case .memoryBelow16GB, .intel: "There's no tested recommendation for this Mac. The plan goes without an AI model."
-        case .nothingFitsBudget: "No model fits the space you set aside. Give it more space on My Mac."
+        case .nothingFitsBudget: "No model fits the space you set aside. Give it more space on This Mac."
         }
     }
 }
@@ -111,7 +111,7 @@ private struct SpaceBars: View {
                 .clipShape(RoundedRectangle(cornerRadius: 3))
                 .accessibilityHidden(true)
                 HStack(spacing: 14) {
-                    legend("Knowledge", knowledge, Theme.accent)
+                    if knowledge > 0 { legend("Knowledge", knowledge, Theme.accent) }
                     if ai > 0 { legend("AI model", ai, Theme.accentMuted) }
                     legend("Reserve", reserve, Theme.textTertiary)
                 }
@@ -175,7 +175,7 @@ private struct ArchiveRow: View {
                 EmptyView()
             }
             Text(formatBytes(archive.sizeBytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
-            Link(destination: Links.kiwixPage(archive.entry)) { Image(systemName: "arrow.up.right").foregroundStyle(Theme.textTertiary) }
+            Link(destination: Links.kiwixPage(archive.entry)) { Image(systemName: "arrow.up.right").foregroundStyle(Theme.textSecondary) }
                 .help("Open this archive's page at Kiwix")
                 .accessibilityLabel("Open this archive's page at Kiwix")
         }

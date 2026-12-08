@@ -419,7 +419,7 @@
         }
       }
     },
-    "Choose a disk for the kit on My Mac first.": {
+    "Choose a disk for the kit on This Mac first.": {
       "localizations": {
         "uk": {
           "stringUnit": {
@@ -831,7 +831,7 @@
         }
       }
     },
-    "Downloads are for this Mac. Turn off “Planning for another computer” on My Mac.": {
+    "Downloads are for this Mac. Turn off “Planning for another computer” on This Mac.": {
       "localizations": {
         "uk": {
           "stringUnit": {
@@ -1223,7 +1223,7 @@
         }
       }
     },
-    "No access to the chosen folder. Choose it again on My Mac.": {
+    "No access to the chosen folder. Choose it again on This Mac.": {
       "localizations": {
         "uk": {
           "stringUnit": {
@@ -1233,7 +1233,7 @@
         }
       }
     },
-    "No model fits the space you set aside. Give it more space on My Mac.": {
+    "No model fits the space you set aside. Give it more space on This Mac.": {
       "localizations": {
         "uk": {
           "stringUnit": {
@@ -1293,7 +1293,7 @@
         }
       }
     },
-    "Not enough space is set aside for the kit. Increase it on My Mac.": {
+    "Not enough space is set aside for the kit. Increase it on This Mac.": {
       "localizations": {
         "uk": {
           "stringUnit": {
@@ -1779,7 +1779,7 @@
         }
       }
     },
-    "The archives grew since the catalog: they need %@, and %@ is free in the space you set aside. Give the kit more space on My Mac.": {
+    "The archives grew since the catalog: they need %@, and %@ is free in the space you set aside. Give the kit more space on This Mac.": {
       "localizations": {
         "uk": {
           "stringUnit": {
@@ -1869,7 +1869,7 @@
         }
       }
     },
-    "The smallest kit needs %@, and %@ is set aside. Give it more space on My Mac or choose another disk.": {
+    "The smallest kit needs %@, and %@ is set aside. Give it more space on This Mac or choose another disk.": {
       "localizations": {
         "en": {
           "stringUnit": {

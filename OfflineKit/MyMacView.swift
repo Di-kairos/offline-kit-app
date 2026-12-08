@@ -75,7 +75,8 @@ private struct BudgetSlider: View {
     var body: some View {
         if available >= .gigabyte {
             VStack(alignment: .leading, spacing: 6) {
-                LeaderRow(title: Text("Space for the kit")) { Text(formatBytes(budget)).accessibilityHidden(true) }
+                LeaderRow(title: Text("Space for the kit")) { Text(formatBytes(budget)) }
+                    .accessibilityHidden(true)   // у слайдера свои название и значение
                 Slider(value: gigabytes, in: 0...Double(available / .gigabyte))
                     .accessibilityLabel("Space for the kit")
                     .accessibilityValue(formatBytes(budget))
