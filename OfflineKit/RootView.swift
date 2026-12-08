@@ -1,4 +1,4 @@
-// Одно окно, слева разделы, справа содержимое (SPEC §3). Меню — D-016: «Огляд», группа «Офлайн-набір», группа «Ковчег».
+// Одно окно, слева разделы, справа содержимое (SPEC §3). Меню — D-016: «Огляд», группа «Офлайн-набір», группа «Ковчег», группа «Про застосунок».
 import SwiftUI
 
 enum AppSection: String, CaseIterable, Identifiable {
@@ -57,7 +57,8 @@ struct RootView: View {
                     ForEach([AppSection.myMac, .kit, .downloads, .check]) { row($0) }
                     SectionLabel("Ark").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
                     row(.ark)
-                    row(.manifesto).padding(.top, 16)
+                    SectionLabel("About the App").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
+                    row(.manifesto)
                 }
                 .padding(.top, 8)
             }

@@ -233,6 +233,16 @@
         }
       }
     },
+    "About the App": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Про застосунок"
+          }
+        }
+      }
+    },
     "Add": {
       "localizations": {
         "uk": {
