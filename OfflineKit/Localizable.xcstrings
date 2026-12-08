@@ -1037,6 +1037,16 @@
         }
       }
     },
+    "Kit and disk": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Набір і диск"
+          }
+        }
+      }
+    },
     "Kiwix for iPhone — read the same archives": {
       "localizations": {
         "uk": {

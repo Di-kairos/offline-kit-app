@@ -21,7 +21,7 @@ struct DownloadsView: View {
                         .padding(.top, 4)
                 }
             }
-            PageSection("Download") { DownloadKitButton() }
+            PageSection("Kit and disk") { DownloadKitButton() }
         }
         .navigationTitle("Downloads")
     }
