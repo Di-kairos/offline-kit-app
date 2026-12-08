@@ -7,7 +7,7 @@ import KitCore
 enum PlanMarkdown {
     static func render(_ plan: Plan, hardware: HardwareProfile, archiveVolume: VolumeInfo, date: Date) -> String {
         var lines: [String] = []
-        lines.append("# " + String(localized: "Offline kit plan"))
+        lines.append("# " + String(localized: "Offline kit summary"))
         lines.append("")
         lines.append(date.formatted(date: .long, time: .omitted))
         lines.append("")

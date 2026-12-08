@@ -12,7 +12,8 @@ struct CheckView: View {
 
     var body: some View {
         Page(title: "Offline Check", subtitle: "Make sure everything works without the internet") {
-            PageSection("Turn off Wi‑Fi and check each item.") {
+            PageSection("Check without the network") {
+                Note("Turn off Wi‑Fi and check each item.")
                 Toggle("An article opens in Kiwix", isOn: $kiwixOK).toggleStyle(.checkbox)
                 if hasModel {
                     Toggle("The AI model answers in LM Studio", isOn: $aiOK).toggleStyle(.checkbox)
@@ -23,14 +24,14 @@ struct CheckView: View {
                         .font(Theme.Font.headline).foregroundStyle(Theme.accent).padding(.top, 6)
                 }
             }
-            PageSection("Plan") {
-                Note("A copy of the plan as a text file: model, archives, links.")
-                Button("Save Plan…") { prepareExport() }.buttonStyle(OutlineButtonStyle()).disabled(markdown == nil)
+            PageSection("Kit summary") {
+                Note("What's in the kit, as a text file: model, archives, links.")
+                Button("Save Kit Summary…") { prepareExport() }.buttonStyle(OutlineButtonStyle()).disabled(markdown == nil)
             }
         }
         .navigationTitle("Offline Check")
         .fileExporter(isPresented: $exporting, document: file, contentType: MarkdownFile.readableContentTypes[0],
-                      defaultFilename: String(localized: "Offline kit plan")) { _ in }
+                      defaultFilename: String(localized: "Offline kit summary")) { _ in }
     }
 
     private var hasModel: Bool { model.planHasModel }

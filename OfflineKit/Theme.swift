@@ -37,7 +37,7 @@ enum Theme {
         static let caption = SwiftUI.Font.system(size: 11)
         static let label = SwiftUI.Font.system(size: 10, weight: .medium)
         /// Годы, номера, ГБ — табличные, не прыгают.
-        static let numeric = SwiftUI.Font.system(size: 12, design: .monospaced)
+        static let numeric = SwiftUI.Font.system(size: 12).monospacedDigit()   // моно — только цифры, слова пропорциональные
     }
 
     private static func dynamic(light: UInt32, dark: UInt32, lightAlpha: CGFloat = 1, darkAlpha: CGFloat = 1) -> Color {

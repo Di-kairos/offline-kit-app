@@ -72,7 +72,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ · %2$lld ГБ пам'яті"
+            "value": "%1$@ · %2$lld ГБ пам’яті"
           }
         }
       }
@@ -133,16 +133,6 @@
         }
       }
     },
-    "A copy of the plan as a text file: model, archives, links.": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Копія плану текстовим файлом: модель, архіви, посилання."
-          }
-        }
-      }
-    },
     "A different file named %@ is already in the folder. Move it away and try again.": {
       "localizations": {
         "uk": {
@@ -153,12 +143,12 @@
         }
       }
     },
-    "A hundred works worth keeping": {
+    "A hundred works in each section": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сто творів, які варто зберегти"
+            "value": "По сто творів у кожному розділі"
           }
         }
       }
@@ -289,6 +279,16 @@
         }
       }
     },
+    "All selected archives are already in the queue.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усі вибрані архіви вже в черзі."
+          }
+        }
+      }
+    },
     "An article opens in Kiwix": {
       "localizations": {
         "uk": {
@@ -389,6 +389,16 @@
         }
       }
     },
+    "Check without the network": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перевірка без мережі"
+          }
+        }
+      }
+    },
     "Checking the file…": {
       "localizations": {
         "uk": {
@@ -404,7 +414,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чип, пам'ять і місце під набір"
+            "value": "Чип, пам’ять і місце під набір"
           }
         }
       }
@@ -831,12 +841,12 @@
         }
       }
     },
-    "Downloads are for this Mac. Turn off “Planning for another computer” on This Mac.": {
+    "Downloads are for this Mac. Turn off “Kit for another computer” on This Mac.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Завантаження — лише для цього Mac. Вимкніть «План для іншого комп’ютера» в розділі «Мій Mac»."
+            "value": "Завантаження — лише для цього Mac. Вимкніть «Набір для іншого комп’ютера» в розділі «Мій Mac»."
           }
         }
       }
@@ -857,16 +867,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Змінити…"
-          }
-        }
-      }
-    },
-    "Everything in the plan is already in the queue.": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Усе з плану вже в черзі."
           }
         }
       }
@@ -1027,6 +1027,16 @@
         }
       }
     },
+    "Keep models on the chosen disk": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зберігати моделі на вибраному диску"
+          }
+        }
+      }
+    },
     "Kept at:": {
       "localizations": {
         "uk": {
@@ -1043,6 +1053,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Набір і диск"
+          }
+        }
+      }
+    },
+    "Kit for another computer": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Набір для іншого комп’ютера"
+          }
+        }
+      }
+    },
+    "Kit summary": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Опис набору"
           }
         }
       }
@@ -1169,16 +1199,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Пам’ять"
-          }
-        }
-      }
-    },
-    "Models are on the chosen disk": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Моделі лежать на вибраному диску"
           }
         }
       }
@@ -1363,12 +1383,12 @@
         }
       }
     },
-    "Offline kit plan": {
+    "Offline kit summary": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "План офлайн-набору"
+            "value": "Опис офлайн-набору"
           }
         }
       }
@@ -1513,26 +1533,6 @@
         }
       }
     },
-    "Plan": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "План"
-          }
-        }
-      }
-    },
-    "Planning for another computer": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "План для іншого комп’ютера"
-          }
-        }
-      }
-    },
     "Play with the Music app. Keep the files on your Mac, not only in a streaming library.": {
       "localizations": {
         "uk": {
@@ -1573,12 +1573,12 @@
         }
       }
     },
-    "Read with the Books app. Public-domain classics are also in the Project Gutenberg archive in your plan.": {
+    "Read with the Books app.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Читайте в застосунку «Книги». Класика із суспільного надбання є і в архіві Project Gutenberg з вашого плану."
+            "value": "Читайте в застосунку «Книги»."
           }
         }
       }
@@ -1653,12 +1653,12 @@
         }
       }
     },
-    "Save Plan…": {
+    "Save Kit Summary…": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зберегти план…"
+            "value": "Зберегти опис набору…"
           }
         }
       }
@@ -1895,12 +1895,12 @@
         }
       }
     },
-    "There's no tested recommendation for this Mac. The plan goes without an AI model.": {
+    "There's no tested recommendation for this Mac. The kit goes without an AI model.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для цього Mac немає перевіреної рекомендації. План — без моделі ШІ."
+            "value": "Для цього Mac немає перевіреної рекомендації. Набір — без моделі ШІ."
           }
         }
       }
@@ -1955,12 +1955,12 @@
         }
       }
     },
-    "To keep models on an external disk, change the models folder in LM Studio's settings, then tick “Models are on the chosen disk” in the plan.": {
+    "To keep models on an external disk, change the models folder in LM Studio's settings, then turn on “Keep models on the chosen disk” in My Kit.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Щоб зберігати моделі на зовнішньому диску, змініть папку моделей у налаштуваннях LM Studio, потім позначте в плані «Моделі лежать на вибраному диску»."
+            "value": "Щоб зберігати моделі на зовнішньому диску, змініть папку моделей у налаштуваннях LM Studio, потім увімкніть «Зберігати моделі на вибраному диску» в розділі «Мій набір»."
           }
         }
       }
@@ -2030,7 +2030,17 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пропонуємо по 100 творів у кожному розділі: усі епохи й континенти, один твір від автора, від найдавніших до сьогодні. Відбирали за одним питанням: чи пам'ятатимуть це через 500 років? Це не рейтинг і не остаточний список. Відмічайте, що вже маєте, приховуйте зайве, додавайте своє й створюйте власні розділи — ваш ковчег стане вашою спадщиною."
+            "value": "Пропонуємо по 100 творів у кожному розділі: усі епохи й континенти, один твір від автора, від найдавніших до сьогодні. Відбирали за одним питанням: чи пам’ятатимуть це через 500 років? Це не рейтинг і не остаточний список. Відмічайте, що вже маєте, приховуйте зайве, додавайте своє й створюйте власні розділи — ваш ковчег стане вашою спадщиною."
+          }
+        }
+      }
+    },
+    "What's in the kit, as a text file: model, archives, links.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Склад набору текстовим файлом: модель, архіви, посилання."
           }
         }
       }

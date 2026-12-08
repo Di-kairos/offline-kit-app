@@ -68,14 +68,14 @@ struct PlanView: View {
                 Button("Stronger") { model.overrides.modelID = stronger?.id }.buttonStyle(.link).disabled(stronger == nil)
             }
             if !model.isManual {
-                Toggle("Models are on the chosen disk", isOn: $model.modelsOnChosenDisk).toggleStyle(.switch)
+                Toggle("Keep models on the chosen disk", isOn: $model.modelsOnChosenDisk).toggleStyle(.switch)
             }
         }
     }
 
     private func noModelText(_ r: NoModelReason) -> LocalizedStringKey {
         switch r {
-        case .memoryBelow16GB, .intel: "There's no tested recommendation for this Mac. The plan goes without an AI model."
+        case .memoryBelow16GB, .intel: "There's no tested recommendation for this Mac. The kit goes without an AI model."
         case .nothingFitsBudget: "No model fits the space you set aside. Give it more space on This Mac."
         }
     }
@@ -219,8 +219,10 @@ private struct InstallSteps: View {
                 }
                 step(3, "Download \(m.name) (\(m.variant), \(formatBytes(m.sizeBytes))).") { EmptyView() }
                 step(4, "Load the model and ask it a question with Wi‑Fi turned off.") { EmptyView() }
-                Text("To keep models on an external disk, change the models folder in LM Studio's settings, then tick “Models are on the chosen disk” in the plan.")
+                if !model.isManual {
+                Text("To keep models on an external disk, change the models folder in LM Studio's settings, then turn on “Keep models on the chosen disk” in My Kit.")
                     .font(.callout).foregroundStyle(.secondary)
+                }
             }
             HStack { Spacer(); Button("Done") { dismiss() }.keyboardShortcut(.defaultAction) }
         }

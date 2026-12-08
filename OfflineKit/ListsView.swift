@@ -32,7 +32,7 @@ enum MediaList: String, CaseIterable, Identifiable {
         switch self {
         case .music, .classical: "Play with the Music app. Keep the files on your Mac, not only in a streaming library."
         case .films: "Watch with the TV app. Keep the files on your Mac, not only in a streaming library."
-        case .books: "Read with the Books app. Public-domain classics are also in the Project Gutenberg archive in your plan."
+        case .books: "Read with the Books app."
         }
     }
 
@@ -284,7 +284,7 @@ struct ListsView: View {
                     ArkEmblem(size: 34)
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Digital Ark").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
-                        Text("A hundred works worth keeping").font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
+                        Text("A hundred works in each section").font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
                     }
                 }
                 // Не «готовый канон», а предложение: как отбирали и что ковчег — ваш (D-007, D-008).

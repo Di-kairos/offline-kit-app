@@ -12,7 +12,7 @@ struct MyMacView: View {
                 LeaderRow(title: Text("Mac")) { Text(chipLine) }
                 LeaderRow(title: Text("Memory")) { Text(memoryLine) }
                 if model.scanned == nil { Note("Couldn't read this Mac's specs. Enter them below.") }
-                Toggle("Planning for another computer", isOn: $model.planForOther).toggleStyle(.switch)
+                Toggle("Kit for another computer", isOn: $model.planForOther).toggleStyle(.switch)
                 if model.isManual {
                     Picker("Memory", selection: $model.manual.memoryGB) {
                         ForEach(Self.memorySizes, id: \.self) { Text("\($0) GB").tag($0) }
