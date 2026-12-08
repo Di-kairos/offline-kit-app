@@ -9,6 +9,8 @@ struct OverviewView: View {
     @AppStorage("check.ai") private var aiOK = false
     @AppStorage("check.phone") private var phoneOK = false
     @AppStorage("lists.have") private var haveRaw = ""
+    /// entryID готовых архивов, чей файл лежит в текущей папке набора (проверка с доступом песочницы).
+    @State private var onDisk: Set<String> = []
 
     private struct Step: Identifiable {
         let section: AppSection, detail: Text, status: Text, done: Bool
@@ -61,6 +63,9 @@ struct OverviewView: View {
             .frame(maxWidth: .infinity)
         }
         .navigationTitle("Overview")
+        // Перепроверка при смене готовых файлов и при подключении/отключении/смене диска; при каждом входе на экран — тоже.
+        // ponytail: две папки на одном томе различаются только при повторном входе на «Огляд».
+        .task(id: model.downloads.items.compactMap(\.finished?.path) + [model.chosenVolume?.uuid ?? "-"]) { onDisk = filesOnDisk() }
     }
 
     /// Строка трек-листа: номер · название и пояснение · лидер · состояние.
@@ -86,6 +91,21 @@ struct OverviewView: View {
 
     private var haveCount: Int { haveRaw.split(separator: "\n").count }
 
+    /// Готовый файл засчитываем, только если он в выбранной сейчас папке и на месте (диск подключён, файл не удалён).
+    /// Внешняя папка видна только с открытым доступом закладки — открываем на время проверки.
+    private func filesOnDisk() -> Set<String> {
+        guard let folder = try? model.openKitFolder() else { return [] }
+        defer { folder.close() }
+        let root = folder.url.standardizedFileURL.path + "/"
+        return Set(model.downloads.items.compactMap { item in
+            guard let url = item.finished?.standardizedFileURL, url.path.hasPrefix(root),
+                  let attrs = try? FileManager.default.attributesOfItem(atPath: url.path),
+                  attrs[.type] as? FileAttributeType == .typeRegular,
+                  (attrs[.size] as? NSNumber)?.int64Value == item.release.sizeBytes else { return nil }
+            return item.entryID
+        })
+    }
+
     private var steps: [Step] {
         let hw = model.hardware
         let done = Text("done"), todo = Text("—")
@@ -103,11 +123,8 @@ struct OverviewView: View {
         case nil: kit = Step(section: .kit, detail: Text("Loading the catalog…"), status: todo, done: false)
         }
         // Считаем архивы плана, а не очередь: в очереди может быть меньше, чем в наборе.
-        // Готовый файл засчитываем, только если он на месте (диск подключён, файл не удалён).
         let wanted = Set(model.archivesToDownload.map(\.id))
-        let finished = Set(model.downloads.items.filter { item in
-            item.finished.map { FileManager.default.fileExists(atPath: $0.path) } ?? false
-        }.map(\.entryID)).intersection(wanted).count
+        let finished = onDisk.intersection(wanted).count
         let downloads: Step
         if model.isManual {   // набор для другого компьютера: качают там, шаг здесь не нужен
             downloads = Step(section: .downloads, detail: Text("Kit for another computer"), status: todo, done: true)

@@ -67,6 +67,16 @@
         }
       }
     },
+    "%@ · %@ free": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · вільно %@"
+          }
+        }
+      }
+    },
     "%@ · %lld GB memory": {
       "localizations": {
         "uk": {
@@ -119,6 +129,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Виконано %lld з %lld кроків"
+          }
+        }
+      }
+    },
+    "%lld · %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld · %@"
           }
         }
       }
@@ -289,12 +309,12 @@
         }
       }
     },
-    "All selected archives are already in the queue.": {
+    "All kit archives are queued": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Усі вибрані архіви вже в черзі."
+            "value": "Усі архіви набору вже в черзі"
           }
         }
       }
@@ -319,12 +339,12 @@
         }
       }
     },
-    "Archives being downloaded and checked": {
+    "Archives are chosen on My Kit.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Архіви, що завантажуються та перевіряються"
+            "value": "Архіви вибирають у розділі «Мій набір»."
           }
         }
       }
@@ -375,6 +395,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Скасувати"
+          }
+        }
+      }
+    },
+    "Cancel the download. The partly downloaded file may be deleted.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скасувати завантаження. Завантажену частину може бути видалено."
           }
         }
       }
@@ -699,6 +729,16 @@
         }
       }
     },
+    "Destination disk": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диск призначення"
+          }
+        }
+      }
+    },
     "Device and power to play it:": {
       "localizations": {
         "uk": {
@@ -749,22 +789,6 @@
         }
       }
     },
-    "Disk: %@ · %@ free · %@ set aside": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "Disk: %1$@ · %2$@ free · %3$@ set aside"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Диск: %1$@ · вільно %2$@ · відведено %3$@"
-          }
-        }
-      }
-    },
     "Doesn't fit the space you set aside.": {
       "localizations": {
         "uk": {
@@ -811,12 +835,22 @@
         }
       }
     },
-    "Download the Kit": {
+    "Download %lld Archives · %@": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Завантажити набір"
+            "value": "Завантажити архіви: %lld · %@"
+          }
+        }
+      }
+    },
+    "Download queue": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Черга завантаження"
           }
         }
       }
@@ -837,6 +871,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Завантажено і перевірено"
+          }
+        }
+      }
+    },
+    "Downloaded earlier · not in the kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажено раніше · поза набором"
           }
         }
       }
@@ -1057,16 +1101,6 @@
         }
       }
     },
-    "Kit and disk": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Набір і диск"
-          }
-        }
-      }
-    },
     "Kit for another computer": {
       "localizations": {
         "uk": {
@@ -1087,12 +1121,32 @@
         }
       }
     },
+    "Kiwix archives in your kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архіви Kiwix у вашому наборі"
+          }
+        }
+      }
+    },
     "Kiwix for iPhone — read the same archives": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Kiwix для iPhone — читати ті самі архіви"
+          }
+        }
+      }
+    },
+    "Kiwix knowledge archives from your kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архіви знань Kiwix із вашого набору"
           }
         }
       }
@@ -1373,12 +1427,12 @@
         }
       }
     },
-    "Nothing is downloading yet.": {
+    "Nothing queued yet.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поки нічого не завантажується."
+            "value": "Ще нічого не поставлено в чергу."
           }
         }
       }
@@ -1423,12 +1477,12 @@
         }
       }
     },
-    "One file at a time. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.": {
+    "One file at a time, each checked by SHA-256. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "По одному файлу. Поки триває завантаження, Mac не засне сам; якщо закрити кришку, завантаження стане на паузу і продовжиться після пробудження."
+            "value": "Файли завантажуються по черзі, кожен перевіряється за SHA-256. Поки триває завантаження, Mac не засне сам; якщо закрити кришку, завантаження стане на паузу і продовжиться після пробудження."
           }
         }
       }
@@ -1573,16 +1627,6 @@
         }
       }
     },
-    "Queue": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Черга"
-          }
-        }
-      }
-    },
     "Read the archives in Kiwix.": {
       "localizations": {
         "uk": {
@@ -1603,12 +1647,12 @@
         }
       }
     },
-    "Remove from the queue": {
+    "Remove from the list. The file stays on the disk.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прибрати з черги"
+            "value": "Прибрати зі списку. Файл залишиться на диску."
           }
         }
       }
@@ -1689,6 +1733,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зберегти таблицею…"
+          }
+        }
+      }
+    },
+    "Set aside for the kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відведено для набору"
           }
         }
       }
@@ -1795,6 +1849,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Модель ШІ відповідає в LM Studio"
+          }
+        }
+      }
+    },
+    "The AI model downloads separately in LM Studio: see How to Install on My Kit.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Модель ШІ завантажується окремо в LM Studio: див. «Як встановити» в розділі «Мій набір»."
           }
         }
       }
@@ -1971,6 +2035,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Назва"
+          }
+        }
+      }
+    },
+    "To download": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "До завантаження"
           }
         }
       }

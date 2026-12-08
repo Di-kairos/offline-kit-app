@@ -8,69 +8,91 @@ struct DownloadsView: View {
 
     var body: some View {
         let queue = model.downloads
-        Page(title: "Downloads", subtitle: "Archives being downloaded and checked") {
+        // Делим по составу набора только когда он рассчитан; в «раньше» — только готовые файлы.
+        let kitIDs = Set(model.archivesToDownload.map(\.id))
+        let outside = model.planReady ? queue.items.filter { $0.finished != nil && !kitIDs.contains($0.entryID) } : []
+        let inKit = queue.items.filter { item in !outside.contains { $0.id == item.id } }
+        Page(title: "Downloads", subtitle: "Kiwix knowledge archives from your kit") {
             if let problem = queue.problem {
                 Label(problem, systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textSecondary)
             }
-            PageSection("Queue") {
-                if queue.items.isEmpty {
-                    Note("Nothing is downloading yet.")
+            PageSection("To download") {
+                DownloadKitButton()
+                Note("Archives are chosen on My Kit.")
+                if model.planHasModel {
+                    Note("The AI model downloads separately in LM Studio: see How to Install on My Kit.")
+                }
+            }
+            PageSection("Download queue") {
+                if inKit.isEmpty {
+                    Note("Nothing queued yet.")
                 } else {
-                    ForEach(queue.items) { DownloadRow(item: $0) }
-                    Note("One file at a time. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.")
+                    ForEach(inKit) { DownloadRow(item: $0) }
+                    Note("One file at a time, each checked by SHA-256. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.")
                         .padding(.top, 4)
                 }
             }
-            PageSection("Kit and disk") { DownloadKitButton() }
+            if !outside.isEmpty {
+                PageSection("Downloaded earlier · not in the kit") {
+                    ForEach(outside) { DownloadRow(item: $0) }
+                }
+            }
         }
         .navigationTitle("Downloads")
     }
 }
 
-/// Кнопка «Скачать»: весь набор из плана.
+/// Что именно скачаем: архивы набора, диск и кнопка с числом и размером.
 struct DownloadKitButton: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
         let entries = model.archivesToDownload
         let pending = entries.filter { e in !model.downloads.items.contains { $0.entryID == e.id } }
+        if !entries.isEmpty {
+            LeaderRow(title: Text("Kiwix archives in your kit")) {
+                Text("\(entries.count) · \(formatBytes(entries.reduce(0) { $0 + $1.snapshotSizeBytes }))")
+            }
+        }
+        if let v = model.chosenVolume, !model.isManual {
+            LeaderRow(title: Text("Destination disk")) { Text("\(v.name) · \(formatBytes(v.availableBytes)) free") }
+            LeaderRow(title: Text("Set aside for the kit")) { Text(formatBytes(model.budget)) }
+        }
+        if entries.isEmpty {   // нечего качать: без «0 · 0 байтів», причина — ниже
+            HStack {
+                if model.downloads.isAdding { ProgressView().controlSize(.small) }
+                Spacer()
+                if !model.isManual { ChooseDiskButton() }
+            }
+        } else {
         HStack {
-            Button("Download the Kit") {
+            Button {
                 Task { await model.downloads.add(pending, limit: model.downloadLimit(for: pending)) }
+            } label: {
+                if pending.isEmpty && !entries.isEmpty {
+                    Text("All kit archives are queued")
+                } else {
+                    Text("Download \(pending.count) Archives · \(formatBytes(pending.reduce(0) { $0 + $1.snapshotSizeBytes }))")
+                }
             }
             .buttonStyle(OutlineButtonStyle())
             .disabled(pending.isEmpty || model.downloads.isAdding || model.isManual || model.chosenVolume == nil)
             if model.downloads.isAdding { ProgressView().controlSize(.small) }
             Spacer()
-            if !pending.isEmpty {
-                Text(formatBytes(pending.reduce(0) { $0 + $1.snapshotSizeBytes }))
-                    .font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
-            }
+            if !model.isManual { ChooseDiskButton() }
+        }
         }
         // Кнопка не должна быть серой без объяснения.
         if model.isManual {
-            Text("Downloads are for this Mac. Turn off “Kit for another computer” on This Mac.")
-                .foregroundStyle(Theme.textSecondary)
-        } else if let v = model.chosenVolume {
-            HStack {
-                Text("Disk: \(v.name) · \(formatBytes(v.availableBytes)) free · \(formatBytes(model.budget)) set aside")
-                    .font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
-                Spacer()
-                ChooseDiskButton()
-            }
-        } else {
-            HStack {
-                Text("Choose a disk or folder for the kit first.").foregroundStyle(Theme.textSecondary)
-                Spacer()
-                ChooseDiskButton()
-            }
-        }
-        if model.isManual || model.chosenVolume == nil {
-            EmptyView()   // причина уже написана выше
+            Note("Downloads are for this Mac. Turn off “Kit for another computer” on This Mac.")
+        } else if model.chosenVolume == nil {
+            Note("Choose a disk or folder for the kit first.")
         } else if case .failure? = model.plan {
-            Text("Not enough space is set aside for the kit. Increase it on This Mac.").foregroundStyle(Theme.textSecondary)
-        } else if !entries.isEmpty && pending.isEmpty {
-            Text("All selected archives are already in the queue.").foregroundStyle(Theme.textSecondary)
+            Note("Not enough space is set aside for the kit. Increase it on This Mac.")
+        } else if model.plan == nil {
+            Note("Loading the catalog…")
+        } else if entries.isEmpty {
+            Note("No archives selected")
         }
     }
 }
@@ -136,8 +158,10 @@ private struct DownloadRow: View {
                 EmptyView()
             }
         }
+        // Готовый файл остаётся на диске — убираем только строку; недокачанный удаляется вместе с частью файла.
+        let removeHelp: LocalizedStringKey = item.finished == nil ? "Cancel the download. The partly downloaded file may be deleted." : "Remove from the list. The file stays on the disk."
         Button { queue.remove(item) } label: { Image(systemName: "xmark.circle") }
-            .buttonStyle(.borderless).accessibilityLabel("Remove from the queue").help("Remove from the queue")
+            .buttonStyle(.borderless).accessibilityLabel(removeHelp).help(removeHelp)
     }
 
     private func eta(_ left: Bytes, _ speed: Double) -> String {

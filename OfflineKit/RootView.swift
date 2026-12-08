@@ -22,7 +22,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .overview: "Your offline kit, step by step"
         case .myMac: "Chip, memory and the space for the kit"
         case .kit: "AI model and knowledge archives for your disk"
-        case .downloads: "Archives being downloaded and checked"
+        case .downloads: "Kiwix knowledge archives from your kit"
         case .check: "Make sure everything works without the internet"
         case .ark: "Culture worth keeping, and your own chapters"
         }
