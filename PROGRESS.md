@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "e0edd53"
+head: "c3d6623"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 05
 last_reviewed: 2026-12-07
@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "Дизайн: единый стиль с Rubis (экосистема) — все экраны; полосы места в палитре; «Нуль КБ»"
+  - "D-017 остаток: Мій Mac, Мій набір (полосы места в палитре Rubis, «Нуль КБ»), Завантаження, Тест офлайн — в стиле Rubis"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название «Цифровой ковчег»; финал листинга v4"
@@ -57,4 +57,5 @@ D-013: ковчег — по 100 в списке (черновик +50 — Claud
 D-015: шампанское золото Rubis.
 D-016: меню — «Огляд», группы «Офлайн-набір» и «Ковчег»; `-section overview|myMac|kit|downloads|check|ark`, `-appearance dark|light`.
 D-013 закрыт: ковчег 4×100.
-HEAD `e0edd53` (feat: Digital Ark grows to 100 per list (D-013)).
+D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
+HEAD `c3d6623` (feat: Rubis design system (D-017)).
