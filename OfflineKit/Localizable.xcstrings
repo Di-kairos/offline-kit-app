@@ -159,6 +159,16 @@
         }
       }
     },
+    "A hundred works worth keeping": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сто творів, які варто зберегти"
+          }
+        }
+      }
+    },
     "A route builds in Organic Maps on the phone": {
       "localizations": {
         "uk": {
@@ -1971,12 +1981,12 @@
         }
       }
     },
-    "What humanity managed to create": {
+    "We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your ark becomes your legacy.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Що людство змогло створити"
+            "value": "Пропонуємо по 100 творів у кожному розділі: усі епохи й континенти, один твір від автора, від найдавніших до сьогодні. Відбирали за одним питанням: чи пам'ятатимуть це через 500 років? Це не рейтинг і не остаточний список. Відмічайте, що вже маєте, приховуйте зайве, додавайте своє й створюйте власні розділи — ваш ковчег стане вашою спадщиною."
           }
         }
       }

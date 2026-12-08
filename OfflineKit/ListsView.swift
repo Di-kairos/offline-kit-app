@@ -284,9 +284,13 @@ struct ListsView: View {
                     ArkEmblem(size: 34)
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Digital Ark").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
-                        Text("What humanity managed to create").font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
+                        Text("A hundred works worth keeping").font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
                     }
                 }
+                // Не «готовый канон», а предложение: как отбирали и что ковчег — ваш (D-007, D-008).
+                Text("We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your ark becomes your legacy.")
+                    .font(Theme.Font.body).foregroundStyle(Theme.textSecondary).lineSpacing(3)
+                    .frame(maxWidth: 640, alignment: .leading).fixedSize(horizontal: false, vertical: true)
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
                     ForEach(all) { s in
                         let shown = s.items(own: own, hidden: hidden)

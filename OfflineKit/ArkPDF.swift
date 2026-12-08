@@ -157,7 +157,7 @@ private struct Cover: View {
             VStack(alignment: .center, spacing: 12) {
                 Text("Digital Ark").font(serif(40))
                 Rule(width: 60)
-                Text("What humanity managed to create").font(serif(14)).italic()
+                Text("A hundred works worth keeping").font(serif(14)).italic()
             }
             .frame(maxWidth: .infinity)
             Spacer().frame(height: 70)
