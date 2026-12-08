@@ -11,6 +11,16 @@
         }
       }
     },
+    "%@ Runs in LM Studio.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Працює в LM Studio."
+          }
+        }
+      }
+    },
     "%@ free": {
       "localizations": {
         "uk": {
@@ -53,22 +63,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "відведено %@"
-          }
-        }
-      }
-    },
-    "%@ · %@ · runs in LM Studio": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "%1$@ · %2$@ · runs in LM Studio"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@ · запускається в LM Studio"
           }
         }
       }
@@ -767,6 +761,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Готово"
+          }
+        }
+      }
+    },
+    "Download": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантаження"
           }
         }
       }
@@ -1499,6 +1503,16 @@
         }
       }
     },
+    "Plan": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "План"
+          }
+        }
+      }
+    },
     "Planning for another computer": {
       "localizations": {
         "uk": {
@@ -1525,6 +1539,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Процесор"
+          }
+        }
+      }
+    },
+    "Queue": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Черга"
           }
         }
       }
@@ -1665,6 +1689,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Повернути до списку"
+          }
+        }
+      }
+    },
+    "Space": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Місце"
           }
         }
       }

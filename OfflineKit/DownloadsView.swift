@@ -8,29 +8,21 @@ struct DownloadsView: View {
 
     var body: some View {
         let queue = model.downloads
-        Form {
+        Page(title: "Downloads", subtitle: "Archives being downloaded and checked") {
             if let problem = queue.problem {
-                Section {
-                    Label(problem, systemImage: "exclamationmark.triangle")
-                }
+                Label(problem, systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textSecondary)
             }
-            if queue.items.isEmpty {
-                Section {
-                    Text("Nothing is downloading yet.").foregroundStyle(.secondary)
-                }
-            } else {
-                Section {
+            PageSection("Queue") {
+                if queue.items.isEmpty {
+                    Note("Nothing is downloading yet.")
+                } else {
                     ForEach(queue.items) { DownloadRow(item: $0) }
-                } footer: {
-                    Text("One file at a time. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.")
-                        .foregroundStyle(.secondary)
+                    Note("One file at a time. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.")
+                        .padding(.top, 4)
                 }
             }
-            Section {
-                DownloadKitButton()
-            }
+            PageSection("Download") { DownloadKitButton() }
         }
-        .formStyle(.grouped)
         .navigationTitle("Downloads")
     }
 }
@@ -46,28 +38,29 @@ struct DownloadKitButton: View {
             Button("Download the Kit") {
                 Task { await model.downloads.add(pending, limit: model.downloadLimit(for: pending)) }
             }
+            .buttonStyle(OutlineButtonStyle())
             .disabled(pending.isEmpty || model.downloads.isAdding || model.isManual || model.chosenVolume == nil)
             if model.downloads.isAdding { ProgressView().controlSize(.small) }
             Spacer()
             if !pending.isEmpty {
                 Text(formatBytes(pending.reduce(0) { $0 + $1.snapshotSizeBytes }))
-                    .monospacedDigit().foregroundStyle(.secondary)
+                    .font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
             }
         }
         // Кнопка не должна быть серой без объяснения.
         if model.isManual {
             Text("Downloads are for this Mac. Turn off “Planning for another computer” on My Mac.")
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.textSecondary)
         } else if let v = model.chosenVolume {
             HStack {
                 Text("Disk: \(v.name) · \(formatBytes(v.availableBytes)) free · \(formatBytes(model.budget)) set aside")
-                    .foregroundStyle(.secondary).monospacedDigit()
+                    .font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
                 Spacer()
                 ChooseDiskButton()
             }
         } else {
             HStack {
-                Text("Choose a disk or folder for the kit first.").foregroundStyle(.secondary)
+                Text("Choose a disk or folder for the kit first.").foregroundStyle(Theme.textSecondary)
                 Spacer()
                 ChooseDiskButton()
             }
@@ -75,9 +68,9 @@ struct DownloadKitButton: View {
         if model.isManual || model.chosenVolume == nil {
             EmptyView()   // причина уже написана выше
         } else if case .failure? = model.plan {
-            Text("Not enough space is set aside for the kit. Increase it on My Mac.").foregroundStyle(.secondary)
+            Text("Not enough space is set aside for the kit. Increase it on My Mac.").foregroundStyle(Theme.textSecondary)
         } else if !entries.isEmpty && pending.isEmpty {
-            Text("Everything in the plan is already in the queue.").foregroundStyle(.secondary)
+            Text("Everything in the plan is already in the queue.").foregroundStyle(Theme.textSecondary)
         }
     }
 }
@@ -89,38 +82,38 @@ private struct DownloadRow: View {
     var body: some View {
         let phase = model.downloads.phases[item.id]
         VStack(alignment: .leading, spacing: 6) {
-            HStack {
-                Text(item.title.current)
-                Spacer()
-                Text(formatBytes(item.release.sizeBytes)).monospacedDigit().foregroundStyle(.secondary)
+            HStack(spacing: 8) {
+                Text(item.title.current).font(Theme.Font.headline)
+                DottedLeader().frame(minWidth: 16)
+                Text(formatBytes(item.release.sizeBytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
                 controls(phase)
             }
             status(phase)
         }
-        .padding(.vertical, 2)
+        .padding(.vertical, 6)
     }
 
     @ViewBuilder
     private func status(_ phase: DownloadPhase?) -> some View {
         switch phase {
         case .downloading(let written, let total, let speed):
-            ProgressView(value: Double(written), total: Double(max(total, 1)))
+            ProgressView(value: Double(written), total: Double(max(total, 1))).tint(Theme.accent)
             Text("\(formatBytes(written)) of \(formatBytes(total)) · \(formatBytes(Int64(speed)))/s · \(eta(total - written, speed))")
-                .font(.callout).monospacedDigit().foregroundStyle(.secondary)
+                .font(Theme.Font.numeric).foregroundStyle(Theme.textSecondary)
         case .verifying(let read, let total):
-            ProgressView(value: Double(read), total: Double(max(total, 1)))
-            Text("Checking the file…").font(.callout).foregroundStyle(.secondary)
+            ProgressView(value: Double(read), total: Double(max(total, 1))).tint(Theme.accent)
+            Text("Checking the file…").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
         case .paused(let reason):
-            Text(pauseText(reason)).font(.callout).foregroundStyle(.secondary)
+            Text(pauseText(reason)).font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
         case .failed(let error):
-            Label(failureText(error), systemImage: "exclamationmark.triangle").font(.callout)
+            Label(failureText(error), systemImage: "exclamationmark.triangle").font(Theme.Font.body)
         case .queued:
-            Text("Waiting").font(.callout).foregroundStyle(.secondary)
+            Text("Waiting").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
         case .done, nil:
             if item.finished != nil {
-                Label("Downloaded and checked", systemImage: "checkmark.circle").font(.callout).foregroundStyle(.secondary)
+                Label("Downloaded and checked", systemImage: "checkmark.circle").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
             } else {
-                Text("Waiting").font(.callout).foregroundStyle(.secondary)
+                Text("Waiting").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
             }
         }
     }
@@ -129,7 +122,7 @@ private struct DownloadRow: View {
     private func controls(_ phase: DownloadPhase?) -> some View {
         let queue = model.downloads
         if let url = item.finished {
-            Button("Open in Kiwix") { NSWorkspace.shared.open(url) }
+            Button("Open in Kiwix") { NSWorkspace.shared.open(url) }.buttonStyle(.link)
         } else {
             switch phase {
             case .downloading, .queued, .verifying:

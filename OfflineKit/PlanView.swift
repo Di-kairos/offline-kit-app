@@ -26,22 +26,19 @@ struct PlanView: View {
     }
 
     private func form(_ plan: Plan) -> some View {
-        Form {
-            Section { SpaceBars(plan: plan) }
-            Section("AI model") { modelBlock(plan.model) }
-            Section {
+        let included = plan.archives.filter { $0.status == .included }
+        return Page(title: "My Kit", subtitle: "AI model and knowledge archives for your disk") {
+            PageSection("Space") { SpaceBars(plan: plan) }
+            PageSection("AI model") { modelBlock(plan.model) }
+            PageSection(verbatimLabel: Text("Knowledge · \(included.count) archives · \(formatBytes(included.reduce(0) { $0 + $1.sizeBytes }))")) {
                 ForEach(plan.archives, id: \.entry.id) { ArchiveRow(archive: $0) }
-            } header: {
-                let included = plan.archives.filter { $0.status == .included }
-                Text("Knowledge · \(included.count) archives · \(formatBytes(included.reduce(0) { $0 + $1.sizeBytes }))")
             }
-            Section("Phone") {
+            PageSection("Phone") {
                 LinkRow(title: "Organic Maps — offline maps and routes", url: Links.organicMaps)
                 LinkRow(title: "Kiwix for iPhone — read the same archives", url: Links.kiwixIOS)
             }
-            Section { DownloadKitButton() }
+            PageSection("Download") { DownloadKitButton() }
         }
-        .formStyle(.grouped)
     }
 
     @ViewBuilder
@@ -49,27 +46,29 @@ struct PlanView: View {
         @Bindable var model = model
         switch pick {
         case .none(let reason):
-            Text(noModelText(reason)).foregroundStyle(.secondary)
+            Note(noModelText(reason))
         case .model(let m, let status, let lighter, let stronger):
-            VStack(alignment: .leading, spacing: 4) {
-                Text("\(m.title?.current ?? m.name) · \(formatBytes(m.sizeBytes)) · runs in LM Studio").font(.headline)
-                Text(m.why.current)
-                if let t = m.tested {
-                    Text("Tested on \(t.machine), \(t.date).").font(.callout).foregroundStyle(.secondary)
-                }
-                if status == .doesNotFit {
-                    Label("Doesn't fit the space you set aside.", systemImage: "exclamationmark.triangle")
-                        .foregroundStyle(.secondary)
-                }
+            HStack(spacing: 8) {
+                Text(m.title?.current ?? m.name).font(Theme.Font.headline)
+                DottedLeader().frame(minWidth: 16)
+                Text(formatBytes(m.sizeBytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
             }
-            HStack {
-                Button("How to Install") { showInstall = true }
+            Note(verbatim: Text("\(m.why.current) Runs in LM Studio."))
+            if let t = m.tested {
+                Text("Tested on \(t.machine), \(t.date).").font(Theme.Font.caption).foregroundStyle(Theme.textMuted)
+            }
+            if status == .doesNotFit {
+                Label("Doesn't fit the space you set aside.", systemImage: "exclamationmark.triangle")
+                    .foregroundStyle(Theme.textSecondary)
+            }
+            HStack(spacing: 16) {
+                Button("How to Install") { showInstall = true }.buttonStyle(OutlineButtonStyle())
                 Spacer()
-                Button("Lighter") { model.overrides.modelID = lighter?.id }.disabled(lighter == nil)
-                Button("Stronger") { model.overrides.modelID = stronger?.id }.disabled(stronger == nil)
+                Button("Lighter") { model.overrides.modelID = lighter?.id }.buttonStyle(.link).disabled(lighter == nil)
+                Button("Stronger") { model.overrides.modelID = stronger?.id }.buttonStyle(.link).disabled(stronger == nil)
             }
             if !model.isManual {
-                Toggle("Models are on the chosen disk", isOn: $model.modelsOnChosenDisk)
+                Toggle("Models are on the chosen disk", isOn: $model.modelsOnChosenDisk).toggleStyle(.switch)
             }
         }
     }
@@ -94,29 +93,29 @@ private struct SpaceBars: View {
             let ai = aiBytes(on: v)
             let knowledge = (plan.usedBytes[v.uuid] ?? 0) - ai
             VStack(alignment: .leading, spacing: 6) {
-                HStack {
-                    Text(v.name).font(.headline)
-                    Spacer()
-                    Text("\(formatBytes(budget)) set aside").foregroundStyle(.secondary).monospacedDigit()
+                HStack(spacing: 8) {
+                    Text(v.name).font(Theme.Font.headline)
+                    DottedLeader().frame(minWidth: 16)
+                    Text("\(formatBytes(budget)) set aside").font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
                 }
                 GeometryReader { g in
                     HStack(spacing: 1) {
-                        bar(knowledge, of: budget, width: g.size.width, color: .blue)
-                        bar(ai, of: budget, width: g.size.width, color: .purple)
-                        bar(reserve, of: budget, width: g.size.width, color: .gray)
+                        bar(knowledge, of: budget, width: g.size.width, color: Theme.accent)
+                        bar(ai, of: budget, width: g.size.width, color: Theme.accentMuted)
+                        bar(reserve, of: budget, width: g.size.width, color: Theme.textTertiary)
                         Spacer(minLength: 0)
                     }
                 }
-                .frame(height: 14)
-                .background(.quaternary, in: RoundedRectangle(cornerRadius: 3))
+                .frame(height: 6)
+                .background(Theme.strokeHairline, in: RoundedRectangle(cornerRadius: 3))
                 .clipShape(RoundedRectangle(cornerRadius: 3))
                 .accessibilityHidden(true)
                 HStack(spacing: 14) {
-                    legend("Knowledge", knowledge, .blue)
-                    if ai > 0 { legend("AI model", ai, .purple) }
-                    legend("Reserve", reserve, .gray)
+                    legend("Knowledge", knowledge, Theme.accent)
+                    if ai > 0 { legend("AI model", ai, Theme.accentMuted) }
+                    legend("Reserve", reserve, Theme.textTertiary)
                 }
-                .font(.callout)
+                .font(Theme.Font.caption)
             }
             .padding(.vertical, 4)
         }
@@ -143,8 +142,8 @@ private struct SpaceBars: View {
     private func legend(_ title: LocalizedStringKey, _ bytes: Bytes, _ color: Color) -> some View {
         HStack(spacing: 4) {
             Circle().fill(color).frame(width: 8, height: 8)
-            Text(title)
-            Text(formatBytes(bytes)).foregroundStyle(.secondary).monospacedDigit()
+            Text(title).foregroundStyle(Theme.textSecondary)
+            Text(formatBytes(bytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
         }
     }
 }
@@ -155,31 +154,33 @@ private struct ArchiveRow: View {
 
     var body: some View {
         let editable = (archive.status == .included || archive.status == .excludedByUser)
-        HStack {
+        HStack(spacing: 8) {
             Toggle(isOn: Binding(get: { archive.status == .included }, set: { _ in model.toggle(archive) })) {
                 Text(archive.entry.title.current)
             }
             .toggleStyle(.checkbox)
             .disabled(!editable)
-            Spacer()
+            .layoutPriority(1)
+            DottedLeader().frame(minWidth: 16)
             switch archive.status {
             case .doesNotFit:
-                Text("doesn't fit").foregroundStyle(.secondary)
+                Text("doesn't fit").foregroundStyle(Theme.textSecondary)
                 if let l = archive.lighterAlternative {
                     Button(l.flavour == .nopic ? "Without pictures" : "Lighter") { model.useLighter(archive) }
                         .buttonStyle(.link)
                 }
             case .blockedByFileSystem:
-                Text("too big for this disk's format").foregroundStyle(.secondary)
+                Text("too big for this disk's format").foregroundStyle(Theme.textSecondary)
             case .included, .excludedByUser:
                 EmptyView()
             }
-            Text(formatBytes(archive.sizeBytes)).monospacedDigit().foregroundStyle(.secondary)
-            Link(destination: Links.kiwixPage(archive.entry)) { Image(systemName: "arrow.up.right.square") }
+            Text(formatBytes(archive.sizeBytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
+            Link(destination: Links.kiwixPage(archive.entry)) { Image(systemName: "arrow.up.right").foregroundStyle(Theme.textTertiary) }
                 .help("Open this archive's page at Kiwix")
                 .accessibilityLabel("Open this archive's page at Kiwix")
         }
-        .foregroundStyle(archive.status == .included || archive.status == .excludedByUser ? .primary : .secondary)
+        .padding(.vertical, 2)
+        .foregroundStyle(archive.status == .included || archive.status == .excludedByUser ? Theme.textPrimary : Theme.textSecondary)
     }
 }
 
@@ -188,7 +189,13 @@ private struct LinkRow: View {
     let url: URL
     var body: some View {
         Link(destination: url) {
-            HStack { Text(title); Spacer(); Image(systemName: "arrow.up.right.square") }
+            HStack(spacing: 8) {
+                Text(title).foregroundStyle(Theme.textPrimary)
+                DottedLeader().frame(minWidth: 16)
+                Image(systemName: "arrow.up.right").foregroundStyle(Theme.accent)
+            }
+            .padding(.vertical, 4)
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
     }

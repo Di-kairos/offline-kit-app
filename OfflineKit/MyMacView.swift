@@ -7,52 +7,48 @@ struct MyMacView: View {
 
     var body: some View {
         @Bindable var model = model
-        Form {
-            Section {
-                LabeledContent("Mac", value: chipLine)
-                LabeledContent("Memory", value: memoryLine)
-                if model.scanned == nil {
-                    Text("Couldn't read this Mac's specs. Enter them below.")
-                        .foregroundStyle(.secondary)
-                }
-            }
-
-            Section {
-                Toggle("Planning for another computer", isOn: $model.planForOther)
+        Page(title: "This Mac", subtitle: "Chip, memory and the space for the kit") {
+            PageSection("Mac") {
+                LeaderRow(title: Text("Mac")) { Text(chipLine) }
+                LeaderRow(title: Text("Memory")) { Text(memoryLine) }
+                if model.scanned == nil { Note("Couldn't read this Mac's specs. Enter them below.") }
+                Toggle("Planning for another computer", isOn: $model.planForOther).toggleStyle(.switch)
                 if model.isManual {
                     Picker("Memory", selection: $model.manual.memoryGB) {
                         ForEach(Self.memorySizes, id: \.self) { Text("\($0) GB").tag($0) }
                     }
+                    .fixedSize()
                     Picker("Processor", selection: $model.manual.arch) {
                         Text("Apple silicon").tag(CPUArch.arm64)
                         Text("Intel").tag(CPUArch.x86_64)
                     }
-                    TextField("Free space, GB", value: $model.manual.freeGB, format: .number)
+                    .fixedSize()
+                    LabeledContent("Free space, GB") {
+                        TextField("Free space, GB", value: $model.manual.freeGB, format: .number)
+                            .labelsHidden().frame(width: 90)
+                    }
+                    .fixedSize()
                 }
             }
             .onChange(of: model.planForOther) { model.resetBudget() }
             .onChange(of: model.manual) { model.resetBudget() }
 
-            Section("Disk for the kit") {
+            PageSection("Disk for the kit") {
                 if let v = model.archiveVolume {
-                    LabeledContent(v.name) {
-                        Text("\(formatBytes(v.availableBytes)) free")
-                    }
+                    LeaderRow(title: Text(v.name)) { Text("\(formatBytes(v.availableBytes)) free") }
+                    BudgetSlider(budget: $model.budget, available: max(v.availableBytes, model.budget))
                     if !model.isManual {
                         ChooseDiskButton()
                         if model.downloads.hasUnfinished {
-                            Text("Finish or remove the current downloads to change the disk.").foregroundStyle(.secondary)
+                            Note("Finish or remove the current downloads to change the disk.")
                         }
                     }
-                    BudgetSlider(budget: $model.budget, available: max(v.availableBytes, model.budget))
                 }
                 if let problem = model.diskProblem, !model.isManual {
-                    Label(problem, systemImage: "exclamationmark.triangle")
-                        .foregroundStyle(.secondary)
+                    Label(problem, systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textSecondary)
                 }
             }
         }
-        .formStyle(.grouped)
         .navigationTitle("This Mac")
     }
 
@@ -78,20 +74,14 @@ private struct BudgetSlider: View {
 
     var body: some View {
         if available >= .gigabyte {
-            LabeledContent("Space for the kit") {
-                HStack {
-                    Slider(value: gigabytes, in: 0...Double(available / .gigabyte))
-                        .frame(minWidth: 200)
-                        .accessibilityValue(formatBytes(budget))
-                    Text(formatBytes(budget))
-                        .monospacedDigit()
-                        .accessibilityHidden(true)
-                        .frame(minWidth: 64, alignment: .trailing)
-                }
+            VStack(alignment: .leading, spacing: 6) {
+                LeaderRow(title: Text("Space for the kit")) { Text(formatBytes(budget)).accessibilityHidden(true) }
+                Slider(value: gigabytes, in: 0...Double(available / .gigabyte))
+                    .accessibilityLabel("Space for the kit")
+                    .accessibilityValue(formatBytes(budget))
             }
         } else {
-            Text("Not enough free space on this disk.")
-                .foregroundStyle(.secondary)
+            Note("Not enough free space on this disk.")
         }
     }
 
@@ -107,6 +97,7 @@ struct ChooseDiskButton: View {
 
     var body: some View {
         Button("Choose Disk…") { picking = true }
+            .buttonStyle(OutlineButtonStyle())
             .disabled(model.downloads.hasUnfinished)
             .fileImporter(isPresented: $picking, allowedContentTypes: [.folder]) { result in
                 if case .success(let url) = result { model.choose(folder: url) }

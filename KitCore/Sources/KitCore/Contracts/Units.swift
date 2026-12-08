@@ -11,5 +11,8 @@ public extension Bytes {
 
 /// Строка для экрана: десятичные ГБ, как в Finder. Единственное место перевода байтов в текст.
 public func formatBytes(_ b: Bytes) -> String {
-    ByteCountFormatter.string(fromByteCount: b, countStyle: .file)
+    let f = ByteCountFormatter()
+    f.countStyle = .file
+    f.allowsNonnumericFormatting = false   // «0 байтів», а не «Нуль КБ»
+    return f.string(fromByteCount: b)
 }

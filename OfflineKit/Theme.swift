@@ -19,6 +19,8 @@ enum Theme {
     static let textMuted = dynamic(light: 0x726F6A, dark: 0x827F79)
     /// Декор и неактивные значки — не для текста (2.7:1).
     static let textTertiary = dynamic(light: 0x9A968E, dark: 0x5A5854)
+    /// Приглушённое золото: вторая доля полос места (модель ШІ) рядом с основной.
+    static let accentMuted = dynamic(light: 0xB5A47E, dark: 0x7A6739)
     /// Шампанское золото: нить выбора, контурные кнопки, дуги прогресса, акцентный курсив.
     static let accent = dynamic(light: 0x8A6C2E, dark: 0xC9A76A)
     /// Эмблема-пластинка: шампанское на графитовом диске в обеих темах — читается золотом (D-015).
@@ -116,5 +118,70 @@ struct OutlineButtonStyle: ButtonStyle {
             .overlay(Capsule().strokeBorder(Theme.accent, lineWidth: 1))
             .contentShape(Capsule())
             .opacity(configuration.isPressed ? 0.6 : 1)
+    }
+}
+
+/// Экран Rubis: заголовок New York, курсив-пояснение золотом, колонка не шире 720 (Rubis contentMeasure).
+struct Page<Content: View>: View {
+    let title: LocalizedStringKey
+    let subtitle: LocalizedStringKey
+    @ViewBuilder var content: Content
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 28) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(title).font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
+                    Text(subtitle).font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
+                }
+                content
+            }
+            .padding(32)
+            .frame(maxWidth: 720, alignment: .leading)
+            .frame(maxWidth: .infinity)
+        }
+    }
+}
+
+/// Группа на экране: метка прописными и волосяная линия, без карточки вокруг.
+struct PageSection<Content: View>: View {
+    let label: Text
+    @ViewBuilder var content: Content
+
+    init(_ label: LocalizedStringKey, @ViewBuilder content: () -> Content) { self.label = Text(label); self.content = content() }
+    init(verbatimLabel: Text, @ViewBuilder content: () -> Content) { self.label = verbatimLabel; self.content = content() }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            label.font(Theme.Font.label).tracking(0.8).textCase(.uppercase).foregroundStyle(Theme.textMuted)
+                .accessibilityAddTraits(.isHeader)
+            Rectangle().fill(Theme.strokeHairline).frame(height: 1)
+            content.font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
+        }
+    }
+}
+
+/// Строка «название · лидер · значение» — как трек и длительность в Rubis.
+struct LeaderRow<Value: View>: View {
+    let title: Text
+    @ViewBuilder var value: Value
+
+    var body: some View {
+        HStack(spacing: 8) {
+            title.font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
+            DottedLeader().frame(minWidth: 16)
+            value.font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
+        }
+        .padding(.vertical, 4)
+    }
+}
+
+/// Пояснение под строкой: приглушённое, переносится.
+struct Note: View {
+    let text: Text
+    init(_ key: LocalizedStringKey) { text = Text(key) }
+    init(verbatim: Text) { text = verbatim }
+    var body: some View {
+        text.font(Theme.Font.body).foregroundStyle(Theme.textSecondary).fixedSize(horizontal: false, vertical: true)
     }
 }

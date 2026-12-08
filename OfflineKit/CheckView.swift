@@ -11,28 +11,23 @@ struct CheckView: View {
     @State private var file = MarkdownFile(text: "")
 
     var body: some View {
-        Form {
-            Section {
-                Text("Turn off Wi‑Fi and check each item.")
+        Page(title: "Offline Check", subtitle: "Make sure everything works without the internet") {
+            PageSection("Turn off Wi‑Fi and check each item.") {
                 Toggle("An article opens in Kiwix", isOn: $kiwixOK).toggleStyle(.checkbox)
                 if hasModel {
                     Toggle("The AI model answers in LM Studio", isOn: $aiOK).toggleStyle(.checkbox)
                 }
                 Toggle("A route builds in Organic Maps on the phone", isOn: $phoneOK).toggleStyle(.checkbox)
-            } footer: {
                 if kiwixOK && (aiOK || !hasModel) && phoneOK {
-                    Label("The kit is ready", systemImage: "checkmark.seal.fill").font(.headline)
+                    Label("The kit is ready", systemImage: "checkmark.seal")
+                        .font(Theme.Font.headline).foregroundStyle(Theme.accent).padding(.top, 6)
                 }
             }
-            Section {
-                HStack {
-                    Text("A copy of the plan as a text file: model, archives, links.")
-                    Spacer()
-                    Button("Save Plan…") { prepareExport() }.disabled(markdown == nil)
-                }
+            PageSection("Plan") {
+                Note("A copy of the plan as a text file: model, archives, links.")
+                Button("Save Plan…") { prepareExport() }.buttonStyle(OutlineButtonStyle()).disabled(markdown == nil)
             }
         }
-        .formStyle(.grouped)
         .navigationTitle("Offline Check")
         .fileExporter(isPresented: $exporting, document: file, contentType: MarkdownFile.readableContentTypes[0],
                       defaultFilename: String(localized: "Offline kit plan")) { _ in }
