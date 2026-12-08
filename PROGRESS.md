@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 62f3051
+head: cb02d83
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 05
 last_reviewed: 2026-12-07
@@ -59,4 +59,4 @@ D-013 закрыт: ковчег 4×100.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
-HEAD `62f3051` (feat: Manifesto screen at the bottom of the sidebar).
+HEAD `cb02d83` (feat: About the App group heading above Manifesto in the sidebar).
