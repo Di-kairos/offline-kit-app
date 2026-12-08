@@ -339,6 +339,16 @@
         }
       }
     },
+    "An online encyclopedia, a reference book, an AI's answer live on someone else's server. Lose the connection, or lose the service, and the answer is gone.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Енциклопедія, довідник, відповідь ШІ в мережі живуть на чужому сервері. Зник зв’язок чи закрився сервіс — і відповіді немає."
+          }
+        }
+      }
+    },
     "Apple silicon": {
       "localizations": {
         "uk": {
@@ -975,6 +985,16 @@
         }
       }
     },
+    "Free and open source.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Безкоштовно й з відкритим кодом."
+          }
+        }
+      }
+    },
     "Free space, GB": {
       "localizations": {
         "uk": {
@@ -1267,6 +1287,16 @@
         }
       }
     },
+    "Manifesto": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Маніфест"
+          }
+        }
+      }
+    },
     "Memory": {
       "localizations": {
         "uk": {
@@ -1487,6 +1517,16 @@
         }
       }
     },
+    "On your disk, not in someone else's cloud.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На вашому диску, а не в чужій хмарі."
+          }
+        }
+      }
+    },
     "One file at a time, each checked by SHA-256. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.": {
       "localizations": {
         "uk": {
@@ -1633,6 +1673,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Слухайте в застосунку «Музика». Зберігайте файли на Mac, а не лише в стримінговій бібліотеці."
+          }
+        }
+      }
+    },
+    "Privacy here isn't a setting. It's how the app is made. It never sends your Mac's hardware details. No accounts, no analytics, no telemetry. It goes online only to check the catalogs and download the archives you choose; links open only when you click them.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приватність тут — не налаштування, а те, як зроблено застосунок. Він не надсилає характеристик вашого Mac. Ні облікових записів, ні аналітики, ні телеметрії. У мережу — лише щоб звернутися до каталогів і завантажити вибрані вами архіви; посилання відкриваються, тільки коли ви їх натискаєте."
           }
         }
       }
@@ -1883,6 +1933,16 @@
         }
       }
     },
+    "The connection drops. The article you saved still opens.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зв’язку немає, а збережена стаття відкривається."
+          }
+        }
+      }
+    },
     "The copy of the file stays in the Digital Ark folder on the kit disk.": {
       "localizations": {
         "uk": {
@@ -2009,6 +2069,16 @@
         }
       }
     },
+    "This app helps you keep the essentials on your own disk: Wikipedia and reference archives, an AI model matched to your Mac, a list of works worth keeping. The files work offline and depend on no service.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Застосунок допомагає зібрати основне на власному диску: архіви Вікіпедії та довідників, модель ШІ, дібрану під ваш Mac, список творів, які варто зберегти. Файли працюють без інтернету й не залежать від жодного сервісу."
+          }
+        }
+      }
+    },
     "This file can't be saved safely on this disk. Choose another disk.": {
       "localizations": {
         "uk": {
@@ -2129,12 +2199,32 @@
         }
       }
     },
+    "We're not against the digital world. We're against someone else deciding what of it we get to keep.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ми не проти цифрового світу. Ми проти того, щоб хтось інший вирішував, що з нього залишиться в нас."
+          }
+        }
+      }
+    },
     "What's in the kit, as a text file: model, archives, links.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Склад набору текстовим файлом: модель, архіви, посилання."
+          }
+        }
+      }
+    },
+    "Why the kit stays on your disk": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чому набір живе на вашому диску"
           }
         }
       }
