@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "d0b0ecb"
+head: "5c690f5"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 05
 last_reviewed: 2026-12-07
@@ -55,4 +55,5 @@ D-012: интерфейс — украинский (основной) и анг�
 Русские архивы Kiwix убраны (13), язык архивов следует интерфейсу. «+ Новий розділ» вместо меню. 5A.2 — свои файлы в `Digital Ark/<раздел>/` + `collection.json`.
 S05 (2026-12-07): закрыта, отчёт — `progress-report-session05.md`.
 D-013: ковчег — по 100 в списке (черновик +50 — Claude, утверждает Di-kairos). D-014: дизайн «Золотая пластинка» — шаг 1 (тема, экран ковчега).
-HEAD `d0b0ecb` (feat: Golden Record design, step 1).
+D-015: шампанское золото Rubis.
+HEAD `5c690f5` (feat: champagne gold palette from Rubis, gold accent instead of system blue (D-015)).
