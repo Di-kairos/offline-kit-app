@@ -14,12 +14,14 @@ struct OverviewView: View {
 
     private struct Step: Identifiable {
         let section: AppSection, detail: Text, status: Text, done: Bool
+        /// Куда ведёт «Продовжити», если не в сам раздел шага.
+        var next: AppSection? = nil
         var id: AppSection { section }
     }
 
     var body: some View {
         let steps = self.steps
-        let next = steps.first { !$0.done }?.section
+        let next = steps.first { !$0.done }.map { $0.next ?? $0.section }
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 HStack(spacing: 14) {
@@ -131,10 +133,14 @@ struct OverviewView: View {
         } else if case .success? = model.plan, wanted.isEmpty {
             downloads = Step(section: .downloads, detail: Text("No archives selected"), status: todo, done: true)
         } else {
+            // Идёт или застряла загрузка архива набора → «Завантаження»; иначе запускать из «Мій набір».
+            let unfinished = model.downloads.items.contains { $0.finished == nil && wanted.contains($0.entryID) }
+            let queued = Set(model.downloads.items.map(\.entryID))
             downloads = Step(section: .downloads,
                              detail: finished == 0 ? Text("Nothing downloaded yet") : Text("Archives on your disk, checked by SHA-256"),
                              status: wanted.isEmpty ? todo : Text(verbatim: "\(finished) / \(wanted.count)"),
-                             done: !wanted.isEmpty && finished == wanted.count)
+                             done: !wanted.isEmpty && finished == wanted.count,
+                             next: !unfinished && !wanted.isSubset(of: queued) ? .kit : nil)
         }
         let ready = model.planReady && kiwixOK && phoneOK && (aiOK || !model.planHasModel)
         let check = Step(section: .check, detail: ready ? Text("The kit is ready") : Text("Turn off Wi‑Fi and check the kit"),

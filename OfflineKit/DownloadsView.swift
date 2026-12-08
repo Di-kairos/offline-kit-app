@@ -5,6 +5,7 @@ import KitCore
 
 struct DownloadsView: View {
     @Environment(AppModel.self) private var model
+    @Binding var selection: AppSection?
 
     var body: some View {
         let queue = model.downloads
@@ -16,16 +17,21 @@ struct DownloadsView: View {
             if let problem = queue.problem {
                 Label(problem, systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textSecondary)
             }
-            PageSection("To download") {
-                DownloadKitButton()
-                Note("Archives are chosen on My Kit.")
-                if model.planHasModel {
-                    Note("The AI model downloads separately in LM Studio: see How to Install on My Kit.")
-                }
-            }
             PageSection("Download queue") {
+                // Выбор и запуск — только в «Мій набір»; здесь лишь подсказка, что часть набора не в очереди.
+                let entries = model.archivesToDownload
+                let notQueued = entries.filter { e in !queue.items.contains { $0.entryID == e.id } }.count
+                if queue.isAdding {
+                    HStack { ProgressView().controlSize(.small); Note("Adding archives to the queue…") }
+                } else if model.planReady && !model.isManual && notQueued > 0 {
+                    HStack {
+                        Note("Kit archives not queued yet: \(notQueued) of \(entries.count).")
+                        Spacer()
+                        Button("Open My Kit") { selection = .kit }.buttonStyle(OutlineButtonStyle())
+                    }
+                }
                 if inKit.isEmpty {
-                    Note("Nothing queued yet.")
+                    if !queue.isAdding { Note("Nothing queued yet.") }
                 } else {
                     ForEach(inKit) { DownloadRow(item: $0) }
                     Note("One file at a time, each checked by SHA-256. Your Mac won't go to sleep on its own while downloading; with the lid closed, the download pauses and continues after wake.")
@@ -45,6 +51,8 @@ struct DownloadsView: View {
 /// Что именно скачаем: архивы набора, диск и кнопка с числом и размером.
 struct DownloadKitButton: View {
     @Environment(AppModel.self) private var model
+    /// Вызывается, когда архивы встали в очередь: «Мій набір» переводит на «Завантаження».
+    var onQueued: () -> Void = {}
 
     var body: some View {
         let entries = model.archivesToDownload
@@ -67,7 +75,11 @@ struct DownloadKitButton: View {
         } else {
         HStack {
             Button {
-                Task { await model.downloads.add(pending, limit: model.downloadLimit(for: pending)) }
+                Task {
+                    await model.downloads.add(pending, limit: model.downloadLimit(for: pending))
+                    // Успех = хоть один архив встал в очередь (add может принять часть).
+                    if pending.contains(where: { e in model.downloads.items.contains { $0.entryID == e.id } }) { onQueued() }
+                }
             } label: {
                 if pending.isEmpty && !entries.isEmpty {
                     Text("All kit archives are queued")
@@ -82,7 +94,10 @@ struct DownloadKitButton: View {
             if !model.isManual { ChooseDiskButton() }
         }
         }
-        // Кнопка не должна быть серой без объяснения.
+        // Кнопка не должна быть серой без объяснения; причина неудачи — рядом с кнопкой.
+        if let problem = model.downloads.problem {
+            Label(problem, systemImage: "exclamationmark.triangle").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
+        }
         if model.isManual {
             Note("Downloads are for this Mac. Turn off “Kit for another computer” on This Mac.")
         } else if model.chosenVolume == nil {

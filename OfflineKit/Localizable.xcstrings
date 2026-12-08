@@ -309,6 +309,16 @@
         }
       }
     },
+    "Adding archives to the queue…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додаємо архіви до черги…"
+          }
+        }
+      }
+    },
     "All kit archives are queued": {
       "localizations": {
         "uk": {
@@ -335,16 +345,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple silicon"
-          }
-        }
-      }
-    },
-    "Archives are chosen on My Kit.": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Архіви вибирають у розділі «Мій набір»."
           }
         }
       }
@@ -1101,6 +1101,16 @@
         }
       }
     },
+    "Kit archives not queued yet: %lld of %lld.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архівів набору не в черзі: %lld із %lld."
+          }
+        }
+      }
+    },
     "Kit for another computer": {
       "localizations": {
         "uk": {
@@ -1507,6 +1517,16 @@
         }
       }
     },
+    "Open My Kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити «Мій набір»"
+          }
+        }
+      }
+    },
     "Open in Kiwix": {
       "localizations": {
         "uk": {
@@ -1853,16 +1873,6 @@
         }
       }
     },
-    "The AI model downloads separately in LM Studio: see How to Install on My Kit.": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Модель ШІ завантажується окремо в LM Studio: див. «Як встановити» в розділі «Мій набір»."
-          }
-        }
-      }
-    },
     "The archives grew since the catalog: they need %@, and %@ is free in the space you set aside. Give the kit more space on This Mac.": {
       "localizations": {
         "uk": {
@@ -2035,16 +2045,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Назва"
-          }
-        }
-      }
-    },
-    "To download": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "До завантаження"
           }
         }
       }

@@ -4,6 +4,7 @@ import KitCore
 
 struct PlanView: View {
     @Environment(AppModel.self) private var model
+    @Binding var selection: AppSection?
     @State private var showInstall = false
 
     var body: some View {
@@ -37,7 +38,7 @@ struct PlanView: View {
                 LinkRow(title: "Organic Maps — offline maps and routes", url: Links.organicMaps)
                 LinkRow(title: "Kiwix for iPhone — read the same archives", url: Links.kiwixIOS)
             }
-            PageSection("Download") { DownloadKitButton() }
+            PageSection("Download") { DownloadKitButton { if selection == .kit { selection = .downloads } } }
         }
     }
 

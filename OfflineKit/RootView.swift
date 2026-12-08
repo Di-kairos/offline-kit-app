@@ -65,8 +65,8 @@ struct RootView: View {
                 switch s {
                 case .overview: OverviewView(selection: $selection)
                 case .myMac: MyMacView()
-                case .kit: PlanView()
-                case .downloads: DownloadsView()
+                case .kit: PlanView(selection: $selection)
+                case .downloads: DownloadsView(selection: $selection)
                 case .check: CheckView()
                 case .ark: ListsView()
                 }
