@@ -5,24 +5,25 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: cb02d83
+head: e5f1c5d
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
-last_session: 05
-last_reviewed: 2026-12-07
+last_session: 06
+last_reviewed: 2026-12-08
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_06_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_07_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "Pack 5B (D-018): ковчег по жанрам — музыка 4×50 альбомов, литература 4×100, фильмы по жанрам ×100; сначала структура"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
-  - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название «Цифровой ковчег»; финал листинга v4"
+  - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
   - "Pack 6 (сайт каталога — сейчас 404, privacy URL) — только по «публикуй»"
 ---
 
@@ -59,4 +60,7 @@ D-013 закрыт: ковчег 4×100.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
-HEAD `cb02d83` (feat: About the App group heading above Manifesto in the sidebar).
+«Завантаження» — только ход загрузки, выбор и запуск — в «Мій набір» (кнопка закреплена внизу).
+Экран «Маніфест» в группе «Про застосунок». D-018: ковчег по жанрам (Pack 5B).
+S06 (2026-12-08): закрыта, отчёт — `progress-report-session06.md`.
+HEAD `e5f1c5d` (feat: pin the download bar to the bottom of My Kit).
