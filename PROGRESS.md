@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "5c690f5"
+head: "f11fc19"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 05
 last_reviewed: 2026-12-07
@@ -56,4 +56,5 @@ D-012: интерфейс — украинский (основной) и анг�
 S05 (2026-12-07): закрыта, отчёт — `progress-report-session05.md`.
 D-013: ковчег — по 100 в списке (черновик +50 — Claude, утверждает Di-kairos). D-014: дизайн «Золотая пластинка» — шаг 1 (тема, экран ковчега).
 D-015: шампанское золото Rubis.
-HEAD `5c690f5` (feat: champagne gold palette from Rubis, gold accent instead of system blue (D-015)).
+D-016: меню — «Огляд», группы «Офлайн-набір» и «Ковчег»; `-section overview|myMac|kit|downloads|check|ark`, `-appearance dark|light`.
+HEAD `f11fc19` (feat: sidebar with Overview, Offline Kit and Ark groups (D-016)).
