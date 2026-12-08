@@ -21,3 +21,8 @@ overview|myMac|kit|downloads|check|ark|manifesto -appearance light|dark`.
 
 ## Ждёт Di-kairos
 Название приложения; удаление тестовых архивов; VM macOS 14; печать PDF; «Ковчег» выше в сайдбаре.
+
+## Экосистема «Ковчег» (идея 2026-12-08, не решено)
+Модель объединения Rubis + Offline Kit + Paranoid Tools — `/Volumes/X10 Pro/projects/offline-kit-app/docs/ECOSYSTEM.md`.
+Ждёт Di-kairos: принять модель; с чего начать (раздел «Ключі» в Offline Kit или GUI Paranoid на дизайн-систему Rubis);
+название зонтика и язык. Без решения в работу не берём.
