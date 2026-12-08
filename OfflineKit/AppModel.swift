@@ -72,6 +72,12 @@ final class AppModel {
                                       liveSizes: [:], overrides: overrides))
     }
 
+    /// В плане нет модели (Intel, мало памяти) — пункт про ИИ в проверке не нужен.
+    var planHasModel: Bool {
+        if case .success(let plan)? = plan, case .none = plan.model { return false }
+        return true
+    }
+
     /// Что качаем по кнопке: все включённые архивы плана (SPEC §8: приложение бесплатное целиком).
     var archivesToDownload: [KiwixEntry] {
         guard case .success(let plan)? = plan else { return [] }

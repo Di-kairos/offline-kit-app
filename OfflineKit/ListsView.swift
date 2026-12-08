@@ -384,7 +384,7 @@ struct ListsView: View {
             .frame(maxWidth: .infinity)
         }
         .background(Theme.paper)
-        .navigationTitle("Lists")
+        .navigationTitle("Digital Ark")
         .onChange(of: selection) { showHidden = false }
         .sheet(item: $editing) { item in
             OwnItemSheet(item: item) { save($0, replacing: item.id) }

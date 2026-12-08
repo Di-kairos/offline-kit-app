@@ -1,4 +1,4 @@
-// «План»: полосы места, нейросеть, знания, телефон, покупка (SPEC §3, §8).
+// «Мій набір» (бывший «План», D-016): полосы места, нейросеть, знания, телефон, покупка (SPEC §3, §8).
 import SwiftUI
 import KitCore
 
@@ -21,7 +21,7 @@ struct PlanView: View {
                 form(plan)
             }
         }
-        .navigationTitle("Plan")
+        .navigationTitle("My Kit")
         .sheet(isPresented: $showInstall) { InstallSteps() }
     }
 

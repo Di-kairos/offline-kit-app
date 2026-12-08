@@ -73,12 +73,32 @@
         }
       }
     },
+    "%@ · %lld GB memory": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld ГБ пам'яті"
+          }
+        }
+      }
+    },
     "%lld GB": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld ГБ"
+          }
+        }
+      }
+    },
+    "%lld archives · %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архівів: %1$lld · %2$@"
           }
         }
       }
@@ -95,6 +115,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld з %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld archives downloaded": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажено %1$lld з %2$lld архівів"
+          }
+        }
+      }
+    },
+    "%lld of %lld steps done": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виконано %lld з %lld кроків"
           }
         }
       }
@@ -155,6 +195,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Модель ШІ"
+          }
+        }
+      }
+    },
+    "AI model and knowledge archives for your disk": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Модель ШІ та архіви знань під ваш диск"
+          }
+        }
+      }
+    },
+    "AI, knowledge and culture that stay with you when the internet is gone.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ШІ, знання й культура, що залишаться з вами, коли зникне інтернет."
           }
         }
       }
@@ -255,6 +315,26 @@
         }
       }
     },
+    "Archives being downloaded and checked": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архіви, що завантажуються та перевіряються"
+          }
+        }
+      }
+    },
+    "Ark": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ковчег"
+          }
+        }
+      }
+    },
     "Author or performer": {
       "localizations": {
         "uk": {
@@ -305,22 +385,22 @@
         }
       }
     },
-    "Check": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Перевірка"
-          }
-        }
-      }
-    },
     "Checking the file…": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Перевіряємо файл…"
+          }
+        }
+      }
+    },
+    "Chip, memory and the space for the kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чип, пам'ять і місце під набір"
           }
         }
       }
@@ -391,6 +471,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зміст"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продовжити"
           }
         }
       }
@@ -521,6 +611,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Створити"
+          }
+        }
+      }
+    },
+    "Culture worth keeping, and your own chapters": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Культура, яку варто зберегти, і ваші розділи"
           }
         }
       }
@@ -989,22 +1089,22 @@
         }
       }
     },
-    "Lists": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Списки"
-          }
-        }
-      }
-    },
     "Load the model and ask it a question with Wi‑Fi turned off.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Запустіть модель і поставте їй запитання з вимкненим Wi‑Fi."
+          }
+        }
+      }
+    },
+    "Loading the catalog…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажуємо каталог…"
           }
         }
       }
@@ -1029,6 +1129,16 @@
         }
       }
     },
+    "Make sure everything works without the internet": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переконайтеся, що все працює без інтернету"
+          }
+        }
+      }
+    },
     "Memory": {
       "localizations": {
         "uk": {
@@ -1049,12 +1159,22 @@
         }
       }
     },
-    "My Mac": {
+    "Music, films and books worth keeping · you have %lld": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Мій Mac"
+            "value": "Музика, фільми й книги, які варто зберегти · у вас %lld"
+          }
+        }
+      }
+    },
+    "My Kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мій набір"
           }
         }
       }
@@ -1109,6 +1229,16 @@
         }
       }
     },
+    "Not done": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не готово"
+          }
+        }
+      }
+    },
     "Not enough free space on the kit disk for this file.": {
       "localizations": {
         "uk": {
@@ -1159,6 +1289,16 @@
         }
       }
     },
+    "Nothing downloaded yet": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ще нічого не завантажено"
+          }
+        }
+      }
+    },
     "Nothing here yet. Add a title or your own files.": {
       "localizations": {
         "uk": {
@@ -1175,6 +1315,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Поки нічого не завантажується."
+          }
+        }
+      }
+    },
+    "Offline Check": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тест офлайн"
+          }
+        }
+      }
+    },
+    "Offline Kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Офлайн-набір"
           }
         }
       }
@@ -1215,6 +1375,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Відкрити"
+          }
+        }
+      }
+    },
+    "Open Digital Ark": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити Цифровий ковчег"
           }
         }
       }
@@ -1269,6 +1439,16 @@
         }
       }
     },
+    "Overview": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Огляд"
+          }
+        }
+      }
+    },
     "Paste this link into LM Studio's search: %@": {
       "localizations": {
         "uk": {
@@ -1305,16 +1485,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Телефон"
-          }
-        }
-      }
-    },
-    "Plan": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "План"
           }
         }
       }
@@ -1681,6 +1851,16 @@
         }
       }
     },
+    "This Mac": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мій Mac"
+          }
+        }
+      }
+    },
     "This file can't be saved safely on this disk. Choose another disk.": {
       "localizations": {
         "uk": {
@@ -1747,6 +1927,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Вимкніть Wi‑Fi і перевірте кожен пункт."
+          }
+        }
+      }
+    },
+    "Turn off Wi‑Fi and check the kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вимкніть Wi‑Fi і перевірте набір"
           }
         }
       }
@@ -1841,6 +2031,16 @@
         }
       }
     },
+    "Your Offline Kit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш офлайн-набір"
+          }
+        }
+      }
+    },
     "Your chapters, titles and checkmarks as a file: move them to another Mac or share them.": {
       "localizations": {
         "uk": {
@@ -1857,6 +2057,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ваш файл у теці «Digital Ark»"
+          }
+        }
+      }
+    },
+    "Your offline kit, step by step": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш офлайн-набір крок за кроком"
           }
         }
       }

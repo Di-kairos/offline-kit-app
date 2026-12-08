@@ -12,6 +12,8 @@ enum Theme {
     static let gold = dynamic(light: 0xC9A76A, dark: 0xC9A76A)
     /// Золото для надписей, значков и меток выбора: 6.4:1 на светлой бумаге, 8.1:1 на графите.
     static let goldText = dynamic(light: 0x705819, dark: 0xC9A76A)
+    /// Текст и значки на заливке `goldText`: белый на тёмном золоте 7.0:1, графит на светлом 8.1:1.
+    static let onGold = dynamic(light: 0xFFFFFF, dark: 0x131416)
     /// Выбранное — «золотая дымка», непрозрачная: фон окна не меняет оттенок.
     static let selection = dynamic(light: 0xF2EADC, dark: 0x35312A)
     /// Графитовый диск под эмблемой: в светлой теме на нём золото читается золотом, в тёмной совпадает с бумагой.

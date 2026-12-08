@@ -1,4 +1,4 @@
-// «Проверка»: выключи Wi‑Fi и проверь три вещи; «Сохранить план» (SPEC §3).
+// «Тест офлайн» (бывшая «Проверка», D-016): выключи Wi‑Fi и проверь три вещи; «Сохранить план» (SPEC §3).
 import SwiftUI
 import KitCore
 
@@ -33,16 +33,12 @@ struct CheckView: View {
             }
         }
         .formStyle(.grouped)
-        .navigationTitle("Check")
+        .navigationTitle("Offline Check")
         .fileExporter(isPresented: $exporting, document: file, contentType: MarkdownFile.readableContentTypes[0],
                       defaultFilename: String(localized: "Offline kit plan")) { _ in }
     }
 
-    /// В плане нет модели (Intel, мало памяти) — пункт про ИИ не проверяем.
-    private var hasModel: Bool {
-        if case .success(let plan)? = model.plan, case .none = plan.model { return false }
-        return true
-    }
+    private var hasModel: Bool { model.planHasModel }
 
     private var markdown: String? {
         guard case .success(let plan)? = model.plan, let v = model.archiveVolume else { return nil }

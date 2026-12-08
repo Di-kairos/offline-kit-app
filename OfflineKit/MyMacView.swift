@@ -53,7 +53,7 @@ struct MyMacView: View {
             }
         }
         .formStyle(.grouped)
-        .navigationTitle("My Mac")
+        .navigationTitle("This Mac")
     }
 
     private var chipLine: String {
