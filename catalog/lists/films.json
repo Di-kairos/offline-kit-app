@@ -29,6 +29,34 @@
  },
  {
   "creator": {
+   "en": "Edwin S. Porter",
+   "ru": "Edwin S. Porter",
+   "uk": "Едвін Портер"
+  },
+  "id": "ark:great-train-robbery",
+  "title": {
+   "en": "The Great Train Robbery",
+   "ru": "The Great Train Robbery",
+   "uk": "Велике пограбування потяга"
+  },
+  "year": 1903
+ },
+ {
+  "creator": {
+   "en": "Robert Wiene",
+   "ru": "Robert Wiene",
+   "uk": "Роберт Віне"
+  },
+  "id": "ark:caligari",
+  "title": {
+   "en": "The Cabinet of Dr. Caligari",
+   "ru": "The Cabinet of Dr. Caligari",
+   "uk": "Кабінет доктора Калігарі"
+  },
+  "year": 1920
+ },
+ {
+  "creator": {
    "en": "F. W. Murnau",
    "ru": "Фридрих Вильгельм Мурнау",
    "uk": "Фрідріх Вільгельм Мурнау"
@@ -38,6 +66,20 @@
    "en": "Nosferatu",
    "ru": "Носферату. Симфония ужаса",
    "uk": "Носферату. Симфонія жаху"
+  },
+  "year": 1922
+ },
+ {
+  "creator": {
+   "en": "Robert J. Flaherty",
+   "ru": "Robert J. Flaherty",
+   "uk": "Роберт Флаерті"
+  },
+  "id": "ark:nanook",
+  "title": {
+   "en": "Nanook of the North",
+   "ru": "Nanook of the North",
+   "uk": "Нанук з Півночі"
   },
   "year": 1922
  },
@@ -85,6 +127,20 @@
  },
  {
   "creator": {
+   "en": "Carl Theodor Dreyer",
+   "ru": "Carl Theodor Dreyer",
+   "uk": "Карл Теодор Дреєр"
+  },
+  "id": "ark:joan-of-arc",
+  "title": {
+   "en": "The Passion of Joan of Arc",
+   "ru": "The Passion of Joan of Arc",
+   "uk": "Страсті Жанни д'Арк"
+  },
+  "year": 1928
+ },
+ {
+  "creator": {
    "en": "Dziga Vertov",
    "ru": "Дзига Вертов",
    "uk": "Дзиґа Вертов"
@@ -94,6 +150,20 @@
    "en": "Man with a Movie Camera",
    "ru": "Человек с киноаппаратом",
    "uk": "Людина з кіноапаратом"
+  },
+  "year": 1929
+ },
+ {
+  "creator": {
+   "en": "Luis Buñuel",
+   "ru": "Luis Buñuel",
+   "uk": "Луїс Бунюель"
+  },
+  "id": "ark:un-chien-andalou",
+  "title": {
+   "en": "Un Chien Andalou",
+   "ru": "Un Chien Andalou",
+   "uk": "Андалузький пес"
   },
   "year": 1929
  },
@@ -110,6 +180,20 @@
    "uk": "Земля"
   },
   "year": 1930
+ },
+ {
+  "creator": {
+   "en": "Merian C. Cooper, Ernest B. Schoedsack",
+   "ru": "Merian C. Cooper, Ernest B. Schoedsack",
+   "uk": "Меріан Купер, Ернест Шодсак"
+  },
+  "id": "ark:king-kong",
+  "title": {
+   "en": "King Kong",
+   "ru": "King Kong",
+   "uk": "Кінг-Конг"
+  },
+  "year": 1933
  },
  {
   "creator": {
@@ -169,6 +253,20 @@
  },
  {
   "creator": {
+   "en": "John Ford",
+   "ru": "John Ford",
+   "uk": "Джон Форд"
+  },
+  "id": "ark:stagecoach",
+  "title": {
+   "en": "Stagecoach",
+   "ru": "Stagecoach",
+   "uk": "Диліжанс"
+  },
+  "year": 1939
+ },
+ {
+  "creator": {
    "en": "Orson Welles",
    "ru": "Орсон Уэллс",
    "uk": "Орсон Веллс"
@@ -197,6 +295,48 @@
  },
  {
   "creator": {
+   "en": "Roberto Rossellini",
+   "ru": "Roberto Rossellini",
+   "uk": "Роберто Росселліні"
+  },
+  "id": "ark:rome-open-city",
+  "title": {
+   "en": "Rome, Open City",
+   "ru": "Rome, Open City",
+   "uk": "Рим — відкрите місто"
+  },
+  "year": 1945
+ },
+ {
+  "creator": {
+   "en": "Marcel Carné",
+   "ru": "Marcel Carné",
+   "uk": "Марсель Карне"
+  },
+  "id": "ark:children-of-paradise",
+  "title": {
+   "en": "Children of Paradise",
+   "ru": "Children of Paradise",
+   "uk": "Діти райка"
+  },
+  "year": 1945
+ },
+ {
+  "creator": {
+   "en": "Frank Capra",
+   "ru": "Frank Capra",
+   "uk": "Френк Капра"
+  },
+  "id": "ark:wonderful-life",
+  "title": {
+   "en": "It's a Wonderful Life",
+   "ru": "It's a Wonderful Life",
+   "uk": "Це дивовижне життя"
+  },
+  "year": 1946
+ },
+ {
+  "creator": {
    "en": "Vittorio De Sica",
    "ru": "Витторио Де Сика",
    "uk": "Вітторіо Де Сіка"
@@ -211,6 +351,34 @@
  },
  {
   "creator": {
+   "en": "Carol Reed",
+   "ru": "Carol Reed",
+   "uk": "Керол Рід"
+  },
+  "id": "ark:third-man",
+  "title": {
+   "en": "The Third Man",
+   "ru": "The Third Man",
+   "uk": "Третя людина"
+  },
+  "year": 1949
+ },
+ {
+  "creator": {
+   "en": "Gene Kelly, Stanley Donen",
+   "ru": "Gene Kelly, Stanley Donen",
+   "uk": "Джин Келлі, Стенлі Донен"
+  },
+  "id": "ark:singin-in-the-rain",
+  "title": {
+   "en": "Singin' in the Rain",
+   "ru": "Singin' in the Rain",
+   "uk": "Співаючи під дощем"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
    "en": "Yasujirō Ozu",
    "ru": "Ясудзиро Одзу",
    "uk": "Ясудзіро Одзу"
@@ -220,6 +388,34 @@
    "en": "Tokyo Story",
    "ru": "Токийская повесть",
    "uk": "Токійська повість"
+  },
+  "year": 1953
+ },
+ {
+  "creator": {
+   "en": "Kenji Mizoguchi",
+   "ru": "Kenji Mizoguchi",
+   "uk": "Кендзі Мідзоґуті"
+  },
+  "id": "ark:ugetsu",
+  "title": {
+   "en": "Ugetsu",
+   "ru": "Ugetsu",
+   "uk": "Казки туманного місяця після дощу"
+  },
+  "year": 1953
+ },
+ {
+  "creator": {
+   "en": "Henri-Georges Clouzot",
+   "ru": "Henri-Georges Clouzot",
+   "uk": "Анрі-Жорж Клузо"
+  },
+  "id": "ark:wages-of-fear",
+  "title": {
+   "en": "The Wages of Fear",
+   "ru": "The Wages of Fear",
+   "uk": "Плата за страх"
   },
   "year": 1953
  },
@@ -281,6 +477,34 @@
  },
  {
   "creator": {
+   "en": "Mehboob Khan",
+   "ru": "Mehboob Khan",
+   "uk": "Мехбуб Хан"
+  },
+  "id": "ark:mother-india",
+  "title": {
+   "en": "Mother India",
+   "ru": "Mother India",
+   "uk": "Мати Індія"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
+   "en": "Mikhail Kalatozov",
+   "ru": "Mikhail Kalatozov",
+   "uk": "Михайло Калатозов"
+  },
+  "id": "ark:cranes-are-flying",
+  "title": {
+   "en": "The Cranes Are Flying",
+   "ru": "The Cranes Are Flying",
+   "uk": "Летять журавлі"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
    "en": "Alfred Hitchcock",
    "ru": "Альфред Хичкок",
    "uk": "Альфред Гічкок"
@@ -323,6 +547,48 @@
  },
  {
   "creator": {
+   "en": "Marcel Camus",
+   "ru": "Marcel Camus",
+   "uk": "Марсель Камю"
+  },
+  "id": "ark:black-orpheus",
+  "title": {
+   "en": "Black Orpheus",
+   "ru": "Black Orpheus",
+   "uk": "Чорний Орфей"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Jean-Luc Godard",
+   "ru": "Jean-Luc Godard",
+   "uk": "Жан-Люк Годар"
+  },
+  "id": "ark:breathless",
+  "title": {
+   "en": "Breathless",
+   "ru": "Breathless",
+   "uk": "На останньому подиху"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Michelangelo Antonioni",
+   "ru": "Michelangelo Antonioni",
+   "uk": "Мікеланджело Антоніоні"
+  },
+  "id": "ark:lavventura",
+  "title": {
+   "en": "L'Avventura",
+   "ru": "L'Avventura",
+   "uk": "Пригода"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
    "en": "David Lean",
    "ru": "Дэвид Лин",
    "uk": "Девід Лін"
@@ -332,6 +598,20 @@
    "en": "Lawrence of Arabia",
    "ru": "Лоуренс Аравийский",
    "uk": "Лоуренс Аравійський"
+  },
+  "year": 1962
+ },
+ {
+  "creator": {
+   "en": "Agnès Varda",
+   "ru": "Agnès Varda",
+   "uk": "Аньєс Варда"
+  },
+  "id": "ark:cleo-5-to-7",
+  "title": {
+   "en": "Cléo from 5 to 7",
+   "ru": "Cléo from 5 to 7",
+   "uk": "Клео від 5 до 7"
   },
   "year": 1962
  },
@@ -365,6 +645,20 @@
  },
  {
   "creator": {
+   "en": "Robert Wise",
+   "ru": "Robert Wise",
+   "uk": "Роберт Вайз"
+  },
+  "id": "ark:sound-of-music",
+  "title": {
+   "en": "The Sound of Music",
+   "ru": "The Sound of Music",
+   "uk": "Звуки музики"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
    "en": "Andrei Tarkovsky",
    "ru": "Андрей Тарковский",
    "uk": "Андрій Тарковський"
@@ -388,6 +682,34 @@
    "en": "The Good, the Bad and the Ugly",
    "ru": "Хороший, плохой, злой",
    "uk": "Хороший, поганий, злий"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "Ousmane Sembène",
+   "ru": "Ousmane Sembène",
+   "uk": "Усман Сембен"
+  },
+  "id": "ark:black-girl",
+  "title": {
+   "en": "Black Girl",
+   "ru": "Black Girl",
+   "uk": "Чорна дівчина"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "Gillo Pontecorvo",
+   "ru": "Gillo Pontecorvo",
+   "uk": "Джилло Понтекорво"
+  },
+  "id": "ark:battle-of-algiers",
+  "title": {
+   "en": "The Battle of Algiers",
+   "ru": "The Battle of Algiers",
+   "uk": "Битва за Алжир"
   },
   "year": 1966
  },
@@ -421,6 +743,34 @@
  },
  {
   "creator": {
+   "en": "Werner Herzog",
+   "ru": "Werner Herzog",
+   "uk": "Вернер Герцог"
+  },
+  "id": "ark:aguirre",
+  "title": {
+   "en": "Aguirre, the Wrath of God",
+   "ru": "Aguirre, the Wrath of God",
+   "uk": "Агірре, гнів Божий"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Leonid Bykov",
+   "ru": "Leonid Bykov",
+   "uk": "Леонід Биков"
+  },
+  "id": "ark:only-old-men",
+  "title": {
+   "en": "Only Old Men Are Going to Battle",
+   "ru": "Only Old Men Are Going to Battle",
+   "uk": "В бій ідуть лише «старі»"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
    "en": "Miloš Forman",
    "ru": "Милош Форман",
    "uk": "Мілош Форман"
@@ -449,6 +799,48 @@
  },
  {
   "creator": {
+   "en": "Ramesh Sippy",
+   "ru": "Ramesh Sippy",
+   "uk": "Рамеш Сіппі"
+  },
+  "id": "ark:sholay",
+  "title": {
+   "en": "Sholay",
+   "ru": "Sholay",
+   "uk": "Помста і закон"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Chantal Akerman",
+   "ru": "Chantal Akerman",
+   "uk": "Шанталь Акерман"
+  },
+  "id": "ark:jeanne-dielman",
+  "title": {
+   "en": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+   "ru": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+   "uk": "Жанна Дільман, набережна Коммерс, будинок 23, 1080, Брюссель"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Martin Scorsese",
+   "ru": "Martin Scorsese",
+   "uk": "Мартін Скорсезе"
+  },
+  "id": "ark:taxi-driver",
+  "title": {
+   "en": "Taxi Driver",
+   "ru": "Taxi Driver",
+   "uk": "Таксист"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "George Lucas",
    "ru": "Джордж Лукас",
    "uk": "Джордж Лукас"
@@ -460,6 +852,20 @@
    "uk": "Зоряні війни: Епізод IV — Нова надія"
   },
   "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Ridley Scott",
+   "ru": "Ridley Scott",
+   "uk": "Рідлі Скотт"
+  },
+  "id": "ark:blade-runner",
+  "title": {
+   "en": "Blade Runner",
+   "ru": "Blade Runner",
+   "uk": "Той, хто біжить по лезу"
+  },
+  "year": 1982
  },
  {
   "creator": {
@@ -477,6 +883,90 @@
  },
  {
   "creator": {
+   "en": "Elem Klimov",
+   "ru": "Elem Klimov",
+   "uk": "Елем Климов"
+  },
+  "id": "ark:come-and-see",
+  "title": {
+   "en": "Come and See",
+   "ru": "Come and See",
+   "uk": "Іди і дивись"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "Wim Wenders",
+   "ru": "Wim Wenders",
+   "uk": "Вім Вендерс"
+  },
+  "id": "ark:wings-of-desire",
+  "title": {
+   "en": "Wings of Desire",
+   "ru": "Wings of Desire",
+   "uk": "Небо над Берліном"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Souleymane Cissé",
+   "ru": "Souleymane Cissé",
+   "uk": "Сулейман Сіссе"
+  },
+  "id": "ark:yeelen",
+  "title": {
+   "en": "Yeelen",
+   "ru": "Yeelen",
+   "uk": "Світло"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Giuseppe Tornatore",
+   "ru": "Giuseppe Tornatore",
+   "uk": "Джузеппе Торнаторе"
+  },
+  "id": "ark:cinema-paradiso",
+  "title": {
+   "en": "Cinema Paradiso",
+   "ru": "Cinema Paradiso",
+   "uk": "Новий кінотеатр «Парадізо»"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Isao Takahata",
+   "ru": "Isao Takahata",
+   "uk": "Ісао Такахата"
+  },
+  "id": "ark:grave-of-fireflies",
+  "title": {
+   "en": "Grave of the Fireflies",
+   "ru": "Grave of the Fireflies",
+   "uk": "Могила світлячків"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Abbas Kiarostami",
+   "ru": "Abbas Kiarostami",
+   "uk": "Аббас Кіаростамі"
+  },
+  "id": "ark:close-up",
+  "title": {
+   "en": "Close-Up",
+   "ru": "Close-Up",
+   "uk": "Крупним планом"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
    "en": "Steven Spielberg",
    "ru": "Стивен Спилберг",
    "uk": "Стівен Спілберґ"
@@ -486,6 +976,34 @@
    "en": "Schindler's List",
    "ru": "Список Шиндлера",
    "uk": "Список Шиндлера"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Chen Kaige",
+   "ru": "Chen Kaige",
+   "uk": "Чень Кайге"
+  },
+  "id": "ark:farewell-my-concubine",
+  "title": {
+   "en": "Farewell My Concubine",
+   "ru": "Farewell My Concubine",
+   "uk": "Прощавай, моя наложнице"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Jane Campion",
+   "ru": "Jane Campion",
+   "uk": "Джейн Кемпіон"
+  },
+  "id": "ark:the-piano",
+  "title": {
+   "en": "The Piano",
+   "ru": "The Piano",
+   "uk": "Фортепіано"
   },
   "year": 1993
  },
@@ -533,6 +1051,34 @@
  },
  {
   "creator": {
+   "en": "Krzysztof Kieślowski",
+   "ru": "Krzysztof Kieślowski",
+   "uk": "Кшиштоф Кесльовський"
+  },
+  "id": "ark:three-colours-red",
+  "title": {
+   "en": "Three Colours: Red",
+   "ru": "Three Colours: Red",
+   "uk": "Три кольори: Червоний"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Quentin Tarantino",
+   "ru": "Quentin Tarantino",
+   "uk": "Квентін Тарантіно"
+  },
+  "id": "ark:pulp-fiction",
+  "title": {
+   "en": "Pulp Fiction",
+   "ru": "Pulp Fiction",
+   "uk": "Кримінальне чтиво"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
    "en": "John Lasseter",
    "ru": "Джон Лассетер",
    "uk": "Джон Лассетер"
@@ -575,6 +1121,20 @@
  },
  {
   "creator": {
+   "en": "Walter Salles",
+   "ru": "Walter Salles",
+   "uk": "Валтер Саллес"
+  },
+  "id": "ark:central-station",
+  "title": {
+   "en": "Central Station",
+   "ru": "Central Station",
+   "uk": "Центральний вокзал"
+  },
+  "year": 1998
+ },
+ {
+  "creator": {
    "en": "Lana Wachowski, Lilly Wachowski",
    "ru": "Лана Вачовски, Лилли Вачовски",
    "uk": "Лана Вачовскі, Ліллі Вачовскі"
@@ -598,6 +1158,34 @@
    "en": "In the Mood for Love",
    "ru": "Любовное настроение",
    "uk": "Любовний настрій"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Alejandro González Iñárritu",
+   "ru": "Alejandro González Iñárritu",
+   "uk": "Алехандро Гонсалес Іньярріту"
+  },
+  "id": "ark:amores-perros",
+  "title": {
+   "en": "Amores perros",
+   "ru": "Amores perros",
+   "uk": "Сука-любов"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Edward Yang",
+   "ru": "Edward Yang",
+   "uk": "Едвард Ян"
+  },
+  "id": "ark:yi-yi",
+  "title": {
+   "en": "Yi Yi",
+   "ru": "Yi Yi",
+   "uk": "Один і два"
   },
   "year": 2000
  },
@@ -631,6 +1219,20 @@
  },
  {
   "creator": {
+   "en": "Fernando Meirelles, Kátia Lund",
+   "ru": "Fernando Meirelles, Kátia Lund",
+   "uk": "Фернанду Мейрелліш, Кетія Лунд"
+  },
+  "id": "ark:city-of-god",
+  "title": {
+   "en": "City of God",
+   "ru": "City of God",
+   "uk": "Місто Бога"
+  },
+  "year": 2002
+ },
+ {
+  "creator": {
    "en": "Peter Jackson",
    "ru": "Питер Джексон",
    "uk": "Пітер Джексон"
@@ -645,6 +1247,76 @@
  },
  {
   "creator": {
+   "en": "Park Chan-wook",
+   "ru": "Park Chan-wook",
+   "uk": "Пак Чхан Ук"
+  },
+  "id": "ark:oldboy",
+  "title": {
+   "en": "Oldboy",
+   "ru": "Oldboy",
+   "uk": "Олдбой"
+  },
+  "year": 2003
+ },
+ {
+  "creator": {
+   "en": "Guillermo del Toro",
+   "ru": "Guillermo del Toro",
+   "uk": "Гільєрмо дель Торо"
+  },
+  "id": "ark:pans-labyrinth",
+  "title": {
+   "en": "Pan's Labyrinth",
+   "ru": "Pan's Labyrinth",
+   "uk": "Лабіринт Фавна"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Florian Henckel von Donnersmarck",
+   "ru": "Florian Henckel von Donnersmarck",
+   "uk": "Флоріан Генкель фон Доннерсмарк"
+  },
+  "id": "ark:lives-of-others",
+  "title": {
+   "en": "The Lives of Others",
+   "ru": "The Lives of Others",
+   "uk": "Життя інших"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Alfonso Cuarón",
+   "ru": "Alfonso Cuarón",
+   "uk": "Альфонсо Куарон"
+  },
+  "id": "ark:children-of-men",
+  "title": {
+   "en": "Children of Men",
+   "ru": "Children of Men",
+   "uk": "Останній нащадок Землі"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Marjane Satrapi, Vincent Paronnaud",
+   "ru": "Marjane Satrapi, Vincent Paronnaud",
+   "uk": "Марджан Сатрапі, Венсан Паронно"
+  },
+  "id": "ark:persepolis",
+  "title": {
+   "en": "Persepolis",
+   "ru": "Persepolis",
+   "uk": "Персеполіс"
+  },
+  "year": 2007
+ },
+ {
+  "creator": {
    "en": "Andrew Stanton",
    "ru": "Эндрю Стэнтон",
    "uk": "Ендрю Стентон"
@@ -656,6 +1328,20 @@
    "uk": "ВОЛЛ-І"
   },
   "year": 2008
+ },
+ {
+  "creator": {
+   "en": "Pete Docter, Bob Peterson",
+   "ru": "Pete Docter, Bob Peterson",
+   "uk": "Піт Доктер, Боб Пітерсон"
+  },
+  "id": "ark:up",
+  "title": {
+   "en": "Up",
+   "ru": "Up",
+   "uk": "Вперед і вгору"
+  },
+  "year": 2009
  },
  {
   "creator": {
@@ -682,6 +1368,20 @@
    "en": "Interstellar",
    "ru": "Интерстеллар",
    "uk": "Інтерстеллар"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "Abderrahmane Sissako",
+   "ru": "Abderrahmane Sissako",
+   "uk": "Абдеррахман Сіссако"
+  },
+  "id": "ark:timbuktu",
+  "title": {
+   "en": "Timbuktu",
+   "ru": "Timbuktu",
+   "uk": "Тімбукту"
   },
   "year": 2014
  },

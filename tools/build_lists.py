@@ -35,7 +35,7 @@ CANDIDATES = 400
 BATCH = 50
 PAUSE_SEC = 5
 DRAFT_N = 100
-TOP_N = 50
+TOP_N = 100   # D-013
 MAX_PER_CREATOR = 2
 MAX_PER_SERIES = 1
 LANGS = ("en", "ru", "uk")
@@ -333,6 +333,9 @@ def build(name):
         for key in ("title", "creator"):   # ручные переводы и правки поверх данных
             if key in p:
                 r[key] = {**(r.get(key) or {}), **p[key]}
+        for key in ("title", "creator"):   # D-012: русского интерфейса нет, новые позиции без ru; формат требует поле
+            if r.get(key):
+                r[key].setdefault("ru", r[key]["en"])
         if "year" in p:
             r["year"] = p["year"]
         out.append({k: r[k] for k in ("id", "title", "creator", "year")})

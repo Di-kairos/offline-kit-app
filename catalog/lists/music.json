@@ -141,6 +141,104 @@
  },
  {
   "creator": {
+   "en": "Mbuti people, Congo",
+   "ru": "Mbuti people, Congo",
+   "uk": "Народ мбуті, Конго"
+  },
+  "id": "ark:mbuti-initiation",
+  "title": {
+   "en": "Initiation song",
+   "ru": "Initiation song",
+   "uk": "Пісня ініціації"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Māori, Te Rauparaha",
+   "ru": "Māori, Te Rauparaha",
+   "uk": "Маорі, Те Раупараха"
+  },
+  "id": "ark:ka-mate",
+  "title": {
+   "en": "Ka Mate (haka)",
+   "ru": "Ka Mate (haka)",
+   "uk": "Ка Мате (хака)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Tuvan tradition",
+   "ru": "Tuvan tradition",
+   "uk": "Тувинська традиція"
+  },
+  "id": "ark:khoomei",
+  "title": {
+   "en": "Khoomei (throat singing)",
+   "ru": "Khoomei (throat singing)",
+   "uk": "Хоомей (горловий спів)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Korean tradition",
+   "ru": "Korean tradition",
+   "uk": "Корейська традиція"
+  },
+  "id": "ark:chunhyangga",
+  "title": {
+   "en": "Chunhyangga (pansori)",
+   "ru": "Chunhyangga (pansori)",
+   "uk": "Чхунхянга (пхансорі)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "English folk song",
+   "ru": "English folk song",
+   "uk": "Англійська народна пісня"
+  },
+  "id": "ark:greensleeves",
+  "title": {
+   "en": "Greensleeves",
+   "ru": "Greensleeves",
+   "uk": "Greensleeves («Зелені рукави»)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Eduardo di Capua",
+   "ru": "Eduardo di Capua",
+   "uk": "Едуардо ді Капуа"
+  },
+  "id": "ark:o-sole-mio",
+  "title": {
+   "en": "'O sole mio",
+   "ru": "'O sole mio",
+   "uk": "'O sole mio"
+  },
+  "year": 1898
+ },
+ {
+  "creator": {
+   "en": "Scott Joplin",
+   "ru": "Scott Joplin",
+   "uk": "Скотт Джоплін"
+  },
+  "id": "ark:maple-leaf-rag",
+  "title": {
+   "en": "Maple Leaf Rag",
+   "ru": "Maple Leaf Rag",
+   "uk": "Maple Leaf Rag"
+  },
+  "year": 1899
+ },
+ {
+  "creator": {
    "en": "Daniel Alomía Robles, Peru",
    "ru": "Даниэль Аломия Роблес, Перу",
    "uk": "Даніель Аломія Роблес, Перу"
@@ -152,6 +250,34 @@
    "uk": "El Cóndor Pasa"
   },
   "year": 1913
+ },
+ {
+  "creator": {
+   "en": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
+   "ru": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
+   "uk": "Степан Чарнецький, Українські січові стрільці"
+  },
+  "id": "ark:chervona-kalyna",
+  "title": {
+   "en": "Oi u luzi chervona kalyna",
+   "ru": "Oi u luzi chervona kalyna",
+   "uk": "Ой у лузі червона калина"
+  },
+  "year": 1914
+ },
+ {
+  "creator": {
+   "en": "Bessie Smith",
+   "ru": "Bessie Smith",
+   "uk": "Бессі Сміт"
+  },
+  "id": "ark:st-louis-blues",
+  "title": {
+   "en": "St. Louis Blues",
+   "ru": "St. Louis Blues",
+   "uk": "St. Louis Blues"
+  },
+  "year": 1925
  },
  {
   "creator": {
@@ -183,6 +309,62 @@
  },
  {
   "creator": {
+   "en": "Pixinguinha",
+   "ru": "Pixinguinha",
+   "uk": "Пішингінья"
+  },
+  "id": "ark:carinhoso",
+  "title": {
+   "en": "Carinhoso",
+   "ru": "Carinhoso",
+   "uk": "Carinhoso"
+  },
+  "year": 1928
+ },
+ {
+  "creator": {
+   "en": "Carlos Gardel",
+   "ru": "Carlos Gardel",
+   "uk": "Карлос Гардель"
+  },
+  "id": "ark:por-una-cabeza",
+  "title": {
+   "en": "Por una cabeza",
+   "ru": "Por una cabeza",
+   "uk": "Por una cabeza"
+  },
+  "year": 1935
+ },
+ {
+  "creator": {
+   "en": "Robert Johnson",
+   "ru": "Robert Johnson",
+   "uk": "Роберт Джонсон"
+  },
+  "id": "ark:cross-road-blues",
+  "title": {
+   "en": "Cross Road Blues",
+   "ru": "Cross Road Blues",
+   "uk": "Cross Road Blues"
+  },
+  "year": 1937
+ },
+ {
+  "creator": {
+   "en": "Django Reinhardt, Stéphane Grappelli",
+   "ru": "Django Reinhardt, Stéphane Grappelli",
+   "uk": "Джанго Рейнгардт, Стефан Граппеллі"
+  },
+  "id": "ark:minor-swing",
+  "title": {
+   "en": "Minor Swing",
+   "ru": "Minor Swing",
+   "uk": "Minor Swing"
+  },
+  "year": 1937
+ },
+ {
+  "creator": {
    "en": "Billie Holiday",
    "ru": "Билли Холидей",
    "uk": "Біллі Голідей"
@@ -211,6 +393,20 @@
  },
  {
   "creator": {
+   "en": "Charlie Parker",
+   "ru": "Charlie Parker",
+   "uk": "Чарлі Паркер"
+  },
+  "id": "ark:ko-ko",
+  "title": {
+   "en": "Ko-Ko",
+   "ru": "Ko-Ko",
+   "uk": "Ko-Ko"
+  },
+  "year": 1946
+ },
+ {
+  "creator": {
    "en": "Édith Piaf",
    "ru": "Эдит Пиаф",
    "uk": "Едіт Піаф"
@@ -222,6 +418,34 @@
    "uk": "La Vie en rose"
   },
   "year": 1947
+ },
+ {
+  "creator": {
+   "en": "Mahalia Jackson",
+   "ru": "Mahalia Jackson",
+   "uk": "Махалія Джексон"
+  },
+  "id": "ark:move-on-up",
+  "title": {
+   "en": "Move On Up a Little Higher",
+   "ru": "Move On Up a Little Higher",
+   "uk": "Move On Up a Little Higher"
+  },
+  "year": 1947
+ },
+ {
+  "creator": {
+   "en": "Woody Guthrie",
+   "ru": "Woody Guthrie",
+   "uk": "Вуді Гатрі"
+  },
+  "id": "ark:this-land",
+  "title": {
+   "en": "This Land Is Your Land",
+   "ru": "This Land Is Your Land",
+   "uk": "This Land Is Your Land"
+  },
+  "year": 1951
  },
  {
   "creator": {
@@ -267,6 +491,34 @@
  },
  {
   "creator": {
+   "en": "Harry Belafonte",
+   "ru": "Harry Belafonte",
+   "uk": "Гаррі Белафонте"
+  },
+  "id": "ark:calypso",
+  "title": {
+   "en": "Calypso",
+   "ru": "Calypso",
+   "uk": "Calypso"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
+   "en": "Ella Fitzgerald",
+   "ru": "Ella Fitzgerald",
+   "uk": "Елла Фіцджеральд"
+  },
+  "id": "ark:cole-porter-songbook",
+  "title": {
+   "en": "Ella Fitzgerald Sings the Cole Porter Song Book",
+   "ru": "Ella Fitzgerald Sings the Cole Porter Song Book",
+   "uk": "Ella Fitzgerald Sings the Cole Porter Song Book"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
    "en": "Chuck Berry",
    "ru": "Чак Берри",
    "uk": "Чак Беррі"
@@ -276,6 +528,20 @@
    "en": "Johnny B. Goode",
    "ru": "Johnny B. Goode",
    "uk": "Johnny B. Goode"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Domenico Modugno",
+   "ru": "Domenico Modugno",
+   "uk": "Доменіко Модуньо"
+  },
+  "id": "ark:volare",
+  "title": {
+   "en": "Nel blu, dipinto di blu (Volare)",
+   "ru": "Nel blu, dipinto di blu (Volare)",
+   "uk": "Nel blu, dipinto di blu (Volare)"
   },
   "year": 1958
  },
@@ -309,6 +575,76 @@
  },
  {
   "creator": {
+   "en": "Jacques Brel",
+   "ru": "Jacques Brel",
+   "uk": "Жак Брель"
+  },
+  "id": "ark:ne-me-quitte-pas",
+  "title": {
+   "en": "Ne me quitte pas",
+   "ru": "Ne me quitte pas",
+   "uk": "Ne me quitte pas"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Ray Charles",
+   "ru": "Ray Charles",
+   "uk": "Рей Чарльз"
+  },
+  "id": "ark:whatd-i-say",
+  "title": {
+   "en": "What'd I Say",
+   "ru": "What'd I Say",
+   "uk": "What'd I Say"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Juan Madera, Wilson Choperena, Colombia",
+   "ru": "Juan Madera, Wilson Choperena, Colombia",
+   "uk": "Хуан Мадера, Вільсон Чоперена, Колумбія"
+  },
+  "id": "ark:pollera-colora",
+  "title": {
+   "en": "La pollera colorá",
+   "ru": "La pollera colorá",
+   "uk": "La pollera colorá"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Kyu Sakamoto",
+   "ru": "Kyu Sakamoto",
+   "uk": "Кю Сакамото"
+  },
+  "id": "ark:sukiyaki",
+  "title": {
+   "en": "Ue o Muite Arukō (Sukiyaki)",
+   "ru": "Ue o Muite Arukō (Sukiyaki)",
+   "uk": "Уе о муйте аруко («Сукіякі»)"
+  },
+  "year": 1961
+ },
+ {
+  "creator": {
+   "en": "James Brown",
+   "ru": "James Brown",
+   "uk": "Джеймс Браун"
+  },
+  "id": "ark:live-at-the-apollo",
+  "title": {
+   "en": "Live at the Apollo",
+   "ru": "Live at the Apollo",
+   "uk": "Live at the Apollo"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
    "en": "Umm Kulthum",
    "ru": "Умм Кульсум",
    "uk": "Умм Кульсум"
@@ -332,6 +668,34 @@
    "en": "Getz/Gilberto",
    "ru": "Getz/Gilberto",
    "uk": "Getz/Gilberto"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Lata Mangeshkar",
+   "ru": "Lata Mangeshkar",
+   "uk": "Лата Мангешкар"
+  },
+  "id": "ark:lag-jaa-gale",
+  "title": {
+   "en": "Lag Jaa Gale",
+   "ru": "Lag Jaa Gale",
+   "uk": "Lag Jaa Gale"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Mikis Theodorakis",
+   "ru": "Mikis Theodorakis",
+   "uk": "Мікіс Теодоракіс"
+  },
+  "id": "ark:zorbas-dance",
+  "title": {
+   "en": "Zorba's Dance (Syrtaki)",
+   "ru": "Zorba's Dance (Syrtaki)",
+   "uk": "Танець Зорби (сиртакі)"
   },
   "year": 1964
  },
@@ -362,6 +726,20 @@
    "uk": "Highway 61 Revisited"
   },
   "year": 1965
+ },
+ {
+  "creator": {
+   "en": "The Beach Boys",
+   "ru": "The Beach Boys",
+   "uk": "The Beach Boys"
+  },
+  "id": "ark:pet-sounds",
+  "title": {
+   "en": "Pet Sounds",
+   "ru": "Pet Sounds",
+   "uk": "Pet Sounds"
+  },
+  "year": 1966
  },
  {
   "creator": {
@@ -407,6 +785,104 @@
  },
  {
   "creator": {
+   "en": "Miriam Makeba",
+   "ru": "Miriam Makeba",
+   "uk": "Міріам Макеба"
+  },
+  "id": "ark:pata-pata",
+  "title": {
+   "en": "Pata Pata",
+   "ru": "Pata Pata",
+   "uk": "Pata Pata"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Fairuz",
+   "ru": "Fairuz",
+   "uk": "Файруз"
+  },
+  "id": "ark:zahrat-al-madaen",
+  "title": {
+   "en": "Zahrat al-Mada'en (Flower of Cities)",
+   "ru": "Zahrat al-Mada'en (Flower of Cities)",
+   "uk": "Захрат аль-Мадаїн («Квітка міст»)"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Johnny Cash",
+   "ru": "Johnny Cash",
+   "uk": "Джонні Кеш"
+  },
+  "id": "ark:folsom-prison",
+  "title": {
+   "en": "At Folsom Prison",
+   "ru": "At Folsom Prison",
+   "uk": "At Folsom Prison"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
+   "en": "The Rolling Stones",
+   "ru": "The Rolling Stones",
+   "uk": "The Rolling Stones"
+  },
+  "id": "ark:let-it-bleed",
+  "title": {
+   "en": "Let It Bleed",
+   "ru": "Let It Bleed",
+   "uk": "Let It Bleed"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Mulatu Astatke",
+   "ru": "Mulatu Astatke",
+   "uk": "Мулату Астатке"
+  },
+  "id": "ark:yekermo-sew",
+  "title": {
+   "en": "Yèkèrmo Sèw",
+   "ru": "Yèkèrmo Sèw",
+   "uk": "Yèkèrmo Sèw"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Simon & Garfunkel",
+   "ru": "Simon & Garfunkel",
+   "uk": "Simon & Garfunkel"
+  },
+  "id": "ark:bridge-troubled-water",
+  "title": {
+   "en": "Bridge over Troubled Water",
+   "ru": "Bridge over Troubled Water",
+   "uk": "Bridge over Troubled Water"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Volodymyr Ivasyuk",
+   "ru": "Volodymyr Ivasyuk",
+   "uk": "Володимир Івасюк"
+  },
+  "id": "ark:chervona-ruta",
+  "title": {
+   "en": "Chervona Ruta",
+   "ru": "Chervona Ruta",
+   "uk": "Червона рута"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
    "en": "Marvin Gaye",
    "ru": "Марвин Гэй",
    "uk": "Марвін Гей"
@@ -449,6 +925,20 @@
  },
  {
   "creator": {
+   "en": "David Bowie",
+   "ru": "David Bowie",
+   "uk": "Девід Бові"
+  },
+  "id": "ark:ziggy-stardust",
+  "title": {
+   "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+   "ru": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+   "uk": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
    "en": "Pink Floyd",
    "ru": "Pink Floyd",
    "uk": "Pink Floyd"
@@ -474,6 +964,34 @@
    "uk": "Entre dos aguas"
   },
   "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Elis Regina, Tom Jobim",
+   "ru": "Elis Regina, Tom Jobim",
+   "uk": "Еліс Режина, Том Жобін"
+  },
+  "id": "ark:elis-tom",
+  "title": {
+   "en": "Elis & Tom",
+   "ru": "Elis & Tom",
+   "uk": "Elis & Tom"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Celia Cruz & Johnny Pacheco",
+   "ru": "Celia Cruz & Johnny Pacheco",
+   "uk": "Селія Крус і Джонні Пачеко"
+  },
+  "id": "ark:quimbara",
+  "title": {
+   "en": "Quimbara",
+   "ru": "Quimbara",
+   "uk": "Quimbara"
+  },
+  "year": 1974
  },
  {
   "creator": {
@@ -519,6 +1037,20 @@
  },
  {
   "creator": {
+   "en": "Stevie Wonder",
+   "ru": "Stevie Wonder",
+   "uk": "Стіві Вандер"
+  },
+  "id": "ark:songs-key-of-life",
+  "title": {
+   "en": "Songs in the Key of Life",
+   "ru": "Songs in the Key of Life",
+   "uk": "Songs in the Key of Life"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "Kraftwerk",
    "ru": "Kraftwerk",
    "uk": "Kraftwerk"
@@ -544,6 +1076,76 @@
    "uk": "Exodus"
   },
   "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Fleetwood Mac",
+   "ru": "Fleetwood Mac",
+   "uk": "Fleetwood Mac"
+  },
+  "id": "ark:rumours",
+  "title": {
+   "en": "Rumours",
+   "ru": "Rumours",
+   "uk": "Rumours"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Teresa Teng",
+   "ru": "Teresa Teng",
+   "uk": "Тереза Тенг"
+  },
+  "id": "ark:moon-represents",
+  "title": {
+   "en": "The Moon Represents My Heart",
+   "ru": "The Moon Represents My Heart",
+   "uk": "Місяць — моє серце"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Brian Eno",
+   "ru": "Brian Eno",
+   "uk": "Браян Іно"
+  },
+  "id": "ark:music-for-airports",
+  "title": {
+   "en": "Music for Airports",
+   "ru": "Music for Airports",
+   "uk": "Music for Airports"
+  },
+  "year": 1978
+ },
+ {
+  "creator": {
+   "en": "The Clash",
+   "ru": "The Clash",
+   "uk": "The Clash"
+  },
+  "id": "ark:london-calling",
+  "title": {
+   "en": "London Calling",
+   "ru": "London Calling",
+   "uk": "London Calling"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Camarón de la Isla",
+   "ru": "Camarón de la Isla",
+   "uk": "Камарон де ла Ісла"
+  },
+  "id": "ark:leyenda-del-tiempo",
+  "title": {
+   "en": "La leyenda del tiempo",
+   "ru": "La leyenda del tiempo",
+   "uk": "La leyenda del tiempo"
+  },
+  "year": 1979
  },
  {
   "creator": {
@@ -575,6 +1177,62 @@
  },
  {
   "creator": {
+   "en": "Prince and the Revolution",
+   "ru": "Prince and the Revolution",
+   "uk": "Прінс і The Revolution"
+  },
+  "id": "ark:purple-rain",
+  "title": {
+   "en": "Purple Rain",
+   "ru": "Purple Rain",
+   "uk": "Purple Rain"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Franco & TPOK Jazz",
+   "ru": "Franco & TPOK Jazz",
+   "uk": "Франко і TPOK Jazz"
+  },
+  "id": "ark:mario-franco",
+  "title": {
+   "en": "Mario",
+   "ru": "Mario",
+   "uk": "Mario"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "U2",
+   "ru": "U2",
+   "uk": "U2"
+  },
+  "id": "ark:joshua-tree",
+  "title": {
+   "en": "The Joshua Tree",
+   "ru": "The Joshua Tree",
+   "uk": "The Joshua Tree"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Toumani Diabaté",
+   "ru": "Toumani Diabaté",
+   "uk": "Тумані Діабате"
+  },
+  "id": "ark:kaira",
+  "title": {
+   "en": "Kaira",
+   "ru": "Kaira",
+   "uk": "Kaira"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
    "en": "Nusrat Fateh Ali Khan",
    "ru": "Нусрат Фатех Али Хан",
    "uk": "Нусрат Фатех Алі Хан"
@@ -600,6 +1258,34 @@
    "uk": "Nevermind"
   },
   "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Khaled",
+   "ru": "Khaled",
+   "uk": "Халед"
+  },
+  "id": "ark:didi",
+  "title": {
+   "en": "Didi",
+   "ru": "Didi",
+   "uk": "Didi"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
+   "en": "Cesária Évora",
+   "ru": "Cesária Évora",
+   "uk": "Сезарія Евора"
+  },
+  "id": "ark:sodade",
+  "title": {
+   "en": "Sodade",
+   "ru": "Sodade",
+   "uk": "Sodade"
+  },
+  "year": 1992
  },
  {
   "creator": {
@@ -642,6 +1328,20 @@
    "uk": "Buena Vista Social Club"
   },
   "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Lauryn Hill",
+   "ru": "Lauryn Hill",
+   "uk": "Лорін Гілл"
+  },
+  "id": "ark:miseducation",
+  "title": {
+   "en": "The Miseducation of Lauryn Hill",
+   "ru": "The Miseducation of Lauryn Hill",
+   "uk": "The Miseducation of Lauryn Hill"
+  },
+  "year": 1998
  },
  {
   "creator": {

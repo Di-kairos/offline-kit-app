@@ -1,6 +1,34 @@
 [
  {
   "creator": {
+   "en": "Ancient Greece",
+   "ru": "Ancient Greece",
+   "uk": "Стародавня Греція"
+  },
+  "id": "ark:seikilos",
+  "title": {
+   "en": "Seikilos epitaph",
+   "ru": "Seikilos epitaph",
+   "uk": "Епітафія Сейкіла"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Japanese court music (gagaku)",
+   "ru": "Japanese court music (gagaku)",
+   "uk": "Японська придворна музика (ґаґаку)"
+  },
+  "id": "ark:etenraku",
+  "title": {
+   "en": "Etenraku",
+   "ru": "Etenraku",
+   "uk": "Етенраку"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Medieval church singing",
    "ru": "Средневековое церковное пение",
    "uk": "Середньовічний церковний спів"
@@ -29,6 +57,48 @@
  },
  {
   "creator": {
+   "en": "Pérotin",
+   "ru": "Pérotin",
+   "uk": "Перотін"
+  },
+  "id": "ark:viderunt-omnes",
+  "title": {
+   "en": "Viderunt omnes",
+   "ru": "Viderunt omnes",
+   "uk": "Viderunt omnes"
+  },
+  "year": 1198
+ },
+ {
+  "creator": {
+   "en": "Guillaume de Machaut",
+   "ru": "Guillaume de Machaut",
+   "uk": "Гійом де Машо"
+  },
+  "id": "ark:machaut-messe",
+  "title": {
+   "en": "Messe de Nostre Dame",
+   "ru": "Messe de Nostre Dame",
+   "uk": "Меса Богоматері"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Josquin des Prez",
+   "ru": "Josquin des Prez",
+   "uk": "Жоскен Депре"
+  },
+  "id": "ark:josquin-ave-maria",
+  "title": {
+   "en": "Ave Maria … virgo serena",
+   "ru": "Ave Maria … virgo serena",
+   "uk": "Ave Maria … virgo serena"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Giovanni Pierluigi da Palestrina",
    "ru": "Джованни Пьерлуиджи да Палестрина",
    "uk": "Джованні П'єрлуїджі да Палестрина"
@@ -40,6 +110,20 @@
    "uk": "Меса папи Марцелла"
   },
   "year": 1567
+ },
+ {
+  "creator": {
+   "en": "Thomas Tallis",
+   "ru": "Thomas Tallis",
+   "uk": "Томас Талліс"
+  },
+  "id": "ark:spem-in-alium",
+  "title": {
+   "en": "Spem in alium",
+   "ru": "Spem in alium",
+   "uk": "Spem in alium"
+  },
+  "year": null
  },
  {
   "creator": {
@@ -85,6 +169,34 @@
  },
  {
   "creator": {
+   "en": "Johann Pachelbel",
+   "ru": "Johann Pachelbel",
+   "uk": "Йоганн Пахельбель"
+  },
+  "id": "ark:pachelbel-canon",
+  "title": {
+   "en": "Canon in D",
+   "ru": "Canon in D",
+   "uk": "Канон ре мажор"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Arcangelo Corelli",
+   "ru": "Arcangelo Corelli",
+   "uk": "Арканджело Кореллі"
+  },
+  "id": "ark:christmas-concerto",
+  "title": {
+   "en": "Christmas Concerto, Op. 6 No. 8",
+   "ru": "Christmas Concerto, Op. 6 No. 8",
+   "uk": "Різдвяний концерт, op. 6 № 8"
+  },
+  "year": 1714
+ },
+ {
+  "creator": {
    "en": "Johann Sebastian Bach",
    "ru": "Иоганн Себастьян Бах",
    "uk": "Йоганн Себастьян Бах"
@@ -113,6 +225,34 @@
  },
  {
   "creator": {
+   "en": "Jean-Philippe Rameau",
+   "ru": "Jean-Philippe Rameau",
+   "uk": "Жан-Філіп Рамо"
+  },
+  "id": "ark:indes-galantes",
+  "title": {
+   "en": "Les Indes galantes",
+   "ru": "Les Indes galantes",
+   "uk": "Галантні Індії"
+  },
+  "year": 1735
+ },
+ {
+  "creator": {
+   "en": "Giovanni Battista Pergolesi",
+   "ru": "Giovanni Battista Pergolesi",
+   "uk": "Джованні Баттіста Перголезі"
+  },
+  "id": "ark:stabat-mater-pergolesi",
+  "title": {
+   "en": "Stabat Mater",
+   "ru": "Stabat Mater",
+   "uk": "Stabat Mater"
+  },
+  "year": 1736
+ },
+ {
+  "creator": {
    "en": "George Frideric Handel",
    "ru": "Георг Фридрих Гендель",
    "uk": "Георг Фрідріх Гендель"
@@ -127,6 +267,34 @@
  },
  {
   "creator": {
+   "en": "Christoph Willibald Gluck",
+   "ru": "Christoph Willibald Gluck",
+   "uk": "Крістоф Віллібальд Глюк"
+  },
+  "id": "ark:orfeo-gluck",
+  "title": {
+   "en": "Orfeo ed Euridice",
+   "ru": "Orfeo ed Euridice",
+   "uk": "Орфей і Еврідіка"
+  },
+  "year": 1762
+ },
+ {
+  "creator": {
+   "en": "Luigi Boccherini",
+   "ru": "Luigi Boccherini",
+   "uk": "Луїджі Боккеріні"
+  },
+  "id": "ark:boccherini-minuet",
+  "title": {
+   "en": "Minuet, String Quintet Op. 11 No. 5",
+   "ru": "Minuet, String Quintet Op. 11 No. 5",
+   "uk": "Менует, струнний квінтет op. 11 № 5"
+  },
+  "year": 1771
+ },
+ {
+  "creator": {
    "en": "Wolfgang Amadeus Mozart",
    "ru": "Вольфганг Амадей Моцарт",
    "uk": "Вольфганг Амадей Моцарт"
@@ -138,6 +306,20 @@
    "uk": "Чарівна флейта, K. 620"
   },
   "year": 1791
+ },
+ {
+  "creator": {
+   "en": "Dmytro Bortniansky",
+   "ru": "Dmytro Bortniansky",
+   "uk": "Дмитро Бортнянський"
+  },
+  "id": "ark:bortniansky-32",
+  "title": {
+   "en": "Choral Concerto No. 32",
+   "ru": "Choral Concerto No. 32",
+   "uk": "Хоровий концерт № 32"
+  },
+  "year": null
  },
  {
   "creator": {
@@ -169,6 +351,34 @@
  },
  {
   "creator": {
+   "en": "Niccolò Paganini",
+   "ru": "Niccolò Paganini",
+   "uk": "Нікколо Паганіні"
+  },
+  "id": "ark:paganini-caprices",
+  "title": {
+   "en": "24 Caprices, Op. 1",
+   "ru": "24 Caprices, Op. 1",
+   "uk": "24 каприси, op. 1"
+  },
+  "year": 1820
+ },
+ {
+  "creator": {
+   "en": "Carl Maria von Weber",
+   "ru": "Carl Maria von Weber",
+   "uk": "Карл Марія фон Вебер"
+  },
+  "id": "ark:freischutz",
+  "title": {
+   "en": "Der Freischütz",
+   "ru": "Der Freischütz",
+   "uk": "Вільний стрілець"
+  },
+  "year": 1821
+ },
+ {
+  "creator": {
    "en": "Franz Schubert",
    "ru": "Франц Шуберт",
    "uk": "Франц Шуберт"
@@ -197,6 +407,20 @@
  },
  {
   "creator": {
+   "en": "Hector Berlioz",
+   "ru": "Hector Berlioz",
+   "uk": "Гектор Берліоз"
+  },
+  "id": "ark:symphonie-fantastique",
+  "title": {
+   "en": "Symphonie fantastique",
+   "ru": "Symphonie fantastique",
+   "uk": "Фантастична симфонія"
+  },
+  "year": 1830
+ },
+ {
+  "creator": {
    "en": "Frédéric Chopin",
    "ru": "Фредерик Шопен",
    "uk": "Фридерик Шопен"
@@ -208,6 +432,62 @@
    "uk": "Ноктюрни, op. 9"
   },
   "year": 1832
+ },
+ {
+  "creator": {
+   "en": "Robert Schumann",
+   "ru": "Robert Schumann",
+   "uk": "Роберт Шуман"
+  },
+  "id": "ark:kinderszenen",
+  "title": {
+   "en": "Kinderszenen (Scenes from Childhood)",
+   "ru": "Kinderszenen (Scenes from Childhood)",
+   "uk": "Дитячі сцени"
+  },
+  "year": 1839
+ },
+ {
+  "creator": {
+   "en": "Felix Mendelssohn",
+   "ru": "Felix Mendelssohn",
+   "uk": "Фелікс Мендельсон"
+  },
+  "id": "ark:mendelssohn-violin",
+  "title": {
+   "en": "Violin Concerto in E minor",
+   "ru": "Violin Concerto in E minor",
+   "uk": "Концерт для скрипки мі мінор"
+  },
+  "year": 1845
+ },
+ {
+  "creator": {
+   "en": "Clara Schumann",
+   "ru": "Clara Schumann",
+   "uk": "Клара Шуман"
+  },
+  "id": "ark:clara-piano-trio",
+  "title": {
+   "en": "Piano Trio in G minor",
+   "ru": "Piano Trio in G minor",
+   "uk": "Фортепіанне тріо соль мінор"
+  },
+  "year": 1847
+ },
+ {
+  "creator": {
+   "en": "Franz Liszt",
+   "ru": "Franz Liszt",
+   "uk": "Ференц Ліст"
+  },
+  "id": "ark:hungarian-rhapsody-2",
+  "title": {
+   "en": "Hungarian Rhapsody No. 2",
+   "ru": "Hungarian Rhapsody No. 2",
+   "uk": "Угорська рапсодія № 2"
+  },
+  "year": 1851
  },
  {
   "creator": {
@@ -225,6 +505,20 @@
  },
  {
   "creator": {
+   "en": "Jacques Offenbach",
+   "ru": "Jacques Offenbach",
+   "uk": "Жак Оффенбах"
+  },
+  "id": "ark:orpheus-underworld",
+  "title": {
+   "en": "Orpheus in the Underworld",
+   "ru": "Orpheus in the Underworld",
+   "uk": "Орфей у пеклі"
+  },
+  "year": 1858
+ },
+ {
+  "creator": {
    "en": "Johann Strauss II",
    "ru": "Иоганн Штраус (сын)",
    "uk": "Йоганн Штраус (син)"
@@ -236,6 +530,20 @@
    "uk": "На прекрасному блакитному Дунаї, op. 314"
   },
   "year": 1867
+ },
+ {
+  "creator": {
+   "en": "Johannes Brahms",
+   "ru": "Johannes Brahms",
+   "uk": "Йоганнес Брамс"
+  },
+  "id": "ark:german-requiem",
+  "title": {
+   "en": "A German Requiem",
+   "ru": "A German Requiem",
+   "uk": "Німецький реквієм"
+  },
+  "year": 1868
  },
  {
   "creator": {
@@ -323,6 +631,20 @@
  },
  {
   "creator": {
+   "en": "Camille Saint-Saëns",
+   "ru": "Camille Saint-Saëns",
+   "uk": "Каміль Сен-Санс"
+  },
+  "id": "ark:carnival-animals",
+  "title": {
+   "en": "The Carnival of the Animals",
+   "ru": "The Carnival of the Animals",
+   "uk": "Карнавал тварин"
+  },
+  "year": 1886
+ },
+ {
+  "creator": {
    "en": "Nikolai Rimsky-Korsakov",
    "ru": "Николай Римский-Корсаков",
    "uk": "Микола Римський-Корсаков"
@@ -332,6 +654,34 @@
    "en": "Scheherazade",
    "ru": "Шехеразада",
    "uk": "Шехерезада"
+  },
+  "year": 1888
+ },
+ {
+  "creator": {
+   "en": "Gabriel Fauré",
+   "ru": "Gabriel Fauré",
+   "uk": "Габріель Форе"
+  },
+  "id": "ark:faure-requiem",
+  "title": {
+   "en": "Requiem",
+   "ru": "Requiem",
+   "uk": "Реквієм"
+  },
+  "year": 1888
+ },
+ {
+  "creator": {
+   "en": "Erik Satie",
+   "ru": "Erik Satie",
+   "uk": "Ерік Саті"
+  },
+  "id": "ark:gymnopedies",
+  "title": {
+   "en": "Gymnopédies",
+   "ru": "Gymnopédies",
+   "uk": "Гімнопедії"
   },
   "year": 1888
  },
@@ -348,6 +698,20 @@
    "uk": "Наталка Полтавка"
   },
   "year": 1889
+ },
+ {
+  "creator": {
+   "en": "Isaac Albéniz",
+   "ru": "Isaac Albéniz",
+   "uk": "Ісаак Альбеніс"
+  },
+  "id": "ark:asturias",
+  "title": {
+   "en": "Asturias (Leyenda)",
+   "ru": "Asturias (Leyenda)",
+   "uk": "Астурія («Легенда»)"
+  },
+  "year": 1892
  },
  {
   "creator": {
@@ -379,6 +743,20 @@
  },
  {
   "creator": {
+   "en": "Richard Strauss",
+   "ru": "Richard Strauss",
+   "uk": "Ріхард Штраус"
+  },
+  "id": "ark:zarathustra",
+  "title": {
+   "en": "Also sprach Zarathustra",
+   "ru": "Also sprach Zarathustra",
+   "uk": "Так казав Заратустра"
+  },
+  "year": 1896
+ },
+ {
+  "creator": {
    "en": "Edward Elgar",
    "ru": "Эдуард Элгар",
    "uk": "Едвард Елгар"
@@ -388,6 +766,20 @@
    "en": "Enigma Variations",
    "ru": "Вариации «Энигма»",
    "uk": "Варіації «Енігма»"
+  },
+  "year": 1899
+ },
+ {
+  "creator": {
+   "en": "Jean Sibelius",
+   "ru": "Jean Sibelius",
+   "uk": "Ян Сібеліус"
+  },
+  "id": "ark:finlandia",
+  "title": {
+   "en": "Finlandia",
+   "ru": "Finlandia",
+   "uk": "Фінляндія"
   },
   "year": 1899
  },
@@ -421,6 +813,34 @@
  },
  {
   "creator": {
+   "en": "Gustav Mahler",
+   "ru": "Gustav Mahler",
+   "uk": "Густав Малер"
+  },
+  "id": "ark:mahler-5",
+  "title": {
+   "en": "Symphony No. 5",
+   "ru": "Symphony No. 5",
+   "uk": "Симфонія № 5"
+  },
+  "year": 1904
+ },
+ {
+  "creator": {
+   "en": "Arnold Schoenberg",
+   "ru": "Arnold Schoenberg",
+   "uk": "Арнольд Шенберг"
+  },
+  "id": "ark:pierrot-lunaire",
+  "title": {
+   "en": "Pierrot lunaire",
+   "ru": "Pierrot lunaire",
+   "uk": "Місячний П'єро"
+  },
+  "year": 1912
+ },
+ {
+  "creator": {
    "en": "Igor Stravinsky",
    "ru": "Игорь Стравинский",
    "uk": "Ігор Стравінський"
@@ -432,6 +852,20 @@
    "uk": "Весна священна"
   },
   "year": 1913
+ },
+ {
+  "creator": {
+   "en": "Manuel de Falla",
+   "ru": "Manuel de Falla",
+   "uk": "Мануель де Фалья"
+  },
+  "id": "ark:amor-brujo",
+  "title": {
+   "en": "El amor brujo",
+   "ru": "El amor brujo",
+   "uk": "Любов-чарівниця"
+  },
+  "year": 1915
  },
  {
   "creator": {
@@ -463,6 +897,20 @@
  },
  {
   "creator": {
+   "en": "Ralph Vaughan Williams",
+   "ru": "Ralph Vaughan Williams",
+   "uk": "Рейф Воан-Вільямс"
+  },
+  "id": "ark:lark-ascending",
+  "title": {
+   "en": "The Lark Ascending",
+   "ru": "The Lark Ascending",
+   "uk": "Жайворонок"
+  },
+  "year": 1920
+ },
+ {
+  "creator": {
    "en": "George Gershwin",
    "ru": "Джордж Гершвин",
    "uk": "Джордж Ґершвін"
@@ -474,6 +922,20 @@
    "uk": "Рапсодія в стилі блюз"
   },
   "year": 1924
+ },
+ {
+  "creator": {
+   "en": "Leoš Janáček",
+   "ru": "Leoš Janáček",
+   "uk": "Леош Яначек"
+  },
+  "id": "ark:sinfonietta",
+  "title": {
+   "en": "Sinfonietta",
+   "ru": "Sinfonietta",
+   "uk": "Симфонієта"
+  },
+  "year": 1926
  },
  {
   "creator": {
@@ -547,6 +1009,34 @@
  },
  {
   "creator": {
+   "en": "Silvestre Revueltas",
+   "ru": "Silvestre Revueltas",
+   "uk": "Сільвестре Ревуельтас"
+  },
+  "id": "ark:sensemaya",
+  "title": {
+   "en": "Sensemayá",
+   "ru": "Sensemayá",
+   "uk": "Sensemayá"
+  },
+  "year": 1938
+ },
+ {
+  "creator": {
+   "en": "Joaquín Rodrigo",
+   "ru": "Joaquín Rodrigo",
+   "uk": "Хоакін Родріго"
+  },
+  "id": "ark:aranjuez",
+  "title": {
+   "en": "Concierto de Aranjuez",
+   "ru": "Concierto de Aranjuez",
+   "uk": "Аранхуеський концерт"
+  },
+  "year": 1940
+ },
+ {
+  "creator": {
    "en": "Dmitri Shostakovich",
    "ru": "Дмитрий Шостакович",
    "uk": "Дмитро Шостакович"
@@ -575,6 +1065,62 @@
  },
  {
   "creator": {
+   "en": "Aram Khachaturian",
+   "ru": "Aram Khachaturian",
+   "uk": "Арам Хачатурян"
+  },
+  "id": "ark:gayane",
+  "title": {
+   "en": "Gayane",
+   "ru": "Gayane",
+   "uk": "Гаяне"
+  },
+  "year": 1942
+ },
+ {
+  "creator": {
+   "en": "Alberto Ginastera",
+   "ru": "Alberto Ginastera",
+   "uk": "Альберто Хінастера"
+  },
+  "id": "ark:estancia",
+  "title": {
+   "en": "Estancia",
+   "ru": "Estancia",
+   "uk": "Естансія"
+  },
+  "year": 1943
+ },
+ {
+  "creator": {
+   "en": "Béla Bartók",
+   "ru": "Béla Bartók",
+   "uk": "Бела Барток"
+  },
+  "id": "ark:concerto-orchestra",
+  "title": {
+   "en": "Concerto for Orchestra",
+   "ru": "Concerto for Orchestra",
+   "uk": "Концерт для оркестру"
+  },
+  "year": 1944
+ },
+ {
+  "creator": {
+   "en": "Aaron Copland",
+   "ru": "Aaron Copland",
+   "uk": "Аарон Копленд"
+  },
+  "id": "ark:appalachian-spring",
+  "title": {
+   "en": "Appalachian Spring",
+   "ru": "Appalachian Spring",
+   "uk": "Аппалачська весна"
+  },
+  "year": 1944
+ },
+ {
+  "creator": {
    "en": "Benjamin Britten",
    "ru": "Бенджамин Бриттен",
    "uk": "Бенджамін Бріттен"
@@ -586,6 +1132,48 @@
    "uk": "Путівник оркестром для юних слухачів"
   },
   "year": 1946
+ },
+ {
+  "creator": {
+   "en": "John Cage",
+   "ru": "John Cage",
+   "uk": "Джон Кейдж"
+  },
+  "id": "ark:four-thirty-three",
+  "title": {
+   "en": "4′33″",
+   "ru": "4′33″",
+   "uk": "4′33″"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Leonard Bernstein",
+   "ru": "Leonard Bernstein",
+   "uk": "Леонард Бернстайн"
+  },
+  "id": "ark:west-side-story",
+  "title": {
+   "en": "West Side Story",
+   "ru": "West Side Story",
+   "uk": "Вестсайдська історія"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
+   "en": "György Ligeti",
+   "ru": "György Ligeti",
+   "uk": "Дьордь Лігеті"
+  },
+  "id": "ark:atmospheres",
+  "title": {
+   "en": "Atmosphères",
+   "ru": "Atmosphères",
+   "uk": "Атмосфери"
+  },
+  "year": 1961
  },
  {
   "creator": {
@@ -617,6 +1205,34 @@
  },
  {
   "creator": {
+   "en": "Steve Reich",
+   "ru": "Steve Reich",
+   "uk": "Стів Райх"
+  },
+  "id": "ark:music-18-musicians",
+  "title": {
+   "en": "Music for 18 Musicians",
+   "ru": "Music for 18 Musicians",
+   "uk": "Музика для 18 музикантів"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Valentyn Silvestrov",
+   "ru": "Valentyn Silvestrov",
+   "uk": "Валентин Сильвестров"
+  },
+  "id": "ark:silent-songs",
+  "title": {
+   "en": "Silent Songs",
+   "ru": "Silent Songs",
+   "uk": "Тихі пісні"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
    "en": "Arvo Pärt",
    "ru": "Арво Пярт",
    "uk": "Арво Пярт"
@@ -642,6 +1258,34 @@
    "uk": "Мелодія"
   },
   "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Philip Glass",
+   "ru": "Philip Glass",
+   "uk": "Філіп Гласс"
+  },
+  "id": "ark:koyaanisqatsi",
+  "title": {
+   "en": "Koyaanisqatsi",
+   "ru": "Koyaanisqatsi",
+   "uk": "Koyaanisqatsi"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Ryuichi Sakamoto",
+   "ru": "Ryuichi Sakamoto",
+   "uk": "Рюїті Сакамото"
+  },
+  "id": "ark:merry-christmas-lawrence",
+  "title": {
+   "en": "Merry Christmas, Mr. Lawrence",
+   "ru": "Merry Christmas, Mr. Lawrence",
+   "uk": "Щасливого Різдва, містере Лоуренс"
+  },
+  "year": 1983
  },
  {
   "creator": {
@@ -687,6 +1331,34 @@
  },
  {
   "creator": {
+   "en": "Tan Dun",
+   "ru": "Tan Dun",
+   "uk": "Тань Дунь"
+  },
+  "id": "ark:crouching-tiger",
+  "title": {
+   "en": "Crouching Tiger, Hidden Dragon",
+   "ru": "Crouching Tiger, Hidden Dragon",
+   "uk": "Тигр підкрадається, дракон ховається"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Kaija Saariaho",
+   "ru": "Kaija Saariaho",
+   "uk": "Кайя Сааріахо"
+  },
+  "id": "ark:lamour-de-loin",
+  "title": {
+   "en": "L'Amour de loin",
+   "ru": "L'Amour de loin",
+   "uk": "Далека любов"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
    "en": "Max Richter",
    "ru": "Макс Рихтер",
    "uk": "Макс Ріхтер"
@@ -696,6 +1368,34 @@
    "en": "On the Nature of Daylight",
    "ru": "On the Nature of Daylight",
    "uk": "On the Nature of Daylight"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Joe Hisaishi",
+   "ru": "Joe Hisaishi",
+   "uk": "Дзьо Хісайсі"
+  },
+  "id": "ark:merry-go-round-life",
+  "title": {
+   "en": "Merry-Go-Round of Life (Howl's Moving Castle)",
+   "ru": "Merry-Go-Round of Life (Howl's Moving Castle)",
+   "uk": "Карусель життя («Мандрівний замок»)"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Ludovico Einaudi",
+   "ru": "Ludovico Einaudi",
+   "uk": "Людовіко Ейнауді"
+  },
+  "id": "ark:nuvole-bianche",
+  "title": {
+   "en": "Nuvole bianche",
+   "ru": "Nuvole bianche",
+   "uk": "Nuvole bianche"
   },
   "year": 2004
  }
