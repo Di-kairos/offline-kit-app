@@ -48,29 +48,33 @@ struct DownloadsView: View {
     }
 }
 
-/// Что именно скачаем: архивы набора, диск и кнопка с числом и размером.
+/// Панель внизу «Мій набір»: кнопка с числом и размером архивов, диск назначения.
 struct DownloadKitButton: View {
     @Environment(AppModel.self) private var model
     /// Вызывается, когда архивы встали в очередь: «Мій набір» переводит на «Завантаження».
     var onQueued: () -> Void = {}
 
+    /// Диск назначения и смена диска; имя в одну строку, чтобы панель не росла в узком окне.
+    @ViewBuilder private var disk: some View {
+        if !model.isManual {
+            if let v = model.chosenVolume {
+                Text("\(v.name) · \(formatBytes(v.availableBytes)) free")
+                    .font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
+                    .lineLimit(1).truncationMode(.middle)
+                    .accessibilityLabel(Text("Disk for the kit: \(v.name), \(formatBytes(v.availableBytes)) free"))
+            }
+            ChooseDiskButton()
+        }
+    }
+
     var body: some View {
         let entries = model.archivesToDownload
         let pending = entries.filter { e in !model.downloads.items.contains { $0.entryID == e.id } }
-        if !entries.isEmpty {
-            LeaderRow(title: Text("Kiwix archives in your kit")) {
-                Text("\(entries.count) · \(formatBytes(entries.reduce(0) { $0 + $1.snapshotSizeBytes }))")
-            }
-        }
-        if let v = model.chosenVolume, !model.isManual {
-            LeaderRow(title: Text("Destination disk")) { Text("\(v.name) · \(formatBytes(v.availableBytes)) free") }
-            LeaderRow(title: Text("Set aside for the kit")) { Text(formatBytes(model.budget)) }
-        }
         if entries.isEmpty {   // нечего качать: без «0 · 0 байтів», причина — ниже
             HStack {
                 if model.downloads.isAdding { ProgressView().controlSize(.small) }
                 Spacer()
-                if !model.isManual { ChooseDiskButton() }
+                disk
             }
         } else {
         HStack {
@@ -91,7 +95,7 @@ struct DownloadKitButton: View {
             .disabled(pending.isEmpty || model.downloads.isAdding || model.isManual || model.chosenVolume == nil)
             if model.downloads.isAdding { ProgressView().controlSize(.small) }
             Spacer()
-            if !model.isManual { ChooseDiskButton() }
+            disk
         }
         }
         // Кнопка не должна быть серой без объяснения; причина неудачи — рядом с кнопкой.

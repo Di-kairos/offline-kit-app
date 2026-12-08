@@ -133,16 +133,6 @@
         }
       }
     },
-    "%lld · %@": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld · %@"
-          }
-        }
-      }
-    },
     "%lld.": {
       "localizations": {
         "uk": {
@@ -749,16 +739,6 @@
         }
       }
     },
-    "Destination disk": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Диск призначення"
-          }
-        }
-      }
-    },
     "Device and power to play it:": {
       "localizations": {
         "uk": {
@@ -809,6 +789,16 @@
         }
       }
     },
+    "Disk for the kit: %@, %@ free": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диск для набору: %@, вільно %@"
+          }
+        }
+      }
+    },
     "Doesn't fit the space you set aside.": {
       "localizations": {
         "uk": {
@@ -825,16 +815,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Готово"
-          }
-        }
-      }
-    },
-    "Download": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Завантаження"
           }
         }
       }
@@ -1157,16 +1137,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Опис набору"
-          }
-        }
-      }
-    },
-    "Kiwix archives in your kit": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Архіви Kiwix у вашому наборі"
           }
         }
       }
@@ -1813,16 +1783,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зберегти таблицею…"
-          }
-        }
-      }
-    },
-    "Set aside for the kit": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Відведено для набору"
           }
         }
       }

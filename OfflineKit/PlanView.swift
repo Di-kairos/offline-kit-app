@@ -38,7 +38,17 @@ struct PlanView: View {
                 LinkRow(title: "Organic Maps — offline maps and routes", url: Links.organicMaps)
                 LinkRow(title: "Kiwix for iPhone — read the same archives", url: Links.kiwixIOS)
             }
-            PageSection("Download") { DownloadKitButton { if selection == .kit { selection = .downloads } } }
+        }
+        // Кнопка загрузки закреплена внизу: список архивов длинный, кнопка не должна уходить за прокрутку.
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            VStack(alignment: .leading, spacing: 6) {
+                DownloadKitButton { if selection == .kit { selection = .downloads } }
+            }
+            .padding(.horizontal, 32).padding(.vertical, 12)
+            .frame(maxWidth: 720, alignment: .leading)
+            .frame(maxWidth: .infinity)
+            .background(Theme.bgRaised)
+            .overlay(alignment: .top) { Rectangle().fill(Theme.strokeHairline).frame(height: 1) }
         }
     }
 
