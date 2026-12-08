@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "d65d220"
+head: "c3035bb"
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 05
 last_reviewed: 2026-12-07
@@ -20,7 +20,6 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "D-017 остаток: Мій Mac, Мій набір (полосы места в палитре Rubis, «Нуль КБ»), Завантаження, Тест офлайн — в стиле Rubis"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название «Цифровой ковчег»; финал листинга v4"
@@ -59,4 +58,5 @@ D-016: меню — «Огляд», группы «Офлайн-набір» и 
 D-013 закрыт: ковчег 4×100.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
-HEAD `d65d220` (feat: Ark intro explains the 100 picks).
+Все экраны в стиле Rubis (D-017).
+HEAD `c3035bb` (feat: Rubis style for This Mac, My Kit, Downloads and Offline Check).
