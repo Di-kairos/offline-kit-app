@@ -458,7 +458,7 @@ struct ListsView: View {
                 .foregroundStyle(isHidden ? Theme.inkSecondary : Theme.ink)
             }
             .toggleStyle(.checkbox)
-            .tint(Theme.gold)
+            .tint(Theme.goldText)
             .disabled(isHidden)
             Spacer(minLength: 0)
         }
@@ -640,17 +640,20 @@ private struct SectionCard: View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 10) {
                 HStack(alignment: .top) {
-                    Image(systemName: section.symbol).font(.title2).foregroundStyle(Theme.gold)
+                    Image(systemName: section.symbol).font(.title2).foregroundStyle(Theme.goldText)
                     Spacer()
                     ProgressRing(done: done, total: total)
                 }
-                section.title.font(.headline).foregroundStyle(Theme.ink).lineLimit(2, reservesSpace: true)
+                section.title.font(selected ? .headline.weight(.bold) : .headline).foregroundStyle(Theme.ink).lineLimit(2, reservesSpace: true)
                 Text(verbatim: "\(done) / \(total)").font(.callout).monospacedDigit().foregroundStyle(Theme.inkSecondary)
             }
             .padding(14)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(selected ? Theme.gold : Theme.hairline, lineWidth: selected ? 2 : 1))
+            .background(selected ? Theme.selection : Theme.surface, in: RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.hairline))
+            .overlay(alignment: .leading) {   // метка выбора: дымка слабая (1.3:1), черта — самостоятельный признак
+                if selected { Capsule().fill(Theme.goldText).frame(width: 3).padding(.vertical, 18) }
+            }
             .contentShape(RoundedRectangle(cornerRadius: 12))
         }
         .buttonStyle(.plain)
@@ -672,9 +675,9 @@ private struct AddChapterCard: View {
                 Image(systemName: "plus").font(.title2)
                 Text("New Chapter…").font(.headline).multilineTextAlignment(.center)
             }
-            .foregroundStyle(Theme.gold)
+            .foregroundStyle(Theme.inkSecondary)
             .frame(maxWidth: .infinity, minHeight: 104)
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.gold, style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.inkSecondary.opacity(0.5), style: StrokeStyle(lineWidth: 1, dash: [5, 4])))
             .contentShape(RoundedRectangle(cornerRadius: 12))
             .opacity(isEnabled ? 1 : 0.45)
         }

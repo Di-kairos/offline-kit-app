@@ -33,7 +33,7 @@ struct RootView: View {
     var body: some View {
         NavigationSplitView {
             List(AppSection.allCases, selection: $selection) { s in
-                Label { Text(s.title) } icon: { Image(systemName: s.symbol).foregroundStyle(Theme.gold) }
+                Label { Text(s.title) } icon: { Image(systemName: s.symbol).foregroundStyle(Theme.inkSecondary) }
             }
             .navigationSplitViewColumnWidth(min: 170, ideal: 190)
         } detail: {
@@ -49,6 +49,6 @@ struct RootView: View {
             .scrollContentBackground(.hidden)   // D-014: формы на тёплой бумаге, а не на сером
             .background(Theme.paper)
         }
-        .tint(Theme.gold)
+        .tint(Theme.goldText)
     }
 }

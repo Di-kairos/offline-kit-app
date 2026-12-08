@@ -19,6 +19,7 @@
 		69E0F88B04FAF17A4C6C5DDF /* PlanMarkdownTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */; };
 		6A5C56F95F94C30CC991587C /* ArkFilesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DB5C692A1D7F0D4DD470CA5 /* ArkFilesTests.swift */; };
 		788B4CE03C019F57C7039510 /* ListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF847F95E879F754705E0EA /* ListsView.swift */; };
+		99A09F15DA1BB7BB2CDE6497 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B926B1EA926399D32219A828 /* Assets.xcassets */; };
 		A2281F6286CE4F30D7C50236 /* KitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CBC357751865251A2E950D1 /* KitCore */; };
 		B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */; };
 		BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */; };
@@ -62,6 +63,7 @@
 		9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
 		A042EC837954DD2FAF7FDB91 /* CheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckView.swift; sourceTree = "<group>"; };
 		AAF847F95E879F754705E0EA /* ListsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsView.swift; sourceTree = "<group>"; };
+		B926B1EA926399D32219A828 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C07D43761EFBEEECEA6E58CF /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
 		CC0771C5102B0C820D4BB474 /* ArkFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArkFiles.swift; sourceTree = "<group>"; };
 		D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMacView.swift; sourceTree = "<group>"; };
@@ -88,6 +90,7 @@
 				5F63C1659FA03D510D46CD1F /* AppModel.swift */,
 				CC0771C5102B0C820D4BB474 /* ArkFiles.swift */,
 				5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */,
+				B926B1EA926399D32219A828 /* Assets.xcassets */,
 				A042EC837954DD2FAF7FDB91 /* CheckView.swift */,
 				610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */,
 				E141BA3CC01E2BFA686191CD /* DownloadsView.swift */,
@@ -242,6 +245,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				99A09F15DA1BB7BB2CDE6497 /* Assets.xcassets in Resources */,
 				B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */,
 				DBE457F496BEE99C907E783E /* PrivacyInfo.xcprivacy in Resources */,
 				E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */,
@@ -351,6 +355,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -423,6 +428,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";

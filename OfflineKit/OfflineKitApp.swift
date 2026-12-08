@@ -23,5 +23,14 @@ struct OfflineKitApp: App {
 
 /// Закрыл окно — загрузка идёт дальше (SPEC §3): приложение не выходит с последним окном.
 final class AppDelegate: NSObject, NSApplicationDelegate {
+    /// `-appearance dark|light` в аргументах запуска — снимки обеих тем (стор, проверки), иначе как в macOS.
+    func applicationWillFinishLaunching(_ notification: Notification) {
+        switch UserDefaults.standard.string(forKey: "appearance") {
+        case "dark": NSApp.appearance = NSAppearance(named: .darkAqua)
+        case "light": NSApp.appearance = NSAppearance(named: .aqua)
+        default: break
+        }
+    }
+
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { false }
 }
