@@ -93,16 +93,6 @@
         }
       }
     },
-    "%lld archives · %@": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Архівів: %1$lld · %2$@"
-          }
-        }
-      }
-    },
     "%lld of %lld": {
       "localizations": {
         "en": {
@@ -115,16 +105,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld з %2$lld"
-          }
-        }
-      }
-    },
-    "%lld of %lld archives downloaded": {
-      "localizations": {
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Завантажено %1$lld з %2$lld архівів"
           }
         }
       }
@@ -195,6 +175,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Модель ШІ"
+          }
+        }
+      }
+    },
+    "AI model and %lld knowledge archives": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Модель ШІ та %lld архівів знань"
           }
         }
       }
@@ -321,6 +311,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Архіви, що завантажуються та перевіряються"
+          }
+        }
+      }
+    },
+    "Archives on your disk, checked by SHA-256": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архіви на вашому диску, перевірені SHA-256"
           }
         }
       }
@@ -1159,12 +1159,12 @@
         }
       }
     },
-    "Music, films and books worth keeping · you have %lld": {
+    "Music, films and books worth keeping": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Музика, фільми й книги, які варто зберегти · у вас %lld"
+            "value": "Музика, фільми й книги, які варто зберегти"
           }
         }
       }
@@ -2091,6 +2091,16 @@
         }
       }
     },
+    "done": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "готово"
+          }
+        }
+      }
+    },
     "estimating…": {
       "localizations": {
         "uk": {
@@ -2137,6 +2147,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "завеликий для формату диска"
+          }
+        }
+      }
+    },
+    "you have %lld": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "у вас %lld"
           }
         }
       }

@@ -1,51 +1,64 @@
-// «Золотая пластинка» (D-014, палитра D-015 — шампанское золото Rubis): графит и фарфор, золото, антиква в заголовках.
-// Текст держит ≥ 4.5:1 (AA) в обеих темах — расчёт WCAG Codex 2026-12-08. Цвета только отсюда, не по месту.
+// Дизайн-система — общая с Rubis (D-017): токены и шрифты один в один из Rubis `DESIGN.md` §2–§5 (Porcelain/Obsidian,
+// шампанское золото, New York, моноширинные цифры). Приложения одной экосистемы выглядят одинаково.
+// Правило Rubis: золото — только тонкие линии, нить выбора и контурные кнопки; заливок золотом нет.
+// Цвета и шрифты только отсюда, не по месту.
 import AppKit
 import SwiftUI
 
 enum Theme {
-    static let paper = dynamic(light: 0xF8F8F5, dark: 0x131416)
-    static let surface = dynamic(light: 0xFCFBF8, dark: 0x1D1E20)
-    static let ink = dynamic(light: 0x222321, dark: 0xF4F1E9)
-    static let inkSecondary = dynamic(light: 0x5E605C, dark: 0xB6B2A8)
-    /// Шампанское золото Rubis: эмблема, дуги колец, полоса прогресса. Не для текста в светлой теме (2.1:1).
-    static let gold = dynamic(light: 0xC9A76A, dark: 0xC9A76A)
-    /// Золото для надписей, значков и меток выбора: 6.4:1 на светлой бумаге, 8.1:1 на графите.
-    static let goldText = dynamic(light: 0x705819, dark: 0xC9A76A)
-    /// Текст и значки на заливке `goldText`: белый на тёмном золоте 7.0:1, графит на светлом 8.1:1.
-    static let onGold = dynamic(light: 0xFFFFFF, dark: 0x131416)
-    /// Выбранное — «золотая дымка», непрозрачная: фон окна не меняет оттенок.
-    static let selection = dynamic(light: 0xF2EADC, dark: 0x35312A)
-    /// Графитовый диск под эмблемой: в светлой теме на нём золото читается золотом, в тёмной совпадает с бумагой.
-    static let emblemDisc = dynamic(light: 0x222321, dark: 0x131416)
-    /// Тонкая граница карточек и разделители.
-    static let hairline = dynamic(light: 0xDEDFD9, dark: 0x363638)
+    static let bgBase = dynamic(light: 0xFAF8F5, dark: 0x100D10)
+    static let bgRaised = dynamic(light: 0xFDFBF7, dark: 0x181419)
+    static let bgOverlay = dynamic(light: 0xFFFFFF, dark: 0x211B22)
+    /// Выбранное — золотая дымка, а не серая заливка (Rubis D-007).
+    static let bgSelected = dynamic(light: 0x8A6C2E, dark: 0xC9A76A, lightAlpha: 0.12, darkAlpha: 0.14)
+    static let strokeHairline = dynamic(light: 0x000000, dark: 0xFFFFFF, lightAlpha: 0.08, darkAlpha: 0.07)
+    static let strokeStrong = dynamic(light: 0x000000, dark: 0xFFFFFF, lightAlpha: 0.16, darkAlpha: 0.14)
+    static let textPrimary = dynamic(light: 0x1A1917, dark: 0xF2F0EC)
+    static let textSecondary = dynamic(light: 0x6B6862, dark: 0x96948E)
+    /// Номера, годы, счётчики — ≥ 4.5:1.
+    static let textMuted = dynamic(light: 0x726F6A, dark: 0x827F79)
+    /// Декор и неактивные значки — не для текста (2.7:1).
+    static let textTertiary = dynamic(light: 0x9A968E, dark: 0x5A5854)
+    /// Шампанское золото: нить выбора, контурные кнопки, дуги прогресса, акцентный курсив.
+    static let accent = dynamic(light: 0x8A6C2E, dark: 0xC9A76A)
+    /// Эмблема-пластинка: шампанское на графитовом диске в обеих темах — читается золотом (D-015).
+    static let champagne = dynamic(light: 0xC9A76A, dark: 0xC9A76A)
+    static let emblemDisc = dynamic(light: 0x1A1917, dark: 0x100D10)
 
-    /// PT Serif есть в macOS (D-008); растёт вместе с текстовым стилем.
-    static func serif(_ size: CGFloat, relativeTo style: Font.TextStyle = .title) -> Font {
-        .custom("PT Serif", size: size, relativeTo: style)
+    /// Шрифты Rubis `DESIGN.md` §3: только системные, антиква — New York.
+    enum Font {
+        static let display = SwiftUI.Font.system(size: 28, weight: .semibold, design: .serif)
+        static let displayItalic = SwiftUI.Font.system(size: 17, weight: .regular, design: .serif).italic()
+        static let title = SwiftUI.Font.system(size: 20, weight: .medium, design: .serif)
+        static let headline = SwiftUI.Font.system(size: 14, weight: .semibold)
+        static let body = SwiftUI.Font.system(size: 13)
+        static let caption = SwiftUI.Font.system(size: 11)
+        static let label = SwiftUI.Font.system(size: 10, weight: .medium)
+        /// Годы, номера, ГБ — табличные, не прыгают.
+        static let numeric = SwiftUI.Font.system(size: 12, design: .monospaced)
     }
 
-    private static func dynamic(light: UInt32, dark: UInt32) -> Color {
+    private static func dynamic(light: UInt32, dark: UInt32, lightAlpha: CGFloat = 1, darkAlpha: CGFloat = 1) -> Color {
         Color(nsColor: NSColor(name: nil) { appearance in
-            let hex = appearance.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? dark : light
+            let isDark = appearance.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua
+            let hex = isDark ? dark : light
             return NSColor(srgbRed: CGFloat(hex >> 16 & 0xFF) / 255, green: CGFloat(hex >> 8 & 0xFF) / 255,
-                           blue: CGFloat(hex & 0xFF) / 255, alpha: 1)
+                           blue: CGFloat(hex & 0xFF) / 255, alpha: isDark ? darkAlpha : lightAlpha)
         })
     }
 }
 
-/// Эмблема ковчега: концентрические круги пластинки и точка в центре.
+/// Эмблема ковчега: концентрические круги пластинки на графитовом диске.
 struct ArkEmblem: View {
     var size: CGFloat = 28
     var body: some View {
         ZStack {
             Circle().fill(Theme.emblemDisc).frame(width: size * 1.18, height: size * 1.18)
             ForEach(0..<4) { i in
-                Circle().stroke(Theme.gold, lineWidth: i == 0 ? 1.6 : 0.9)
+                Circle().stroke(Theme.champagne, lineWidth: i == 0 ? 1.6 : 0.9)
                     .frame(width: size * (1 - CGFloat(i) * 0.22), height: size * (1 - CGFloat(i) * 0.22))
             }
-            Circle().fill(Theme.gold).frame(width: size * 0.14, height: size * 0.14)
+            Circle().fill(Theme.champagne).frame(width: size * 0.14, height: size * 0.14)
         }
         .frame(width: size * 1.18, height: size * 1.18)
         .accessibilityHidden(true)
@@ -55,18 +68,53 @@ struct ArkEmblem: View {
 /// Кольцо «собрано N из M».
 struct ProgressRing: View {
     let done: Int, total: Int
-    var size: CGFloat = 30
+    var size: CGFloat = 26
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let p = total == 0 ? 0 : CGFloat(done) / CGFloat(total)
         ZStack {
-            Circle().stroke(Theme.hairline, lineWidth: 3.5)
-            Circle().trim(from: 0, to: p).stroke(Theme.gold, style: StrokeStyle(lineWidth: 3.5, lineCap: .round))
+            Circle().stroke(Theme.strokeHairline, lineWidth: 2)
+            Circle().trim(from: 0, to: p).stroke(Theme.accent, style: StrokeStyle(lineWidth: 2, lineCap: .round))
                 .rotationEffect(.degrees(-90))
                 .animation(reduceMotion ? nil : .easeOut(duration: 0.25), value: p)
         }
         .frame(width: size, height: size)
         .accessibilityHidden(true)
+    }
+}
+
+/// Точечный лидер между названием и значением — как трек-лист на конверте пластинки (Rubis DSDottedLeader).
+struct DottedLeader: View {
+    var body: some View {
+        GeometryReader { g in
+            Path { $0.move(to: CGPoint(x: 0, y: g.size.height / 2)); $0.addLine(to: CGPoint(x: g.size.width, y: g.size.height / 2)) }
+                .stroke(Theme.strokeStrong, style: StrokeStyle(lineWidth: 1, dash: [1, 3]))
+        }
+        .frame(height: 1)
+        .accessibilityHidden(true)
+    }
+}
+
+/// Заголовок группы: прописные 10 pt (Rubis DSSectionHeader).
+struct SectionLabel: View {
+    let title: LocalizedStringKey
+    init(_ title: LocalizedStringKey) { self.title = title }
+    var body: some View {
+        Text(title).font(Theme.Font.label).tracking(0.8).textCase(.uppercase).foregroundStyle(Theme.textMuted)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityAddTraits(.isHeader)
+    }
+}
+
+/// Главное действие — контур золотом, не заливка (Rubis «Play»: заливные кнопки грубые).
+struct OutlineButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(Theme.Font.headline).foregroundStyle(Theme.accent)
+            .padding(.horizontal, 16).padding(.vertical, 8)
+            .overlay(Capsule().strokeBorder(Theme.accent, lineWidth: 1))
+            .contentShape(Capsule())
+            .opacity(configuration.isPressed ? 0.6 : 1)
     }
 }

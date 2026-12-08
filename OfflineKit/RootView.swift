@@ -46,12 +46,19 @@ struct RootView: View {
 
     var body: some View {
         NavigationSplitView {
-            List {
-                row(.overview)
-                Section("Offline Kit") { ForEach([AppSection.myMac, .kit, .downloads, .check]) { row($0) } }
-                Section("Ark") { row(.ark) }
+            // Сайдбар Rubis: свой столбец вместо List — системное выделение красит акцентом под белый текст (D-016).
+            ScrollView {
+                VStack(alignment: .leading, spacing: 0) {
+                    row(.overview).padding(.bottom, 16)
+                    SectionLabel("Offline Kit").padding(.horizontal, 12).padding(.vertical, 4)
+                    ForEach([AppSection.myMac, .kit, .downloads, .check]) { row($0) }
+                    SectionLabel("Ark").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
+                    row(.ark)
+                }
+                .padding(.top, 8)
             }
-            .navigationSplitViewColumnWidth(min: 210, ideal: 220)
+            .background(Theme.bgRaised)
+            .navigationSplitViewColumnWidth(min: 180, ideal: 220, max: 320)
         } detail: {
             let s = selection ?? .overview
             Group {
@@ -65,33 +72,33 @@ struct RootView: View {
                 }
             }
             .navigationSubtitle(s.subtitle)
-            .scrollContentBackground(.hidden)   // D-014: формы на тёплой бумаге, а не на сером
-            .background(Theme.paper)
+            .scrollContentBackground(.hidden)   // формы на фоне экосистемы, а не на сером
+            .background(Theme.bgBase)
         }
-        .tint(Theme.goldText)
+        .tint(Theme.accent)
     }
 
-    /// Свой пункт вместо выделения List: системное красит акцентом под белый текст — на золоте контраст ~2:1 (D-016).
-    /// Клавиатура: ⌘1…⌘6.
+    /// Пункт как в Rubis: золотая нить 2 pt слева, дымка, 28 pt. Клавиатура: ⌘1…⌘6.
     private func row(_ s: AppSection) -> some View {
         let on = (selection ?? .overview) == s
         let n = AppSection.allCases.firstIndex(of: s)! + 1
         return Button { selection = s } label: {
-            Label { Text(s.title).fontWeight(on ? .semibold : .regular).foregroundStyle(Theme.ink) } icon: {
-                Image(systemName: s.symbol).foregroundStyle(on ? Theme.goldText : Theme.inkSecondary)
+            HStack(spacing: 8) {
+                Rectangle().fill(on ? Theme.accent : .clear).frame(width: 2)
+                Image(systemName: s.symbol).font(.system(size: 12))
+                    .foregroundStyle(on ? Theme.accent : Theme.textTertiary).frame(width: 16)
+                    .accessibilityHidden(true)
+                Text(s.title).font(Theme.Font.body).foregroundStyle(on ? Theme.textPrimary : Theme.textSecondary)
+                Spacer()
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.vertical, 5).padding(.horizontal, 8)
-            .background(on ? Theme.selection : .clear, in: RoundedRectangle(cornerRadius: 7))
-            .overlay(alignment: .leading) {
-                if on { Capsule().fill(Theme.goldText).frame(width: 3).padding(.vertical, 6) }
-            }
+            .padding(.trailing, 12)
+            .frame(height: 28)
+            .background(on ? Theme.bgSelected : .clear)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .keyboardShortcut(KeyEquivalent(Character("\(n)")), modifiers: .command)
         .help(s.subtitle)
         .accessibilityAddTraits(on ? [.isSelected] : [])
-        .listRowInsets(EdgeInsets(top: 1, leading: 4, bottom: 1, trailing: 4))
     }
 }

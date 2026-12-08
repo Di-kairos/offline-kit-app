@@ -283,8 +283,8 @@ struct ListsView: View {
                 HStack(spacing: 12) {
                     ArkEmblem(size: 34)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Digital Ark").font(Theme.serif(28)).foregroundStyle(Theme.ink)
-                        Text("What humanity managed to create").font(.callout).foregroundStyle(Theme.inkSecondary)
+                        Text("Digital Ark").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
+                        Text("What humanity managed to create").font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
                     }
                 }
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
@@ -298,7 +298,7 @@ struct ListsView: View {
                 }
                 VStack(alignment: .leading, spacing: 8) {
                     HStack(alignment: .firstTextBaseline) {
-                        section.title.font(Theme.serif(24)).foregroundStyle(Theme.ink)
+                        section.title.font(Theme.Font.title).foregroundStyle(Theme.textPrimary)
                         Spacer()
                         if case .chapter(let c) = section {
                             Menu {
@@ -318,33 +318,32 @@ struct ListsView: View {
                         case .chapter: Text("Your own chapter. Its titles are stored only on this Mac.")
                         }
                     }
-                    .font(.callout).foregroundStyle(Theme.inkSecondary)
+                    .font(.callout).foregroundStyle(Theme.textSecondary)
                     HStack(spacing: 12) {
                         ProgressView(value: Double(haveCount), total: Double(max(visible.count, 1)))
-                            .tint(Theme.gold)
-                        Text("Have \(haveCount) of \(visible.count)").font(.callout.weight(.medium)).monospacedDigit()
-                            .foregroundStyle(Theme.ink).fixedSize()
+                            .tint(Theme.accent)
+                        Text("Have \(haveCount) of \(visible.count)").font(Theme.Font.numeric)
+                            .foregroundStyle(Theme.textMuted).fixedSize()
                     }
                 }
                 LazyVStack(alignment: .leading, spacing: 0) {
                     ForEach(Array(items.enumerated()), id: \.element.id) { n, item in
-                        if n > 0 { Divider().overlay(Theme.hairline).padding(.leading, 64) }
+                        if n > 0 { Rectangle().fill(Theme.strokeHairline).frame(height: 1).padding(.leading, 40) }
                         row(item, number: n + 1, have: have, hidden: hidden)
                     }
                     if items.isEmpty {
                         Text("Nothing here yet. Add a title or your own files.")
-                            .foregroundStyle(Theme.inkSecondary).padding(16)
+                            .foregroundStyle(Theme.textSecondary).padding(16)
                     }
                 }
-                .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
-                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.hairline))
+                .overlay(alignment: .top) { Rectangle().fill(Theme.strokeHairline).frame(height: 1) }
                 HStack(spacing: 10) {
                     Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
                         .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
                     Button("Add Files…") { addFiles(to: section) }
                         .disabled(copying || own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
                         .help("Copy files into the Digital Ark folder on the kit disk")
-                    if copying { ProgressView().controlSize(.small); Text("Copying…").foregroundStyle(Theme.inkSecondary) }
+                    if copying { ProgressView().controlSize(.small); Text("Copying…").foregroundStyle(Theme.textSecondary) }
                     Spacer()
                     if hiddenHere > 0 || showHidden {
                         Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(hiddenHere))")) {
@@ -352,9 +351,9 @@ struct ListsView: View {
                         }
                     }
                 }
-                Divider().overlay(Theme.hairline)
+                Divider().overlay(Theme.strokeHairline)
                 HStack {
-                    Text("The whole Ark on paper or as a table.").foregroundStyle(Theme.inkSecondary)
+                    Text("The whole Ark on paper or as a table.").foregroundStyle(Theme.textSecondary)
                     Spacer()
                     Button("Save as Table…") {
                         file = ExportFile(data: ArkCSV.render(exportSections(own, chapters, hidden), have: have), type: .commaSeparatedText)
@@ -368,7 +367,7 @@ struct ListsView: View {
                 }
                 HStack {
                     Text("Your chapters, titles and checkmarks as a file: move them to another Mac or share them.")
-                        .foregroundStyle(Theme.inkSecondary)
+                        .foregroundStyle(Theme.textSecondary)
                     Spacer()
                     Button("Import Collection…") { importing = true }
                     Button("Export Collection…") {
@@ -377,13 +376,13 @@ struct ListsView: View {
                         exporting = true
                     }
                 }
-                if let note { Text(note).foregroundStyle(Theme.inkSecondary) }
+                if let note { Text(note).foregroundStyle(Theme.textSecondary) }
             }
             .padding(24)
             .frame(maxWidth: 900, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
-        .background(Theme.paper)
+        .background(Theme.bgBase)
         .navigationTitle("Digital Ark")
         .onChange(of: selection) { showHidden = false }
         .sheet(item: $editing) { item in
@@ -435,8 +434,8 @@ struct ListsView: View {
     private func row(_ item: MediaItem, number: Int, have: Set<String>, hidden: Set<String>) -> some View {
         let isHidden = hidden.contains(item.id)
         return HStack(alignment: .firstTextBaseline, spacing: 10) {
-            Text(verbatim: String(format: "%02d", number)).font(.callout).monospacedDigit()
-                .foregroundStyle(Theme.inkSecondary).frame(width: 26, alignment: .trailing)
+            Text(verbatim: String(format: "%02d", number)).font(Theme.Font.numeric)
+                .foregroundStyle(Theme.textMuted).frame(width: 26, alignment: .trailing)
                 .accessibilityHidden(true)
             Toggle(isOn: Binding(get: { have.contains(item.id) }, set: { haveRaw = toggled(item.id, $0, have) })) {
                 VStack(alignment: .leading, spacing: 2) {
@@ -451,18 +450,26 @@ struct ListsView: View {
                     } else {
                         Text(item.title.current)
                     }
-                    if let line = subtitle(item) {
-                        Text(line).font(.callout).foregroundStyle(Theme.inkSecondary)
+                    if let c = item.creator?.current {
+                        Text(c).font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
                     }
                 }
-                .foregroundStyle(isHidden ? Theme.inkSecondary : Theme.ink)
+                .font(Theme.Font.headline)
+                .foregroundStyle(isHidden ? Theme.textSecondary : Theme.textPrimary)
             }
             .toggleStyle(.checkbox)
-            .tint(Theme.goldText)
+            .tint(Theme.accent)
             .disabled(isHidden)
-            Spacer(minLength: 0)
+            .layoutPriority(1)
+            // Трек-лист Rubis: лидер до года — как длительность на конверте пластинки.
+            if let year = item.year {   // без года — без лидера: линия в пустоту только шумит
+                DottedLeader().frame(minWidth: 24)
+                Text(verbatim: String(year)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
+            } else {
+                Spacer(minLength: 0)
+            }
         }
-        .padding(.vertical, 9).padding(.horizontal, 12)
+        .padding(.vertical, 8).padding(.horizontal, 4)
         .contentShape(Rectangle())
         .contextMenu {
             if let file = item.file {
@@ -616,11 +623,6 @@ struct ListsView: View {
         AccessibilityNotification.Announcement(text).post()
     }
 
-    private func subtitle(_ item: MediaItem) -> String? {
-        let parts = [item.creator?.current, item.year.map(String.init)].compactMap { $0 }
-        return parts.isEmpty ? nil : parts.joined(separator: " · ")
-    }
-
     private func lines(_ raw: String) -> Set<String> { Set(raw.split(separator: "\n").map(String.init)) }
 
     /// Набор id с добавленным или убранным id — строкой для AppStorage.
@@ -640,21 +642,21 @@ private struct SectionCard: View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 10) {
                 HStack(alignment: .top) {
-                    Image(systemName: section.symbol).font(.title2).foregroundStyle(Theme.goldText)
+                    Image(systemName: section.symbol).font(.system(size: 16)).foregroundStyle(selected ? Theme.accent : Theme.textTertiary)
                     Spacer()
                     ProgressRing(done: done, total: total)
                 }
-                section.title.font(selected ? .headline.weight(.bold) : .headline).foregroundStyle(Theme.ink).lineLimit(2, reservesSpace: true)
-                Text(verbatim: "\(done) / \(total)").font(.callout).monospacedDigit().foregroundStyle(Theme.inkSecondary)
+                section.title.font(Theme.Font.headline).foregroundStyle(Theme.textPrimary).lineLimit(2, reservesSpace: true)
+                Text(verbatim: "\(done) / \(total)").font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
             }
             .padding(14)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(selected ? Theme.selection : Theme.surface, in: RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.hairline))
+            .background(selected ? Theme.bgSelected : Theme.bgRaised, in: RoundedRectangle(cornerRadius: 6))
+            .overlay(RoundedRectangle(cornerRadius: 6).stroke(Theme.strokeHairline))
             .overlay(alignment: .leading) {   // метка выбора: дымка слабая (1.3:1), черта — самостоятельный признак
-                if selected { Capsule().fill(Theme.goldText).frame(width: 3).padding(.vertical, 18) }
+                if selected { Rectangle().fill(Theme.accent).frame(width: 2) }
             }
-            .contentShape(RoundedRectangle(cornerRadius: 12))
+            .contentShape(RoundedRectangle(cornerRadius: 6))
         }
         .buttonStyle(.plain)
         .accessibilityElement(children: .ignore)
@@ -675,10 +677,10 @@ private struct AddChapterCard: View {
                 Image(systemName: "plus").font(.title2)
                 Text("New Chapter…").font(.headline).multilineTextAlignment(.center)
             }
-            .foregroundStyle(Theme.inkSecondary)
+            .foregroundStyle(Theme.textSecondary)
             .frame(maxWidth: .infinity, minHeight: 104)
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.inkSecondary.opacity(0.5), style: StrokeStyle(lineWidth: 1, dash: [5, 4])))
-            .contentShape(RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 6).stroke(Theme.textSecondary.opacity(0.5), style: StrokeStyle(lineWidth: 1, dash: [5, 4])))
+            .contentShape(RoundedRectangle(cornerRadius: 6))
             .opacity(isEnabled ? 1 : 0.45)
         }
         .buttonStyle(.plain)
