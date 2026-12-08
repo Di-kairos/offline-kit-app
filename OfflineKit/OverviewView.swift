@@ -96,18 +96,30 @@ struct OverviewView: View {
         switch model.plan {
         case .success(let plan)?:
             let inc = plan.archives.filter { $0.status == .included }
-            kit = Step(section: .kit, detail: Text("AI model and \(inc.count) knowledge archives"),
+            kit = Step(section: .kit, detail: model.planHasModel ? Text("AI model and \(inc.count) knowledge archives")
+                                                                     : Text("\(inc.count) knowledge archives"),
                        status: Text(verbatim: formatBytes(inc.reduce(0) { $0 + $1.sizeBytes })), done: true)
         case .failure?: kit = Step(section: .kit, detail: Text("Not enough space"), status: todo, done: false)
         case nil: kit = Step(section: .kit, detail: Text("Loading the catalog…"), status: todo, done: false)
         }
-        let items = model.downloads.items
-        let finished = items.filter { $0.finished != nil }.count
-        let downloads = Step(section: .downloads,
-                             detail: items.isEmpty ? Text("Nothing downloaded yet") : Text("Archives on your disk, checked by SHA-256"),
-                             status: items.isEmpty ? todo : Text(verbatim: "\(finished) / \(items.count)"),
-                             done: !items.isEmpty && finished == items.count)
-        let ready = kiwixOK && phoneOK && (aiOK || !model.planHasModel)
+        // Считаем архивы плана, а не очередь: в очереди может быть меньше, чем в наборе.
+        // Готовый файл засчитываем, только если он на месте (диск подключён, файл не удалён).
+        let wanted = Set(model.archivesToDownload.map(\.id))
+        let finished = Set(model.downloads.items.filter { item in
+            item.finished.map { FileManager.default.fileExists(atPath: $0.path) } ?? false
+        }.map(\.entryID)).intersection(wanted).count
+        let downloads: Step
+        if model.isManual {   // набор для другого компьютера: качают там, шаг здесь не нужен
+            downloads = Step(section: .downloads, detail: Text("Kit for another computer"), status: todo, done: true)
+        } else if case .success? = model.plan, wanted.isEmpty {
+            downloads = Step(section: .downloads, detail: Text("No archives selected"), status: todo, done: true)
+        } else {
+            downloads = Step(section: .downloads,
+                             detail: finished == 0 ? Text("Nothing downloaded yet") : Text("Archives on your disk, checked by SHA-256"),
+                             status: wanted.isEmpty ? todo : Text(verbatim: "\(finished) / \(wanted.count)"),
+                             done: !wanted.isEmpty && finished == wanted.count)
+        }
+        let ready = model.planReady && kiwixOK && phoneOK && (aiOK || !model.planHasModel)
         let check = Step(section: .check, detail: ready ? Text("The kit is ready") : Text("Turn off Wi‑Fi and check the kit"),
                          status: ready ? done : todo, done: ready)
         return [mac, kit, downloads, check]

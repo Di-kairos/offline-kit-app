@@ -72,10 +72,13 @@ final class AppModel {
                                       liveSizes: [:], overrides: overrides))
     }
 
-    /// В плане нет модели (Intel, мало памяти) — пункт про ИИ в проверке не нужен.
+    /// Набор рассчитан (каталог загружен, места хватает) — только тогда проверку можно считать пройденной.
+    var planReady: Bool { if case .success? = plan { true } else { false } }
+
+    /// Модель входит в набор (помещается). Нет модели или не помещается — пункт про ИИ не нужен.
     var planHasModel: Bool {
-        if case .success(let plan)? = plan, case .none = plan.model { return false }
-        return true
+        if case .success(let plan)? = plan, case .model(_, .included, _, _) = plan.model { return true }
+        return false
     }
 
     /// Что качаем по кнопке: все включённые архивы плана (SPEC §8: приложение бесплатное целиком).

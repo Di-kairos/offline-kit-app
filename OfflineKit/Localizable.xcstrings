@@ -87,6 +87,16 @@
         }
       }
     },
+    "%lld knowledge archives": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архівів знань: %lld"
+          }
+        }
+      }
+    },
     "%lld of %lld": {
       "localizations": {
         "en": {
@@ -1249,6 +1259,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Немає доступу до вибраної папки. Виберіть її знову в розділі «Мій Mac»."
+          }
+        }
+      }
+    },
+    "No archives selected": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архіви не вибрано"
           }
         }
       }

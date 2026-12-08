@@ -19,7 +19,7 @@ struct CheckView: View {
                     Toggle("The AI model answers in LM Studio", isOn: $aiOK).toggleStyle(.checkbox)
                 }
                 Toggle("A route builds in Organic Maps on the phone", isOn: $phoneOK).toggleStyle(.checkbox)
-                if kiwixOK && (aiOK || !hasModel) && phoneOK {
+                if model.planReady && kiwixOK && (aiOK || !hasModel) && phoneOK {
                     Label("The kit is ready", systemImage: "checkmark.seal")
                         .font(Theme.Font.headline).foregroundStyle(Theme.accent).padding(.top, 6)
                 }
