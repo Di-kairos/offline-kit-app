@@ -5,12 +5,22 @@ import Security
 import KitCore
 @testable import OfflineKit
 
-/// Тот же `KeysVault`, что у приложения, но своя запись на каждый тест: настоящую карту («map») не трогаем.
-private func testVault() -> KeysVault { KeysVault(account: "test-" + UUID().uuidString) }
+/// Тот же `KeysVault`, что у приложения, но в тестовой службе Keychain и своя запись на каждый тест.
+private func testVault() -> KeysVault { KeysVault(service: KeysVault.testService, account: UUID().uuidString) }
+
+/// Рабочая запись («map» в рабочей службе) как есть: статус и байты — только для сравнения, наружу не выводятся.
+private func productionRecord() -> (OSStatus, Data?) {
+    let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: KeysVault.service,
+                            kSecAttrAccount as String: "map", kSecUseDataProtectionKeychain as String: true,
+                            kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
+    var out: CFTypeRef?
+    let status = SecItemCopyMatching(q as CFDictionary, &out)
+    return (status, out as? Data)
+}
 
 /// Записи с этим account в Keychain, с любым значением синхронизации.
 private func keychainItems(_ vault: KeysVault) -> (OSStatus, [[String: Any]]) {
-    let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: KeysVault.service,
+    let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: vault.service,
                             kSecAttrAccount as String: vault.account, kSecUseDataProtectionKeychain as String: true,
                             kSecAttrSynchronizable as String: kSecAttrSynchronizableAny,
                             kSecReturnAttributes as String: true, kSecMatchLimit as String: kSecMatchLimitAll]
@@ -138,9 +148,16 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
 /// тестовом хосте он указывает на тестовую запись); книга — штатным `ArkState.save` после карты; выходы — штатной
 /// подготовкой (`ArkState`, `PlanMarkdown.summary`) с картой и после её стирания — должны совпасть байт в байт.
 @MainActor @Test func keysMapNeverLeaksIntoArkOutputsOrKitSummary() async throws {
+    // Сначала убедиться, что `.app` смотрит в тестовую службу, и только потом регистрировать стирание.
     let vault = KeysVault.app
-    #expect(vault.account.hasPrefix("test-host-"))   // настоящая карта «map» в тестах не трогается
-    defer { eraseAndCheck(vault) }
+    try #require(KeysVault.isTestHost && vault.service == KeysVault.testService && vault.service != KeysVault.service)
+    let production = productionRecord()
+    defer {
+        eraseAndCheck(vault)
+        let after = productionRecord()
+        let untouched = after.0 == production.0 && after.1 == production.1
+        #expect(untouched, "рабочая запись «Ключів» изменилась")
+    }
     let suite = "keys-test-" + UUID().uuidString
     let defaults = try #require(UserDefaults(suiteName: suite))
     defer { defaults.removePersistentDomain(forName: suite) }
@@ -174,7 +191,8 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     let appDomain = try #require(Bundle.main.bundleIdentifier)
     let appBefore = domain(appDomain)
     try vault.save(map)
-    #expect(domain(appDomain) == appBefore)
+    let domainUnchanged = domain(appDomain) == appBefore   // в отчёт — только Bool, не снимки настроек
+    #expect(domainUnchanged)
     #expect(try vault.load() == map)
 
     // Обычная книга — после карты, штатным путём экрана.

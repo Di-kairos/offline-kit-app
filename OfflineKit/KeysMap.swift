@@ -202,18 +202,24 @@ struct KeysMap: Codable, Equatable {
 /// На новый Mac и в резервные копии с переносом карта не переезжает — для этого бумага.
 /// Приложение — `KeysVault.app`; тесты — тот же код со своей записью, настоящую карту не трогают.
 struct KeysVault {
+    /// Рабочая служба Keychain. Тестовые записи — только в `testService`: с рабочей они физически не пересекаются.
     static let service = "com.dikairos.offlinekit.keys"
-    /// Запись приложения. В тестовом хосте (xcodebuild задаёт `XCTestConfigurationFilePath`) — своя запись процесса:
-    /// тесты идут через `.app` и не касаются настоящей карты «map».
-    static let app = KeysVault(account: ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil
-                               ? "map" : "test-host-" + UUID().uuidString)
+    static let testService = "com.dikairos.offlinekit.keys.tests"
+    /// Процесс — тестовый хост: XCTest загружен или xcodebuild передал конфигурацию теста.
+    static let isTestHost = NSClassFromString("XCTestCase") != nil
+        || ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+        || ProcessInfo.processInfo.environment["XCTestBundlePath"] != nil
+    /// Запись приложения; в тестовом хосте — запись процесса в `testService`, рабочая карта недостижима.
+    static let app = isTestHost ? KeysVault(service: testService, account: "host-" + UUID().uuidString)
+                                : KeysVault(service: service, account: "map")
+    let service: String
     let account: String
 
     struct Failure: Error, Equatable { var status: OSStatus }
 
     private var base: [String: Any] {
         [kSecClass as String: kSecClassGenericPassword,
-         kSecAttrService as String: Self.service,
+         kSecAttrService as String: service,
          kSecAttrAccount as String: account,
          kSecUseDataProtectionKeychain as String: true,
          kSecAttrSynchronizable as String: false]
