@@ -226,6 +226,21 @@
  },
  {
   "creator": {
+   "en": "Louis Jordan and His Tympany Five",
+   "ru": "Louis Jordan and His Tympany Five",
+   "uk": "Луї Джордан і His Tympany Five"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:louis-jordan-anthology",
+  "title": {
+   "en": "Let the Good Times Roll: The Anthology 1938–1953",
+   "ru": "Let the Good Times Roll: The Anthology 1938–1953",
+   "uk": "Let the Good Times Roll: The Anthology 1938–1953"
+  },
+  "year": 1938
+ },
+ {
+  "creator": {
    "en": "Duke Ellington",
    "ru": "Duke Ellington",
    "uk": "Дюк Еллінгтон"
@@ -286,6 +301,21 @@
  },
  {
   "creator": {
+   "en": "Mahalia Jackson",
+   "ru": "Mahalia Jackson",
+   "uk": "Магалія Джексон"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:mahalia-apollo-sessions",
+  "title": {
+   "en": "How I Got Over: The Apollo Sessions 1946–1954",
+   "ru": "How I Got Over: The Apollo Sessions 1946–1954",
+   "uk": "How I Got Over: The Apollo Sessions 1946–1954"
+  },
+  "year": 1946
+ },
+ {
+  "creator": {
    "en": "Édith Piaf",
    "ru": "Эдит Пиаф",
    "uk": "Едіт Піаф"
@@ -296,21 +326,6 @@
    "en": "La Vie en rose",
    "ru": "La Vie en rose",
    "uk": "La Vie en rose"
-  },
-  "year": 1947
- },
- {
-  "creator": {
-   "en": "Mahalia Jackson",
-   "ru": "Mahalia Jackson",
-   "uk": "Махалія Джексон"
-  },
-  "genre": "soul-funk-rnb",
-  "id": "ark:move-on-up",
-  "title": {
-   "en": "Move On Up a Little Higher",
-   "ru": "Move On Up a Little Higher",
-   "uk": "Move On Up a Little Higher"
   },
   "year": 1947
  },
@@ -721,21 +736,6 @@
  },
  {
   "creator": {
-   "en": "Ray Charles",
-   "ru": "Ray Charles",
-   "uk": "Рей Чарльз"
-  },
-  "genre": "soul-funk-rnb",
-  "id": "ark:whatd-i-say",
-  "title": {
-   "en": "What'd I Say",
-   "ru": "What'd I Say",
-   "uk": "What'd I Say"
-  },
-  "year": 1959
- },
- {
-  "creator": {
    "en": "Chuck Berry",
    "ru": "Chuck Berry",
    "uk": "Чак Беррі"
@@ -841,6 +841,21 @@
  },
  {
   "creator": {
+   "en": "Ray Charles",
+   "ru": "Ray Charles",
+   "uk": "Рей Чарлз"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q1936923",
+  "title": {
+   "en": "What'd I Say",
+   "ru": "What'd I Say",
+   "uk": "What'd I Say"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
    "en": "Juan Madera, Wilson Choperena, Colombia",
    "ru": "Juan Madera, Wilson Choperena, Colombia",
    "uk": "Хуан Мадера, Вільсон Чоперена, Колумбія"
@@ -881,6 +896,21 @@
    "en": "Drums of Passion",
    "ru": "Drums of Passion",
    "uk": "Drums of Passion"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Etta James",
+   "ru": "Etta James",
+   "uk": "Етта Джеймс"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q3280688",
+  "title": {
+   "en": "At Last!",
+   "ru": "At Last!",
+   "uk": "At Last!"
   },
   "year": 1960
  },
@@ -931,18 +961,18 @@
  },
  {
   "creator": {
-   "en": "James Brown",
-   "ru": "James Brown",
-   "uk": "Джеймс Браун"
+   "en": "Booker T. & the M.G.'s",
+   "ru": "Booker T. & the M.G.'s",
+   "uk": "Booker T. & the M.G.'s"
   },
   "genre": "soul-funk-rnb",
-  "id": "ark:live-at-the-apollo",
+  "id": "Q754270",
   "title": {
-   "en": "Live at the Apollo",
-   "ru": "Live at the Apollo",
-   "uk": "Live at the Apollo"
+   "en": "Green Onions",
+   "ru": "Green Onions",
+   "uk": "Green Onions"
   },
-  "year": 1963
+  "year": 1962
  },
  {
   "creator": {
@@ -1021,6 +1051,36 @@
  },
  {
   "creator": {
+   "en": "James Brown",
+   "ru": "James Brown",
+   "uk": "Джеймс Браун"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q898420",
+  "title": {
+   "en": "Live at the Apollo",
+   "ru": "Live at the Apollo",
+   "uk": "Live at the Apollo"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Sam Cooke",
+   "ru": "Sam Cooke",
+   "uk": "Сем Кук"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q2745462",
+  "title": {
+   "en": "Night Beat",
+   "ru": "Night Beat",
+   "uk": "Night Beat"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
    "en": "Stan Getz, João Gilberto",
    "ru": "Стэн Гетц, Жуан Жилберту",
    "uk": "Стен Ґетц, Жуан Жілберту"
@@ -1091,6 +1151,21 @@
    "en": "Enta Omri (You Are My Life)",
    "ru": "Enta Omri (You Are My Life)",
    "uk": "Ента Омрі (Ти — моє життя)"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "The Supremes",
+   "ru": "The Supremes",
+   "uk": "The Supremes"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q2947738",
+  "title": {
+   "en": "Where Did Our Love Go",
+   "ru": "Where Did Our Love Go",
+   "uk": "Where Did Our Love Go"
   },
   "year": 1964
  },
@@ -1201,6 +1276,36 @@
  },
  {
   "creator": {
+   "en": "Otis Redding",
+   "ru": "Otis Redding",
+   "uk": "Отіс Реддінг"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q1226956",
+  "title": {
+   "en": "Otis Blue/Otis Redding Sings Soul",
+   "ru": "Otis Blue/Otis Redding Sings Soul",
+   "uk": "Otis Blue/Otis Redding Sings Soul"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Smokey Robinson & the Miracles",
+   "ru": "Smokey Robinson & the Miracles",
+   "uk": "Smokey Robinson & the Miracles"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q2192176",
+  "title": {
+   "en": "Going to a Go-Go",
+   "ru": "Going to a Go-Go",
+   "uk": "Going to a Go-Go"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
    "en": "Krzysztof Komeda",
    "ru": "Krzysztof Komeda",
    "uk": "Кшиштоф Комеда"
@@ -1246,6 +1351,21 @@
  },
  {
   "creator": {
+   "en": "Sam & Dave",
+   "ru": "Sam & Dave",
+   "uk": "Sam & Dave"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q3285101",
+  "title": {
+   "en": "Hold On, I'm Comin'",
+   "ru": "Hold On, I'm Comin'",
+   "uk": "Hold On, I'm Comin'"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
    "en": "The Beatles",
    "ru": "The Beatles",
    "uk": "The Beatles"
@@ -1271,21 +1391,6 @@
    "en": "Are You Experienced",
    "ru": "Are You Experienced",
    "uk": "Are You Experienced"
-  },
-  "year": 1967
- },
- {
-  "creator": {
-   "en": "Aretha Franklin",
-   "ru": "Арета Франклин",
-   "uk": "Арета Франклін"
-  },
-  "genre": "soul-funk-rnb",
-  "id": "ark:respect",
-  "title": {
-   "en": "Respect",
-   "ru": "Respect",
-   "uk": "Respect"
   },
   "year": 1967
  },
@@ -1366,6 +1471,21 @@
  },
  {
   "creator": {
+   "en": "Aretha Franklin",
+   "ru": "Aretha Franklin",
+   "uk": "Арета Франклін"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q595440",
+  "title": {
+   "en": "I Never Loved a Man the Way I Love You",
+   "ru": "I Never Loved a Man the Way I Love You",
+   "uk": "I Never Loved a Man the Way I Love You"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
    "en": "Johnny Cash",
    "ru": "Johnny Cash",
    "uk": "Джонні Кеш"
@@ -1421,6 +1541,21 @@
    "en": "Joikuja",
    "ru": "Joikuja",
    "uk": "Joikuja"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
+   "en": "Northern California State Youth Choir (The Edwin Hawkins Singers)",
+   "ru": "Northern California State Youth Choir (The Edwin Hawkins Singers)",
+   "uk": "Молодіжний хор Північної Каліфорнії (The Edwin Hawkins Singers)"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:let-us-go-into-the-house",
+  "title": {
+   "en": "Let Us Go into the House of the Lord",
+   "ru": "Let Us Go into the House of the Lord",
+   "uk": "Let Us Go into the House of the Lord"
   },
   "year": 1968
  },
@@ -1531,6 +1666,66 @@
  },
  {
   "creator": {
+   "en": "Dusty Springfield",
+   "ru": "Dusty Springfield",
+   "uk": "Дасті Спрингфілд"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q723817",
+  "title": {
+   "en": "Dusty in Memphis",
+   "ru": "Dusty in Memphis",
+   "uk": "Dusty in Memphis"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Isaac Hayes",
+   "ru": "Isaac Hayes",
+   "uk": "Айзек Гейз"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q521823",
+  "title": {
+   "en": "Hot Buttered Soul",
+   "ru": "Hot Buttered Soul",
+   "uk": "Hot Buttered Soul"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "The Temptations",
+   "ru": "The Temptations",
+   "uk": "The Temptations"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q510608",
+  "title": {
+   "en": "Cloud Nine",
+   "ru": "Cloud Nine",
+   "uk": "Cloud Nine"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Roberta Flack",
+   "ru": "Roberta Flack",
+   "uk": "Роберта Флек"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q5453862",
+  "title": {
+   "en": "First Take",
+   "ru": "First Take",
+   "uk": "First Take"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
    "en": "Simon & Garfunkel",
    "ru": "Simon & Garfunkel",
    "uk": "Simon & Garfunkel"
@@ -1591,18 +1786,18 @@
  },
  {
   "creator": {
-   "en": "Marvin Gaye",
-   "ru": "Марвин Гэй",
-   "uk": "Марвін Гей"
+   "en": "Curtis Mayfield",
+   "ru": "Curtis Mayfield",
+   "uk": "Кертіс Мейфілд"
   },
   "genre": "soul-funk-rnb",
-  "id": "Q901648",
+  "id": "Q717750",
   "title": {
-   "en": "What's Going On",
-   "ru": "What's Going On",
-   "uk": "What's Going On"
+   "en": "Curtis",
+   "ru": "Curtis",
+   "uk": "Curtis"
   },
-  "year": 1971
+  "year": 1970
  },
  {
   "creator": {
@@ -1756,6 +1951,81 @@
  },
  {
   "creator": {
+   "en": "Sly & the Family Stone",
+   "ru": "Sly & the Family Stone",
+   "uk": "Sly & the Family Stone"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q258003",
+  "title": {
+   "en": "There's a Riot Goin' On",
+   "ru": "There's a Riot Goin' On",
+   "uk": "There's a Riot Goin' On"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Funkadelic",
+   "ru": "Funkadelic",
+   "uk": "Funkadelic"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q937641",
+  "title": {
+   "en": "Maggot Brain",
+   "ru": "Maggot Brain",
+   "uk": "Maggot Brain"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Bill Withers",
+   "ru": "Bill Withers",
+   "uk": "Білл Візерс"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q6316602",
+  "title": {
+   "en": "Just As I Am",
+   "ru": "Just As I Am",
+   "uk": "Just As I Am"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Gil Scott-Heron",
+   "ru": "Gil Scott-Heron",
+   "uk": "Ґіл Скотт-Герон"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q7191416",
+  "title": {
+   "en": "Pieces of a Man",
+   "ru": "Pieces of a Man",
+   "uk": "Pieces of a Man"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Marvin Gaye",
+   "ru": "Марвин Гэй",
+   "uk": "Марвін Гей"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q901648",
+  "title": {
+   "en": "What's Going On",
+   "ru": "What's Going On",
+   "uk": "What's Going On"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
    "en": "David Bowie",
    "ru": "David Bowie",
    "uk": "Девід Бові"
@@ -1811,6 +2081,66 @@
    "en": "Sofia Rotaru",
    "ru": "Sofia Rotaru",
    "uk": "Софія Ротару"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Al Green",
+   "ru": "Al Green",
+   "uk": "Ел Грін"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q17008085",
+  "title": {
+   "en": "Let's Stay Together",
+   "ru": "Let's Stay Together",
+   "uk": "Let's Stay Together"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Donny Hathaway",
+   "ru": "Donny Hathaway",
+   "uk": "Донні Гетевей"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:donny-hathaway-live",
+  "title": {
+   "en": "Live",
+   "ru": "Live",
+   "uk": "Live"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "The Staple Singers",
+   "ru": "The Staple Singers",
+   "uk": "The Staple Singers"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q4875467",
+  "title": {
+   "en": "Be Altitude: Respect Yourself",
+   "ru": "Be Altitude: Respect Yourself",
+   "uk": "Be Altitude: Respect Yourself"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Cymande",
+   "ru": "Cymande",
+   "uk": "Cymande"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q5199358",
+  "title": {
+   "en": "Cymande",
+   "ru": "Cymande",
+   "uk": "Cymande"
   },
   "year": 1972
  },
@@ -1981,6 +2311,21 @@
  },
  {
   "creator": {
+   "en": "The Meters",
+   "ru": "The Meters",
+   "uk": "The Meters"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q7310577",
+  "title": {
+   "en": "Rejuvenation",
+   "ru": "Rejuvenation",
+   "uk": "Rejuvenation"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
    "en": "Queen",
    "ru": "Queen",
    "uk": "Queen"
@@ -2086,6 +2431,21 @@
  },
  {
   "creator": {
+   "en": "Tim Maia",
+   "ru": "Tim Maia",
+   "uk": "Тім Майя"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:tim-maia-racional",
+  "title": {
+   "en": "Tim Maia Racional, Vol. 1",
+   "ru": "Tim Maia Racional, Vol. 1",
+   "uk": "Tim Maia Racional, Vol. 1"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
    "en": "Fela Kuti & Africa 70",
    "ru": "Фела Кути и Africa 70",
    "uk": "Фела Куті і Africa 70"
@@ -2096,21 +2456,6 @@
    "en": "Zombie",
    "ru": "Zombie",
    "uk": "Zombie"
-  },
-  "year": 1976
- },
- {
-  "creator": {
-   "en": "Stevie Wonder",
-   "ru": "Stevie Wonder",
-   "uk": "Стіві Вандер"
-  },
-  "genre": "soul-funk-rnb",
-  "id": "ark:songs-key-of-life",
-  "title": {
-   "en": "Songs in the Key of Life",
-   "ru": "Songs in the Key of Life",
-   "uk": "Songs in the Key of Life"
   },
   "year": 1976
  },
@@ -2171,6 +2516,36 @@
    "en": "Qariat al-Fingan",
    "ru": "Qariat al-Fingan",
    "uk": "Qariat al-Fingan"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Stevie Wonder",
+   "ru": "Stevie Wonder",
+   "uk": "Стіві Вандер"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q845040",
+  "title": {
+   "en": "Songs in the Key of Life",
+   "ru": "Songs in the Key of Life",
+   "uk": "Songs in the Key of Life"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Cerrone",
+   "ru": "Cerrone",
+   "uk": "Серрон"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:cerrone-love-in-c-minor",
+  "title": {
+   "en": "Love in C Minor",
+   "ru": "Love in C Minor",
+   "uk": "Love in C Minor"
   },
   "year": 1976
  },
@@ -2266,6 +2641,51 @@
  },
  {
   "creator": {
+   "en": "Earth, Wind & Fire",
+   "ru": "Earth, Wind & Fire",
+   "uk": "Earth, Wind & Fire"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:ewf-all-n-all",
+  "title": {
+   "en": "All 'n All",
+   "ru": "All 'n All",
+   "uk": "All 'n All"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Donna Summer",
+   "ru": "Donna Summer",
+   "uk": "Донна Саммер"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q577266",
+  "title": {
+   "en": "I Remember Yesterday",
+   "ru": "I Remember Yesterday",
+   "uk": "I Remember Yesterday"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Banda Black Rio",
+   "ru": "Banda Black Rio",
+   "uk": "Banda Black Rio"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q6761209",
+  "title": {
+   "en": "Maria Fumaça",
+   "ru": "Maria Fumaça",
+   "uk": "Maria Fumaça"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
    "en": "Brian Eno",
    "ru": "Brian Eno",
    "uk": "Браян Іно"
@@ -2306,6 +2726,21 @@
    "en": "Zerkalo dushi",
    "ru": "Zerkalo dushi",
    "uk": "Дзеркало душі"
+  },
+  "year": 1978
+ },
+ {
+  "creator": {
+   "en": "Chic",
+   "ru": "Chic",
+   "uk": "Chic"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q855965",
+  "title": {
+   "en": "C'est Chic",
+   "ru": "C'est Chic",
+   "uk": "C'est Chic"
   },
   "year": 1978
  },
@@ -2401,6 +2836,21 @@
  },
  {
   "creator": {
+   "en": "Luther Vandross",
+   "ru": "Luther Vandross",
+   "uk": "Лютер Вендросс"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q7004315",
+  "title": {
+   "en": "Never Too Much",
+   "ru": "Never Too Much",
+   "uk": "Never Too Much"
+  },
+  "year": 1981
+ },
+ {
+  "creator": {
    "en": "Grandmaster Flash and the Furious Five",
    "ru": "Grandmaster Flash and the Furious Five",
    "uk": "Grandmaster Flash and the Furious Five"
@@ -2426,6 +2876,21 @@
    "en": "Odbrana i poslednji dani",
    "ru": "Odbrana i poslednji dani",
    "uk": "Odbrana i poslednji dani"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Tatsuro Yamashita",
+   "ru": "Tatsuro Yamashita",
+   "uk": "Тацуро Ямасіта"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q11199700",
+  "title": {
+   "en": "For You",
+   "ru": "For You",
+   "uk": "For You"
   },
   "year": 1982
  },
@@ -2501,6 +2966,21 @@
    "en": "Yemenite Songs",
    "ru": "Yemenite Songs",
    "uk": "Yemenite Songs"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Sade",
+   "ru": "Sade",
+   "uk": "Шаде"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q904971",
+  "title": {
+   "en": "Diamond Life",
+   "ru": "Diamond Life",
+   "uk": "Diamond Life"
   },
   "year": 1984
  },
@@ -2621,6 +3101,21 @@
    "en": "The Prisoner's Song",
    "ru": "The Prisoner's Song",
    "uk": "The Prisoner's Song"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Anita Baker",
+   "ru": "Anita Baker",
+   "uk": "Аніта Бейкер"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q846783",
+  "title": {
+   "en": "Rapture",
+   "ru": "Rapture",
+   "uk": "Rapture"
   },
   "year": 1986
  },
@@ -2846,6 +3341,36 @@
    "en": "Like a Prayer",
    "ru": "Like a Prayer",
    "uk": "Like a Prayer"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
+   "en": "Janet Jackson",
+   "ru": "Janet Jackson",
+   "uk": "Джанет Джексон"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q928863",
+  "title": {
+   "en": "Janet Jackson's Rhythm Nation 1814",
+   "ru": "Janet Jackson's Rhythm Nation 1814",
+   "uk": "Janet Jackson's Rhythm Nation 1814"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
+   "en": "Soul II Soul",
+   "ru": "Soul II Soul",
+   "uk": "Soul II Soul"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q751383",
+  "title": {
+   "en": "Club Classics Vol. One",
+   "ru": "Club Classics Vol. One",
+   "uk": "Club Classics Vol. One"
   },
   "year": 1989
  },
@@ -3106,6 +3631,36 @@
  },
  {
   "creator": {
+   "en": "TLC",
+   "ru": "TLC",
+   "uk": "TLC"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q869575",
+  "title": {
+   "en": "CrazySexyCool",
+   "ru": "CrazySexyCool",
+   "uk": "CrazySexyCool"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Mary J. Blige",
+   "ru": "Mary J. Blige",
+   "uk": "Мері Джей Блайдж"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:mary-j-blige-my-life",
+  "title": {
+   "en": "My Life",
+   "ru": "My Life",
+   "uk": "My Life"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
    "en": "Faye Wong",
    "ru": "Faye Wong",
    "uk": "Фей Вонг"
@@ -3161,6 +3716,21 @@
    "en": "Spice",
    "ru": "Spice",
    "uk": "Spice"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Aaliyah",
+   "ru": "Aaliyah",
+   "uk": "Алія"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q938836",
+  "title": {
+   "en": "One in a Million",
+   "ru": "One in a Million",
+   "uk": "One in a Million"
   },
   "year": 1996
  },
@@ -3241,6 +3811,21 @@
  },
  {
   "creator": {
+   "en": "Erykah Badu",
+   "ru": "Erykah Badu",
+   "uk": "Еріка Баду"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q2415000",
+  "title": {
+   "en": "Baduizm",
+   "ru": "Baduizm",
+   "uk": "Baduizm"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
    "en": "Lauryn Hill",
    "ru": "Lauryn Hill",
    "uk": "Лорін Гілл"
@@ -3281,6 +3866,21 @@
    "en": "Ancient Qin Solos (Treasure Edition)",
    "ru": "Ancient Qin Solos (Treasure Edition)",
    "uk": "Ancient Qin Solos (Treasure Edition)"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "D'Angelo",
+   "ru": "D'Angelo",
+   "uk": "D'Angelo"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q2748045",
+  "title": {
+   "en": "Voodoo",
+   "ru": "Voodoo",
+   "uk": "Voodoo"
   },
   "year": 2000
  },
@@ -3436,6 +4036,21 @@
  },
  {
   "creator": {
+   "en": "Amy Winehouse",
+   "ru": "Эми Уайнхаус",
+   "uk": "Емі Вайнгауз"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "Q156670",
+  "title": {
+   "en": "Back to Black",
+   "ru": "Back to Black",
+   "uk": "Back to Black"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
    "en": "Egschiglen",
    "ru": "Egschiglen",
    "uk": "Егшиґлен"
@@ -3493,6 +4108,21 @@
    "uk": "21"
   },
   "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Frank Ocean",
+   "ru": "Frank Ocean",
+   "uk": "Френк Оушен"
+  },
+  "genre": "soul-funk-rnb",
+  "id": "ark:frank-ocean-channel-orange",
+  "title": {
+   "en": "Channel Orange",
+   "ru": "Channel Orange",
+   "uk": "Channel Orange"
+  },
+  "year": 2012
  },
  {
   "creator": {
@@ -3586,8 +4216,23 @@
  },
  {
   "creator": {
+   "en": "BTS",
+   "ru": "BTS",
+   "uk": "BTS"
+  },
+  "genre": "pop",
+  "id": "Q27157287",
+  "title": {
+   "en": "Wings",
+   "ru": "Wings",
+   "uk": "Wings"
+  },
+  "year": 2016
+ },
+ {
+  "creator": {
    "en": "Beyoncé",
-   "ru": "Бейонсе",
+   "ru": "Beyoncé",
    "uk": "Бейонсе"
   },
   "genre": "soul-funk-rnb",
@@ -3601,16 +4246,16 @@
  },
  {
   "creator": {
-   "en": "BTS",
-   "ru": "BTS",
-   "uk": "BTS"
+   "en": "Solange",
+   "ru": "Solange",
+   "uk": "Соланж"
   },
-  "genre": "pop",
-  "id": "Q27157287",
+  "genre": "soul-funk-rnb",
+  "id": "Q27231139",
   "title": {
-   "en": "Wings",
-   "ru": "Wings",
-   "uk": "Wings"
+   "en": "A Seat at the Table",
+   "ru": "A Seat at the Table",
+   "uk": "A Seat at the Table"
   },
   "year": 2016
  }
