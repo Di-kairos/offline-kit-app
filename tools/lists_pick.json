@@ -230,19 +230,6 @@
    "genre": "pop"
   },
   {
-   "id": "ark:maple-leaf-rag",
-   "title": {
-    "en": "Maple Leaf Rag",
-    "uk": "Maple Leaf Rag"
-   },
-   "creator": {
-    "en": "Scott Joplin",
-    "uk": "Скотт Джоплін"
-   },
-   "year": 1899,
-   "genre": "jazz"
-  },
-  {
    "id": "ark:el-condor-pasa",
    "title": {
     "en": "El Cóndor Pasa",
@@ -284,6 +271,32 @@
    "genre": "blues"
   },
   {
+   "id": "ark:armstrong-hot-five-seven",
+   "title": {
+    "en": "The Complete Hot Five and Hot Seven Recordings",
+    "uk": "The Complete Hot Five and Hot Seven Recordings"
+   },
+   "creator": {
+    "en": "Louis Armstrong",
+    "uk": "Луї Армстронг"
+   },
+   "year": 1925,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:morton-birth-of-the-hot",
+   "title": {
+    "en": "Birth of the Hot: The Classic Chicago “Red Hot Peppers” Sessions",
+    "uk": "Birth of the Hot: The Classic Chicago “Red Hot Peppers” Sessions"
+   },
+   "creator": {
+    "en": "Jelly Roll Morton",
+    "uk": "Джеллі Ролл Мортон"
+   },
+   "year": 1926,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:dark-was-the-night",
    "title": {
     "en": "Dark Was the Night, Cold Was the Ground",
@@ -297,21 +310,6 @@
    },
    "year": 1927,
    "genre": "blues"
-  },
-  {
-   "id": "ark:west-end-blues",
-   "title": {
-    "en": "West End Blues",
-    "ru": "West End Blues",
-    "uk": "West End Blues"
-   },
-   "creator": {
-    "en": "Louis Armstrong",
-    "ru": "Луи Армстронг",
-    "uk": "Луї Армстронг"
-   },
-   "year": 1928,
-   "genre": "jazz"
   },
   {
    "id": "ark:carinhoso",
@@ -353,59 +351,55 @@
    "genre": "blues"
   },
   {
-   "id": "ark:minor-swing",
+   "id": "Q581837",
    "title": {
-    "en": "Minor Swing",
-    "uk": "Minor Swing"
+    "en": "The Famous 1938 Carnegie Hall Jazz Concert",
+    "uk": "The Famous 1938 Carnegie Hall Jazz Concert"
    },
    "creator": {
-    "en": "Django Reinhardt, Stéphane Grappelli",
-    "uk": "Джанго Рейнгардт, Стефан Граппеллі"
+    "en": "Benny Goodman",
+    "uk": "Бенні Гудмен"
    },
-   "year": 1937,
+   "year": 1938,
    "genre": "jazz"
   },
   {
-   "id": "ark:strange-fruit",
+   "id": "ark:ellington-never-no-lament",
    "title": {
-    "en": "Strange Fruit",
-    "ru": "Strange Fruit",
-    "uk": "Strange Fruit"
+    "en": "Never No Lament: The Blanton–Webster Band",
+    "uk": "Never No Lament: The Blanton–Webster Band"
    },
    "creator": {
-    "en": "Billie Holiday",
-    "ru": "Билли Холидей",
-    "uk": "Біллі Голідей"
+    "en": "Duke Ellington",
+    "uk": "Дюк Еллінгтон"
    },
-   "year": 1939,
+   "year": 1940,
    "genre": "jazz"
   },
   {
-   "id": "ark:take-the-a-train",
+   "id": "Q15855778",
    "title": {
-    "en": "Take the “A” Train",
-    "ru": "Take the “A” Train",
-    "uk": "Take the “A” Train"
+    "en": "Zodiac Suite",
+    "uk": "Zodiac Suite"
    },
    "creator": {
-    "en": "Duke Ellington Orchestra",
-    "ru": "Оркестр Дюка Эллингтона",
-    "uk": "Оркестр Дюка Еллінгтона"
+    "en": "Mary Lou Williams",
+    "uk": "Мері Лу Вільямс"
    },
-   "year": 1941,
+   "year": 1945,
    "genre": "jazz"
   },
   {
-   "id": "ark:ko-ko",
+   "id": "ark:parker-story",
    "title": {
-    "en": "Ko-Ko",
-    "uk": "Ko-Ko"
+    "en": "The Charlie Parker Story",
+    "uk": "The Charlie Parker Story"
    },
    "creator": {
     "en": "Charlie Parker",
     "uk": "Чарлі Паркер"
    },
-   "year": 1946,
+   "year": 1945,
    "genre": "jazz"
   },
   {
@@ -437,6 +431,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:djangology",
+   "title": {
+    "en": "Djangology",
+    "uk": "Djangology"
+   },
+   "creator": {
+    "en": "Django Reinhardt, Stéphane Grappelli",
+    "uk": "Джанго Рейнарт, Стефан Граппеллі"
+   },
+   "year": 1949,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:this-land",
    "title": {
     "en": "This Land Is Your Land",
@@ -448,6 +455,32 @@
    },
    "year": 1951,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q1763873",
+   "title": {
+    "en": "Chet Baker Sings",
+    "uk": "Chet Baker Sings"
+   },
+   "creator": {
+    "en": "Chet Baker",
+    "uk": "Чет Бейкер"
+   },
+   "year": 1954,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:gillespie-afro",
+   "title": {
+    "en": "Afro",
+    "uk": "Afro"
+   },
+   "creator": {
+    "en": "Dizzy Gillespie",
+    "uk": "Діззі Гіллеспі"
+   },
+   "year": 1954,
+   "genre": "jazz"
   },
   {
    "id": "ark:barco-negro",
@@ -463,6 +496,19 @@
    },
    "year": 1955,
    "genre": "traditional"
+  },
+  {
+   "id": "ark:vaughan-clifford-brown",
+   "title": {
+    "en": "Sarah Vaughan",
+    "uk": "Sarah Vaughan"
+   },
+   "creator": {
+    "en": "Sarah Vaughan",
+    "uk": "Сара Вон"
+   },
+   "year": 1955,
+   "genre": "jazz"
   },
   {
    "id": "ark:three-ragas",
@@ -519,6 +565,32 @@
    "genre": "jazz"
   },
   {
+   "id": "Q1806977",
+   "title": {
+    "en": "Saxophone Colossus",
+    "uk": "Saxophone Colossus"
+   },
+   "creator": {
+    "en": "Sonny Rollins",
+    "uk": "Сонні Роллінз"
+   },
+   "year": 1956,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:holiday-lady-sings-the-blues",
+   "title": {
+    "en": "Lady Sings the Blues",
+    "uk": "Lady Sings the Blues"
+   },
+   "creator": {
+    "en": "Billie Holiday",
+    "uk": "Біллі Голідей"
+   },
+   "year": 1956,
+   "genre": "jazz"
+  },
+  {
    "id": "Q1035513",
    "title": {
     "en": "Here's Little Richard",
@@ -545,6 +617,19 @@
    "genre": "rock"
   },
   {
+   "id": "Q849707",
+   "title": {
+    "en": "Brilliant Corners",
+    "uk": "Brilliant Corners"
+   },
+   "creator": {
+    "en": "Thelonious Monk",
+    "uk": "Телоніус Монк"
+   },
+   "year": 1957,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:volare",
    "title": {
     "en": "Nel blu, dipinto di blu (Volare)",
@@ -556,6 +641,32 @@
    },
    "year": 1958,
    "genre": "pop"
+  },
+  {
+   "id": "Q225173",
+   "title": {
+    "en": "The Atomic Mr. Basie",
+    "uk": "The Atomic Mr. Basie"
+   },
+   "creator": {
+    "en": "Count Basie",
+    "uk": "Каунт Бейсі"
+   },
+   "year": 1958,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q1931410",
+   "title": {
+    "en": "Somethin' Else",
+    "uk": "Somethin' Else"
+   },
+   "creator": {
+    "en": "Cannonball Adderley",
+    "uk": "Кеннонболл Еддерлі"
+   },
+   "year": 1958,
+   "genre": "jazz"
   },
   {
    "id": "Q283221",
@@ -616,6 +727,84 @@
    "genre": "rock"
   },
   {
+   "id": "Q1229728",
+   "title": {
+    "en": "Moanin'",
+    "uk": "Moanin'"
+   },
+   "creator": {
+    "en": "Art Blakey and the Jazz Messengers",
+    "uk": "Арт Блейкі та The Jazz Messengers"
+   },
+   "year": 1959,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q1787154",
+   "title": {
+    "en": "Mingus Ah Um",
+    "uk": "Mingus Ah Um"
+   },
+   "creator": {
+    "en": "Charles Mingus",
+    "uk": "Чарльз Мінгус"
+   },
+   "year": 1959,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q930325",
+   "title": {
+    "en": "The Shape of Jazz to Come",
+    "uk": "The Shape of Jazz to Come"
+   },
+   "creator": {
+    "en": "Ornette Coleman",
+    "uk": "Орнетт Коулман"
+   },
+   "year": 1959,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q1640325",
+   "title": {
+    "en": "Little Girl Blue",
+    "uk": "Little Girl Blue"
+   },
+   "creator": {
+    "en": "Nina Simone",
+    "uk": "Ніна Сімон"
+   },
+   "year": 1959,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q1684500",
+   "title": {
+    "en": "Jazz in Silhouette",
+    "uk": "Jazz in Silhouette"
+   },
+   "creator": {
+    "en": "Sun Ra and His Arkestra",
+    "uk": "Сан Ра та його Arkestra"
+   },
+   "year": 1959,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:brubeck-time-out",
+   "title": {
+    "en": "Time Out",
+    "uk": "Time Out"
+   },
+   "creator": {
+    "en": "Dave Brubeck Quartet",
+    "uk": "Квартет Дейва Брубека"
+   },
+   "year": 1959,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:pollera-colora",
    "title": {
     "en": "La pollera colorá",
@@ -627,6 +816,19 @@
    },
    "year": 1960,
    "genre": "latin"
+  },
+  {
+   "id": "Q841734",
+   "title": {
+    "en": "We Insist!",
+    "uk": "We Insist!"
+   },
+   "creator": {
+    "en": "Max Roach",
+    "uk": "Макс Роуч"
+   },
+   "year": 1960,
+   "genre": "jazz"
   },
   {
    "id": "ark:sukiyaki",
@@ -642,6 +844,19 @@
    "genre": "pop"
   },
   {
+   "id": "ark:evans-village-vanguard",
+   "title": {
+    "en": "Sunday at the Village Vanguard",
+    "uk": "Sunday at the Village Vanguard"
+   },
+   "creator": {
+    "en": "Bill Evans Trio",
+    "uk": "Тріо Білла Еванса"
+   },
+   "year": 1961,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:live-at-the-apollo",
    "title": {
     "en": "Live at the Apollo",
@@ -653,6 +868,19 @@
    },
    "year": 1963,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "ark:peterson-night-train",
+   "title": {
+    "en": "Night Train",
+    "uk": "Night Train"
+   },
+   "creator": {
+    "en": "Oscar Peterson Trio",
+    "uk": "Тріо Оскара Пітерсона"
+   },
+   "year": 1963,
+   "genre": "jazz"
   },
   {
    "id": "ark:enta-omri",
@@ -711,6 +939,19 @@
    "genre": "stage-screen"
   },
   {
+   "id": "Q522174",
+   "title": {
+    "en": "Out to Lunch!",
+    "uk": "Out to Lunch!"
+   },
+   "creator": {
+    "en": "Eric Dolphy",
+    "uk": "Ерік Долфі"
+   },
+   "year": 1964,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:a-love-supreme",
    "title": {
     "en": "A Love Supreme",
@@ -730,6 +971,45 @@
    "genre": "rock"
   },
   {
+   "id": "Q908746",
+   "title": {
+    "en": "Maiden Voyage",
+    "uk": "Maiden Voyage"
+   },
+   "creator": {
+    "en": "Herbie Hancock",
+    "uk": "Гербі Генкок"
+   },
+   "year": 1965,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q2016921",
+   "title": {
+    "en": "Spiritual Unity",
+    "uk": "Spiritual Unity"
+   },
+   "creator": {
+    "en": "Albert Ayler",
+    "uk": "Альберт Айлер"
+   },
+   "year": 1965,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:silver-song-for-my-father",
+   "title": {
+    "en": "Song for My Father",
+    "uk": "Song for My Father"
+   },
+   "creator": {
+    "en": "The Horace Silver Quintet",
+    "uk": "Квінтет Гораса Сільвера"
+   },
+   "year": 1965,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:pet-sounds",
    "title": {
     "en": "Pet Sounds",
@@ -741,6 +1021,19 @@
    },
    "year": 1966,
    "genre": "pop"
+  },
+  {
+   "id": "ark:komeda-astigmatic",
+   "title": {
+    "en": "Astigmatic",
+    "uk": "Astigmatic"
+   },
+   "creator": {
+    "en": "Krzysztof Komeda",
+    "uk": "Кшиштоф Комеда"
+   },
+   "year": 1966,
+   "genre": "jazz"
   },
   {
    "id": "Q169226",
@@ -881,19 +1174,6 @@
    "genre": "rock"
   },
   {
-   "id": "ark:yekermo-sew",
-   "title": {
-    "en": "Yèkèrmo Sèw",
-    "uk": "Yèkèrmo Sèw"
-   },
-   "creator": {
-    "en": "Mulatu Astatke",
-    "uk": "Мулату Астатке"
-   },
-   "year": null,
-   "genre": "jazz"
-  },
-  {
    "id": "Q212799",
    "title": {
     "en": "In the Court of the Crimson King",
@@ -905,6 +1185,19 @@
    },
    "year": 1969,
    "genre": "rock"
+  },
+  {
+   "id": "ark:ethiopiques-4",
+   "title": {
+    "en": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974",
+    "uk": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974"
+   },
+   "creator": {
+    "en": "Mulatu Astatke",
+    "uk": "Мулату Астатке"
+   },
+   "year": 1969,
+   "genre": "jazz"
   },
   {
    "id": "ark:bridge-troubled-water",
@@ -944,6 +1237,19 @@
    },
    "year": 1970,
    "genre": "rock"
+  },
+  {
+   "id": "ark:joplin-piano-rags",
+   "title": {
+    "en": "Piano Rags by Scott Joplin",
+    "uk": "Piano Rags by Scott Joplin"
+   },
+   "creator": {
+    "en": "Joshua Rifkin",
+    "uk": "Джошуа Ріфкін"
+   },
+   "year": 1970,
+   "genre": "jazz"
   },
   {
    "id": "Q901648",
@@ -1030,6 +1336,19 @@
    "genre": "rock"
   },
   {
+   "id": "Q6296378",
+   "title": {
+    "en": "Journey in Satchidananda",
+    "uk": "Journey in Satchidananda"
+   },
+   "creator": {
+    "en": "Alice Coltrane",
+    "uk": "Еліс Колтрейн"
+   },
+   "year": 1971,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:ziggy-stardust",
    "title": {
     "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
@@ -1088,6 +1407,45 @@
    "genre": "latin"
   },
   {
+   "id": "Q1518441",
+   "title": {
+    "en": "Witchi-Tai-To",
+    "uk": "Witchi-Tai-To"
+   },
+   "creator": {
+    "en": "Jan Garbarek–Bobo Stenson Quartet",
+    "uk": "Квартет Яна Ґарбарека та Бобо Стенсона"
+   },
+   "year": 1974,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:ibrahim-mannenberg",
+   "title": {
+    "en": "Mannenberg – ‘Is Where It’s Happening’",
+    "uk": "Mannenberg – ‘Is Where It’s Happening’"
+   },
+   "creator": {
+    "en": "Dollar Brand (Abdullah Ibrahim)",
+    "uk": "Доллар Бренд (Абдулла Ібрагім)"
+   },
+   "year": 1974,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:akiyoshi-kogun",
+   "title": {
+    "en": "Kogun",
+    "uk": "Kogun"
+   },
+   "creator": {
+    "en": "Toshiko Akiyoshi–Lew Tabackin Big Band",
+    "uk": "Біг-бенд Тосіко Акійосі та Лью Табакіна"
+   },
+   "year": 1974,
+   "genre": "jazz"
+  },
+  {
    "id": "Q193477",
    "title": {
     "en": "A Night at the Opera",
@@ -1140,6 +1498,19 @@
    },
    "year": 1975,
    "genre": "rock"
+  },
+  {
+   "id": "Q532850",
+   "title": {
+    "en": "The Köln Concert",
+    "uk": "The Köln Concert"
+   },
+   "creator": {
+    "en": "Keith Jarrett",
+    "uk": "Кіт Джарретт"
+   },
+   "year": 1975,
+   "genre": "jazz"
   },
   {
    "id": "ark:zombie",
@@ -1196,6 +1567,19 @@
    },
    "year": 1976,
    "genre": "rock"
+  },
+  {
+   "id": "Q1754618",
+   "title": {
+    "en": "Bright Size Life",
+    "uk": "Bright Size Life"
+   },
+   "creator": {
+    "en": "Pat Metheny",
+    "uk": "Пат Метені"
+   },
+   "year": 1976,
+   "genre": "jazz"
   },
   {
    "id": "ark:trans-europe-express",
@@ -1265,6 +1649,32 @@
    },
    "year": 1977,
    "genre": "rock"
+  },
+  {
+   "id": "Q786023",
+   "title": {
+    "en": "Heavy Weather",
+    "uk": "Heavy Weather"
+   },
+   "creator": {
+    "en": "Weather Report",
+    "uk": "Weather Report"
+   },
+   "year": 1977,
+   "genre": "jazz"
+  },
+  {
+   "id": "ark:pascoal-slaves-mass",
+   "title": {
+    "en": "Slaves Mass",
+    "uk": "Slaves Mass"
+   },
+   "creator": {
+    "en": "Hermeto Pascoal",
+    "uk": "Ермету Паскоал"
+   },
+   "year": 1977,
+   "genre": "jazz"
   },
   {
    "id": "ark:music-for-airports",
@@ -1416,6 +1826,19 @@
    "genre": "african-popular"
   },
   {
+   "id": "ark:marsalis-black-codes",
+   "title": {
+    "en": "Black Codes (From the Underground)",
+    "uk": "Black Codes (From the Underground)"
+   },
+   "creator": {
+    "en": "Wynton Marsalis",
+    "uk": "Вінтон Марсаліс"
+   },
+   "year": 1985,
+   "genre": "jazz"
+  },
+  {
    "id": "Q853308",
    "title": {
     "en": "The Queen Is Dead",
@@ -1507,6 +1930,19 @@
    "genre": "rock"
   },
   {
+   "id": "ark:necks-sex",
+   "title": {
+    "en": "Sex",
+    "uk": "Sex"
+   },
+   "creator": {
+    "en": "The Necks",
+    "uk": "The Necks"
+   },
+   "year": 1989,
+   "genre": "jazz"
+  },
+  {
    "id": "ark:mustt-mustt",
    "title": {
     "en": "Mustt Mustt",
@@ -1587,6 +2023,19 @@
    },
    "year": 1992,
    "genre": "traditional"
+  },
+  {
+   "id": "ark:wilson-blue-light",
+   "title": {
+    "en": "Blue Light ’til Dawn",
+    "uk": "Blue Light ’til Dawn"
+   },
+   "creator": {
+    "en": "Cassandra Wilson",
+    "uk": "Кассандра Вілсон"
+   },
+   "year": 1993,
+   "genre": "jazz"
   },
   {
    "id": "ark:talking-timbuktu",
@@ -1714,6 +2163,19 @@
    "genre": "rock"
   },
   {
+   "id": "Q2268506",
+   "title": {
+    "en": "Seven Days of Falling",
+    "uk": "Seven Days of Falling"
+   },
+   "creator": {
+    "en": "Esbjörn Svensson Trio",
+    "uk": "Esbjörn Svensson Trio"
+   },
+   "year": 2003,
+   "genre": "jazz"
+  },
+  {
    "id": "Q526196",
    "title": {
     "en": "Funeral",
@@ -1725,6 +2187,19 @@
    },
    "year": 2004,
    "genre": "rock"
+  },
+  {
+   "id": "ark:schneider-concert-garden",
+   "title": {
+    "en": "Concert in the Garden",
+    "uk": "Concert in the Garden"
+   },
+   "creator": {
+    "en": "Maria Schneider Orchestra",
+    "uk": "Оркестр Марії Шнайдер"
+   },
+   "year": 2004,
+   "genre": "jazz"
   },
   {
    "id": "Q155169",
@@ -1768,6 +2243,32 @@
    },
    "year": 2015,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q20648801",
+   "title": {
+    "en": "The Epic",
+    "uk": "The Epic"
+   },
+   "creator": {
+    "en": "Kamasi Washington",
+    "uk": "Камасі Вашингтон"
+   },
+   "year": 2015,
+   "genre": "jazz"
+  },
+  {
+   "id": "Q63927920",
+   "title": {
+    "en": "Mockroot",
+    "uk": "Mockroot"
+   },
+   "creator": {
+    "en": "Tigran Hamasyan",
+    "uk": "Тигран Амасян"
+   },
+   "year": 2015,
+   "genre": "jazz"
   },
   {
    "id": "ark:lemonade",

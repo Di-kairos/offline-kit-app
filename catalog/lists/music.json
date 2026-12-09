@@ -241,21 +241,6 @@
  },
  {
   "creator": {
-   "en": "Scott Joplin",
-   "ru": "Scott Joplin",
-   "uk": "Скотт Джоплін"
-  },
-  "genre": "jazz",
-  "id": "ark:maple-leaf-rag",
-  "title": {
-   "en": "Maple Leaf Rag",
-   "ru": "Maple Leaf Rag",
-   "uk": "Maple Leaf Rag"
-  },
-  "year": 1899
- },
- {
-  "creator": {
    "en": "Daniel Alomía Robles, Peru",
    "ru": "Даниэль Аломия Роблес, Перу",
    "uk": "Даніель Аломія Роблес, Перу"
@@ -301,6 +286,36 @@
  },
  {
   "creator": {
+   "en": "Louis Armstrong",
+   "ru": "Louis Armstrong",
+   "uk": "Луї Армстронг"
+  },
+  "genre": "jazz",
+  "id": "ark:armstrong-hot-five-seven",
+  "title": {
+   "en": "The Complete Hot Five and Hot Seven Recordings",
+   "ru": "The Complete Hot Five and Hot Seven Recordings",
+   "uk": "The Complete Hot Five and Hot Seven Recordings"
+  },
+  "year": 1925
+ },
+ {
+  "creator": {
+   "en": "Jelly Roll Morton",
+   "ru": "Jelly Roll Morton",
+   "uk": "Джеллі Ролл Мортон"
+  },
+  "genre": "jazz",
+  "id": "ark:morton-birth-of-the-hot",
+  "title": {
+   "en": "Birth of the Hot: The Classic Chicago “Red Hot Peppers” Sessions",
+   "ru": "Birth of the Hot: The Classic Chicago “Red Hot Peppers” Sessions",
+   "uk": "Birth of the Hot: The Classic Chicago “Red Hot Peppers” Sessions"
+  },
+  "year": 1926
+ },
+ {
+  "creator": {
    "en": "Blind Willie Johnson",
    "ru": "Блайнд Вилли Джонсон",
    "uk": "Блайнд Віллі Джонсон"
@@ -313,21 +328,6 @@
    "uk": "Dark Was the Night, Cold Was the Ground"
   },
   "year": 1927
- },
- {
-  "creator": {
-   "en": "Louis Armstrong",
-   "ru": "Луи Армстронг",
-   "uk": "Луї Армстронг"
-  },
-  "genre": "jazz",
-  "id": "ark:west-end-blues",
-  "title": {
-   "en": "West End Blues",
-   "ru": "West End Blues",
-   "uk": "West End Blues"
-  },
-  "year": 1928
  },
  {
   "creator": {
@@ -376,48 +376,48 @@
  },
  {
   "creator": {
-   "en": "Django Reinhardt, Stéphane Grappelli",
-   "ru": "Django Reinhardt, Stéphane Grappelli",
-   "uk": "Джанго Рейнгардт, Стефан Граппеллі"
+   "en": "Benny Goodman",
+   "ru": "Benny Goodman",
+   "uk": "Бенні Гудмен"
   },
   "genre": "jazz",
-  "id": "ark:minor-swing",
+  "id": "Q581837",
   "title": {
-   "en": "Minor Swing",
-   "ru": "Minor Swing",
-   "uk": "Minor Swing"
+   "en": "The Famous 1938 Carnegie Hall Jazz Concert",
+   "ru": "The Famous 1938 Carnegie Hall Jazz Concert",
+   "uk": "The Famous 1938 Carnegie Hall Jazz Concert"
   },
-  "year": 1937
+  "year": 1938
  },
  {
   "creator": {
-   "en": "Billie Holiday",
-   "ru": "Билли Холидей",
-   "uk": "Біллі Голідей"
+   "en": "Duke Ellington",
+   "ru": "Duke Ellington",
+   "uk": "Дюк Еллінгтон"
   },
   "genre": "jazz",
-  "id": "ark:strange-fruit",
+  "id": "ark:ellington-never-no-lament",
   "title": {
-   "en": "Strange Fruit",
-   "ru": "Strange Fruit",
-   "uk": "Strange Fruit"
+   "en": "Never No Lament: The Blanton–Webster Band",
+   "ru": "Never No Lament: The Blanton–Webster Band",
+   "uk": "Never No Lament: The Blanton–Webster Band"
   },
-  "year": 1939
+  "year": 1940
  },
  {
   "creator": {
-   "en": "Duke Ellington Orchestra",
-   "ru": "Оркестр Дюка Эллингтона",
-   "uk": "Оркестр Дюка Еллінгтона"
+   "en": "Mary Lou Williams",
+   "ru": "Mary Lou Williams",
+   "uk": "Мері Лу Вільямс"
   },
   "genre": "jazz",
-  "id": "ark:take-the-a-train",
+  "id": "Q15855778",
   "title": {
-   "en": "Take the “A” Train",
-   "ru": "Take the “A” Train",
-   "uk": "Take the “A” Train"
+   "en": "Zodiac Suite",
+   "ru": "Zodiac Suite",
+   "uk": "Zodiac Suite"
   },
-  "year": 1941
+  "year": 1945
  },
  {
   "creator": {
@@ -426,13 +426,13 @@
    "uk": "Чарлі Паркер"
   },
   "genre": "jazz",
-  "id": "ark:ko-ko",
+  "id": "ark:parker-story",
   "title": {
-   "en": "Ko-Ko",
-   "ru": "Ko-Ko",
-   "uk": "Ko-Ko"
+   "en": "The Charlie Parker Story",
+   "ru": "The Charlie Parker Story",
+   "uk": "The Charlie Parker Story"
   },
-  "year": 1946
+  "year": 1945
  },
  {
   "creator": {
@@ -466,6 +466,21 @@
  },
  {
   "creator": {
+   "en": "Django Reinhardt, Stéphane Grappelli",
+   "ru": "Django Reinhardt, Stéphane Grappelli",
+   "uk": "Джанго Рейнарт, Стефан Граппеллі"
+  },
+  "genre": "jazz",
+  "id": "ark:djangology",
+  "title": {
+   "en": "Djangology",
+   "ru": "Djangology",
+   "uk": "Djangology"
+  },
+  "year": 1949
+ },
+ {
+  "creator": {
    "en": "Woody Guthrie",
    "ru": "Woody Guthrie",
    "uk": "Вуді Гатрі"
@@ -481,6 +496,36 @@
  },
  {
   "creator": {
+   "en": "Chet Baker",
+   "ru": "Chet Baker",
+   "uk": "Чет Бейкер"
+  },
+  "genre": "jazz",
+  "id": "Q1763873",
+  "title": {
+   "en": "Chet Baker Sings",
+   "ru": "Chet Baker Sings",
+   "uk": "Chet Baker Sings"
+  },
+  "year": 1954
+ },
+ {
+  "creator": {
+   "en": "Dizzy Gillespie",
+   "ru": "Dizzy Gillespie",
+   "uk": "Діззі Гіллеспі"
+  },
+  "genre": "jazz",
+  "id": "ark:gillespie-afro",
+  "title": {
+   "en": "Afro",
+   "ru": "Afro",
+   "uk": "Afro"
+  },
+  "year": 1954
+ },
+ {
+  "creator": {
    "en": "Amália Rodrigues",
    "ru": "Амалия Родригеш",
    "uk": "Амалія Родріґеш"
@@ -491,6 +536,21 @@
    "en": "Barco Negro",
    "ru": "Barco Negro",
    "uk": "Barco Negro"
+  },
+  "year": 1955
+ },
+ {
+  "creator": {
+   "en": "Sarah Vaughan",
+   "ru": "Sarah Vaughan",
+   "uk": "Сара Вон"
+  },
+  "genre": "jazz",
+  "id": "ark:vaughan-clifford-brown",
+  "title": {
+   "en": "Sarah Vaughan",
+   "ru": "Sarah Vaughan",
+   "uk": "Sarah Vaughan"
   },
   "year": 1955
  },
@@ -556,6 +616,36 @@
  },
  {
   "creator": {
+   "en": "Sonny Rollins",
+   "ru": "Sonny Rollins",
+   "uk": "Сонні Роллінз"
+  },
+  "genre": "jazz",
+  "id": "Q1806977",
+  "title": {
+   "en": "Saxophone Colossus",
+   "ru": "Saxophone Colossus",
+   "uk": "Saxophone Colossus"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
+   "en": "Billie Holiday",
+   "ru": "Billie Holiday",
+   "uk": "Біллі Голідей"
+  },
+  "genre": "jazz",
+  "id": "ark:holiday-lady-sings-the-blues",
+  "title": {
+   "en": "Lady Sings the Blues",
+   "ru": "Lady Sings the Blues",
+   "uk": "Lady Sings the Blues"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
    "en": "Little Richard",
    "ru": "Little Richard",
    "uk": "Літл Річард"
@@ -586,6 +676,21 @@
  },
  {
   "creator": {
+   "en": "Thelonious Monk",
+   "ru": "Thelonious Monk",
+   "uk": "Телоніус Монк"
+  },
+  "genre": "jazz",
+  "id": "Q849707",
+  "title": {
+   "en": "Brilliant Corners",
+   "ru": "Brilliant Corners",
+   "uk": "Brilliant Corners"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
    "en": "Domenico Modugno",
    "ru": "Domenico Modugno",
    "uk": "Доменіко Модуньо"
@@ -596,6 +701,36 @@
    "en": "Nel blu, dipinto di blu (Volare)",
    "ru": "Nel blu, dipinto di blu (Volare)",
    "uk": "Nel blu, dipinto di blu (Volare)"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Count Basie",
+   "ru": "Count Basie",
+   "uk": "Каунт Бейсі"
+  },
+  "genre": "jazz",
+  "id": "Q225173",
+  "title": {
+   "en": "The Atomic Mr. Basie",
+   "ru": "The Atomic Mr. Basie",
+   "uk": "The Atomic Mr. Basie"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Cannonball Adderley",
+   "ru": "Cannonball Adderley",
+   "uk": "Кеннонболл Еддерлі"
+  },
+  "genre": "jazz",
+  "id": "Q1931410",
+  "title": {
+   "en": "Somethin' Else",
+   "ru": "Somethin' Else",
+   "uk": "Somethin' Else"
   },
   "year": 1958
  },
@@ -676,6 +811,96 @@
  },
  {
   "creator": {
+   "en": "Art Blakey and the Jazz Messengers",
+   "ru": "Art Blakey and the Jazz Messengers",
+   "uk": "Арт Блейкі та The Jazz Messengers"
+  },
+  "genre": "jazz",
+  "id": "Q1229728",
+  "title": {
+   "en": "Moanin'",
+   "ru": "Moanin'",
+   "uk": "Moanin'"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Charles Mingus",
+   "ru": "Charles Mingus",
+   "uk": "Чарльз Мінгус"
+  },
+  "genre": "jazz",
+  "id": "Q1787154",
+  "title": {
+   "en": "Mingus Ah Um",
+   "ru": "Mingus Ah Um",
+   "uk": "Mingus Ah Um"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Ornette Coleman",
+   "ru": "Ornette Coleman",
+   "uk": "Орнетт Коулман"
+  },
+  "genre": "jazz",
+  "id": "Q930325",
+  "title": {
+   "en": "The Shape of Jazz to Come",
+   "ru": "The Shape of Jazz to Come",
+   "uk": "The Shape of Jazz to Come"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Nina Simone",
+   "ru": "Nina Simone",
+   "uk": "Ніна Сімон"
+  },
+  "genre": "jazz",
+  "id": "Q1640325",
+  "title": {
+   "en": "Little Girl Blue",
+   "ru": "Little Girl Blue",
+   "uk": "Little Girl Blue"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Sun Ra and His Arkestra",
+   "ru": "Sun Ra and His Arkestra",
+   "uk": "Сан Ра та його Arkestra"
+  },
+  "genre": "jazz",
+  "id": "Q1684500",
+  "title": {
+   "en": "Jazz in Silhouette",
+   "ru": "Jazz in Silhouette",
+   "uk": "Jazz in Silhouette"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Dave Brubeck Quartet",
+   "ru": "Dave Brubeck Quartet",
+   "uk": "Квартет Дейва Брубека"
+  },
+  "genre": "jazz",
+  "id": "ark:brubeck-time-out",
+  "title": {
+   "en": "Time Out",
+   "ru": "Time Out",
+   "uk": "Time Out"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
    "en": "Juan Madera, Wilson Choperena, Colombia",
    "ru": "Juan Madera, Wilson Choperena, Colombia",
    "uk": "Хуан Мадера, Вільсон Чоперена, Колумбія"
@@ -686,6 +911,21 @@
    "en": "La pollera colorá",
    "ru": "La pollera colorá",
    "uk": "La pollera colorá"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Max Roach",
+   "ru": "Max Roach",
+   "uk": "Макс Роуч"
+  },
+  "genre": "jazz",
+  "id": "Q841734",
+  "title": {
+   "en": "We Insist!",
+   "ru": "We Insist!",
+   "uk": "We Insist!"
   },
   "year": 1960
  },
@@ -706,6 +946,21 @@
  },
  {
   "creator": {
+   "en": "Bill Evans Trio",
+   "ru": "Bill Evans Trio",
+   "uk": "Тріо Білла Еванса"
+  },
+  "genre": "jazz",
+  "id": "ark:evans-village-vanguard",
+  "title": {
+   "en": "Sunday at the Village Vanguard",
+   "ru": "Sunday at the Village Vanguard",
+   "uk": "Sunday at the Village Vanguard"
+  },
+  "year": 1961
+ },
+ {
+  "creator": {
    "en": "James Brown",
    "ru": "James Brown",
    "uk": "Джеймс Браун"
@@ -716,6 +971,21 @@
    "en": "Live at the Apollo",
    "ru": "Live at the Apollo",
    "uk": "Live at the Apollo"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Oscar Peterson Trio",
+   "ru": "Oscar Peterson Trio",
+   "uk": "Тріо Оскара Пітерсона"
+  },
+  "genre": "jazz",
+  "id": "ark:peterson-night-train",
+  "title": {
+   "en": "Night Train",
+   "ru": "Night Train",
+   "uk": "Night Train"
   },
   "year": 1963
  },
@@ -781,6 +1051,21 @@
  },
  {
   "creator": {
+   "en": "Eric Dolphy",
+   "ru": "Eric Dolphy",
+   "uk": "Ерік Долфі"
+  },
+  "genre": "jazz",
+  "id": "Q522174",
+  "title": {
+   "en": "Out to Lunch!",
+   "ru": "Out to Lunch!",
+   "uk": "Out to Lunch!"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
    "en": "John Coltrane",
    "ru": "Джон Колтрейн",
    "uk": "Джон Колтрейн"
@@ -811,6 +1096,51 @@
  },
  {
   "creator": {
+   "en": "Herbie Hancock",
+   "ru": "Herbie Hancock",
+   "uk": "Гербі Генкок"
+  },
+  "genre": "jazz",
+  "id": "Q908746",
+  "title": {
+   "en": "Maiden Voyage",
+   "ru": "Maiden Voyage",
+   "uk": "Maiden Voyage"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Albert Ayler",
+   "ru": "Albert Ayler",
+   "uk": "Альберт Айлер"
+  },
+  "genre": "jazz",
+  "id": "Q2016921",
+  "title": {
+   "en": "Spiritual Unity",
+   "ru": "Spiritual Unity",
+   "uk": "Spiritual Unity"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "The Horace Silver Quintet",
+   "ru": "The Horace Silver Quintet",
+   "uk": "Квінтет Гораса Сільвера"
+  },
+  "genre": "jazz",
+  "id": "ark:silver-song-for-my-father",
+  "title": {
+   "en": "Song for My Father",
+   "ru": "Song for My Father",
+   "uk": "Song for My Father"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
    "en": "The Beach Boys",
    "ru": "The Beach Boys",
    "uk": "The Beach Boys"
@@ -821,6 +1151,21 @@
    "en": "Pet Sounds",
    "ru": "Pet Sounds",
    "uk": "Pet Sounds"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "Krzysztof Komeda",
+   "ru": "Krzysztof Komeda",
+   "uk": "Кшиштоф Комеда"
+  },
+  "genre": "jazz",
+  "id": "ark:komeda-astigmatic",
+  "title": {
+   "en": "Astigmatic",
+   "ru": "Astigmatic",
+   "uk": "Astigmatic"
   },
   "year": 1966
  },
@@ -991,21 +1336,6 @@
  },
  {
   "creator": {
-   "en": "Mulatu Astatke",
-   "ru": "Mulatu Astatke",
-   "uk": "Мулату Астатке"
-  },
-  "genre": "jazz",
-  "id": "ark:yekermo-sew",
-  "title": {
-   "en": "Yèkèrmo Sèw",
-   "ru": "Yèkèrmo Sèw",
-   "uk": "Yèkèrmo Sèw"
-  },
-  "year": null
- },
- {
-  "creator": {
    "en": "King Crimson",
    "ru": "King Crimson",
    "uk": "King Crimson"
@@ -1016,6 +1346,21 @@
    "en": "In the Court of the Crimson King",
    "ru": "In the Court of the Crimson King",
    "uk": "In the Court of the Crimson King"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Mulatu Astatke",
+   "ru": "Mulatu Astatke",
+   "uk": "Мулату Астатке"
+  },
+  "genre": "jazz",
+  "id": "ark:ethiopiques-4",
+  "title": {
+   "en": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974",
+   "ru": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974",
+   "uk": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974"
   },
   "year": 1969
  },
@@ -1061,6 +1406,21 @@
    "en": "Cosmo's Factory",
    "ru": "Cosmo's Factory",
    "uk": "Cosmo's Factory"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Joshua Rifkin",
+   "ru": "Joshua Rifkin",
+   "uk": "Джошуа Ріфкін"
+  },
+  "genre": "jazz",
+  "id": "ark:joplin-piano-rags",
+  "title": {
+   "en": "Piano Rags by Scott Joplin",
+   "ru": "Piano Rags by Scott Joplin",
+   "uk": "Piano Rags by Scott Joplin"
   },
   "year": 1970
  },
@@ -1156,6 +1516,21 @@
  },
  {
   "creator": {
+   "en": "Alice Coltrane",
+   "ru": "Alice Coltrane",
+   "uk": "Еліс Колтрейн"
+  },
+  "genre": "jazz",
+  "id": "Q6296378",
+  "title": {
+   "en": "Journey in Satchidananda",
+   "ru": "Journey in Satchidananda",
+   "uk": "Journey in Satchidananda"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
    "en": "David Bowie",
    "ru": "David Bowie",
    "uk": "Девід Бові"
@@ -1231,6 +1606,51 @@
  },
  {
   "creator": {
+   "en": "Jan Garbarek–Bobo Stenson Quartet",
+   "ru": "Jan Garbarek–Bobo Stenson Quartet",
+   "uk": "Квартет Яна Ґарбарека та Бобо Стенсона"
+  },
+  "genre": "jazz",
+  "id": "Q1518441",
+  "title": {
+   "en": "Witchi-Tai-To",
+   "ru": "Witchi-Tai-To",
+   "uk": "Witchi-Tai-To"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Dollar Brand (Abdullah Ibrahim)",
+   "ru": "Dollar Brand (Abdullah Ibrahim)",
+   "uk": "Доллар Бренд (Абдулла Ібрагім)"
+  },
+  "genre": "jazz",
+  "id": "ark:ibrahim-mannenberg",
+  "title": {
+   "en": "Mannenberg – ‘Is Where It’s Happening’",
+   "ru": "Mannenberg – ‘Is Where It’s Happening’",
+   "uk": "Mannenberg – ‘Is Where It’s Happening’"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Toshiko Akiyoshi–Lew Tabackin Big Band",
+   "ru": "Toshiko Akiyoshi–Lew Tabackin Big Band",
+   "uk": "Біг-бенд Тосіко Акійосі та Лью Табакіна"
+  },
+  "genre": "jazz",
+  "id": "ark:akiyoshi-kogun",
+  "title": {
+   "en": "Kogun",
+   "ru": "Kogun",
+   "uk": "Kogun"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
    "en": "Queen",
    "ru": "Queen",
    "uk": "Queen"
@@ -1291,6 +1711,21 @@
  },
  {
   "creator": {
+   "en": "Keith Jarrett",
+   "ru": "Keith Jarrett",
+   "uk": "Кіт Джарретт"
+  },
+  "genre": "jazz",
+  "id": "Q532850",
+  "title": {
+   "en": "The Köln Concert",
+   "ru": "The Köln Concert",
+   "uk": "The Köln Concert"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
    "en": "Fela Kuti & Africa 70",
    "ru": "Фела Кути и Africa 70",
    "uk": "Фела Куті і Africa 70"
@@ -1346,6 +1781,21 @@
    "en": "Ramones",
    "ru": "Ramones",
    "uk": "Ramones"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Pat Metheny",
+   "ru": "Pat Metheny",
+   "uk": "Пат Метені"
+  },
+  "genre": "jazz",
+  "id": "Q1754618",
+  "title": {
+   "en": "Bright Size Life",
+   "ru": "Bright Size Life",
+   "uk": "Bright Size Life"
   },
   "year": 1976
  },
@@ -1421,6 +1871,36 @@
    "en": "Never Mind the Bollocks, Here's the Sex Pistols",
    "ru": "Never Mind the Bollocks, Here’s the Sex Pistols",
    "uk": "Never Mind the Bollocks, Here's the Sex Pistols"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Weather Report",
+   "ru": "Weather Report",
+   "uk": "Weather Report"
+  },
+  "genre": "jazz",
+  "id": "Q786023",
+  "title": {
+   "en": "Heavy Weather",
+   "ru": "Heavy Weather",
+   "uk": "Heavy Weather"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Hermeto Pascoal",
+   "ru": "Hermeto Pascoal",
+   "uk": "Ермету Паскоал"
+  },
+  "genre": "jazz",
+  "id": "ark:pascoal-slaves-mass",
+  "title": {
+   "en": "Slaves Mass",
+   "ru": "Slaves Mass",
+   "uk": "Slaves Mass"
   },
   "year": 1977
  },
@@ -1606,6 +2086,21 @@
  },
  {
   "creator": {
+   "en": "Wynton Marsalis",
+   "ru": "Wynton Marsalis",
+   "uk": "Вінтон Марсаліс"
+  },
+  "genre": "jazz",
+  "id": "ark:marsalis-black-codes",
+  "title": {
+   "en": "Black Codes (From the Underground)",
+   "ru": "Black Codes (From the Underground)",
+   "uk": "Black Codes (From the Underground)"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
    "en": "The Smiths",
    "ru": "The Smiths",
    "uk": "The Smiths"
@@ -1711,6 +2206,21 @@
  },
  {
   "creator": {
+   "en": "The Necks",
+   "ru": "The Necks",
+   "uk": "The Necks"
+  },
+  "genre": "jazz",
+  "id": "ark:necks-sex",
+  "title": {
+   "en": "Sex",
+   "ru": "Sex",
+   "uk": "Sex"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
    "en": "Nusrat Fateh Ali Khan",
    "ru": "Нусрат Фатех Али Хан",
    "uk": "Нусрат Фатех Алі Хан"
@@ -1798,6 +2308,21 @@
    "uk": "Sodade"
   },
   "year": 1992
+ },
+ {
+  "creator": {
+   "en": "Cassandra Wilson",
+   "ru": "Cassandra Wilson",
+   "uk": "Кассандра Вілсон"
+  },
+  "genre": "jazz",
+  "id": "ark:wilson-blue-light",
+  "title": {
+   "en": "Blue Light ’til Dawn",
+   "ru": "Blue Light ’til Dawn",
+   "uk": "Blue Light ’til Dawn"
+  },
+  "year": 1993
  },
  {
   "creator": {
@@ -1936,6 +2461,21 @@
  },
  {
   "creator": {
+   "en": "Esbjörn Svensson Trio",
+   "ru": "Esbjörn Svensson Trio",
+   "uk": "Esbjörn Svensson Trio"
+  },
+  "genre": "jazz",
+  "id": "Q2268506",
+  "title": {
+   "en": "Seven Days of Falling",
+   "ru": "Seven Days of Falling",
+   "uk": "Seven Days of Falling"
+  },
+  "year": 2003
+ },
+ {
+  "creator": {
    "en": "Arcade Fire",
    "ru": "Arcade Fire",
    "uk": "Arcade Fire"
@@ -1946,6 +2486,21 @@
    "en": "Funeral",
    "ru": "Funeral",
    "uk": "Funeral"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Maria Schneider Orchestra",
+   "ru": "Maria Schneider Orchestra",
+   "uk": "Оркестр Марії Шнайдер"
+  },
+  "genre": "jazz",
+  "id": "ark:schneider-concert-garden",
+  "title": {
+   "en": "Concert in the Garden",
+   "ru": "Concert in the Garden",
+   "uk": "Concert in the Garden"
   },
   "year": 2004
  },
@@ -1991,6 +2546,36 @@
    "en": "To Pimp a Butterfly",
    "ru": "To Pimp a Butterfly",
    "uk": "To Pimp a Butterfly"
+  },
+  "year": 2015
+ },
+ {
+  "creator": {
+   "en": "Kamasi Washington",
+   "ru": "Kamasi Washington",
+   "uk": "Камасі Вашингтон"
+  },
+  "genre": "jazz",
+  "id": "Q20648801",
+  "title": {
+   "en": "The Epic",
+   "ru": "The Epic",
+   "uk": "The Epic"
+  },
+  "year": 2015
+ },
+ {
+  "creator": {
+   "en": "Tigran Hamasyan",
+   "ru": "Tigran Hamasyan",
+   "uk": "Тигран Амасян"
+  },
+  "genre": "jazz",
+  "id": "Q63927920",
+  "title": {
+   "en": "Mockroot",
+   "ru": "Mockroot",
+   "uk": "Mockroot"
   },
   "year": 2015
  },
