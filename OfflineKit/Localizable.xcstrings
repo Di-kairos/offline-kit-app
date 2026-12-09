@@ -153,6 +153,16 @@
         }
       }
     },
+    "A check is reset when you change where it's kept or the checkboxes above.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Позначка перевірки скидається, якщо змінити місце або прапорці вище."
+          }
+        }
+      }
+    },
     "A different file named %@ is already in the folder. Move it away and try again.": {
       "localizations": {
         "uk": {
@@ -169,6 +179,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "По сто творів у кожному розділі"
+          }
+        }
+      }
+    },
+    "A map of what you can't lose and can't replace after a leak — without the secrets themselves. For your family: what exists and where it is.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карта того, що не можна втратити й не можна змінити після витоку, — без самих секретів. Для рідних: що існує і де лежить."
           }
         }
       }
@@ -233,12 +253,42 @@
         }
       }
     },
+    "About the map": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Про карту"
+          }
+        }
+      }
+    },
+    "Accounts": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Облікові записи"
+          }
+        }
+      }
+    },
     "Add": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Додати"
+          }
+        }
+      }
+    },
+    "Add Entry…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додати запис…"
           }
         }
       }
@@ -375,6 +425,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ковчег"
+          }
+        }
+      }
+    },
+    "Ask “where?”, not what the secret is: for example, “Where is the spare key to the cottage?”": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Питайте «де?», а не що за секрет: наприклад, «Де запасний ключ від дачі?»"
           }
         }
       }
@@ -559,6 +619,16 @@
         }
       }
     },
+    "Copies you've already printed stay as they are. To keep the entry but not see it, use Hide.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уже надруковані копії залишаться як є. Щоб зберегти запис, але не бачити його, натисніть «Сховати»."
+          }
+        }
+      }
+    },
     "Copy Link": {
       "localizations": {
         "uk": {
@@ -629,6 +699,16 @@
         }
       }
     },
+    "Couldn't read the map from the Keychain. Nothing was changed.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося прочитати карту зі Зв’язки ключів. Нічого не змінено."
+          }
+        }
+      }
+    },
     "Couldn't read this Mac's specs. Enter them below.": {
       "localizations": {
         "uk": {
@@ -645,6 +725,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Не вдалося прочитати цей диск. Виберіть іншу папку."
+          }
+        }
+      }
+    },
+    "Couldn't save the change to the Keychain. Try again.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося зберегти зміну у Зв’язці ключів. Спробуйте ще раз."
           }
         }
       }
@@ -709,12 +799,42 @@
         }
       }
     },
+    "Delete Entry": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити запис"
+          }
+        }
+      }
+    },
+    "Delete Entry…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити запис…"
+          }
+        }
+      }
+    },
     "Delete the chapter “%@”?": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Видалити розділ «%@»?"
+          }
+        }
+      }
+    },
+    "Delete this entry?": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити запис?"
           }
         }
       }
@@ -745,6 +865,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Чим відтворити і від чого живити:"
+          }
+        }
+      }
+    },
+    "Devices": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пристрої"
           }
         }
       }
@@ -795,6 +925,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Диск для набору: %@, вільно %@"
+          }
+        }
+      }
+    },
+    "Documents": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Документи"
           }
         }
       }
@@ -965,12 +1105,32 @@
         }
       }
     },
+    "For Family": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для рідних"
+          }
+        }
+      }
+    },
     "For example: Family Archive, Home Videos.": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Наприклад: «Сімейний архів», «Домашнє відео»."
+          }
+        }
+      }
+    },
+    "For example: “paper in the safe at home”, “Vault on the Ark disk”, “instructions with a trusted person”.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Наприклад: «папір у сейфі вдома», «Vault на диску Ark», «інструкція у довіреної особи»."
           }
         }
       }
@@ -1011,12 +1171,42 @@
         }
       }
     },
+    "Health": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Здоров'я"
+          }
+        }
+      }
+    },
     "Hide": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Сховати"
+          }
+        }
+      }
+    },
+    "Hide Map": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сховати карту"
+          }
+        }
+      }
+    },
+    "Hide keeps the entry. Deleting doesn't recall copies you've already printed.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Сховати» залишає запис. Видалення не відкликає вже надруковані копії."
           }
         }
       }
@@ -1041,12 +1231,42 @@
         }
       }
     },
+    "How to make an encrypted vault": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Як зробити зашифрований сейф"
+          }
+        }
+      }
+    },
     "Import Collection…": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Імпорт колекції…"
+          }
+        }
+      }
+    },
+    "In an encrypted vault": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У зашифрованому сейфі"
+          }
+        }
+      }
+    },
+    "In place": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Є"
           }
         }
       }
@@ -1107,6 +1327,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Де зберігається:"
+          }
+        }
+      }
+    },
+    "Keys": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ключі"
           }
         }
       }
@@ -1287,6 +1517,16 @@
         }
       }
     },
+    "Money": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гроші"
+          }
+        }
+      }
+    },
     "Music, films and books worth keeping": {
       "localizations": {
         "uk": {
@@ -1323,6 +1563,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Новий розділ…"
+          }
+        }
+      }
+    },
+    "New entry": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новий запис"
           }
         }
       }
@@ -1517,6 +1767,16 @@
         }
       }
     },
+    "Only say where it's kept, for example “in the blue folder at home”. Don't enter passwords, codes, recovery phrases, document numbers or contact details.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Укажіть лише місце зберігання, наприклад “у синій теці вдома”. Не вписуйте паролі, коди, фрази відновлення, номери документів чи контактні дані."
+          }
+        }
+      }
+    },
     "Open": {
       "localizations": {
         "uk": {
@@ -1657,6 +1917,16 @@
         }
       }
     },
+    "Practise on a separate training set. Never gather the real shares for a check.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тренуйтеся на окремому навчальному наборі. Справжні частки для перевірки не збирайте."
+          }
+        }
+      }
+    },
     "Privacy here isn't a setting. It's how the app is made. It never sends your Mac's hardware details. No accounts, no analytics, no telemetry. It goes online only to check the catalogs and download the archives you choose; links open only when you click them.": {
       "localizations": {
         "uk": {
@@ -1693,6 +1963,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Читайте в застосунку «Книги»."
+          }
+        }
+      }
+    },
+    "Recovery drill": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навчальне відновлення"
+          }
+        }
+      }
+    },
+    "Recovery tested on training shares": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відновлення перевірено на навчальних частках"
           }
         }
       }
@@ -1797,6 +2087,16 @@
         }
       }
     },
+    "Show Map": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати карту"
+          }
+        }
+      }
+    },
     "Show in Finder": {
       "localizations": {
         "uk": {
@@ -1833,6 +2133,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Місце під набір"
+          }
+        }
+      }
+    },
+    "Split into shares": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розділено на частки"
           }
         }
       }
@@ -1889,6 +2199,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Модель ШІ відповідає в LM Studio"
+          }
+        }
+      }
+    },
+    "The app doesn't sync the map. It won't move to a new Mac — paper is for that.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Застосунок не синхронізує карту. На новий Mac вона не переїде — для цього папір."
           }
         }
       }
@@ -1993,6 +2313,16 @@
         }
       }
     },
+    "The map opens after Touch ID or your Mac password and closes when you leave this section or lock the Mac. Anyone who knows this Mac account's password can see it.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карта відкривається після Touch ID або пароля Mac і закривається, коли ви йдете з розділу або блокуєте Mac. Хто знає пароль облікового запису цього Mac, карту побачить."
+          }
+        }
+      }
+    },
     "The smallest kit needs %@, and %@ is set aside. Give it more space on This Mac or choose another disk.": {
       "localizations": {
         "en": {
@@ -2005,6 +2335,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Найменшому набору потрібно %1$@, а відведено %2$@. Додайте місця в розділі «Мій Mac» або виберіть інший диск."
+          }
+        }
+      }
+    },
+    "The vault opens without the network": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сейф відкривається без мережі"
           }
         }
       }
@@ -2099,6 +2439,16 @@
         }
       }
     },
+    "Touch ID or your Mac password": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touch ID або пароль Mac"
+          }
+        }
+      }
+    },
     "Traditions, songs and recordings from every continent.": {
       "localizations": {
         "uk": {
@@ -2125,6 +2475,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Вимкніть Wi‑Fi і перевірте набір"
+          }
+        }
+      }
+    },
+    "Unhide": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати"
           }
         }
       }
@@ -2185,6 +2545,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Склад набору текстовим файлом: модель, архіви, посилання."
+          }
+        }
+      }
+    },
+    "Where": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Де"
+          }
+        }
+      }
+    },
+    "Where is …?": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Де …?"
+          }
+        }
+      }
+    },
+    "Where the things you can't lose are kept": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Де лежить те, що не можна втратити"
           }
         }
       }
@@ -2355,6 +2745,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "поки ні — позначте вручну пізніше"
+          }
+        }
+      }
+    },
+    "show the map of where your keys are kept": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "показати карту, де лежать ваші ключі"
           }
         }
       }

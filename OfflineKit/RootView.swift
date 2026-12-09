@@ -1,8 +1,8 @@
-// Одно окно, слева разделы, справа содержимое (SPEC §3). Меню — D-016: «Огляд», группа «Офлайн-набір», группа «Ковчег», группа «Про застосунок».
+// Одно окно, слева разделы, справа содержимое (SPEC §3). Меню — D-016: «Огляд», группа «Офлайн-набір», группа «Ковчег» («Цифровий ковчег», «Ключі»), группа «Про застосунок».
 import SwiftUI
 
 enum AppSection: String, CaseIterable, Identifiable {
-    case overview, myMac, kit, downloads, check, ark, manifesto
+    case overview, myMac, kit, downloads, check, ark, keys, manifesto
     var id: Self { self }
 
     var title: LocalizedStringKey {
@@ -13,6 +13,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .downloads: "Downloads"
         case .check: "Offline Check"
         case .ark: "Digital Ark"
+        case .keys: "Keys"
         case .manifesto: "Manifesto"
         }
     }
@@ -26,6 +27,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .downloads: "Kiwix knowledge archives from your kit"
         case .check: "Make sure everything works without the internet"
         case .ark: "Culture worth keeping, and your own chapters"
+        case .keys: "Where the things you can't lose are kept"
         case .manifesto: "Why the kit stays on your disk"
         }
     }
@@ -38,6 +40,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .downloads: "arrow.down.circle"
         case .check: "wifi.slash"
         case .ark: "books.vertical"
+        case .keys: "key"
         case .manifesto: "text.quote"
         }
     }
@@ -57,6 +60,7 @@ struct RootView: View {
                     ForEach([AppSection.myMac, .kit, .downloads, .check]) { row($0) }
                     SectionLabel("Ark").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
                     row(.ark)
+                    row(.keys)
                     SectionLabel("About the App").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
                     row(.manifesto)
                 }
@@ -74,6 +78,7 @@ struct RootView: View {
                 case .downloads: DownloadsView(selection: $selection)
                 case .check: CheckView()
                 case .ark: ListsView()
+                case .keys: KeysView()
                 case .manifesto: ManifestView()
                 }
             }
@@ -84,7 +89,7 @@ struct RootView: View {
         .tint(Theme.accent)
     }
 
-    /// Пункт как в Rubis: золотая нить 2 pt слева, дымка, 28 pt. Клавиатура: ⌘1…⌘7.
+    /// Пункт как в Rubis: золотая нить 2 pt слева, дымка, 28 pt. Клавиатура: ⌘1…⌘8.
     private func row(_ s: AppSection) -> some View {
         let on = (selection ?? .overview) == s
         let n = AppSection.allCases.firstIndex(of: s)! + 1

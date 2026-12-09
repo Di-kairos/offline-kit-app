@@ -1,0 +1,249 @@
+// «Ключі» (D-020, ark-hub D-003): раздел ковчега — карта, где лежит то, что нельзя потерять, без самих секретов.
+// Открывается свёрнутым; показ — после Touch ID или пароля Mac (LocalAuthentication); закрывается при уходе из раздела,
+// сне, блокировке экрана и смене пользователя. Карта в памяти — только пока раздел открыт.
+import AppKit
+import LocalAuthentication
+import SwiftUI
+
+extension KeysGroup {
+    var title: LocalizedStringKey {
+        switch self {
+        case .family: "For Family"
+        case .accounts: "Accounts"
+        case .devices: "Devices"
+        case .money: "Money"
+        case .documents: "Documents"
+        case .health: "Health"
+        }
+    }
+}
+
+extension Links {
+    /// GUIDE Paranoid Tools: фиксированные адреса, без данных строки. Открываются только по нажатию.
+    static let paranoidVault = URL(string: "https://github.com/Di-kairos/paranoid-tools/blob/main/GUIDE.md#1-securetrash--wipe-files-and-the-encrypted-vault")!
+    /// ASSUMPTION: отдельного раздела Recovery Drill в GUIDE нет — ведём на seedsplit (разделение и сборка частей).
+    static let paranoidDrill = URL(string: "https://github.com/Di-kairos/paranoid-tools/blob/main/GUIDE.md#5-seedsplit--split-a-secret-into-shares-shamirs-scheme")!
+}
+
+/// Состояние раздела: карта в памяти только после проверки владельца и до первой причины закрыться.
+@MainActor @Observable
+final class KeysModel {
+    /// nil — раздел закрыт (или карту не удалось прочитать).
+    private(set) var map: KeysMap?
+    private(set) var failure: String?
+    private(set) var unlocking = false
+    let vault: KeysVault
+    @ObservationIgnored private let authenticate: @MainActor (String) async -> Bool
+    /// Растёт при каждом закрытии: закрытие во время проверки владельца отменяет показ.
+    @ObservationIgnored private var locks = 0
+    @ObservationIgnored nonisolated(unsafe) private var tokens: [(NotificationCenter, NSObjectProtocol)] = []
+
+    /// Когда карта закрывается сама: сон, сон экрана, блокировка экрана, смена пользователя.
+    static var lockNotifications: [(NotificationCenter, Notification.Name)] {
+        let ws = NSWorkspace.shared.notificationCenter
+        return [(ws, NSWorkspace.willSleepNotification), (ws, NSWorkspace.screensDidSleepNotification),
+                (ws, NSWorkspace.sessionDidResignActiveNotification),
+                (DistributedNotificationCenter.default(), Notification.Name("com.apple.screenIsLocked"))]
+    }
+
+    init(vault: KeysVault = .app, authenticate: @escaping @MainActor (String) async -> Bool = KeysModel.deviceOwner) {
+        self.vault = vault
+        self.authenticate = authenticate
+        for (center, name) in Self.lockNotifications {
+            let token = center.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
+                MainActor.assumeIsolated { self?.lock() }
+            }
+            tokens.append((center, token))
+        }
+    }
+
+    deinit { for (center, token) in tokens { center.removeObserver(token) } }
+
+    /// Touch ID или пароль учётной записи Mac.
+    static func deviceOwner(_ reason: String) async -> Bool {
+        (try? await LAContext().evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason)) ?? false
+    }
+
+    func unlock() async {
+        guard map == nil, !unlocking else { return }
+        unlocking = true
+        defer { unlocking = false }
+        let generation = locks
+        guard await authenticate(String(localized: "show the map of where your keys are kept")), generation == locks else { return }
+        do {
+            map = try vault.load()
+            failure = nil
+        } catch {
+            // Нечитаемую карту не подменяем пустой и не перезаписываем: раздел остаётся закрытым.
+            failure = String(localized: "Couldn't read the map from the Keychain. Nothing was changed.")
+        }
+    }
+
+    func lock() {
+        locks += 1
+        map = nil
+    }
+
+    /// Правка открытой карты: сначала Keychain, потом экран — на экране только то, что сохранено.
+    func edit(_ change: (inout KeysMap) -> Void) {
+        guard var next = map else { return }
+        change(&next)
+        guard next != map else { return }
+        do {
+            try vault.save(next)
+            map = next
+            failure = nil
+        } catch {
+            failure = String(localized: "Couldn't save the change to the Keychain. Try again.")
+        }
+    }
+}
+
+struct KeysView: View {
+    @State private var keys = KeysModel()
+    /// Раскрытая строка — одна за раз.
+    @State private var expanded: String?
+    @State private var showHidden = false
+    @State private var deleting: String?
+    @State private var adding: KeysGroup?
+    @State private var newQuestion = ""
+
+    var body: some View {
+        Page(title: "Keys", subtitle: "Where the things you can't lose are kept") {
+            PageSection("About the map") {
+                Note("A map of what you can't lose and can't replace after a leak — without the secrets themselves. For your family: what exists and where it is.")
+                Note("The app doesn't sync the map. It won't move to a new Mac — paper is for that.")
+                Note("The map opens after Touch ID or your Mac password and closes when you leave this section or lock the Mac. Anyone who knows this Mac account's password can see it.")
+            }
+            if let failure = keys.failure {
+                Label(failure, systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textPrimary)
+            }
+            if let map = keys.map { content(map) } else { locked }
+        }
+        .navigationTitle("Keys")
+        .onDisappear { keys.lock() }
+        .onChange(of: keys.map == nil) { _, closed in if closed { expanded = nil; adding = nil; deleting = nil } }
+        .confirmationDialog("Delete this entry?", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
+            Button("Delete Entry", role: .destructive) {
+                if let id = deleting { keys.edit { $0.delete(id) }; if expanded == id { expanded = nil } }
+                deleting = nil
+            }
+        } message: {
+            Text("Copies you've already printed stay as they are. To keep the entry but not see it, use Hide.")
+        }
+        .alert("New entry", isPresented: Binding(get: { adding != nil }, set: { if !$0 { adding = nil } })) {
+            TextField("Where is …?", text: $newQuestion)
+            Button("Add") {
+                if let group = adding { var id: String?; keys.edit { id = $0.addOwn(question: newQuestion, group: group) }; expanded = id }
+                adding = nil
+            }
+            Button("Cancel", role: .cancel) { adding = nil }
+        } message: {
+            Text("Ask “where?”, not what the secret is: for example, “Where is the spare key to the cottage?”")
+        }
+    }
+
+    private var locked: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Button { Task { await keys.unlock() } } label: { Label("Show Map", systemImage: "touchid") }
+                .buttonStyle(OutlineButtonStyle())
+                .disabled(keys.unlocking)
+                .help("Touch ID or your Mac password")
+        }
+    }
+
+    @ViewBuilder private func content(_ map: KeysMap) -> some View {
+        HStack {
+            Button { keys.lock() } label: { Label("Hide Map", systemImage: "lock") }
+            Spacer()
+            if !map.hidden.isEmpty || showHidden {
+                Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(map.hidden.count))")) { showHidden.toggle() }
+            }
+        }
+        ForEach(KeysGroup.allCases, id: \.self) { group in
+            PageSection(verbatimLabel: Text(group.title)) {
+                ForEach(rows(group, map), id: \.id) { r in row(r.id, r.question, map) }
+                Button { newQuestion = ""; adding = group } label: { Label("Add Entry…", systemImage: "plus") }
+                    .buttonStyle(.plain).foregroundStyle(Theme.accent).padding(.top, 2)
+            }
+        }
+    }
+
+    private func rows(_ group: KeysGroup, _ map: KeysMap) -> [(id: String, question: String)] {
+        let template = KeysTemplate.items.filter { $0.group == group }.map { (id: $0.id, question: $0.question) }
+        let own = map.entries.filter { $0.group == group && $0.question != nil }.map { (id: $0.id, question: $0.question ?? "") }
+        return (template + own).filter { showHidden || !map.hidden.contains($0.id) }
+    }
+
+    @ViewBuilder private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
+        let e = map.entry(id) ?? KeyEntry(id: id)
+        let open = expanded == id
+        VStack(alignment: .leading, spacing: 8) {
+            Button { expanded = open ? nil : id } label: {
+                HStack(alignment: .firstTextBaseline, spacing: 10) {
+                    Image(systemName: e.have ? "checkmark.circle.fill" : "circle")
+                        .foregroundStyle(e.have ? Theme.accent : Theme.textTertiary).accessibilityHidden(true)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(verbatim: question).foregroundStyle(map.hidden.contains(id) ? Theme.textTertiary : Theme.textPrimary)
+                        if !e.location.isEmpty { Text(verbatim: e.location).foregroundStyle(Theme.textSecondary) }
+                    }
+                    Spacer()
+                    Image(systemName: open ? "chevron.up" : "chevron.down").foregroundStyle(Theme.textTertiary).accessibilityHidden(true)
+                }
+                .padding(.vertical, 4)
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityValue(e.have ? Text("In place") : Text(verbatim: ""))
+            .accessibilityAddTraits(open ? [.isSelected] : [])
+            if open { editor(id, e, hidden: map.hidden.contains(id)) }
+        }
+    }
+
+    @ViewBuilder private func editor(_ id: String, _ e: KeyEntry, hidden: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            TextField("Where", text: field(id, \.location, e.location))
+                .textFieldStyle(.roundedBorder)
+                .accessibilityLabel("Where")
+            if e.location.isEmpty {
+                Note("For example: “paper in the safe at home”, “Vault on the Ark disk”, “instructions with a trusted person”.")
+            }
+            Text("Only say where it's kept, for example “in the blue folder at home”. Don't enter passwords, codes, recovery phrases, document numbers or contact details.")
+                .font(Theme.Font.caption).foregroundStyle(Theme.textMuted).fixedSize(horizontal: false, vertical: true)
+            Toggle("In an encrypted vault", isOn: field(id, \.inVault, e.inVault)).toggleStyle(.checkbox)
+            Toggle("Split into shares", isOn: field(id, \.split, e.split)).toggleStyle(.checkbox)
+            Toggle("In place", isOn: field(id, \.have, e.have)).toggleStyle(.checkbox)
+            if e.inVault {
+                Toggle("The vault opens without the network", isOn: check(id, .vault, e.vaultChecked)).toggleStyle(.checkbox)
+                Link("How to make an encrypted vault", destination: Links.paranoidVault).font(Theme.Font.caption)
+            }
+            if e.split {
+                Toggle("Recovery tested on training shares", isOn: check(id, .drill, e.drillChecked)).toggleStyle(.checkbox)
+                Note("Practise on a separate training set. Never gather the real shares for a check.")
+                Link("Recovery drill", destination: Links.paranoidDrill).font(Theme.Font.caption)
+            }
+            if e.inVault || e.split {
+                Text("A check is reset when you change where it's kept or the checkboxes above.")
+                    .font(Theme.Font.caption).foregroundStyle(Theme.textMuted)
+            }
+            HStack(spacing: 12) {
+                Button(hidden ? String(localized: "Unhide") : String(localized: "Hide")) {
+                    keys.edit { $0.setHidden(id, !hidden) }
+                    if !hidden && !showHidden { expanded = nil }
+                }
+                Button("Delete Entry…", role: .destructive) { deleting = id }
+            }
+            Note("Hide keeps the entry. Deleting doesn't recall copies you've already printed.")
+        }
+        .padding(.leading, 26).padding(.bottom, 6)
+    }
+
+    private func field<T>(_ id: String, _ path: WritableKeyPath<KeyEntry, T>, _ current: T) -> Binding<T> {
+        Binding(get: { keys.map?.entry(id)?[keyPath: path] ?? current },
+                set: { value in keys.edit { $0.update(id) { $0[keyPath: path] = value } } })
+    }
+
+    private func check(_ id: String, _ kind: KeysMap.Check, _ current: Bool) -> Binding<Bool> {
+        Binding(get: { current }, set: { on in keys.edit { $0.confirm(id, kind, on) } })
+    }
+}

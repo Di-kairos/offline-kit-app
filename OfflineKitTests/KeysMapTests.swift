@@ -215,3 +215,70 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
         #expect(withMap[name] == withoutMap[name], "\(name)")
     }
 }
+
+// MARK: - Раздел «Ключі»: замок
+
+@MainActor @Test func mapShowsOnlyAfterOwnerCheckAndClosesOnLockNotifications() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    var saved = KeysMap()
+    saved.update("keys.car") { $0.location = "бардачок" }
+    try vault.save(saved)
+
+    let refused = KeysModel(vault: vault, authenticate: { _ in false })
+    await refused.unlock()
+    #expect(refused.map == nil)
+
+    let keys = KeysModel(vault: vault, authenticate: { _ in true })
+    for (center, name) in KeysModel.lockNotifications {
+        await keys.unlock()
+        #expect(keys.map == saved)
+        center.post(name: name, object: nil)
+        // Распределённое уведомление идёт через системный сервер — ждём доставку до 3 с.
+        for _ in 0..<60 where keys.map != nil { try await Task.sleep(for: .milliseconds(50)) }
+        #expect(keys.map == nil, "\(name.rawValue)")
+    }
+    await keys.unlock()
+    keys.lock()   // уход из раздела
+    #expect(keys.map == nil)
+}
+
+@MainActor @Test func lockDuringOwnerCheckKeepsMapClosed() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    var model: KeysModel?
+    model = KeysModel(vault: vault, authenticate: { _ in model?.lock(); return true })   // экран заблокировали, пока шёл Touch ID
+    await model?.unlock()
+    #expect(model?.map == nil)
+}
+
+@MainActor @Test func unreadableMapIsNeitherShownNorOverwritten() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let junk = Data("not a map".utf8)
+    let add: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: vault.service,
+                              kSecAttrAccount as String: vault.account, kSecUseDataProtectionKeychain as String: true,
+                              kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly, kSecValueData as String: junk]
+    #expect(SecItemAdd(add as CFDictionary, nil) == errSecSuccess)
+    let keys = KeysModel(vault: vault, authenticate: { _ in true })
+    await keys.unlock()
+    #expect(keys.map == nil && keys.failure != nil)
+    keys.edit { $0.update("keys.car") { $0.location = "x" } }   // закрытую карту правка не трогает
+    let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: vault.service,
+                            kSecAttrAccount as String: vault.account, kSecUseDataProtectionKeychain as String: true,
+                            kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
+    var out: CFTypeRef?
+    #expect(SecItemCopyMatching(q as CFDictionary, &out) == errSecSuccess)
+    #expect(out as? Data == junk)
+}
+
+@MainActor @Test func editSavesToKeychainBeforeShowing() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let keys = KeysModel(vault: vault, authenticate: { _ in true })
+    await keys.unlock()
+    keys.edit { $0.update("keys.car") { $0.location = "бардачок"; $0.inVault = true } }
+    keys.edit { $0.confirm("keys.car", .vault) }
+    #expect(try vault.load() == keys.map)
+    #expect(keys.map?.entry("keys.car")?.vaultChecked == true)
+}
