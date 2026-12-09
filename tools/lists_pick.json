@@ -539,6 +539,19 @@
    "genre": "latin"
   },
   {
+   "id": "ark:tape-recorder-music",
+   "title": {
+    "en": "Tape Recorder Music",
+    "uk": "Tape Recorder Music"
+   },
+   "creator": {
+    "en": "Otto Luening & Vladimir Ussachevsky",
+    "uk": "Отто Люнінг і Володимир Усачевський"
+   },
+   "year": 1955,
+   "genre": "electronic"
+  },
+  {
    "id": "Q610926",
    "title": {
     "en": "Elvis Presley",
@@ -1766,6 +1779,19 @@
    "genre": "blues"
   },
   {
+   "id": "Q107363355",
+   "title": {
+    "en": "Les Jerks électroniques de la Messe pour le temps présent et musiques concrètes pour Maurice Béjart",
+    "uk": "Les Jerks électroniques de la Messe pour le temps présent et musiques concrètes pour Maurice Béjart"
+   },
+   "creator": {
+    "en": "Pierre Henry & Michel Colombier",
+    "uk": "П'єр Анрі і Мішель Коломб'є"
+   },
+   "year": 1967,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:folsom-prison",
    "title": {
     "en": "At Folsom Prison",
@@ -1868,6 +1894,19 @@
    },
    "year": 1968,
    "genre": "blues"
+  },
+  {
+   "id": "Q3283363",
+   "title": {
+    "en": "Switched-On Bach",
+    "uk": "Switched-On Bach"
+   },
+   "creator": {
+    "en": "Wendy Carlos",
+    "uk": "Венді Карлос"
+   },
+   "year": 1968,
+   "genre": "electronic"
   },
   {
    "id": "ark:let-it-bleed",
@@ -2738,6 +2777,32 @@
    "genre": "latin"
   },
   {
+   "id": "Q642815",
+   "title": {
+    "en": "Phaedra",
+    "uk": "Phaedra"
+   },
+   "creator": {
+    "en": "Tangerine Dream",
+    "uk": "Tangerine Dream"
+   },
+   "year": 1974,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q3133555",
+   "title": {
+    "en": "Snowflakes Are Dancing",
+    "uk": "Snowflakes Are Dancing"
+   },
+   "creator": {
+    "en": "Isao Tomita",
+    "uk": "Ісао Томіта"
+   },
+   "year": 1974,
+   "genre": "electronic"
+  },
+  {
    "id": "Q193477",
    "title": {
     "en": "A Night at the Opera",
@@ -2989,6 +3054,19 @@
    "genre": "metal"
   },
   {
+   "id": "Q15661",
+   "title": {
+    "en": "Oxygène",
+    "uk": "Oxygène"
+   },
+   "creator": {
+    "en": "Jean-Michel Jarre",
+    "uk": "Жан-Мішель Жарр"
+   },
+   "year": 1976,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:trans-europe-express",
    "title": {
     "en": "Trans-Europe Express",
@@ -3110,6 +3188,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q5505438",
+   "title": {
+    "en": "From Here to Eternity",
+    "uk": "From Here to Eternity"
+   },
+   "creator": {
+    "en": "Giorgio Moroder",
+    "uk": "Джорджо Мородер"
+   },
+   "year": 1977,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:music-for-airports",
    "title": {
     "en": "Music for Airports",
@@ -3188,6 +3279,19 @@
    "genre": "blues"
   },
   {
+   "id": "ark:atomic-bomb-onyeabor",
+   "title": {
+    "en": "Atomic Bomb",
+    "uk": "Atomic Bomb"
+   },
+   "creator": {
+    "en": "William Onyeabor",
+    "uk": "Вільям Оньєбор"
+   },
+   "year": 1978,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:london-calling",
    "title": {
     "en": "London Calling",
@@ -3227,6 +3331,19 @@
    "genre": "traditional"
   },
   {
+   "id": "Q7557887",
+   "title": {
+    "en": "Solid State Survivor",
+    "uk": "Solid State Survivor"
+   },
+   "creator": {
+    "en": "Yellow Magic Orchestra",
+    "uk": "Yellow Magic Orchestra"
+   },
+   "year": 1979,
+   "genre": "electronic"
+  },
+  {
    "id": "Q155715",
    "title": {
     "en": "Back in Black",
@@ -3264,6 +3381,19 @@
    },
    "year": 1980,
    "genre": "metal"
+  },
+  {
+   "id": "Q4037420",
+   "title": {
+    "en": "Disco Alliance",
+    "uk": "Disco Alliance"
+   },
+   "creator": {
+    "en": "Zodiac",
+    "uk": "Zodiac"
+   },
+   "year": 1980,
+   "genre": "electronic"
   },
   {
    "id": "ark:nazia-disco-deewane",
@@ -3316,6 +3446,19 @@
    },
    "year": 1981,
    "genre": "blues"
+  },
+  {
+   "id": "Q262888",
+   "title": {
+    "en": "Dare",
+    "uk": "Dare"
+   },
+   "creator": {
+    "en": "The Human League",
+    "uk": "The Human League"
+   },
+   "year": 1981,
+   "genre": "electronic"
   },
   {
    "id": "ark:the-message",
@@ -3389,6 +3532,19 @@
    "genre": "pop"
   },
   {
+   "id": "Q137375887",
+   "title": {
+    "en": "Synthesizing: Ten Ragas to a Disco Beat",
+    "uk": "Synthesizing: Ten Ragas to a Disco Beat"
+   },
+   "creator": {
+    "en": "Charanjit Singh",
+    "uk": "Чаранджит Сінгх"
+   },
+   "year": 1982,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:gasparyan-not-sad",
    "title": {
     "en": "I Will Not Be Sad in This World",
@@ -3439,6 +3595,32 @@
    },
    "year": 1983,
    "genre": "metal"
+  },
+  {
+   "id": "Q3055046",
+   "title": {
+    "en": "Enter",
+    "uk": "Enter"
+   },
+   "creator": {
+    "en": "Cybotron",
+    "uk": "Cybotron"
+   },
+   "year": 1983,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q1930135",
+   "title": {
+    "en": "Power, Corruption & Lies",
+    "uk": "Power, Corruption & Lies"
+   },
+   "creator": {
+    "en": "New Order",
+    "uk": "New Order"
+   },
+   "year": 1983,
+   "genre": "electronic"
   },
   {
    "id": "ark:purple-rain",
@@ -3517,6 +3699,19 @@
    },
    "year": 1984,
    "genre": "metal"
+  },
+  {
+   "id": "Q3567830",
+   "title": {
+    "en": "Who's Afraid of the Art of Noise?",
+    "uk": "Who's Afraid of the Art of Noise?"
+   },
+   "creator": {
+    "en": "Art of Noise",
+    "uk": "Art of Noise"
+   },
+   "year": 1984,
+   "genre": "electronic"
   },
   {
    "id": "ark:mario-franco",
@@ -3738,6 +3933,19 @@
    },
    "year": 1986,
    "genre": "metal"
+  },
+  {
+   "id": "Q107388794",
+   "title": {
+    "en": "Green",
+    "uk": "Green"
+   },
+   "creator": {
+    "en": "Hiroshi Yoshimura",
+    "uk": "Хіроші Йошімура"
+   },
+   "year": 1986,
+   "genre": "electronic"
   },
   {
    "id": "ark:joshua-tree",
@@ -4078,6 +4286,32 @@
    "genre": "metal"
   },
   {
+   "id": "ark:amnesia-mr-fingers",
+   "title": {
+    "en": "Amnesia",
+    "uk": "Amnesia"
+   },
+   "creator": {
+    "en": "Mr. Fingers",
+    "uk": "Mr. Fingers"
+   },
+   "year": 1989,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q611730",
+   "title": {
+    "en": "Ninety",
+    "uk": "Ninety"
+   },
+   "creator": {
+    "en": "808 State",
+    "uk": "808 State"
+   },
+   "year": 1989,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:soda-stereo-cancion-animal",
    "title": {
     "en": "Canción Animal",
@@ -4128,6 +4362,19 @@
    },
    "year": 1990,
    "genre": "metal"
+  },
+  {
+   "id": "Q683079",
+   "title": {
+    "en": "Violator",
+    "uk": "Violator"
+   },
+   "creator": {
+    "en": "Depeche Mode",
+    "uk": "Depeche Mode"
+   },
+   "year": 1990,
+   "genre": "electronic"
   },
   {
    "id": "Q17444",
@@ -4221,6 +4468,45 @@
    },
    "year": 1991,
    "genre": "blues"
+  },
+  {
+   "id": "Q1950312",
+   "title": {
+    "en": "Frequencies",
+    "uk": "Frequencies"
+   },
+   "creator": {
+    "en": "LFO",
+    "uk": "LFO"
+   },
+   "year": 1991,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q847910",
+   "title": {
+    "en": "Blue Lines",
+    "uk": "Blue Lines"
+   },
+   "creator": {
+    "en": "Massive Attack",
+    "uk": "Massive Attack"
+   },
+   "year": 1991,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q7755273",
+   "title": {
+    "en": "The Orb's Adventures Beyond the Ultraworld",
+    "uk": "The Orb's Adventures Beyond the Ultraworld"
+   },
+   "creator": {
+    "en": "The Orb",
+    "uk": "The Orb"
+   },
+   "year": 1991,
+   "genre": "electronic"
   },
   {
    "id": "ark:didi",
@@ -4340,6 +4626,45 @@
    "genre": "metal"
   },
   {
+   "id": "Q970352",
+   "title": {
+    "en": "Selected Ambient Works 85–92",
+    "uk": "Selected Ambient Works 85–92"
+   },
+   "creator": {
+    "en": "Aphex Twin",
+    "uk": "Aphex Twin"
+   },
+   "year": 1992,
+   "genre": "electronic"
+  },
+  {
+   "id": "ark:waveform-transmission-vol-1",
+   "title": {
+    "en": "Waveform Transmission Vol. 1",
+    "uk": "Waveform Transmission Vol. 1"
+   },
+   "creator": {
+    "en": "Jeff Mills",
+    "uk": "Джефф Міллз"
+   },
+   "year": 1992,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q1070883",
+   "title": {
+    "en": "Experience",
+    "uk": "Experience"
+   },
+   "creator": {
+    "en": "The Prodigy",
+    "uk": "The Prodigy"
+   },
+   "year": 1992,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:wilson-blue-light",
    "title": {
     "en": "Blue Light ’til Dawn",
@@ -4416,6 +4741,19 @@
    },
    "year": 1993,
    "genre": "metal"
+  },
+  {
+   "id": "Q1049086",
+   "title": {
+    "en": "Incunabula",
+    "uk": "Incunabula"
+   },
+   "creator": {
+    "en": "Autechre",
+    "uk": "Autechre"
+   },
+   "year": 1993,
+   "genre": "electronic"
   },
   {
    "id": "ark:cafe-tacvba-re",
@@ -4587,6 +4925,58 @@
    "genre": "metal"
   },
   {
+   "id": "Q3328558",
+   "title": {
+    "en": "Musik",
+    "uk": "Musik"
+   },
+   "creator": {
+    "en": "Plastikman",
+    "uk": "Plastikman"
+   },
+   "year": 1994,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q911143",
+   "title": {
+    "en": "Dummy",
+    "uk": "Dummy"
+   },
+   "creator": {
+    "en": "Portishead",
+    "uk": "Portishead"
+   },
+   "year": 1994,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q1950321",
+   "title": {
+    "en": "Lifeforms",
+    "uk": "Lifeforms"
+   },
+   "creator": {
+    "en": "The Future Sound of London",
+    "uk": "The Future Sound of London"
+   },
+   "year": 1994,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q3040557",
+   "title": {
+    "en": "Dubnobasswithmyheadman",
+    "uk": "Dubnobasswithmyheadman"
+   },
+   "creator": {
+    "en": "Underworld",
+    "uk": "Underworld"
+   },
+   "year": 1994,
+   "genre": "electronic"
+  },
+  {
    "id": "Q1811946",
    "title": {
     "en": "Slaughter of the Soul",
@@ -4598,6 +4988,19 @@
    },
    "year": 1995,
    "genre": "metal"
+  },
+  {
+   "id": "Q718732",
+   "title": {
+    "en": "Timeless",
+    "uk": "Timeless"
+   },
+   "creator": {
+    "en": "Goldie",
+    "uk": "Голді"
+   },
+   "year": 1995,
+   "genre": "electronic"
   },
   {
    "id": "ark:faye-wong-restless",
@@ -4704,6 +5107,45 @@
    "genre": "metal"
   },
   {
+   "id": "Q614739",
+   "title": {
+    "en": "Endtroducing.....",
+    "uk": "Endtroducing....."
+   },
+   "creator": {
+    "en": "DJ Shadow",
+    "uk": "DJ Shadow"
+   },
+   "year": 1996,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q1950330",
+   "title": {
+    "en": "In Sides",
+    "uk": "In Sides"
+   },
+   "creator": {
+    "en": "Orbital",
+    "uk": "Orbital"
+   },
+   "year": 1996,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q1947306",
+   "title": {
+    "en": "Seven Ways",
+    "uk": "Seven Ways"
+   },
+   "creator": {
+    "en": "Paul van Dyk",
+    "uk": "Пауль ван Дайк"
+   },
+   "year": 1996,
+   "genre": "electronic"
+  },
+  {
    "id": "Q202996",
    "title": {
     "en": "OK Computer",
@@ -4797,6 +5239,45 @@
    "genre": "latin"
   },
   {
+   "id": "Q670272",
+   "title": {
+    "en": "Bricolage",
+    "uk": "Bricolage"
+   },
+   "creator": {
+    "en": "Amon Tobin",
+    "uk": "Амон Тобін"
+   },
+   "year": 1997,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q1217448",
+   "title": {
+    "en": "New Forms",
+    "uk": "New Forms"
+   },
+   "creator": {
+    "en": "Roni Size / Reprazent",
+    "uk": "Роні Сайз і Reprazent"
+   },
+   "year": 1997,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q678065",
+   "title": {
+    "en": "Dig Your Own Hole",
+    "uk": "Dig Your Own Hole"
+   },
+   "creator": {
+    "en": "The Chemical Brothers",
+    "uk": "The Chemical Brothers"
+   },
+   "year": 1997,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:miseducation",
    "title": {
     "en": "The Miseducation of Lauryn Hill",
@@ -4810,6 +5291,32 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q1091500",
+   "title": {
+    "en": "Moon Safari",
+    "uk": "Moon Safari"
+   },
+   "creator": {
+    "en": "Air",
+    "uk": "Air"
+   },
+   "year": 1998,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q224539",
+   "title": {
+    "en": "Music Has the Right to Children",
+    "uk": "Music Has the Right to Children"
+   },
+   "creator": {
+    "en": "Boards of Canada",
+    "uk": "Boards of Canada"
+   },
+   "year": 1998,
+   "genre": "electronic"
+  },
+  {
    "id": "Q645514",
    "title": {
     "en": "First Love",
@@ -4821,6 +5328,19 @@
    },
    "year": 1999,
    "genre": "pop"
+  },
+  {
+   "id": "Q3469407",
+   "title": {
+    "en": "Sakura",
+    "uk": "Sakura"
+   },
+   "creator": {
+    "en": "Susumu Yokota",
+    "uk": "Сусуму Йокота"
+   },
+   "year": 1999,
+   "genre": "electronic"
   },
   {
    "id": "ark:guan-pinghu-qin",
@@ -5124,6 +5644,19 @@
    "genre": "metal"
   },
   {
+   "id": "ark:plavyna",
+   "title": {
+    "en": "Plavyna",
+    "uk": "Plavyna"
+   },
+   "creator": {
+    "en": "Zavoloka",
+    "uk": "Заволока"
+   },
+   "year": 2005,
+   "genre": "electronic"
+  },
+  {
    "id": "Q156670",
    "title": {
     "en": "Back to Black",
@@ -5189,6 +5722,19 @@
    "genre": "metal"
   },
   {
+   "id": "Q2445090",
+   "title": {
+    "en": "Untrue",
+    "uk": "Untrue"
+   },
+   "creator": {
+    "en": "Burial",
+    "uk": "Burial"
+   },
+   "year": 2007,
+   "genre": "electronic"
+  },
+  {
    "id": "Q131182",
    "title": {
     "en": "The Fame",
@@ -5239,6 +5785,19 @@
    },
    "year": 2009,
    "genre": "latin"
+  },
+  {
+   "id": "ark:rio-arriba",
+   "title": {
+    "en": "Río Arriba",
+    "uk": "Río Arriba"
+   },
+   "creator": {
+    "en": "Chancha Vía Circuito",
+    "uk": "Chancha Vía Circuito"
+   },
+   "year": 2010,
+   "genre": "electronic"
   },
   {
    "id": "Q734093",
@@ -5373,6 +5932,19 @@
    "genre": "metal"
   },
   {
+   "id": "Q56357726",
+   "title": {
+    "en": "ONUKA",
+    "uk": "ONUKA"
+   },
+   "creator": {
+    "en": "ONUKA",
+    "uk": "ONUKA"
+   },
+   "year": 2014,
+   "genre": "electronic"
+  },
+  {
    "id": "ark:to-pimp-a-butterfly",
    "title": {
     "en": "To Pimp a Butterfly",
@@ -5477,6 +6049,45 @@
    },
    "year": 2016,
    "genre": "metal"
+  },
+  {
+   "id": "Q30639234",
+   "title": {
+    "en": "Black Origami",
+    "uk": "Black Origami"
+   },
+   "creator": {
+    "en": "Jlin",
+    "uk": "Jlin"
+   },
+   "year": 2017,
+   "genre": "electronic"
+  },
+  {
+   "id": "Q55094184",
+   "title": {
+    "en": "Oil of Every Pearl's Un-Insides",
+    "uk": "Oil of Every Pearl's Un-Insides"
+   },
+   "creator": {
+    "en": "SOPHIE",
+    "uk": "Софі"
+   },
+   "year": 2018,
+   "genre": "electronic"
+  },
+  {
+   "id": "ark:meeting-with-the-king",
+   "title": {
+    "en": "Meeting with the King",
+    "uk": "Meeting with the King"
+   },
+   "creator": {
+    "en": "DJ Lag",
+    "uk": "DJ Lag"
+   },
+   "year": 2022,
+   "genre": "electronic"
   }
  ],
  "classical": [
