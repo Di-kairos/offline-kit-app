@@ -43,16 +43,16 @@
    "genre": "traditional"
   },
   {
-   "id": "ark:st-louis-blues",
+   "id": "ark:ma-rainey-mother-of-the-blues",
    "title": {
-    "en": "St. Louis Blues",
-    "uk": "St. Louis Blues"
+    "en": "Mother of the Blues",
+    "uk": "Mother of the Blues"
    },
    "creator": {
-    "en": "Bessie Smith",
-    "uk": "Бессі Сміт"
+    "en": "Ma Rainey",
+    "uk": "Ма Рейні"
    },
-   "year": 1925,
+   "year": 1923,
    "genre": "blues"
   },
   {
@@ -69,6 +69,19 @@
    "genre": "jazz"
   },
   {
+   "id": "ark:bessie-smith-story-1",
+   "title": {
+    "en": "The Bessie Smith Story, Vol. 1",
+    "uk": "The Bessie Smith Story, Vol. 1"
+   },
+   "creator": {
+    "en": "Bessie Smith",
+    "uk": "Бессі Сміт"
+   },
+   "year": 1925,
+   "genre": "blues"
+  },
+  {
    "id": "ark:morton-birth-of-the-hot",
    "title": {
     "en": "Birth of the Hot: The Classic Chicago “Red Hot Peppers” Sessions",
@@ -82,16 +95,27 @@
    "genre": "jazz"
   },
   {
-   "id": "ark:dark-was-the-night",
+   "id": "ark:best-of-blind-lemon",
    "title": {
-    "en": "Dark Was the Night, Cold Was the Ground",
-    "ru": "Dark Was the Night, Cold Was the Ground",
-    "uk": "Dark Was the Night, Cold Was the Ground"
+    "en": "The Best of Blind Lemon Jefferson",
+    "uk": "The Best of Blind Lemon Jefferson"
+   },
+   "creator": {
+    "en": "Blind Lemon Jefferson",
+    "uk": "Сліпий Лемон Джефферсон"
+   },
+   "year": 1926,
+   "genre": "blues"
+  },
+  {
+   "id": "Q28453336",
+   "title": {
+    "en": "The Complete Blind Willie Johnson",
+    "uk": "The Complete Blind Willie Johnson"
    },
    "creator": {
     "en": "Blind Willie Johnson",
-    "ru": "Блайнд Вилли Джонсон",
-    "uk": "Блайнд Віллі Джонсон"
+    "uk": "Сліпий Віллі Джонсон"
    },
    "year": 1927,
    "genre": "blues"
@@ -108,6 +132,32 @@
    },
    "year": 1928,
    "genre": "latin"
+  },
+  {
+   "id": "ark:avalon-blues-hurt",
+   "title": {
+    "en": "Avalon Blues: The Complete 1928 Okeh Recordings",
+    "uk": "Avalon Blues: The Complete 1928 Okeh Recordings"
+   },
+   "creator": {
+    "en": "Mississippi John Hurt",
+    "uk": "Міссісіпі Джон Герт"
+   },
+   "year": 1928,
+   "genre": "blues"
+  },
+  {
+   "id": "Q7438923",
+   "title": {
+    "en": "Screamin' and Hollerin' the Blues: The Worlds of Charley Patton",
+    "uk": "Screamin' and Hollerin' the Blues: The Worlds of Charley Patton"
+   },
+   "creator": {
+    "en": "Charley Patton",
+    "uk": "Чарлі Паттон"
+   },
+   "year": 1929,
+   "genre": "blues"
   },
   {
    "id": "ark:comedian-harmonists",
@@ -149,6 +199,19 @@
    "genre": "traditional"
   },
   {
+   "id": "ark:memphis-minnie-hoodoo-lady",
+   "title": {
+    "en": "Hoodoo Lady (1933–1937)",
+    "uk": "Hoodoo Lady (1933–1937)"
+   },
+   "creator": {
+    "en": "Memphis Minnie",
+    "uk": "Мемфіс Мінні"
+   },
+   "year": 1933,
+   "genre": "blues"
+  },
+  {
    "id": "ark:gardel-zorzal-criollo",
    "title": {
     "en": "El Zorzal Criollo",
@@ -162,16 +225,16 @@
    "genre": "latin"
   },
   {
-   "id": "ark:cross-road-blues",
+   "id": "Q1108847",
    "title": {
-    "en": "Cross Road Blues",
-    "uk": "Cross Road Blues"
+    "en": "King of the Delta Blues Singers",
+    "uk": "King of the Delta Blues Singers"
    },
    "creator": {
     "en": "Robert Johnson",
     "uk": "Роберт Джонсон"
    },
-   "year": 1937,
+   "year": 1936,
    "genre": "blues"
   },
   {
@@ -225,6 +288,19 @@
    },
    "year": 1940,
    "genre": "latin"
+  },
+  {
+   "id": "ark:midnight-special-lead-belly",
+   "title": {
+    "en": "The Midnight Special and Other Southern Prison Songs",
+    "uk": "The Midnight Special and Other Southern Prison Songs"
+   },
+   "creator": {
+    "en": "Lead Belly and the Golden Gate Quartet",
+    "uk": "Лід Беллі і Golden Gate Quartet"
+   },
+   "year": 1940,
+   "genre": "blues"
   },
   {
    "id": "Q15855778",
@@ -320,6 +396,19 @@
    "genre": "jazz"
   },
   {
+   "id": "ark:atlanta-twelve-string",
+   "title": {
+    "en": "Atlanta Twelve String",
+    "uk": "Atlanta Twelve String"
+   },
+   "creator": {
+    "en": "Blind Willie McTell",
+    "uk": "Сліпий Віллі Мактелл"
+   },
+   "year": 1949,
+   "genre": "blues"
+  },
+  {
    "id": "ark:this-land",
    "title": {
     "en": "This Land Is Your Land",
@@ -331,6 +420,19 @@
    },
    "year": 1951,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "ark:sky-is-crying-elmore",
+   "title": {
+    "en": "The Sky Is Crying: The History of Elmore James",
+    "uk": "The Sky Is Crying: The History of Elmore James"
+   },
+   "creator": {
+    "en": "Elmore James",
+    "uk": "Елмор Джеймс"
+   },
+   "year": 1951,
+   "genre": "blues"
   },
   {
    "id": "Q4771901",
@@ -606,6 +708,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q4896945",
+   "title": {
+    "en": "The Best of Little Walter",
+    "uk": "The Best of Little Walter"
+   },
+   "creator": {
+    "en": "Little Walter",
+    "uk": "Літтл Волтер"
+   },
+   "year": 1957,
+   "genre": "blues"
+  },
+  {
    "id": "Q225173",
    "title": {
     "en": "The Atomic Mr. Basie",
@@ -682,6 +797,32 @@
    },
    "year": 1958,
    "genre": "latin"
+  },
+  {
+   "id": "Q56360214",
+   "title": {
+    "en": "I'm Jimmy Reed",
+    "uk": "I'm Jimmy Reed"
+   },
+   "creator": {
+    "en": "Jimmy Reed",
+    "uk": "Джиммі Рід"
+   },
+   "year": 1958,
+   "genre": "blues"
+  },
+  {
+   "id": "Q85761487",
+   "title": {
+    "en": "Folksongs and Instrumentals with Guitar",
+    "uk": "Folksongs and Instrumentals with Guitar"
+   },
+   "creator": {
+    "en": "Elizabeth Cotten",
+    "uk": "Елізабет Коттен"
+   },
+   "year": 1958,
+   "genre": "blues"
   },
   {
    "id": "Q283221",
@@ -805,6 +946,58 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q4930518",
+   "title": {
+    "en": "Blues from the Gutter",
+    "uk": "Blues from the Gutter"
+   },
+   "creator": {
+    "en": "Champion Jack Dupree",
+    "uk": "Чемпіон Джек Дюпрі"
+   },
+   "year": 1959,
+   "genre": "blues"
+  },
+  {
+   "id": "Q30971233",
+   "title": {
+    "en": "T-Bone Blues",
+    "uk": "T-Bone Blues"
+   },
+   "creator": {
+    "en": "T-Bone Walker",
+    "uk": "Ті-Боун Вокер"
+   },
+   "year": 1959,
+   "genre": "blues"
+  },
+  {
+   "id": "ark:lightnin-hopkins-1959",
+   "title": {
+    "en": "Lightnin' Hopkins",
+    "uk": "Lightnin' Hopkins"
+   },
+   "creator": {
+    "en": "Lightnin' Hopkins",
+    "uk": "Лайтнін Гопкінс"
+   },
+   "year": 1959,
+   "genre": "blues"
+  },
+  {
+   "id": "ark:moanin-in-the-moonlight",
+   "title": {
+    "en": "Moanin' in the Moonlight",
+    "uk": "Moanin' in the Moonlight"
+   },
+   "creator": {
+    "en": "Howlin' Wolf",
+    "uk": "Гаулін Вулф"
+   },
+   "year": 1959,
+   "genre": "blues"
+  },
+  {
    "id": "Q841734",
    "title": {
     "en": "We Insist!",
@@ -842,6 +1035,32 @@
    },
    "year": 1960,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q779941",
+   "title": {
+    "en": "At Newport 1960",
+    "uk": "At Newport 1960"
+   },
+   "creator": {
+    "en": "Muddy Waters",
+    "uk": "Мадді Вотерс"
+   },
+   "year": 1960,
+   "genre": "blues"
+  },
+  {
+   "id": "Q60786181",
+   "title": {
+    "en": "Harlem Street Singer",
+    "uk": "Harlem Street Singer"
+   },
+   "creator": {
+    "en": "Reverend Gary Davis",
+    "uk": "Преподобний Гері Девіс"
+   },
+   "year": 1960,
+   "genre": "blues"
   },
   {
    "id": "ark:evans-village-vanguard",
@@ -883,6 +1102,45 @@
    "genre": "latin"
   },
   {
+   "id": "Q12072008",
+   "title": {
+    "en": "Otis Spann Is the Blues",
+    "uk": "Otis Spann Is the Blues"
+   },
+   "creator": {
+    "en": "Otis Spann",
+    "uk": "Отіс Спенн"
+   },
+   "year": 1961,
+   "genre": "blues"
+  },
+  {
+   "id": "ark:two-steps-from-the-blues",
+   "title": {
+    "en": "Two Steps from the Blues",
+    "uk": "Two Steps from the Blues"
+   },
+   "creator": {
+    "en": "Bobby Bland",
+    "uk": "Боббі Бленд"
+   },
+   "year": 1961,
+   "genre": "blues"
+  },
+  {
+   "id": "Q6532457",
+   "title": {
+    "en": "Let's Hide Away and Dance Away with Freddy King",
+    "uk": "Let's Hide Away and Dance Away with Freddy King"
+   },
+   "creator": {
+    "en": "Freddy King",
+    "uk": "Фредді Кінг"
+   },
+   "year": 1961,
+   "genre": "blues"
+  },
+  {
    "id": "ark:amalia-busto",
    "title": {
     "en": "Busto",
@@ -907,6 +1165,32 @@
    },
    "year": 1962,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "ark:broonzy-sings-folk-songs",
+   "title": {
+    "en": "Big Bill Broonzy Sings Folk Songs",
+    "uk": "Big Bill Broonzy Sings Folk Songs"
+   },
+   "creator": {
+    "en": "Big Bill Broonzy",
+    "uk": "Біг Білл Брунзі"
+   },
+   "year": 1962,
+   "genre": "blues"
+  },
+  {
+   "id": "Q56360182",
+   "title": {
+    "en": "Burnin'",
+    "uk": "Burnin'"
+   },
+   "creator": {
+    "en": "John Lee Hooker",
+    "uk": "Джон Лі Гукер"
+   },
+   "year": 1962,
+   "genre": "blues"
   },
   {
    "id": "ark:peterson-night-train",
@@ -1229,6 +1513,32 @@
    "genre": "latin"
   },
   {
+   "id": "ark:live-at-the-regal",
+   "title": {
+    "en": "Live at the Regal",
+    "uk": "Live at the Regal"
+   },
+   "creator": {
+    "en": "B.B. King",
+    "uk": "Бі Бі Кінг"
+   },
+   "year": 1965,
+   "genre": "blues"
+  },
+  {
+   "id": "ark:son-house-father-of-folk-blues",
+   "title": {
+    "en": "The Legendary Son House: Father of Folk Blues",
+    "uk": "The Legendary Son House: Father of Folk Blues"
+   },
+   "creator": {
+    "en": "Son House",
+    "uk": "Сон Гаус"
+   },
+   "year": 1965,
+   "genre": "blues"
+  },
+  {
    "id": "ark:komeda-astigmatic",
    "title": {
     "en": "Astigmatic",
@@ -1292,6 +1602,45 @@
    },
    "year": 1966,
    "genre": "latin"
+  },
+  {
+   "id": "Q7812139",
+   "title": {
+    "en": "Skip James Today!",
+    "uk": "Skip James Today!"
+   },
+   "creator": {
+    "en": "Skip James",
+    "uk": "Скіп Джеймс"
+   },
+   "year": 1966,
+   "genre": "blues"
+  },
+  {
+   "id": "ark:baby-scratch-my-back",
+   "title": {
+    "en": "Baby Scratch My Back",
+    "uk": "Baby Scratch My Back"
+   },
+   "creator": {
+    "en": "Slim Harpo",
+    "uk": "Слім Гарпо"
+   },
+   "year": 1966,
+   "genre": "blues"
+  },
+  {
+   "id": "Q19260",
+   "title": {
+    "en": "Blues Breakers",
+    "uk": "Blues Breakers"
+   },
+   "creator": {
+    "en": "John Mayall with Eric Clapton",
+    "uk": "Джон Мейолл та Ерік Клептон"
+   },
+   "year": 1966,
+   "genre": "blues"
   },
   {
    "id": "Q169226",
@@ -1404,6 +1753,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q147851",
+   "title": {
+    "en": "Born Under a Bad Sign",
+    "uk": "Born Under a Bad Sign"
+   },
+   "creator": {
+    "en": "Albert King",
+    "uk": "Альберт Кінг"
+   },
+   "year": 1967,
+   "genre": "blues"
+  },
+  {
    "id": "ark:folsom-prison",
    "title": {
     "en": "At Folsom Prison",
@@ -1493,6 +1855,19 @@
    },
    "year": 1968,
    "genre": "latin"
+  },
+  {
+   "id": "Q3487323",
+   "title": {
+    "en": "Taj Mahal",
+    "uk": "Taj Mahal"
+   },
+   "creator": {
+    "en": "Taj Mahal",
+    "uk": "Тадж Махал"
+   },
+   "year": 1968,
+   "genre": "blues"
   },
   {
    "id": "ark:let-it-bleed",
@@ -1638,6 +2013,32 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q25434175",
+   "title": {
+    "en": "Stronger Than Dirt",
+    "uk": "Stronger Than Dirt"
+   },
+   "creator": {
+    "en": "Big Mama Thornton",
+    "uk": "Біг Мама Торнтон"
+   },
+   "year": 1969,
+   "genre": "blues"
+  },
+  {
+   "id": "Q25431778",
+   "title": {
+    "en": "I Do Not Play No Rock 'n' Roll",
+    "uk": "I Do Not Play No Rock 'n' Roll"
+   },
+   "creator": {
+    "en": "Mississippi Fred McDowell",
+    "uk": "Міссісіпі Фред Макдавелл"
+   },
+   "year": 1969,
+   "genre": "blues"
+  },
+  {
    "id": "ark:bridge-troubled-water",
    "title": {
     "en": "Bridge over Troubled Water",
@@ -1701,6 +2102,19 @@
    },
    "year": 1970,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q1144522",
+   "title": {
+    "en": "I Am the Blues",
+    "uk": "I Am the Blues"
+   },
+   "creator": {
+    "en": "Willie Dixon",
+    "uk": "Віллі Діксон"
+   },
+   "year": 1970,
+   "genre": "blues"
   },
   {
    "id": "ark:gracias-a-la-vida",
@@ -1930,6 +2344,19 @@
    "genre": "latin"
   },
   {
+   "id": "ark:pappos-blues-1971",
+   "title": {
+    "en": "Pappo's Blues",
+    "uk": "Pappo's Blues"
+   },
+   "creator": {
+    "en": "Pappo's Blues",
+    "uk": "Pappo's Blues"
+   },
+   "year": 1971,
+   "genre": "blues"
+  },
+  {
    "id": "ark:ziggy-stardust",
    "title": {
     "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
@@ -2110,6 +2537,19 @@
    },
    "year": 1973,
    "genre": "pop"
+  },
+  {
+   "id": "Q7561990",
+   "title": {
+    "en": "Sonny & Brownie",
+    "uk": "Sonny & Brownie"
+   },
+   "creator": {
+    "en": "Sonny Terry & Brownie McGhee",
+    "uk": "Санні Террі і Брауні Макгі"
+   },
+   "year": 1973,
+   "genre": "blues"
   },
   {
    "id": "Q150901",
@@ -2404,6 +2844,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q18708887",
+   "title": {
+    "en": "I Got What It Takes",
+    "uk": "I Got What It Takes"
+   },
+   "creator": {
+    "en": "Koko Taylor",
+    "uk": "Коко Тейлор"
+   },
+   "year": 1975,
+   "genre": "blues"
+  },
+  {
    "id": "ark:zombie",
    "title": {
     "en": "Zombie",
@@ -2495,6 +2948,19 @@
    },
    "year": 1976,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q7333561",
+   "title": {
+    "en": "Right Place, Wrong Time",
+    "uk": "Right Place, Wrong Time"
+   },
+   "creator": {
+    "en": "Otis Rush",
+    "uk": "Отіс Раш"
+   },
+   "year": 1976,
+   "genre": "blues"
   },
   {
    "id": "ark:trans-europe-express",
@@ -2683,6 +3149,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q5985331",
+   "title": {
+    "en": "Ice Pickin'",
+    "uk": "Ice Pickin'"
+   },
+   "creator": {
+    "en": "Albert Collins",
+    "uk": "Альберт Коллінз"
+   },
+   "year": 1978,
+   "genre": "blues"
+  },
+  {
    "id": "ark:london-calling",
    "title": {
     "en": "London Calling",
@@ -2787,6 +3266,19 @@
    "genre": "latin"
   },
   {
+   "id": "ark:jessie-mae-hemphill-she-wolf",
+   "title": {
+    "en": "She-Wolf",
+    "uk": "She-Wolf"
+   },
+   "creator": {
+    "en": "Jessie Mae Hemphill",
+    "uk": "Джессі Мей Гемфілл"
+   },
+   "year": 1981,
+   "genre": "blues"
+  },
+  {
    "id": "ark:the-message",
    "title": {
     "en": "The Message",
@@ -2856,6 +3348,19 @@
    },
    "year": 1983,
    "genre": "pop"
+  },
+  {
+   "id": "Q2002548",
+   "title": {
+    "en": "Texas Flood",
+    "uk": "Texas Flood"
+   },
+   "creator": {
+    "en": "Stevie Ray Vaughan and Double Trouble",
+    "uk": "Стіві Рей Вон і Double Trouble"
+   },
+   "year": 1983,
+   "genre": "blues"
   },
   {
    "id": "ark:purple-rain",
@@ -3406,6 +3911,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q5212713",
+   "title": {
+    "en": "Damn Right, I've Got the Blues",
+    "uk": "Damn Right, I've Got the Blues"
+   },
+   "creator": {
+    "en": "Buddy Guy",
+    "uk": "Бадді Гай"
+   },
+   "year": 1991,
+   "genre": "blues"
+  },
+  {
    "id": "ark:didi",
    "title": {
     "en": "Didi",
@@ -3456,6 +3974,19 @@
    },
    "year": 1992,
    "genre": "pop"
+  },
+  {
+   "id": "ark:junior-kimbrough-all-night-long",
+   "title": {
+    "en": "All Night Long",
+    "uk": "All Night Long"
+   },
+   "creator": {
+    "en": "Junior Kimbrough and the Soul Blues Boys",
+    "uk": "Джуніор Кімбро і Soul Blues Boys"
+   },
+   "year": 1992,
+   "genre": "blues"
   },
   {
    "id": "ark:wilson-blue-light",
@@ -3521,21 +4052,6 @@
    },
    "year": 1993,
    "genre": "latin"
-  },
-  {
-   "id": "ark:talking-timbuktu",
-   "title": {
-    "en": "Talking Timbuktu",
-    "ru": "Talking Timbuktu",
-    "uk": "Talking Timbuktu"
-   },
-   "creator": {
-    "en": "Ali Farka Touré & Ry Cooder",
-    "ru": "Али Фарка Туре и Рай Кудер",
-    "uk": "Алі Фарка Туре і Рай Кудер"
-   },
-   "year": 1994,
-   "genre": "blues"
   },
   {
    "id": "ark:cafe-tacvba-re",
@@ -3640,6 +4156,45 @@
    },
    "year": 1994,
    "genre": "latin"
+  },
+  {
+   "id": "Q10699951",
+   "title": {
+    "en": "Too Bad Jim",
+    "uk": "Too Bad Jim"
+   },
+   "creator": {
+    "en": "R. L. Burnside",
+    "uk": "Р. Л. Бернсайд"
+   },
+   "year": 1994,
+   "genre": "blues"
+  },
+  {
+   "id": "Q821522",
+   "title": {
+    "en": "Talking Timbuktu",
+    "uk": "Talking Timbuktu"
+   },
+   "creator": {
+    "en": "Ali Farka Touré with Ry Cooder",
+    "uk": "Алі Фарка Туре і Рай Кудер"
+   },
+   "year": 1994,
+   "genre": "blues"
+  },
+  {
+   "id": "ark:keb-mo-1994",
+   "title": {
+    "en": "Keb' Mo'",
+    "uk": "Keb' Mo'"
+   },
+   "creator": {
+    "en": "Keb' Mo'",
+    "uk": "Кеб Мо"
+   },
+   "year": 1994,
+   "genre": "blues"
   },
   {
    "id": "ark:faye-wong-restless",
@@ -3932,6 +4487,19 @@
    "genre": "pop"
   },
   {
+   "id": "ark:shemekia-talking-to-strangers",
+   "title": {
+    "en": "Talking to Strangers",
+    "uk": "Talking to Strangers"
+   },
+   "creator": {
+    "en": "Shemekia Copeland",
+    "uk": "Шемекія Коупленд"
+   },
+   "year": 2002,
+   "genre": "blues"
+  },
+  {
    "id": "Q580496",
    "title": {
     "en": "Elephant",
@@ -4116,6 +4684,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q4924306",
+   "title": {
+    "en": "Blak and Blu",
+    "uk": "Blak and Blu"
+   },
+   "creator": {
+    "en": "Gary Clark Jr.",
+    "uk": "Гері Кларк-молодший"
+   },
+   "year": 2012,
+   "genre": "blues"
+  },
+  {
    "id": "Q14566706",
    "title": {
     "en": "Racine carrée",
@@ -4233,6 +4814,19 @@
    },
    "year": 2016,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "ark:fiona-boyes-professin",
+   "title": {
+    "en": "Professin' the Blues",
+    "uk": "Professin' the Blues"
+   },
+   "creator": {
+    "en": "Fiona Boyes",
+    "uk": "Фіона Бойз"
+   },
+   "year": 2016,
+   "genre": "blues"
   }
  ],
  "classical": [
