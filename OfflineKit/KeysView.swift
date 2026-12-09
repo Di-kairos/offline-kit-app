@@ -38,22 +38,44 @@ final class KeysModel {
     @ObservationIgnored private var locks = 0
     @ObservationIgnored nonisolated(unsafe) private var tokens: [(NotificationCenter, NSObjectProtocol)] = []
 
-    /// Когда карта закрывается сама: сон, сон экрана, блокировка экрана, смена пользователя.
+    /// Открытый лист печати этой карты: при закрытии карты очищается, его панель снимается.
+    @ObservationIgnored private var printView: NSTextView?
+    @ObservationIgnored private weak var printWindow: NSWindow?
+
+    /// Когда карта закрывается сама: приложение потеряло активность, скрыто (⌘H), окно сворачивается (⌘M — до снимка
+    /// для Dock), сон, сон экрана, смена пользователя, блокировка экрана. `screenIsLocked` может опоздать — потеря
+    /// активности приложения закрывает раньше.
     static var lockNotifications: [(NotificationCenter, Notification.Name)] {
-        let ws = NSWorkspace.shared.notificationCenter
-        return [(ws, NSWorkspace.willSleepNotification), (ws, NSWorkspace.screensDidSleepNotification),
+        let app = NotificationCenter.default, ws = NSWorkspace.shared.notificationCenter
+        return [(app, NSApplication.didResignActiveNotification), (app, NSApplication.willHideNotification),
+                (app, NSWindow.willMiniaturizeNotification),
+                (ws, NSWorkspace.willSleepNotification), (ws, NSWorkspace.screensDidSleepNotification),
                 (ws, NSWorkspace.sessionDidResignActiveNotification),
                 (DistributedNotificationCenter.default(), Notification.Name("com.apple.screenIsLocked"))]
     }
 
-    init(vault: KeysVault = .app, authenticate: @escaping @MainActor (String) async -> Bool = KeysModel.deviceOwner) {
+    /// - Parameter sources: откуда слушать причины закрыться; в тестах — свой локальный центр, не системный.
+    init(vault: KeysVault = .app, authenticate: @escaping @MainActor (String) async -> Bool = KeysModel.deviceOwner,
+         sources: [(NotificationCenter, Notification.Name)] = KeysModel.lockNotifications) {
         self.vault = vault
         self.authenticate = authenticate
-        for (center, name) in Self.lockNotifications {
-            let token = center.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
-                MainActor.assumeIsolated { self?.lock() }
+        for (center, name) in sources {
+            let token = center.addObserver(forName: name, object: nil, queue: .main) { [weak self] note in
+                let window = note.object as? NSWindow
+                MainActor.assumeIsolated { self?.handle(name, window: window) }
             }
             tokens.append((center, token))
+        }
+    }
+
+    private func handle(_ name: Notification.Name, window: NSWindow?) {
+        // Окно Touch ID / пароля — системное: пока идёт проверка владельца, приложение теряет активность законно.
+        if name == NSApplication.didResignActiveNotification && unlocking { return }
+        lock()
+        // Свернуть: сначала нейтральное содержимое, потом снимок для Dock.
+        if name == NSWindow.willMiniaturizeNotification, let window {
+            window.contentView?.layoutSubtreeIfNeeded()
+            window.displayIfNeeded()
         }
     }
 
@@ -82,6 +104,26 @@ final class KeysModel {
     func lock() {
         locks += 1
         map = nil
+        // Лист печати — копия карты: текст стираем, панель печати снимаем. Новая печать — только после открытия.
+        printView?.textStorage?.setAttributedString(NSAttributedString())
+        printView = nil
+        if let window = printWindow, let sheet = window.attachedSheet { window.endSheet(sheet, returnCode: .cancel) }
+        printWindow = nil
+    }
+
+    /// Операция печати открытой карты, привязанная к этому сеансу; карта закрыта — nil.
+    func printOperation(date: Date) -> NSPrintOperation? {
+        guard let map else { return nil }
+        let op = KeysPrint.operation(map, date: date)
+        printView = op.view as? NSTextView
+        return op
+    }
+
+    /// Системный диалог печати — листом на окне; без окна не печатаем (панель вне окна не снять при закрытии).
+    func print(in window: NSWindow?) {
+        guard let window, let op = printOperation(date: .now) else { return }
+        printWindow = window
+        op.runModal(for: window, delegate: nil, didRun: nil, contextInfo: nil)
     }
 
     /// Правка открытой карты: сначала Keychain, потом экран — на экране только то, что сохранено.
@@ -189,7 +231,12 @@ struct KeysView: View {
         }
         .navigationTitle("Keys")
         .onDisappear { keys.lock() }
-        .onChange(of: keys.map == nil) { _, closed in if closed { expanded = nil; adding = nil; deleting = nil } }
+        .onChange(of: keys.map == nil) { _, closed in
+            guard closed else { return }
+            // Закрыли — ни черновиков, ни открытых диалогов, ни поля в редактировании.
+            NSApp.keyWindow?.makeFirstResponder(nil)
+            expanded = nil; adding = nil; deleting = nil; printing = false; newQuestion = ""; showHidden = false
+        }
         .confirmationDialog("Delete this entry?", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
             Button("Delete Entry", role: .destructive) {
                 if let id = deleting { keys.edit { $0.delete(id) }; if expanded == id { expanded = nil } }
@@ -200,9 +247,7 @@ struct KeysView: View {
         }
         .alert("Print the map?", isPresented: $printing) {
             Button("Print…") {
-                guard let map = keys.map else { return }
-                let op = KeysPrint.operation(map, date: .now)
-                if let window = NSApp.keyWindow { op.runModal(for: window, delegate: nil, didRun: nil, contextInfo: nil) } else { op.run() }
+                keys.print(in: NSApp.keyWindow ?? NSApp.mainWindow)
             }
             Button("Cancel", role: .cancel) {}
         } message: {
@@ -222,7 +267,11 @@ struct KeysView: View {
 
     private var locked: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Button { Task { await keys.unlock() } } label: { Label("Show Map", systemImage: "touchid") }
+            Button {
+                // Снимок окна для восстановления после перезапуска не должен содержать карту.
+                NSApp.windows.forEach { $0.disableSnapshotRestoration() }
+                Task { await keys.unlock() }
+            } label: { Label("Show Map", systemImage: "touchid") }
                 .buttonStyle(OutlineButtonStyle())
                 .disabled(keys.unlocking)
                 .help("Touch ID or your Mac password")
@@ -281,7 +330,7 @@ struct KeysView: View {
 
     @ViewBuilder private func editor(_ id: String, _ e: KeyEntry, hidden: Bool) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            TextField("Where", text: field(id, \.location, e.location))
+            TextField("Where", text: field(id, \.location, ""))
                 .textFieldStyle(.roundedBorder)
                 .accessibilityLabel("Where")
             if e.location.isEmpty {
@@ -289,15 +338,15 @@ struct KeysView: View {
             }
             Text("Only say where it's kept, for example “in the blue folder at home”. Don't enter passwords, codes, recovery phrases, document numbers or contact details.")
                 .font(Theme.Font.caption).foregroundStyle(Theme.textMuted).fixedSize(horizontal: false, vertical: true)
-            Toggle("In an encrypted vault", isOn: field(id, \.inVault, e.inVault)).toggleStyle(.checkbox)
-            Toggle("Split into shares", isOn: field(id, \.split, e.split)).toggleStyle(.checkbox)
-            Toggle("In place", isOn: field(id, \.have, e.have)).toggleStyle(.checkbox)
+            Toggle("In an encrypted vault", isOn: field(id, \.inVault, false)).toggleStyle(.checkbox)
+            Toggle("Split into shares", isOn: field(id, \.split, false)).toggleStyle(.checkbox)
+            Toggle("In place", isOn: field(id, \.have, false)).toggleStyle(.checkbox)
             if e.inVault {
-                Toggle("The vault opens without the network", isOn: check(id, .vault, e.vaultChecked)).toggleStyle(.checkbox)
+                Toggle("The vault opens without the network", isOn: check(id, .vault)).toggleStyle(.checkbox)
                 Link("How to make an encrypted vault", destination: Links.paranoidVault).font(Theme.Font.caption)
             }
             if e.split {
-                Toggle("Recovery tested on training shares", isOn: check(id, .drill, e.drillChecked)).toggleStyle(.checkbox)
+                Toggle("Recovery tested on training shares", isOn: check(id, .drill)).toggleStyle(.checkbox)
                 Note("Practise on a separate training set. Never gather the real shares for a check.")
                 Link("Recovery drill", destination: Links.paranoidDrill).font(Theme.Font.caption)
             }
@@ -317,12 +366,14 @@ struct KeysView: View {
         .padding(.leading, 26).padding(.bottom, 6)
     }
 
-    private func field<T>(_ id: String, _ path: WritableKeyPath<KeyEntry, T>, _ current: T) -> Binding<T> {
-        Binding(get: { keys.map?.entry(id)?[keyPath: path] ?? current },
+    /// Поле строки: значение читается из открытой карты; закрыта — пустое (`empty`), старое значение не захватывается.
+    private func field<T>(_ id: String, _ path: WritableKeyPath<KeyEntry, T>, _ empty: T) -> Binding<T> {
+        Binding(get: { keys.map?.entry(id)?[keyPath: path] ?? empty },
                 set: { value in keys.edit { $0.update(id) { $0[keyPath: path] = value } } })
     }
 
-    private func check(_ id: String, _ kind: KeysMap.Check, _ current: Bool) -> Binding<Bool> {
-        Binding(get: { current }, set: { on in keys.edit { $0.confirm(id, kind, on) } })
+    private func check(_ id: String, _ kind: KeysMap.Check) -> Binding<Bool> {
+        Binding(get: { keys.map?.entry(id).map { kind == .vault ? $0.vaultChecked : $0.drillChecked } ?? false },
+                set: { on in keys.edit { $0.confirm(id, kind, on) } })
     }
 }

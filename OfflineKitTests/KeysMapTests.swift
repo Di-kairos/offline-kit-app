@@ -1,3 +1,4 @@
+import AppKit
 import Foundation
 import Testing
 import PDFKit
@@ -218,24 +219,38 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
 
 // MARK: - Раздел «Ключі»: замок
 
+/// Причины закрыться — те же имена, что слушает приложение, но через локальный центр: системным событием (ложная
+/// блокировка для других приложений) тест не шлёт.
+@MainActor private func localSources() -> (NotificationCenter, [(NotificationCenter, Notification.Name)]) {
+    let center = NotificationCenter()
+    return (center, KeysModel.lockNotifications.map { (center, $0.1) })
+}
+
+@MainActor @Test func lockSourcesCoverHideMinimizeResignSleepAndScreenLock() {
+    let names = Set(KeysModel.lockNotifications.map(\.1))
+    #expect(names == [NSApplication.didResignActiveNotification, NSApplication.willHideNotification,
+                      NSWindow.willMiniaturizeNotification, NSWorkspace.willSleepNotification,
+                      NSWorkspace.screensDidSleepNotification, NSWorkspace.sessionDidResignActiveNotification,
+                      Notification.Name("com.apple.screenIsLocked")])
+}
+
 @MainActor @Test func mapShowsOnlyAfterOwnerCheckAndClosesOnLockNotifications() async throws {
     let vault = testVault()
     defer { eraseAndCheck(vault) }
     var saved = KeysMap()
     saved.update("keys.car") { $0.location = "бардачок" }
     try vault.save(saved)
+    let (center, sources) = localSources()
 
-    let refused = KeysModel(vault: vault, authenticate: { _ in false })
+    let refused = KeysModel(vault: vault, authenticate: { _ in false }, sources: sources)
     await refused.unlock()
     #expect(refused.map == nil)
 
-    let keys = KeysModel(vault: vault, authenticate: { _ in true })
-    for (center, name) in KeysModel.lockNotifications {
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: sources)
+    for (_, name) in sources {
         await keys.unlock()
         #expect(keys.map == saved)
         center.post(name: name, object: nil)
-        // Распределённое уведомление идёт через системный сервер — ждём доставку до 3 с.
-        for _ in 0..<60 where keys.map != nil { try await Task.sleep(for: .milliseconds(50)) }
         #expect(keys.map == nil, "\(name.rawValue)")
     }
     await keys.unlock()
@@ -243,11 +258,40 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     #expect(keys.map == nil)
 }
 
+@MainActor @Test func ownerCheckDialogTakingFocusDoesNotCancelUnlock() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let (center, sources) = localSources()
+    let keys = KeysModel(vault: vault, authenticate: { _ in
+        center.post(name: NSApplication.didResignActiveNotification, object: nil)   // окно Touch ID забрало фокус
+        return true
+    }, sources: sources)
+    await keys.unlock()
+    #expect(keys.map == KeysMap())
+}
+
+@MainActor @Test func lockWipesPrintSheetAndNeedsNewUnlockToPrintAgain() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    var saved = KeysMap()
+    saved.update("keys.car") { $0.location = "бардачок-друк" }
+    try vault.save(saved)
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: localSources().1)
+    #expect(keys.printOperation(date: .now) == nil)   // закрыта — печатать нечего
+    await keys.unlock()
+    let op = try #require(keys.printOperation(date: .now))
+    let sheet = try #require(op.view as? NSTextView)
+    #expect(sheet.string.contains("бардачок-друк"))
+    keys.lock()
+    #expect(sheet.string.isEmpty)
+    #expect(keys.printOperation(date: .now) == nil)
+}
+
 @MainActor @Test func lockDuringOwnerCheckKeepsMapClosed() async throws {
     let vault = testVault()
     defer { eraseAndCheck(vault) }
     var model: KeysModel?
-    model = KeysModel(vault: vault, authenticate: { _ in model?.lock(); return true })   // экран заблокировали, пока шёл Touch ID
+    model = KeysModel(vault: vault, authenticate: { _ in model?.lock(); return true }, sources: localSources().1)   // экран заблокировали, пока шёл Touch ID
     await model?.unlock()
     #expect(model?.map == nil)
 }
@@ -260,7 +304,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
                               kSecAttrAccount as String: vault.account, kSecUseDataProtectionKeychain as String: true,
                               kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly, kSecValueData as String: junk]
     #expect(SecItemAdd(add as CFDictionary, nil) == errSecSuccess)
-    let keys = KeysModel(vault: vault, authenticate: { _ in true })
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: localSources().1)
     await keys.unlock()
     #expect(keys.map == nil && keys.failure != nil)
     keys.edit { $0.update("keys.car") { $0.location = "x" } }   // закрытую карту правка не трогает
@@ -275,7 +319,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
 @MainActor @Test func editSavesToKeychainBeforeShowing() async throws {
     let vault = testVault()
     defer { eraseAndCheck(vault) }
-    let keys = KeysModel(vault: vault, authenticate: { _ in true })
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: localSources().1)
     await keys.unlock()
     keys.edit { $0.update("keys.car") { $0.location = "бардачок"; $0.inVault = true } }
     keys.edit { $0.confirm("keys.car", .vault) }
