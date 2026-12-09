@@ -1,111 +1,6 @@
 [
  {
   "creator": {
-   "en": "Aboriginal songs of Arnhem Land, Australia",
-   "ru": "Песни аборигенов Арнемленда, Австралия",
-   "uk": "Пісні аборигенів Арнемленду, Австралія"
-  },
-  "genre": "traditional",
-  "id": "ark:morning-star",
-  "title": {
-   "en": "Morning Star and Devil Bird",
-   "ru": "«Утренняя звезда» и «Птица-дьявол»",
-   "uk": "«Ранкова зоря» і «Птах-диявол»"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Navajo tradition",
-   "ru": "Традиция навахо",
-   "uk": "Традиція навахо"
-  },
-  "genre": "traditional",
-  "id": "ark:navajo-night-chant",
-  "title": {
-   "en": "Night Chant",
-   "ru": "Ночное песнопение",
-   "uk": "Нічний спів"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Japanese shakuhachi flute, Gorō Yamaguchi",
-   "ru": "Японская флейта сякухати, Горо Ямагути",
-   "uk": "Японська флейта сякухаті, Ґоро Ямаґуті"
-  },
-  "genre": "traditional",
-  "id": "ark:tsuru-no-sugomori",
-  "title": {
-   "en": "Tsuru no Sugomori (Cranes in Their Nest)",
-   "ru": "Цуру-но сугомори (Журавли в гнезде)",
-   "uk": "Цуру-но суґоморі (Журавлі в гнізді)"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Chinese guqin, Guan Pinghu",
-   "ru": "Китайский цинь, Гуань Пинху",
-   "uk": "Китайський цінь, Ґуань Пінху"
-  },
-  "genre": "traditional",
-  "id": "ark:liu-shui",
-  "title": {
-   "en": "Flowing Streams (Liu Shui)",
-   "ru": "Текущие воды (Лю шуй)",
-   "uk": "Плинні води (Лю шуй)"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Javanese court gamelan",
-   "ru": "Яванский придворный гамелан",
-   "uk": "Яванський придворний гамелан"
-  },
-  "genre": "traditional",
-  "id": "ark:puspawarna",
-  "title": {
-   "en": "Puspawarna (Kinds of Flowers)",
-   "ru": "Пуспаварна (Виды цветов)",
-   "uk": "Пуспаварна (Види квітів)"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Georgian polyphonic choir",
-   "ru": "Грузинское многоголосие",
-   "uk": "Грузинське багатоголосся"
-  },
-  "genre": "traditional",
-  "id": "ark:chakrulo",
-  "title": {
-   "en": "Chakrulo",
-   "ru": "Чакруло",
-   "uk": "Чакруло"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Azerbaijani tradition, Kamil Jalilov",
-   "ru": "Азербайджанская традиция, Камиль Джалилов",
-   "uk": "Азербайджанська традиція, Каміль Джалілов"
-  },
-  "genre": "traditional",
-  "id": "ark:mugham",
-  "title": {
-   "en": "Mugham",
-   "ru": "Мугам",
-   "uk": "Мугам"
-  },
-  "year": null
- },
- {
-  "creator": {
    "en": "Lorenzo Barcelata and the Mariachi México",
    "ru": "Лоренсо Барселата и «Мариачи Мехико»",
    "uk": "Лоренсо Барселата і «Маріачі Мехіко»"
@@ -116,111 +11,6 @@
    "en": "El Cascabel",
    "ru": "El Cascabel",
    "uk": "El Cascabel"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Valya Balkanska, Bulgaria",
-   "ru": "Валя Балканска, Болгария",
-   "uk": "Валя Балканська, Болгарія"
-  },
-  "genre": "traditional",
-  "id": "ark:izlel-delyo",
-  "title": {
-   "en": "Izlel e Delyo Haydutin",
-   "ru": "Излел е Дельо хайдутин",
-   "uk": "Ізлел є Дельо гайдутин"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Ukrainian kobzars",
-   "ru": "Украинские кобзари",
-   "uk": "Українські кобзарі"
-  },
-  "genre": "traditional",
-  "id": "ark:duma-marusia",
-  "title": {
-   "en": "Duma about Marusia Bohuslavka",
-   "ru": "Дума о Марусе Богуславке",
-   "uk": "Дума про Марусю Богуславку"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Mbuti people, Congo",
-   "ru": "Mbuti people, Congo",
-   "uk": "Народ мбуті, Конго"
-  },
-  "genre": "traditional",
-  "id": "ark:mbuti-initiation",
-  "title": {
-   "en": "Initiation song",
-   "ru": "Initiation song",
-   "uk": "Пісня ініціації"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Māori, Te Rauparaha",
-   "ru": "Māori, Te Rauparaha",
-   "uk": "Маорі, Те Раупараха"
-  },
-  "genre": "traditional",
-  "id": "ark:ka-mate",
-  "title": {
-   "en": "Ka Mate (haka)",
-   "ru": "Ka Mate (haka)",
-   "uk": "Ка Мате (хака)"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Tuvan tradition",
-   "ru": "Tuvan tradition",
-   "uk": "Тувинська традиція"
-  },
-  "genre": "traditional",
-  "id": "ark:khoomei",
-  "title": {
-   "en": "Khoomei (throat singing)",
-   "ru": "Khoomei (throat singing)",
-   "uk": "Хоомей (горловий спів)"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "Korean tradition",
-   "ru": "Korean tradition",
-   "uk": "Корейська традиція"
-  },
-  "genre": "traditional",
-  "id": "ark:chunhyangga",
-  "title": {
-   "en": "Chunhyangga (pansori)",
-   "ru": "Chunhyangga (pansori)",
-   "uk": "Чхунхянга (пхансорі)"
-  },
-  "year": null
- },
- {
-  "creator": {
-   "en": "English folk song",
-   "ru": "English folk song",
-   "uk": "Англійська народна пісня"
-  },
-  "genre": "traditional",
-  "id": "ark:greensleeves",
-  "title": {
-   "en": "Greensleeves",
-   "ru": "Greensleeves",
-   "uk": "Greensleeves («Зелені рукави»)"
   },
   "year": null
  },
@@ -268,6 +58,21 @@
    "uk": "Ой у лузі червона калина"
   },
   "year": 1914
+ },
+ {
+  "creator": {
+   "en": "Naftule Brandwein",
+   "ru": "Naftule Brandwein",
+   "uk": "Нафтуле Брандвайн"
+  },
+  "genre": "traditional",
+  "id": "ark:king-klezmer-clarinet",
+  "title": {
+   "en": "King of the Klezmer Clarinet",
+   "ru": "King of the Klezmer Clarinet",
+   "uk": "King of the Klezmer Clarinet"
+  },
+  "year": 1922
  },
  {
   "creator": {
@@ -343,6 +148,36 @@
    "uk": "Carinhoso"
   },
   "year": 1928
+ },
+ {
+  "creator": {
+   "en": "Markos Vamvakaris",
+   "ru": "Markos Vamvakaris",
+   "uk": "Маркос Вамвакаріс"
+  },
+  "genre": "traditional",
+  "id": "ark:bouzouki-pioneer",
+  "title": {
+   "en": "Bouzouki Pioneer, 1932–1940",
+   "ru": "Bouzouki Pioneer, 1932–1940",
+   "uk": "Bouzouki Pioneer, 1932–1940"
+  },
+  "year": 1932
+ },
+ {
+  "creator": {
+   "en": "Navajo singers (rec. Laura Boulton)",
+   "ru": "Navajo singers (rec. Laura Boulton)",
+   "uk": "Співаки навахо (запис Лори Боултон)"
+  },
+  "genre": "traditional",
+  "id": "ark:navajo-songs",
+  "title": {
+   "en": "Navajo Songs",
+   "ru": "Navajo Songs",
+   "uk": "Navajo Songs"
+  },
+  "year": 1933
  },
  {
   "creator": {
@@ -496,6 +331,36 @@
  },
  {
   "creator": {
+   "en": "Various artists (comp. Harry Smith)",
+   "ru": "Various artists (comp. Harry Smith)",
+   "uk": "Різні виконавці (упор. Гаррі Сміт)"
+  },
+  "genre": "traditional",
+  "id": "Q4771901",
+  "title": {
+   "en": "Anthology of American Folk Music",
+   "ru": "Anthology of American Folk Music",
+   "uk": "Антологія американської народної музики"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Aboriginal musicians of Arnhem Land (rec. A. P. Elkin)",
+   "ru": "Aboriginal musicians of Arnhem Land (rec. A. P. Elkin)",
+   "uk": "Музиканти-аборигени Арнемленду (запис А. П. Елкіна)"
+  },
+  "genre": "traditional",
+  "id": "ark:tribal-music-australia",
+  "title": {
+   "en": "Tribal Music of Australia",
+   "ru": "Tribal Music of Australia",
+   "uk": "Tribal Music of Australia"
+  },
+  "year": 1953
+ },
+ {
+  "creator": {
    "en": "Chet Baker",
    "ru": "Chet Baker",
    "uk": "Чет Бейкер"
@@ -526,21 +391,6 @@
  },
  {
   "creator": {
-   "en": "Amália Rodrigues",
-   "ru": "Амалия Родригеш",
-   "uk": "Амалія Родріґеш"
-  },
-  "genre": "traditional",
-  "id": "ark:barco-negro",
-  "title": {
-   "en": "Barco Negro",
-   "ru": "Barco Negro",
-   "uk": "Barco Negro"
-  },
-  "year": 1955
- },
- {
-  "creator": {
    "en": "Sarah Vaughan",
    "ru": "Sarah Vaughan",
    "uk": "Сара Вон"
@@ -556,18 +406,18 @@
  },
  {
   "creator": {
-   "en": "Ravi Shankar",
-   "ru": "Рави Шанкар",
-   "uk": "Раві Шанкар"
+   "en": "Ali Akbar Khan",
+   "ru": "Ali Akbar Khan",
+   "uk": "Алі Акбар Хан"
   },
   "genre": "traditional",
-  "id": "ark:three-ragas",
+  "id": "ark:morning-evening-ragas",
   "title": {
-   "en": "Three Ragas",
-   "ru": "Three Ragas",
-   "uk": "Three Ragas"
+   "en": "Music of India: Morning and Evening Ragas",
+   "ru": "Music of India: Morning and Evening Ragas",
+   "uk": "Music of India: Morning and Evening Ragas"
   },
-  "year": 1956
+  "year": 1955
  },
  {
   "creator": {
@@ -646,6 +496,21 @@
  },
  {
   "creator": {
+   "en": "Ravi Shankar",
+   "ru": "Ravi Shankar",
+   "uk": "Раві Шанкар"
+  },
+  "genre": "traditional",
+  "id": "Q7797710",
+  "title": {
+   "en": "Three Ragas",
+   "ru": "Three Ragas",
+   "uk": "Three Ragas"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
    "en": "Little Richard",
    "ru": "Little Richard",
    "uk": "Літл Річард"
@@ -691,6 +556,21 @@
  },
  {
   "creator": {
+   "en": "Leda y María",
+   "ru": "Leda y María",
+   "uk": "Леда і Марія"
+  },
+  "genre": "traditional",
+  "id": "ark:entre-valles",
+  "title": {
+   "en": "Entre valles y quebradas",
+   "ru": "Entre valles y quebradas",
+   "uk": "Entre valles y quebradas"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
    "en": "Domenico Modugno",
    "ru": "Domenico Modugno",
    "uk": "Доменіко Модуньо"
@@ -731,6 +611,21 @@
    "en": "Somethin' Else",
    "ru": "Somethin' Else",
    "uk": "Somethin' Else"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Mariachi Vargas de Tecalitlán",
+   "ru": "Mariachi Vargas de Tecalitlán",
+   "uk": "Марьячі Варгас де Текалітлан"
+  },
+  "genre": "traditional",
+  "id": "ark:mejor-mariachi",
+  "title": {
+   "en": "El mejor mariachi del mundo",
+   "ru": "El mejor mariachi del mundo",
+   "uk": "El mejor mariachi del mundo"
   },
   "year": 1958
  },
@@ -931,6 +826,21 @@
  },
  {
   "creator": {
+   "en": "Babatunde Olatunji",
+   "ru": "Babatunde Olatunji",
+   "uk": "Бабатунде Олатунджі"
+  },
+  "genre": "traditional",
+  "id": "Q5309296",
+  "title": {
+   "en": "Drums of Passion",
+   "ru": "Drums of Passion",
+   "uk": "Drums of Passion"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
    "en": "Kyu Sakamoto",
    "ru": "Kyu Sakamoto",
    "uk": "Кю Сакамото"
@@ -958,6 +868,36 @@
    "uk": "Sunday at the Village Vanguard"
   },
   "year": 1961
+ },
+ {
+  "creator": {
+   "en": "Mbuti people (rec. Colin Turnbull)",
+   "ru": "Mbuti people (rec. Colin Turnbull)",
+   "uk": "Народ мбуті (запис Коліна Тернбулла)"
+  },
+  "genre": "traditional",
+  "id": "ark:rain-forest-pygmies",
+  "title": {
+   "en": "Music of the Rain Forest Pygmies",
+   "ru": "Music of the Rain Forest Pygmies",
+   "uk": "Music of the Rain Forest Pygmies"
+  },
+  "year": 1961
+ },
+ {
+  "creator": {
+   "en": "Amália Rodrigues",
+   "ru": "Amália Rodrigues",
+   "uk": "Амалія Родріґеш"
+  },
+  "genre": "traditional",
+  "id": "ark:amalia-busto",
+  "title": {
+   "en": "Busto",
+   "ru": "Busto",
+   "uk": "Busto"
+  },
+  "year": 1962
  },
  {
   "creator": {
@@ -991,18 +931,18 @@
  },
  {
   "creator": {
-   "en": "Umm Kulthum",
-   "ru": "Умм Кульсум",
-   "uk": "Умм Кульсум"
+   "en": "The Chieftains",
+   "ru": "The Chieftains",
+   "uk": "The Chieftains"
   },
   "genre": "traditional",
-  "id": "ark:enta-omri",
+  "id": "Q3065491",
   "title": {
-   "en": "Enta Omri (You Are My Life)",
-   "ru": "Энта Омри (Ты — моя жизнь)",
-   "uk": "Ента Омрі (Ти — моє життя)"
+   "en": "The Chieftains",
+   "ru": "The Chieftains",
+   "uk": "The Chieftains"
   },
-  "year": 1964
+  "year": 1963
  },
  {
   "creator": {
@@ -1061,6 +1001,21 @@
    "en": "Out to Lunch!",
    "ru": "Out to Lunch!",
    "uk": "Out to Lunch!"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Umm Kulthum",
+   "ru": "Umm Kulthum",
+   "uk": "Умм Кульсум"
+  },
+  "genre": "traditional",
+  "id": "ark:enta-omri",
+  "title": {
+   "en": "Enta Omri (You Are My Life)",
+   "ru": "Enta Omri (You Are My Life)",
+   "uk": "Ента Омрі (Ти — моє життя)"
   },
   "year": 1964
  },
@@ -1276,6 +1231,21 @@
  },
  {
   "creator": {
+   "en": "M. S. Subbulakshmi",
+   "ru": "M. S. Subbulakshmi",
+   "uk": "М. С. Суббулакшмі"
+  },
+  "genre": "traditional",
+  "id": "ark:subbulakshmi-un",
+  "title": {
+   "en": "Live at the United Nations, 23 October 1966",
+   "ru": "Live at the United Nations, 23 October 1966",
+   "uk": "Live at the United Nations, 23 October 1966"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
    "en": "Johnny Cash",
    "ru": "Johnny Cash",
    "uk": "Джонні Кеш"
@@ -1321,6 +1291,21 @@
  },
  {
   "creator": {
+   "en": "Nils-Aslak Valkeapää",
+   "ru": "Nils-Aslak Valkeapää",
+   "uk": "Нільс-Аслак Валкеапяя"
+  },
+  "genre": "traditional",
+  "id": "Q20253943",
+  "title": {
+   "en": "Joikuja",
+   "ru": "Joikuja",
+   "uk": "Joikuja"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
    "en": "The Rolling Stones",
    "ru": "The Rolling Stones",
    "uk": "The Rolling Stones"
@@ -1361,6 +1346,66 @@
    "en": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974",
    "ru": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974",
    "uk": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale 1969–1974"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Gorō Yamaguchi",
+   "ru": "Gorō Yamaguchi",
+   "uk": "Ґоро Ямаґуті"
+  },
+  "genre": "traditional",
+  "id": "ark:bell-ringing-empty-sky",
+  "title": {
+   "en": "A Bell Ringing in the Empty Sky",
+   "ru": "A Bell Ringing in the Empty Sky",
+   "uk": "A Bell Ringing in the Empty Sky"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Shirley & Dolly Collins",
+   "ru": "Shirley & Dolly Collins",
+   "uk": "Ширлі й Доллі Коллінз"
+  },
+  "genre": "traditional",
+  "id": "Q4771612",
+  "title": {
+   "en": "Anthems in Eden",
+   "ru": "Anthems in Eden",
+   "uk": "Anthems in Eden"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Balinese gamelan and kecak chorus (rec. David Lewiston)",
+   "ru": "Balinese gamelan and kecak chorus (rec. David Lewiston)",
+   "uk": "Балійський гамелан і хор кечак (запис Девіда Льюїстона)"
+  },
+  "genre": "traditional",
+  "id": "ark:golden-rain",
+  "title": {
+   "en": "Golden Rain: Balinese Gamelan Music / Ketjak",
+   "ru": "Golden Rain: Balinese Gamelan Music / Ketjak",
+   "uk": "Golden Rain: Balinese Gamelan Music / Ketjak"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Andean musicians of Peru (rec. David Lewiston)",
+   "ru": "Andean musicians of Peru (rec. David Lewiston)",
+   "uk": "Андські музиканти Перу (запис Девіда Льюїстона)"
+  },
+  "genre": "traditional",
+  "id": "ark:kingdom-of-the-sun",
+  "title": {
+   "en": "Kingdom of the Sun: Peru's Inca Heritage",
+   "ru": "Kingdom of the Sun: Peru's Inca Heritage",
+   "uk": "Kingdom of the Sun: Peru's Inca Heritage"
   },
   "year": 1969
  },
@@ -1531,6 +1576,51 @@
  },
  {
   "creator": {
+   "en": "Gamelan of the Pura Paku Alaman, K.R.T. Wasitodipuro",
+   "ru": "Gamelan of the Pura Paku Alaman, K.R.T. Wasitodipuro",
+   "uk": "Гамелан палацу Паку Аламан, К. Р. Т. Васітодіпуро"
+  },
+  "genre": "traditional",
+  "id": "ark:java-court-gamelan",
+  "title": {
+   "en": "Java: Court Gamelan",
+   "ru": "Java: Court Gamelan",
+   "uk": "Java: Court Gamelan"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "The Master Musicians of Joujouka",
+   "ru": "The Master Musicians of Joujouka",
+   "uk": "Майстри-музиканти Джуджуки"
+  },
+  "genre": "traditional",
+  "id": "Q628742",
+  "title": {
+   "en": "Brian Jones Presents the Pipes of Pan at Joujouka",
+   "ru": "Brian Jones Presents the Pipes of Pan at Joujouka",
+   "uk": "Brian Jones Presents the Pipes of Pan at Joujouka"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Munir Bashir",
+   "ru": "Munir Bashir",
+   "uk": "Мунір Башир"
+  },
+  "genre": "traditional",
+  "id": "ark:bashir-ud",
+  "title": {
+   "en": "Irak: L'art du 'ûd",
+   "ru": "Irak: L'art du 'ûd",
+   "uk": "Irak: L'art du 'ûd"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
    "en": "David Bowie",
    "ru": "David Bowie",
    "uk": "Девід Бові"
@@ -1546,6 +1636,66 @@
  },
  {
   "creator": {
+   "en": "Kim So-hee",
+   "ru": "Kim So-hee",
+   "uk": "Кім Со Хі"
+  },
+  "genre": "traditional",
+  "id": "ark:pansori-nonesuch",
+  "title": {
+   "en": "P'ansori: Korea's Epic Vocal Art & Instrumental Music",
+   "ru": "P'ansori: Korea's Epic Vocal Art & Instrumental Music",
+   "uk": "P'ansori: Korea's Epic Vocal Art & Instrumental Music"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Gabby Pahinui",
+   "ru": "Gabby Pahinui",
+   "uk": "Ґаббі Пагінуї"
+  },
+  "genre": "traditional",
+  "id": "ark:gabby-pahinui",
+  "title": {
+   "en": "Gabby",
+   "ru": "Gabby",
+   "uk": "Gabby"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Paco de Lucía",
+   "ru": "Paco de Lucía",
+   "uk": "Пако де Лусія"
+  },
+  "genre": "traditional",
+  "id": "Q3090545",
+  "title": {
+   "en": "Fuente y caudal",
+   "ru": "Fuente y caudal",
+   "uk": "Fuente y caudal"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Shona mbira players (rec. Paul Berliner)",
+   "ru": "Shona mbira players (rec. Paul Berliner)",
+   "uk": "Гравці на мбірі народу шона (запис Пола Берлінера)"
+  },
+  "genre": "traditional",
+  "id": "ark:soul-of-mbira",
+  "title": {
+   "en": "The Soul of Mbira",
+   "ru": "The Soul of Mbira",
+   "uk": "The Soul of Mbira"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
    "en": "Pink Floyd",
    "ru": "Pink Floyd",
    "uk": "Pink Floyd"
@@ -1556,21 +1706,6 @@
    "en": "The Dark Side of the Moon",
    "ru": "The Dark Side of the Moon",
    "uk": "The Dark Side of the Moon"
-  },
-  "year": 1973
- },
- {
-  "creator": {
-   "en": "Paco de Lucía",
-   "ru": "Пако де Лусия",
-   "uk": "Пако де Лусія"
-  },
-  "genre": "traditional",
-  "id": "ark:entre-dos-aguas",
-  "title": {
-   "en": "Entre dos aguas",
-   "ru": "Entre dos aguas",
-   "uk": "Entre dos aguas"
   },
   "year": 1973
  },
@@ -1651,6 +1786,21 @@
  },
  {
   "creator": {
+   "en": "Ustad Mohammad Omar",
+   "ru": "Ustad Mohammad Omar",
+   "uk": "Устад Мохаммад Омар"
+  },
+  "genre": "traditional",
+  "id": "ark:virtuoso-afghanistan",
+  "title": {
+   "en": "Virtuoso from Afghanistan",
+   "ru": "Virtuoso from Afghanistan",
+   "uk": "Virtuoso from Afghanistan"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
    "en": "Queen",
    "ru": "Queen",
    "uk": "Queen"
@@ -1721,6 +1871,21 @@
    "en": "The Köln Concert",
    "ru": "The Köln Concert",
    "uk": "The Köln Concert"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Bulgarian State Television Female Vocal Choir",
+   "ru": "Bulgarian State Television Female Vocal Choir",
+   "uk": "Жіночий хор Болгарського державного телебачення"
+  },
+  "genre": "traditional",
+  "id": "Q6507339",
+  "title": {
+   "en": "Le Mystère des Voix Bulgares",
+   "ru": "Le Mystère des Voix Bulgares",
+   "uk": "Le Mystère des Voix Bulgares"
   },
   "year": 1975
  },
@@ -1951,21 +2116,6 @@
  },
  {
   "creator": {
-   "en": "Camarón de la Isla",
-   "ru": "Camarón de la Isla",
-   "uk": "Камарон де ла Ісла"
-  },
-  "genre": "traditional",
-  "id": "ark:leyenda-del-tiempo",
-  "title": {
-   "en": "La leyenda del tiempo",
-   "ru": "La leyenda del tiempo",
-   "uk": "La leyenda del tiempo"
-  },
-  "year": 1979
- },
- {
-  "creator": {
    "en": "Joy Division",
    "ru": "Joy Division",
    "uk": "Joy Division"
@@ -1976,6 +2126,21 @@
    "en": "Unknown Pleasures",
    "ru": "Unknown Pleasures",
    "uk": "Unknown Pleasures"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Camarón de la Isla",
+   "ru": "Camarón de la Isla",
+   "uk": "Камарон де ла Ісла"
+  },
+  "genre": "traditional",
+  "id": "Q3282607",
+  "title": {
+   "en": "La leyenda del tiempo",
+   "ru": "La leyenda del tiempo",
+   "uk": "La leyenda del tiempo"
   },
   "year": 1979
  },
@@ -2056,6 +2221,21 @@
  },
  {
   "creator": {
+   "en": "Djivan Gasparyan",
+   "ru": "Djivan Gasparyan",
+   "uk": "Дживан Гаспарян"
+  },
+  "genre": "traditional",
+  "id": "ark:gasparyan-not-sad",
+  "title": {
+   "en": "I Will Not Be Sad in This World",
+   "ru": "I Will Not Be Sad in This World",
+   "uk": "I Will Not Be Sad in This World"
+  },
+  "year": 1983
+ },
+ {
+  "creator": {
    "en": "Prince and the Revolution",
    "ru": "Prince and the Revolution",
    "uk": "Прінс і The Revolution"
@@ -2066,6 +2246,21 @@
    "en": "Purple Rain",
    "ru": "Purple Rain",
    "uk": "Purple Rain"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Ofra Haza",
+   "ru": "Ofra Haza",
+   "uk": "Офра Газа"
+  },
+  "genre": "traditional",
+  "id": "Q2920172",
+  "title": {
+   "en": "Yemenite Songs",
+   "ru": "Yemenite Songs",
+   "uk": "Yemenite Songs"
   },
   "year": 1984
  },
@@ -2101,6 +2296,21 @@
  },
  {
   "creator": {
+   "en": "Mohammad Reza Shajarian",
+   "ru": "Mohammad Reza Shajarian",
+   "uk": "Мохаммад Реза Шаджарян"
+  },
+  "genre": "traditional",
+  "id": "Q5961704",
+  "title": {
+   "en": "Bidad",
+   "ru": "Bidad",
+   "uk": "Bidad"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
    "en": "The Smiths",
    "ru": "The Smiths",
    "uk": "The Smiths"
@@ -2111,6 +2321,21 @@
    "en": "The Queen Is Dead",
    "ru": "The Queen Is Dead",
    "uk": "The Queen Is Dead"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Muzsikás & Márta Sebestyén",
+   "ru": "Muzsikás & Márta Sebestyén",
+   "uk": "Muzsikás і Марта Шебештьєн"
+  },
+  "genre": "traditional",
+  "id": "ark:prisoners-song",
+  "title": {
+   "en": "The Prisoner's Song",
+   "ru": "The Prisoner's Song",
+   "uk": "The Prisoner's Song"
   },
   "year": 1986
  },
@@ -2131,18 +2356,33 @@
  },
  {
   "creator": {
-   "en": "Toumani Diabaté",
-   "ru": "Toumani Diabaté",
-   "uk": "Тумані Діабате"
+   "en": "The Gyuto Monks",
+   "ru": "The Gyuto Monks",
+   "uk": "Ченці монастиря Ґ'юто"
   },
   "genre": "traditional",
-  "id": "ark:kaira",
+  "id": "ark:tibetan-tantric-choir",
   "title": {
-   "en": "Kaira",
-   "ru": "Kaira",
-   "uk": "Kaira"
+   "en": "Tibetan Tantric Choir",
+   "ru": "Tibetan Tantric Choir",
+   "uk": "Tibetan Tantric Choir"
   },
-  "year": 1988
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Ladysmith Black Mambazo",
+   "ru": "Ladysmith Black Mambazo",
+   "uk": "Ladysmith Black Mambazo"
+  },
+  "genre": "traditional",
+  "id": "Q1287477",
+  "title": {
+   "en": "Shaka Zulu",
+   "ru": "Shaka Zulu",
+   "uk": "Shaka Zulu"
+  },
+  "year": 1987
  },
  {
   "creator": {
@@ -2156,6 +2396,21 @@
    "en": "Gruppa krovi",
    "ru": "Gruppa krovi",
    "uk": "Группа крови"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Toumani Diabaté",
+   "ru": "Toumani Diabaté",
+   "uk": "Тумані Діабате"
+  },
+  "genre": "traditional",
+  "id": "ark:kaira",
+  "title": {
+   "en": "Kaira",
+   "ru": "Kaira",
+   "uk": "Kaira"
   },
   "year": 1988
  },
@@ -2221,18 +2476,33 @@
  },
  {
   "creator": {
-   "en": "Nusrat Fateh Ali Khan",
-   "ru": "Нусрат Фатех Али Хан",
-   "uk": "Нусрат Фатех Алі Хан"
+   "en": "The Rustavi Choir",
+   "ru": "The Rustavi Choir",
+   "uk": "Хор «Руставі»"
   },
   "genre": "traditional",
-  "id": "ark:mustt-mustt",
+  "id": "ark:georgian-voices",
   "title": {
-   "en": "Mustt Mustt",
-   "ru": "Mustt Mustt",
-   "uk": "Mustt Mustt"
+   "en": "Georgian Voices",
+   "ru": "Georgian Voices",
+   "uk": "Georgian Voices"
   },
-  "year": 1990
+  "year": 1989
+ },
+ {
+  "creator": {
+   "en": "Nusrat Fateh Ali Khan & Party",
+   "ru": "Nusrat Fateh Ali Khan & Party",
+   "uk": "Нусрат Фатех Алі Хан і партія"
+  },
+  "genre": "traditional",
+  "id": "ark:shahen-shah",
+  "title": {
+   "en": "Shahen-Shah",
+   "ru": "Shahen-Shah",
+   "uk": "Shahen-Shah"
+  },
+  "year": 1989
  },
  {
   "creator": {
@@ -2281,6 +2551,36 @@
  },
  {
   "creator": {
+   "en": "Taraf de Haïdouks",
+   "ru": "Taraf de Haïdouks",
+   "uk": "Тараф де Гайдукс"
+  },
+  "genre": "traditional",
+  "id": "ark:taraf-tziganes",
+  "title": {
+   "en": "Musique des Tziganes de Roumanie",
+   "ru": "Musique des Tziganes de Roumanie",
+   "uk": "Musique des Tziganes de Roumanie"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Dmitri Pokrovsky Ensemble",
+   "ru": "Dmitri Pokrovsky Ensemble",
+   "uk": "Ансамбль Дмитра Покровського"
+  },
+  "genre": "traditional",
+  "id": "ark:wild-field",
+  "title": {
+   "en": "The Wild Field",
+   "ru": "The Wild Field",
+   "uk": "The Wild Field"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
    "en": "Khaled",
    "ru": "Khaled",
    "uk": "Халед"
@@ -2301,11 +2601,11 @@
    "uk": "Сезарія Евора"
   },
   "genre": "traditional",
-  "id": "ark:sodade",
+  "id": "Q10330950",
   "title": {
-   "en": "Sodade",
-   "ru": "Sodade",
-   "uk": "Sodade"
+   "en": "Miss Perfumado",
+   "ru": "Miss Perfumado",
+   "uk": "Miss Perfumado"
   },
   "year": 1992
  },
@@ -2321,6 +2621,21 @@
    "en": "Blue Light ’til Dawn",
    "ru": "Blue Light ’til Dawn",
    "uk": "Blue Light ’til Dawn"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Huun-Huur-Tu",
+   "ru": "Huun-Huur-Tu",
+   "uk": "Хуун-Хуур-Ту"
+  },
+  "genre": "traditional",
+  "id": "Q3599499",
+  "title": {
+   "en": "60 Horses in My Herd",
+   "ru": "60 Horses in My Herd",
+   "uk": "60 Horses in My Herd"
   },
   "year": 1993
  },
@@ -2351,6 +2666,36 @@
    "en": "Re",
    "ru": "Re",
    "uk": "Re"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Hirini Melbourne & Richard Nunns",
+   "ru": "Hirini Melbourne & Richard Nunns",
+   "uk": "Гіріні Мелборн і Річард Нанз"
+  },
+  "genre": "traditional",
+  "id": "ark:te-ku-te-whe",
+  "title": {
+   "en": "Te Kū Te Whē",
+   "ru": "Te Kū Te Whē",
+   "uk": "Te Kū Te Whē"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Monâjât Yultchieva & Ensemble Shavkat Mirzaev",
+   "ru": "Monâjât Yultchieva & Ensemble Shavkat Mirzaev",
+   "uk": "Мунаджат Юлчієва й ансамбль Шавката Мірзаєва"
+  },
+  "genre": "traditional",
+  "id": "ark:yultchieva-ocora",
+  "title": {
+   "en": "Ouzbékistan: Monâjât Yultchieva",
+   "ru": "Ouzbékistan: Monâjât Yultchieva",
+   "uk": "Ouzbékistan: Monâjât Yultchieva"
   },
   "year": 1994
  },
@@ -2401,6 +2746,36 @@
  },
  {
   "creator": {
+   "en": "Alim Qasimov",
+   "ru": "Alim Qasimov",
+   "uk": "Алім Гасимов"
+  },
+  "genre": "traditional",
+  "id": "ark:qasimov-mugham",
+  "title": {
+   "en": "Azerbaïdjan: L'art du mugham",
+   "ru": "Azerbaïdjan: L'art du mugham",
+   "uk": "Azerbaïdjan: L'art du mugham"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Kardeş Türküler",
+   "ru": "Kardeş Türküler",
+   "uk": "Kardeş Türküler"
+  },
+  "genre": "traditional",
+  "id": "ark:kardes-turkuler",
+  "title": {
+   "en": "Kardeş Türküler",
+   "ru": "Kardeş Türküler",
+   "uk": "Kardeş Türküler"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
    "en": "Lauryn Hill",
    "ru": "Lauryn Hill",
    "uk": "Лорін Гілл"
@@ -2413,6 +2788,21 @@
    "uk": "The Miseducation of Lauryn Hill"
   },
   "year": 1998
+ },
+ {
+  "creator": {
+   "en": "Guan Pinghu",
+   "ru": "Guan Pinghu",
+   "uk": "Ґуань Пінху"
+  },
+  "genre": "traditional",
+  "id": "ark:guan-pinghu-qin",
+  "title": {
+   "en": "Ancient Qin Solos (Treasure Edition)",
+   "ru": "Ancient Qin Solos (Treasure Edition)",
+   "uk": "Ancient Qin Solos (Treasure Edition)"
+  },
+  "year": 2000
  },
  {
   "creator": {
@@ -2441,6 +2831,21 @@
    "en": "Model",
    "ru": "Model",
    "uk": "Модель"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Julian Kytasty",
+   "ru": "Julian Kytasty",
+   "uk": "Юліан Китастий"
+  },
+  "genre": "traditional",
+  "id": "ark:black-sea-winds",
+  "title": {
+   "en": "Black Sea Winds: The Kobzari from Ukraine",
+   "ru": "Black Sea Winds: The Kobzari from Ukraine",
+   "uk": "Black Sea Winds: The Kobzari from Ukraine"
   },
   "year": 2001
  },
@@ -2503,6 +2908,21 @@
    "uk": "Concert in the Garden"
   },
   "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Egschiglen",
+   "ru": "Egschiglen",
+   "uk": "Егшиґлен"
+  },
+  "genre": "traditional",
+  "id": "Q27998987",
+  "title": {
+   "en": "Gereg",
+   "ru": "Gereg",
+   "uk": "Gereg"
+  },
+  "year": 2007
  },
  {
   "creator": {
