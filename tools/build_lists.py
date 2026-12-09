@@ -16,6 +16,7 @@
 - классика: популярные композиторы Open Opus, все их популярные произведения (сначала «recommended»);
 - названия: en, ru, uk; нет перевода — en; нет en — mul. Классика: ru/uk — в lists_pick.json вручную.
 Окончательный состав и жанр каждой позиции утверждаются вручную в tools/lists_pick.json; жанры и квота — catalog/lists/genres.json.
+aliases (музыка, классика) — вручную в lists_pick.json: как альбом подписан в тегах, если не совпадает с title/creator.
 """
 import argparse
 import glob
@@ -354,7 +355,14 @@ def build(name):
         if "year" in p:
             r["year"] = p["year"]
         r["genre"] = p.get("genre")
-        out.append({k: r[k] for k in ("id", "title", "creator", "year", "genre")})
+        row = {k: r[k] for k in ("id", "title", "creator", "year", "genre")}
+        # Варианты «артист / альбом» для импорта из Rubis (ark-hub D-006): только вручную, у конкретной позиции.
+        if "aliases" in p:
+            if not all(isinstance(x, dict) and set(x) == {"artist", "title"}
+                       and all(isinstance(v, str) and v.strip() for v in x.values()) for x in p["aliases"]):
+                sys.exit(f"{name}: {p['id']} — aliases: нужен список {{artist, title}} с непустыми строками")
+            row["aliases"] = p["aliases"]
+        out.append(row)
     check_genres(name, out)
     write_json(os.path.join(OUT_DIR, f"{name}.json"), out)
     print(f"built {name}: {len(out)} rows")

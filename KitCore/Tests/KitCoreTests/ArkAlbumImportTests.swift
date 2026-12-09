@@ -32,8 +32,7 @@ struct ArkAlbumImportTests {
     @Test func sharedMatchCases() throws {
         let root = try #require(try JSONSerialization.jsonObject(with: contract("cases")) as? [String: Any])
         let cases = try #require(root["match"] as? [[String: Any]])
-        let shipped = try catalog()
-        let index = Imp.Index(shipped)
+        let index = Imp.Index(try catalog())
         for c in cases {
             let name = c["name"] as? String ?? "?"
             let a = try #require(c["album"] as? [String: Any])
@@ -41,13 +40,7 @@ struct ArkAlbumImportTests {
             let expect = try #require(c["expect"] as? [String: Any])
             let out = index.match([album])
             if let found = expect["found"] as? [String] {
-                // Варианта нет в поставляемом каталоге, пока aliases не внесены (ark-hub S03, пункт 3).
-                withKnownIssue("aliases ещё не в каталоге: \(name)", isIntermittent: true) {
-                    #expect(out.found == found, "\(name)")
-                } when: {
-                    expect["requiresAlias"] as? Bool == true && out.missing == [album]
-                        && shipped.first { $0.id == found.first }?.aliases.isEmpty == true
-                }
+                #expect(out.found == found, "\(name)")
             } else {
                 #expect(out.found.isEmpty && out.choices.isEmpty && out.missing == [album], "\(name)")
             }
@@ -73,6 +66,19 @@ struct ArkAlbumImportTests {
         // Второй проход снимает латинскую диакритику с обеих сторон.
         let condor = Imp.Album(artist: "Daniel Alomia Robles, Peru", title: "El Condor Pasa")
         #expect(index.match([condor]).found == ["ark:el-condor-pasa"])
+    }
+
+    /// Каждый вариант из поставляемого каталога находит ровно свою позицию: ни опечатки, ни пересечения.
+    @Test func shippedAliasesFindTheirOwnItem() throws {
+        let items = try catalog()
+        let index = Imp.Index(items)
+        let withAliases = items.filter { !$0.aliases.isEmpty }
+        #expect(withAliases.count >= 20)
+        for item in withAliases {
+            for alias in item.aliases {
+                #expect(index.match([Imp.Album(artist: alias.artist, title: alias.title)]).found == [item.id], "\(item.id): \(alias)")
+            }
+        }
     }
 
     @Test func aliasesAreMatchedLikeNames() {

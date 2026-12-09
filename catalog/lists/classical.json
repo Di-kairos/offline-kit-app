@@ -465,6 +465,12 @@
   "year": 1832
  },
  {
+  "aliases": [
+   {
+    "artist": "Robert Schumann",
+    "title": "Kinderszenen"
+   }
+  ],
   "creator": {
    "en": "Robert Schumann",
    "ru": "Robert Schumann",
@@ -615,6 +621,12 @@
   "year": 1874
  },
  {
+  "aliases": [
+   {
+    "artist": "Bedřich Smetana",
+    "title": "Vltava"
+   }
+  ],
   "creator": {
    "en": "Bedřich Smetana",
    "ru": "Бедржих Сметана",
@@ -750,6 +762,12 @@
   "year": 1889
  },
  {
+  "aliases": [
+   {
+    "artist": "Isaac Albéniz",
+    "title": "Asturias"
+   }
+  ],
   "creator": {
    "en": "Isaac Albéniz",
    "ru": "Isaac Albéniz",
@@ -930,6 +948,16 @@
   "year": 1915
  },
  {
+  "aliases": [
+   {
+    "artist": "Mykola Leontovych",
+    "title": "Shchedryk"
+   },
+   {
+    "artist": "Mykola Leontovych",
+    "title": "Carol of the Bells"
+   }
+  ],
   "creator": {
    "en": "Mykola Leontovych",
    "ru": "Николай Леонтович",
@@ -1470,6 +1498,12 @@
   "year": 2004
  },
  {
+  "aliases": [
+   {
+    "artist": "Joe Hisaishi",
+    "title": "Merry-Go-Round of Life"
+   }
+  ],
   "creator": {
    "en": "Joe Hisaishi",
    "ru": "Joe Hisaishi",

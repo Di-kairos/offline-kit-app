@@ -14,7 +14,13 @@
     "uk": "Даніель Аломія Роблес, Перу"
    },
    "year": 1913,
-   "genre": "stage-screen"
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Daniel Alomía Robles",
+     "title": "El Cóndor Pasa"
+    }
+   ]
   },
   {
    "id": "ark:chervona-kalyna",
@@ -27,7 +33,13 @@
     "uk": "Степан Чарнецький, Українські січові стрільці"
    },
    "year": 1914,
-   "genre": "singer-songwriter"
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "Stepan Charnetskyi",
+     "title": "Oi u luzi chervona kalyna"
+    }
+   ]
   },
   {
    "id": "ark:king-klezmer-clarinet",
@@ -209,7 +221,13 @@
     "uk": "Мемфіс Мінні"
    },
    "year": 1933,
-   "genre": "blues"
+   "genre": "blues",
+   "aliases": [
+    {
+     "artist": "Memphis Minnie",
+     "title": "Hoodoo Lady"
+    }
+   ]
   },
   {
    "id": "ark:gardel-zorzal-criollo",
@@ -393,7 +411,13 @@
     "uk": "Джанго Рейнарт, Стефан Граппеллі"
    },
    "year": 1949,
-   "genre": "jazz"
+   "genre": "jazz",
+   "aliases": [
+    {
+     "artist": "Django Reinhardt",
+     "title": "Djangology"
+    }
+   ]
   },
   {
    "id": "ark:atlanta-twelve-string",
@@ -1322,7 +1346,13 @@
     "uk": "Стен Ґетц, Жуан Жілберту"
    },
    "year": 1964,
-   "genre": "jazz"
+   "genre": "jazz",
+   "aliases": [
+    {
+     "artist": "Stan Getz",
+     "title": "Getz/Gilberto"
+    }
+   ]
   },
   {
    "id": "ark:lag-jaa-gale",
@@ -1348,7 +1378,13 @@
     "uk": "Мікіс Теодоракіс"
    },
    "year": 1964,
-   "genre": "stage-screen"
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Mikis Theodorakis",
+     "title": "Zorba's Dance"
+    }
+   ]
   },
   {
    "id": "Q522174",
@@ -1374,7 +1410,21 @@
     "uk": "Умм Кульсум"
    },
    "year": 1964,
-   "genre": "traditional"
+   "genre": "traditional",
+   "aliases": [
+    {
+     "artist": "Umm Kulthum",
+     "title": "Enta Omri"
+    },
+    {
+     "artist": "Oum Kalthoum",
+     "title": "Enta Omri"
+    },
+    {
+     "artist": "أم كلثوم",
+     "title": "إنت عمري"
+    }
+   ]
   },
   {
    "id": "Q2947738",
@@ -1523,7 +1573,13 @@
     "uk": "Різні виконавці, Панама"
    },
    "year": 1965,
-   "genre": "latin"
+   "genre": "latin",
+   "aliases": [
+    {
+     "artist": "Various Artists",
+     "title": "Panama! Latin, Calypso and Funk on the Isthmus 1965–75"
+    }
+   ]
   },
   {
    "id": "ark:live-at-the-regal",
@@ -1867,7 +1923,17 @@
     "uk": "Різні виконавці (Каетану Велозу, Жилберту Жил, Гал Кошта, Os Mutantes, Том Зе)"
    },
    "year": 1968,
-   "genre": "latin"
+   "genre": "latin",
+   "aliases": [
+    {
+     "artist": "Various Artists",
+     "title": "Tropicália ou Panis et Circencis"
+    },
+    {
+     "artist": "Caetano Veloso",
+     "title": "Tropicália ou Panis et Circencis"
+    }
+   ]
   },
   {
    "id": "ark:los-destellos-1968",
@@ -2261,7 +2327,13 @@
     "uk": "Гамелан палацу Паку Аламан, К. Р. Т. Васітодіпуро"
    },
    "year": 1971,
-   "genre": "traditional"
+   "genre": "traditional",
+   "aliases": [
+    {
+     "artist": "Gamelan of the Pura Paku Alaman",
+     "title": "Java: Court Gamelan"
+    }
+   ]
   },
   {
    "id": "Q628742",
@@ -3581,7 +3653,17 @@
     "uk": "Тереза Тенг"
    },
    "year": 1983,
-   "genre": "pop"
+   "genre": "pop",
+   "aliases": [
+    {
+     "artist": "Teresa Teng",
+     "title": "Dan Dan You Qing"
+    },
+    {
+     "artist": "鄧麗君",
+     "title": "淡淡幽情"
+    }
+   ]
   },
   {
    "id": "Q2002548",
@@ -3750,7 +3832,13 @@
     "uk": "Вінтон Марсаліс"
    },
    "year": 1985,
-   "genre": "jazz"
+   "genre": "jazz",
+   "aliases": [
+    {
+     "artist": "Wynton Marsalis",
+     "title": "Black Codes"
+    }
+   ]
   },
   {
    "id": "Q5961704",
@@ -4935,7 +5023,13 @@
     "uk": "Wu-Tang Clan"
    },
    "year": 1993,
-   "genre": "hip-hop"
+   "genre": "hip-hop",
+   "aliases": [
+    {
+     "artist": "Wu-Tang Clan",
+     "title": "Enter the Wu-Tang"
+    }
+   ]
   },
   {
    "id": "ark:age-of-truth",
@@ -5286,7 +5380,17 @@
     "uk": "Фей Вонг"
    },
    "year": 1996,
-   "genre": "pop"
+   "genre": "pop",
+   "aliases": [
+    {
+     "artist": "Faye Wong",
+     "title": "Restless"
+    },
+    {
+     "artist": "王菲",
+     "title": "浮躁"
+    }
+   ]
   },
   {
    "id": "Q904457",
@@ -5756,7 +5860,13 @@
     "uk": "Ґуань Пінху"
    },
    "year": 2000,
-   "genre": "traditional"
+   "genre": "traditional",
+   "aliases": [
+    {
+     "artist": "Guan Pinghu",
+     "title": "Ancient Qin Solos"
+    }
+   ]
   },
   {
    "id": "Q2748045",
@@ -7146,7 +7256,13 @@
     "uk": "Роберт Шуман"
    },
    "year": 1839,
-   "genre": "keyboard"
+   "genre": "keyboard",
+   "aliases": [
+    {
+     "artist": "Robert Schumann",
+     "title": "Kinderszenen"
+    }
+   ]
   },
   {
    "id": "ark:mendelssohn-violin",
@@ -7286,7 +7402,13 @@
     "uk": "Бедржих Сметана"
    },
    "year": 1874,
-   "genre": "orchestral"
+   "genre": "orchestral",
+   "aliases": [
+    {
+     "artist": "Bedřich Smetana",
+     "title": "Vltava"
+    }
+   ]
   },
   {
    "id": "ark:carmen",
@@ -7413,7 +7535,13 @@
     "uk": "Ісаак Альбеніс"
    },
    "year": 1892,
-   "genre": "keyboard"
+   "genre": "keyboard",
+   "aliases": [
+    {
+     "artist": "Isaac Albéniz",
+     "title": "Asturias"
+    }
+   ]
   },
   {
    "id": "openopus:22368",
@@ -7583,7 +7711,17 @@
     "uk": "Микола Леонтович"
    },
    "year": 1916,
-   "genre": "choral"
+   "genre": "choral",
+   "aliases": [
+    {
+     "artist": "Mykola Leontovych",
+     "title": "Shchedryk"
+    },
+    {
+     "artist": "Mykola Leontovych",
+     "title": "Carol of the Bells"
+    }
+   ]
   },
   {
    "id": "ark:planets",
@@ -8087,7 +8225,13 @@
     "uk": "Дзьо Хісайсі"
    },
    "year": 2004,
-   "genre": "ballet-stage-screen"
+   "genre": "ballet-stage-screen",
+   "aliases": [
+    {
+     "artist": "Joe Hisaishi",
+     "title": "Merry-Go-Round of Life"
+    }
+   ]
   },
   {
    "id": "ark:nuvole-bianche",

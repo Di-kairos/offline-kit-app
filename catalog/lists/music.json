@@ -1,5 +1,11 @@
 [
  {
+  "aliases": [
+   {
+    "artist": "Daniel Alomía Robles",
+    "title": "El Cóndor Pasa"
+   }
+  ],
   "creator": {
    "en": "Daniel Alomía Robles, Peru",
    "ru": "Даниэль Аломия Роблес, Перу",
@@ -15,6 +21,12 @@
   "year": 1913
  },
  {
+  "aliases": [
+   {
+    "artist": "Stepan Charnetskyi",
+    "title": "Oi u luzi chervona kalyna"
+   }
+  ],
   "creator": {
    "en": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
    "ru": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
@@ -225,6 +237,12 @@
   "year": 1933
  },
  {
+  "aliases": [
+   {
+    "artist": "Memphis Minnie",
+    "title": "Hoodoo Lady"
+   }
+  ],
   "creator": {
    "en": "Memphis Minnie",
    "ru": "Memphis Minnie",
@@ -435,6 +453,12 @@
   "year": 1948
  },
  {
+  "aliases": [
+   {
+    "artist": "Django Reinhardt",
+    "title": "Djangology"
+   }
+  ],
   "creator": {
    "en": "Django Reinhardt, Stéphane Grappelli",
    "ru": "Django Reinhardt, Stéphane Grappelli",
@@ -1515,6 +1539,12 @@
   "year": 1963
  },
  {
+  "aliases": [
+   {
+    "artist": "Stan Getz",
+    "title": "Getz/Gilberto"
+   }
+  ],
   "creator": {
    "en": "Stan Getz, João Gilberto",
    "ru": "Стэн Гетц, Жуан Жилберту",
@@ -1545,6 +1575,12 @@
   "year": 1964
  },
  {
+  "aliases": [
+   {
+    "artist": "Mikis Theodorakis",
+    "title": "Zorba's Dance"
+   }
+  ],
   "creator": {
    "en": "Mikis Theodorakis",
    "ru": "Mikis Theodorakis",
@@ -1575,6 +1611,20 @@
   "year": 1964
  },
  {
+  "aliases": [
+   {
+    "artist": "Umm Kulthum",
+    "title": "Enta Omri"
+   },
+   {
+    "artist": "Oum Kalthoum",
+    "title": "Enta Omri"
+   },
+   {
+    "artist": "أم كلثوم",
+    "title": "إنت عمري"
+   }
+  ],
   "creator": {
    "en": "Umm Kulthum",
    "ru": "Umm Kulthum",
@@ -1755,6 +1805,12 @@
   "year": 1965
  },
  {
+  "aliases": [
+   {
+    "artist": "Various Artists",
+    "title": "Panama! Latin, Calypso and Funk on the Isthmus 1965–75"
+   }
+  ],
   "creator": {
    "en": "Various artists, Panama",
    "ru": "Various artists, Panama",
@@ -2160,6 +2216,16 @@
   "year": 1968
  },
  {
+  "aliases": [
+   {
+    "artist": "Various Artists",
+    "title": "Tropicália ou Panis et Circencis"
+   },
+   {
+    "artist": "Caetano Veloso",
+    "title": "Tropicália ou Panis et Circencis"
+   }
+  ],
   "creator": {
    "en": "Various artists (Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes, Tom Zé)",
    "ru": "Various artists (Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes, Tom Zé)",
@@ -2610,6 +2676,12 @@
   "year": 1971
  },
  {
+  "aliases": [
+   {
+    "artist": "Gamelan of the Pura Paku Alaman",
+    "title": "Java: Court Gamelan"
+   }
+  ],
   "creator": {
    "en": "Gamelan of the Pura Paku Alaman, K.R.T. Wasitodipuro",
    "ru": "Gamelan of the Pura Paku Alaman, K.R.T. Wasitodipuro",
@@ -4140,6 +4212,16 @@
   "year": 1983
  },
  {
+  "aliases": [
+   {
+    "artist": "Teresa Teng",
+    "title": "Dan Dan You Qing"
+   },
+   {
+    "artist": "鄧麗君",
+    "title": "淡淡幽情"
+   }
+  ],
   "creator": {
    "en": "Teresa Teng",
    "ru": "Teresa Teng",
@@ -4335,6 +4417,12 @@
   "year": 1985
  },
  {
+  "aliases": [
+   {
+    "artist": "Wynton Marsalis",
+    "title": "Black Codes"
+   }
+  ],
   "creator": {
    "en": "Wynton Marsalis",
    "ru": "Wynton Marsalis",
@@ -5700,6 +5788,12 @@
   "year": 1993
  },
  {
+  "aliases": [
+   {
+    "artist": "Wu-Tang Clan",
+    "title": "Enter the Wu-Tang"
+   }
+  ],
   "creator": {
    "en": "Wu-Tang Clan",
    "ru": "Wu-Tang Clan",
@@ -6105,6 +6199,16 @@
   "year": 1995
  },
  {
+  "aliases": [
+   {
+    "artist": "Faye Wong",
+    "title": "Restless"
+   },
+   {
+    "artist": "王菲",
+    "title": "浮躁"
+   }
+  ],
   "creator": {
    "en": "Faye Wong",
    "ru": "Faye Wong",
@@ -6645,6 +6749,12 @@
   "year": 1999
  },
  {
+  "aliases": [
+   {
+    "artist": "Guan Pinghu",
+    "title": "Ancient Qin Solos"
+   }
+  ],
   "creator": {
    "en": "Guan Pinghu",
    "ru": "Guan Pinghu",
