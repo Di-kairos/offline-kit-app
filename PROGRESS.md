@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "Экосистема «Ковчег» с Rubis и Paranoid Tools (идея 2026-12-08, не решено): docs/ECOSYSTEM.md — ждёт решения Di-kairos"
+  - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі» в Offline Kit ждёт утверждения шаблона Di-kairos"
   - "Pack 5B (D-018): ковчег по жанрам — сначала найти полные списки жанров (музыка, литература, фильмы; примеры Di-kairos — не финал), музыка по 50 альбомов, книги и фильмы по 100"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
