@@ -25,6 +25,14 @@ extension Links {
     static let paranoidDrill = URL(string: "https://github.com/Di-kairos/paranoid-tools/blob/main/GUIDE.md#5-seedsplit--split-a-secret-into-shares-shamirs-scheme")!
 }
 
+/// Завершение `NSPrintOperation` (успех, отмена, ошибка) — в замыкание: AppKit зовёт селектор у NSObject.
+@MainActor private final class PrintCompletion: NSObject {
+    let done: () -> Void
+    init(_ done: @escaping () -> Void) { self.done = done }
+    /// AppKit зовёт на главном потоке, по завершении листа печати.
+    @objc func printOperationDidRun(_ op: NSPrintOperation, success: Bool, contextInfo: UnsafeMutableRawPointer?) { done() }
+}
+
 /// Состояние раздела: карта в памяти только после проверки владельца и до первой причины закрыться.
 @MainActor @Observable
 final class KeysModel {
@@ -33,32 +41,44 @@ final class KeysModel {
     private(set) var failure: String?
     private(set) var unlocking = false
     let vault: KeysVault
+    /// Окно-владелец карты: в нём показ, печать, заслонка ⌘M и завершение редактирования при закрытии.
+    @ObservationIgnored weak var window: NSWindow?
     @ObservationIgnored private let authenticate: @MainActor (String) async -> Bool
-    /// Растёт при каждом закрытии: закрытие во время проверки владельца отменяет показ.
+    /// Можно ли показать карту прямо сейчас: приложение активно, окно видно и не свёрнуто.
+    @ObservationIgnored private let canShow: @MainActor (NSWindow?) -> Bool
+    /// Растёт при каждом закрытии: закрытие во время проверки владельца отменяет показ (токен попытки).
     @ObservationIgnored private var locks = 0
     @ObservationIgnored nonisolated(unsafe) private var tokens: [(NotificationCenter, NSObjectProtocol)] = []
 
-    /// Открытый лист печати этой карты: при закрытии карты очищается, его панель снимается.
+    /// Текущая печать этой карты — до её завершения: операция, лист, лист-панель на окне, обработчик завершения.
+    @ObservationIgnored private(set) var printing: NSPrintOperation?
     @ObservationIgnored private var printView: NSTextView?
-    @ObservationIgnored private weak var printWindow: NSWindow?
+    @ObservationIgnored private var printSheet: NSWindow?
+    @ObservationIgnored private var printCompletion: PrintCompletion?
+    /// Непрозрачная заслонка AppKit на окне-владельце на время свёрнутости.
+    @ObservationIgnored private(set) var cover: NSView?
 
     /// Когда карта закрывается сама: приложение потеряло активность, скрыто (⌘H), окно сворачивается (⌘M — до снимка
     /// для Dock), сон, сон экрана, смена пользователя, блокировка экрана. `screenIsLocked` может опоздать — потеря
-    /// активности приложения закрывает раньше.
+    /// активности приложения закрывает раньше. `didDeminiaturize` не закрывает — снимает заслонку.
     static var lockNotifications: [(NotificationCenter, Notification.Name)] {
         let app = NotificationCenter.default, ws = NSWorkspace.shared.notificationCenter
         return [(app, NSApplication.didResignActiveNotification), (app, NSApplication.willHideNotification),
-                (app, NSWindow.willMiniaturizeNotification),
+                (app, NSWindow.willMiniaturizeNotification), (app, NSWindow.didDeminiaturizeNotification),
                 (ws, NSWorkspace.willSleepNotification), (ws, NSWorkspace.screensDidSleepNotification),
                 (ws, NSWorkspace.sessionDidResignActiveNotification),
                 (DistributedNotificationCenter.default(), Notification.Name("com.apple.screenIsLocked"))]
     }
 
-    /// - Parameter sources: откуда слушать причины закрыться; в тестах — свой локальный центр, не системный.
+    /// - Parameters:
+    ///   - sources: откуда слушать причины закрыться; в тестах — свой локальный центр, не системный.
+    ///   - canShow: проверка «можно показать»; в тестах подменяется (тестовый хост не обязан быть активным).
     init(vault: KeysVault = .app, authenticate: @escaping @MainActor (String) async -> Bool = KeysModel.deviceOwner,
+         canShow: @escaping @MainActor (NSWindow?) -> Bool = KeysModel.appCanShow,
          sources: [(NotificationCenter, Notification.Name)] = KeysModel.lockNotifications) {
         self.vault = vault
         self.authenticate = authenticate
+        self.canShow = canShow
         for (center, name) in sources {
             let token = center.addObserver(forName: name, object: nil, queue: .main) { [weak self] note in
                 let window = note.object as? NSWindow
@@ -68,18 +88,34 @@ final class KeysModel {
         }
     }
 
+    deinit { for (center, token) in tokens { center.removeObserver(token) } }
+
+    static func appCanShow(_ window: NSWindow?) -> Bool {
+        guard let window else { return false }
+        return NSApp.isActive && window.isVisible && !window.isMiniaturized
+    }
+
     private func handle(_ name: Notification.Name, window: NSWindow?) {
+        if name == NSWindow.didDeminiaturizeNotification {
+            if let window, window === self.window { cover?.removeFromSuperview(); cover = nil }
+            return
+        }
         // Окно Touch ID / пароля — системное: пока идёт проверка владельца, приложение теряет активность законно.
         if name == NSApplication.didResignActiveNotification && unlocking { return }
         lock()
-        // Свернуть: сначала нейтральное содержимое, потом снимок для Dock.
-        if name == NSWindow.willMiniaturizeNotification, let window {
-            window.contentView?.layoutSubtreeIfNeeded()
+        // ⌘M: синхронно накрыть окно-владельца непрозрачным видом AppKit — снимок для Dock берёт уже заслонку,
+        // не дожидаясь перерисовки SwiftUI. Снимается после разворота.
+        if name == NSWindow.willMiniaturizeNotification, let window, window === self.window, cover == nil,
+           let content = window.contentView {
+            let v = NSView(frame: content.bounds)
+            v.wantsLayer = true
+            v.layer?.backgroundColor = NSColor.windowBackgroundColor.cgColor
+            v.autoresizingMask = [.width, .height]
+            content.addSubview(v, positioned: .above, relativeTo: nil)
+            cover = v
             window.displayIfNeeded()
         }
     }
-
-    deinit { for (center, token) in tokens { center.removeObserver(token) } }
 
     /// Touch ID или пароль учётной записи Mac.
     static func deviceOwner(_ reason: String) async -> Bool {
@@ -90,8 +126,13 @@ final class KeysModel {
         guard map == nil, !unlocking else { return }
         unlocking = true
         defer { unlocking = false }
-        let generation = locks
-        guard await authenticate(String(localized: "show the map of where your keys are kept")), generation == locks else { return }
+        let attempt = locks
+        guard await authenticate(String(localized: "show the map of where your keys are kept")), attempt == locks else { return }
+        // Окно Touch ID уходит не мгновенно: ждём возврата активности до 1 с; не вернулась, окно скрыто или попытку
+        // перебило закрытие — карту не открываем.
+        // ponytail: опрос раз в 50 мс; если окажется мало — ждать didBecomeActive.
+        for _ in 0..<20 where !canShow(window) && attempt == locks { try? await Task.sleep(for: .milliseconds(50)) }
+        guard attempt == locks, canShow(window) else { return }
         do {
             map = try vault.load()
             failure = nil
@@ -104,26 +145,51 @@ final class KeysModel {
     func lock() {
         locks += 1
         map = nil
-        // Лист печати — копия карты: текст стираем, панель печати снимаем. Новая печать — только после открытия.
-        printView?.textStorage?.setAttributedString(NSAttributedString())
-        printView = nil
-        if let window = printWindow, let sheet = window.attachedSheet { window.endSheet(sheet, returnCode: .cancel) }
-        printWindow = nil
+        window?.makeFirstResponder(nil)   // поле «де» не остаётся в редактировании
+        cancelPrinting()
     }
 
     /// Операция печати открытой карты, привязанная к этому сеансу; карта закрыта — nil.
     func printOperation(date: Date) -> NSPrintOperation? {
         guard let map else { return nil }
         let op = KeysPrint.operation(map, date: date)
+        printing = op
         printView = op.view as? NSTextView
         return op
     }
 
-    /// Системный диалог печати — листом на окне; без окна не печатаем (панель вне окна не снять при закрытии).
-    func print(in window: NSWindow?) {
-        guard let window, let op = printOperation(date: .now) else { return }
-        printWindow = window
-        op.runModal(for: window, delegate: nil, didRun: nil, contextInfo: nil)
+    /// Системный диалог печати — листом на окне-владельце. Не печатаем без окна и поверх чужого листа: панель в очереди
+    /// за другим листом не снять при закрытии.
+    func print() async {
+        // Лист подтверждения («Друкувати карту?») уходит с окна не мгновенно — ждём до 1 с.
+        for _ in 0..<20 where window?.attachedSheet != nil { try? await Task.sleep(for: .milliseconds(50)) }
+        guard printing == nil, let window, window.attachedSheet == nil, let op = printOperation(date: .now) else { return }
+        let completion = PrintCompletion { [weak self, weak op] in
+            guard let self, let op, self.printing === op else { return }
+            self.clearPrinting()   // напечатали, отменили или ошибка — лист и ссылки не держим
+        }
+        printCompletion = completion
+        op.runModal(for: window, delegate: completion, didRun: #selector(PrintCompletion.printOperationDidRun(_:success:contextInfo:)),
+                    contextInfo: nil)
+        printSheet = window.attachedSheet   // панель именно этой операции: до вызова листа на окне не было
+    }
+
+    /// Снять панель этой печати вместе с вложенными листами (Save as PDF, предупреждения) и стереть лист.
+    private func cancelPrinting() {
+        if let sheet = printSheet, let parent = sheet.sheetParent {
+            func end(_ w: NSWindow) { while let child = w.attachedSheet { end(child); w.endSheet(child, returnCode: .cancel) } }
+            end(sheet)
+            parent.endSheet(sheet, returnCode: .cancel)
+        }
+        clearPrinting()
+    }
+
+    private func clearPrinting() {
+        printView?.textStorage?.setAttributedString(NSAttributedString())
+        printView = nil
+        printing = nil
+        printSheet = nil
+        printCompletion = nil
     }
 
     /// Правка открытой карты: сначала Keychain, потом экран — на экране только то, что сохранено.
@@ -234,7 +300,6 @@ struct KeysView: View {
         .onChange(of: keys.map == nil) { _, closed in
             guard closed else { return }
             // Закрыли — ни черновиков, ни открытых диалогов, ни поля в редактировании.
-            NSApp.keyWindow?.makeFirstResponder(nil)
             expanded = nil; adding = nil; deleting = nil; printing = false; newQuestion = ""; showHidden = false
         }
         .confirmationDialog("Delete this entry?", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
@@ -247,7 +312,7 @@ struct KeysView: View {
         }
         .alert("Print the map?", isPresented: $printing) {
             Button("Print…") {
-                keys.print(in: NSApp.keyWindow ?? NSApp.mainWindow)
+                Task { await keys.print() }
             }
             Button("Cancel", role: .cancel) {}
         } message: {
@@ -270,6 +335,7 @@ struct KeysView: View {
             Button {
                 // Снимок окна для восстановления после перезапуска не должен содержать карту.
                 NSApp.windows.forEach { $0.disableSnapshotRestoration() }
+                keys.window = NSApp.keyWindow   // окно, где нажали «Показати карту», — владелец карты
                 Task { await keys.unlock() }
             } label: { Label("Show Map", systemImage: "touchid") }
                 .buttonStyle(OutlineButtonStyle())

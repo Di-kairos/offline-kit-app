@@ -229,7 +229,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
 @MainActor @Test func lockSourcesCoverHideMinimizeResignSleepAndScreenLock() {
     let names = Set(KeysModel.lockNotifications.map(\.1))
     #expect(names == [NSApplication.didResignActiveNotification, NSApplication.willHideNotification,
-                      NSWindow.willMiniaturizeNotification, NSWorkspace.willSleepNotification,
+                      NSWindow.willMiniaturizeNotification, NSWindow.didDeminiaturizeNotification, NSWorkspace.willSleepNotification,
                       NSWorkspace.screensDidSleepNotification, NSWorkspace.sessionDidResignActiveNotification,
                       Notification.Name("com.apple.screenIsLocked")])
 }
@@ -242,12 +242,12 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     try vault.save(saved)
     let (center, sources) = localSources()
 
-    let refused = KeysModel(vault: vault, authenticate: { _ in false }, sources: sources)
+    let refused = KeysModel(vault: vault, authenticate: { _ in false }, canShow: { _ in true }, sources: sources)
     await refused.unlock()
     #expect(refused.map == nil)
 
-    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: sources)
-    for (_, name) in sources {
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: sources)
+    for (_, name) in sources where name != NSWindow.didDeminiaturizeNotification {
         await keys.unlock()
         #expect(keys.map == saved)
         center.post(name: name, object: nil)
@@ -265,33 +265,134 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     let keys = KeysModel(vault: vault, authenticate: { _ in
         center.post(name: NSApplication.didResignActiveNotification, object: nil)   // окно Touch ID забрало фокус
         return true
-    }, sources: sources)
+    }, canShow: { _ in true }, sources: sources)
     await keys.unlock()
     #expect(keys.map == KeysMap())
 }
 
-@MainActor @Test func lockWipesPrintSheetAndNeedsNewUnlockToPrintAgain() async throws {
+/// Настоящее окно-владелец для веток AppKit (печать, ⌘M, фокус). Показывается на время теста.
+@MainActor private func ownerWindow() -> NSWindow {
+    let w = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 480, height: 320), styleMask: [.titled, .closable, .miniaturizable],
+                     backing: .buffered, defer: false)
+    w.isReleasedWhenClosed = false
+    w.contentView = NSView(frame: w.contentLayoutRect)
+    w.orderFront(nil)
+    return w
+}
+
+@MainActor private func spin(until done: () -> Bool) async {
+    for _ in 0..<60 where !done() { try? await Task.sleep(for: .milliseconds(50)) }
+}
+
+/// Реальная ветка `print()`: панель этой операции на окне-владельце; закрытие карты снимает её и стирает лист;
+/// снова печатать — только после нового открытия.
+@MainActor @Test func lockDismissesThisPrintPanelAndWipesSheet() async throws {
     let vault = testVault()
     defer { eraseAndCheck(vault) }
     var saved = KeysMap()
     saved.update("keys.car") { $0.location = "бардачок-друк" }
     try vault.save(saved)
-    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: localSources().1)
-    #expect(keys.printOperation(date: .now) == nil)   // закрыта — печатать нечего
+    let window = ownerWindow()
+    defer { window.close() }
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    keys.window = window
+    await keys.print()
+    #expect(keys.printing == nil && window.attachedSheet == nil)   // закрыта — печатать нечего
     await keys.unlock()
-    let op = try #require(keys.printOperation(date: .now))
+    await keys.print()
+    let op = try #require(keys.printing)
     let sheet = try #require(op.view as? NSTextView)
     #expect(sheet.string.contains("бардачок-друк"))
+    await spin { window.attachedSheet != nil }
+    #expect(window.attachedSheet != nil)
     keys.lock()
-    #expect(sheet.string.isEmpty)
-    #expect(keys.printOperation(date: .now) == nil)
+    await spin { window.attachedSheet == nil }
+    #expect(window.attachedSheet == nil)
+    #expect(sheet.string.isEmpty && keys.printing == nil)
+    await keys.print()
+    #expect(keys.printing == nil)   // после закрытия — только через новое открытие
+}
+
+/// Отмена в самой панели (как кнопка «Скасувати»): обработчик завершения стирает лист и отпускает операцию.
+@MainActor @Test func cancelledPrintReleasesSheetAndReferences() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    var saved = KeysMap()
+    saved.update("keys.car") { $0.location = "бардачок-друк" }
+    try vault.save(saved)
+    let window = ownerWindow()
+    defer { window.close() }
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    keys.window = window
+    await keys.unlock()
+    await keys.print()
+    let sheet = try #require(keys.printing?.view as? NSTextView)
+    await spin { window.attachedSheet != nil }
+    let panel = try #require(window.attachedSheet)
+    window.endSheet(panel, returnCode: .cancel)
+    await spin { keys.printing == nil }
+    #expect(keys.printing == nil && sheet.string.isEmpty)
+    #expect(keys.map != nil)   // отмена печати карту не закрывает
+}
+
+/// ⌘M: событие от настоящего окна-владельца закрывает карту и синхронно накрывает окно заслонкой; разворот — снимает.
+@MainActor @Test func miniaturizeCoversOwnerWindowUntilRestored() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let window = ownerWindow()
+    defer { window.close() }
+    let (center, sources) = localSources()
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: sources)
+    keys.window = window
+    await keys.unlock()
+    center.post(name: NSWindow.willMiniaturizeNotification, object: window)
+    #expect(keys.map == nil)
+    let cover = try #require(keys.cover)
+    #expect(cover.superview === window.contentView && window.contentView?.subviews.last === cover)
+    center.post(name: NSWindow.didDeminiaturizeNotification, object: window)
+    #expect(keys.cover == nil && cover.superview == nil)
+}
+
+/// Закрытие завершает редактирование в окне-владельце, даже если ключевого окна нет (приложение неактивно).
+@MainActor @Test func lockEndsEditingInOwnerWindow() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let window = ownerWindow()
+    defer { window.close() }
+    let field = NSTextField(frame: NSRect(x: 10, y: 10, width: 200, height: 24))
+    window.contentView?.addSubview(field)
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    keys.window = window
+    await keys.unlock()
+    window.makeFirstResponder(field)
+    #expect(window.firstResponder !== window)
+    keys.lock()
+    #expect(window.firstResponder === window)
+}
+
+/// Touch ID успешен, но приложение уже неактивно или окно скрыто — карта не открывается; вернулось — открывается.
+@MainActor @Test func unlockWaitsForActiveVisibleWindow() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let inactive = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in false }, sources: localSources().1)
+    await inactive.unlock()
+    #expect(inactive.map == nil)
+
+    var active = false
+    let keys = KeysModel(vault: vault, authenticate: { _ in
+        Task { try? await Task.sleep(for: .milliseconds(200)); active = true }   // окно Touch ID уходит
+        return true
+    }, canShow: { _ in active }, sources: localSources().1)
+    await keys.unlock()
+    #expect(keys.map == KeysMap())
+    #expect(KeysModel.appCanShow(nil) == false)   // без окна-владельца не показываем
 }
 
 @MainActor @Test func lockDuringOwnerCheckKeepsMapClosed() async throws {
     let vault = testVault()
     defer { eraseAndCheck(vault) }
     var model: KeysModel?
-    model = KeysModel(vault: vault, authenticate: { _ in model?.lock(); return true }, sources: localSources().1)   // экран заблокировали, пока шёл Touch ID
+    model = KeysModel(vault: vault, authenticate: { _ in model?.lock(); return true }, canShow: { _ in true }, sources: localSources().1)   // экран заблокировали, пока шёл Touch ID
     await model?.unlock()
     #expect(model?.map == nil)
 }
@@ -304,7 +405,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
                               kSecAttrAccount as String: vault.account, kSecUseDataProtectionKeychain as String: true,
                               kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly, kSecValueData as String: junk]
     #expect(SecItemAdd(add as CFDictionary, nil) == errSecSuccess)
-    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: localSources().1)
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
     await keys.unlock()
     #expect(keys.map == nil && keys.failure != nil)
     keys.edit { $0.update("keys.car") { $0.location = "x" } }   // закрытую карту правка не трогает
@@ -319,7 +420,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
 @MainActor @Test func editSavesToKeychainBeforeShowing() async throws {
     let vault = testVault()
     defer { eraseAndCheck(vault) }
-    let keys = KeysModel(vault: vault, authenticate: { _ in true }, sources: localSources().1)
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
     await keys.unlock()
     keys.edit { $0.update("keys.car") { $0.location = "бардачок"; $0.inVault = true } }
     keys.edit { $0.confirm("keys.car", .vault) }
