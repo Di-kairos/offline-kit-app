@@ -109,10 +109,12 @@ struct KeyEntry: Codable, Equatable, Identifiable {
     /// «Відновлення перевірено на навчальних частках» — только при `split`. Ставится лишь `KeysMap.confirm`.
     fileprivate(set) var drillChecked = false
 
-    /// Нормальная форма: длина в пределе, отметки без своего флажка не держатся.
+    /// Нормальная форма: длина в пределе, отметки без своего флажка не держатся. Обрезка «де» меняет место —
+    /// проверка относилась к другому тексту, обе отметки сбрасываются.
     fileprivate func normalized() -> KeyEntry {
         var e = self
         e.location = String(e.location.prefix(KeysMap.maxLength))
+        if e.location != location { e.vaultChecked = false; e.drillChecked = false }
         if let q = e.question { e.question = String(q.prefix(KeysMap.maxLength)) }
         if !e.inVault { e.vaultChecked = false }
         if !e.split { e.drillChecked = false }
@@ -145,17 +147,18 @@ struct KeysMap: Codable, Equatable {
         entries.first { $0.id == id } ?? (KeysTemplate.ids.contains(id) ? KeyEntry(id: id) : nil)
     }
 
-    /// Правка позиции; шаблонная создаётся при первой правке. Изменились «де» или флажки (по итогу правки, а не по
-    /// промежуточным присваиваниям) — обе отметки проверки сбрасываются: проверка относилась к прежнему состоянию.
+    /// Правка позиции; шаблонная создаётся при первой правке. Отметки проверки правкой не задаются: «де» и флажки
+    /// по итогу те же — отметки берутся из текущей записи (устаревший черновик не вернёт снятое подтверждение),
+    /// изменились — обе сбрасываются: проверка относилась к прежнему состоянию. Ставит отметки только `confirm`.
     mutating func update(_ id: String, _ change: (inout KeyEntry) -> Void) {
         guard let old = entry(id) else { return }
         var e = old
         change(&e)
         e.id = old.id
         e = e.normalized()
-        if e.location != old.location || e.inVault != old.inVault || e.split != old.split {
-            e.vaultChecked = false; e.drillChecked = false
-        }
+        let same = e.location == old.location && e.inVault == old.inVault && e.split == old.split
+        e.vaultChecked = same && old.vaultChecked
+        e.drillChecked = same && old.drillChecked
         store(e)
     }
 
@@ -200,7 +203,10 @@ struct KeysMap: Codable, Equatable {
 /// Приложение — `KeysVault.app`; тесты — тот же код со своей записью, настоящую карту не трогают.
 struct KeysVault {
     static let service = "com.dikairos.offlinekit.keys"
-    static let app = KeysVault(account: "map")
+    /// Запись приложения. В тестовом хосте (xcodebuild задаёт `XCTestConfigurationFilePath`) — своя запись процесса:
+    /// тесты идут через `.app` и не касаются настоящей карты «map».
+    static let app = KeysVault(account: ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil
+                               ? "map" : "test-host-" + UUID().uuidString)
     let account: String
 
     struct Failure: Error, Equatable { var status: OSStatus }

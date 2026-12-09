@@ -63,6 +63,25 @@ private func eraseAndCheck(_ vault: KeysVault) {
     #expect(checks() == (false, false))
 }
 
+@Test func staleDraftCannotRestoreRemovedCheck() throws {
+    var map = KeysMap()
+    let id = "keys.crypto-wallet"
+    map.update(id) { $0.location = "інструкція у довіреної особи"; $0.inVault = true; $0.split = true }
+    map.confirm(id, .vault)
+    map.confirm(id, .drill)
+    let stale = try #require(map.entry(id))   // черновик с подтверждёнными отметками
+    map.confirm(id, .vault, false)
+    map.update(id) { $0 = stale }              // то же место и флажки — отметки из текущей записи
+    #expect(map.entry(id)?.vaultChecked == false && map.entry(id)?.drillChecked == true)
+}
+
+@Test func decodingTruncatedLocationDropsChecks() throws {
+    let long = String(repeating: "т", count: KeysMap.maxLength + 1)
+    let json = #"{"entries":[{"id":"keys.qes","location":"\#(long)","inVault":true,"split":true,"have":false,"vaultChecked":true,"drillChecked":true}],"hidden":[]}"#
+    let e = try #require(try JSONDecoder().decode(KeysMap.self, from: Data(json.utf8)).entry("keys.qes"))
+    #expect(e.location.count == KeysMap.maxLength && !e.vaultChecked && !e.drillChecked)
+}
+
 @Test func decodingDropsChecksWithoutTheirFlag() throws {
     let json = #"{"entries":[{"id":"keys.qes","location":"тека","inVault":false,"split":true,"have":true,"vaultChecked":true,"drillChecked":true}],"hidden":[]}"#
     let map = try JSONDecoder().decode(KeysMap.self, from: Data(json.utf8))
@@ -111,39 +130,56 @@ private func eraseAndCheck(_ vault: KeysVault) {
     #expect(try vault.load() == KeysMap())
 }
 
-/// Есть ли `needle` в значении настроек: строки, байты Data, массивы и словари (ключи тоже).
-private func plistContains(_ v: Any, _ needle: String) -> Bool {
-    switch v {
-    case let s as String: s.contains(needle)
-    case let d as Data: d.range(of: Data(needle.utf8)) != nil
-    case let a as [Any]: a.contains { plistContains($0, needle) }
-    case let m as [String: Any]: m.contains { $0.key.contains(needle) || plistContains($0.value, needle) }
-    default: false
-    }
-}
+/// Типизированный снимок домена настроек: сравнение `NSDictionary` видит и ключи, и значения, включая Data и Bool.
+private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.persistentDomain(forName: name) ?? [:]) as NSDictionary }
 
 /// Критерий приёмки Codex №3: после заполнения карты и добавления обычной книги ни текст, ни id, ни отметки карты не
-/// появляются в collection.json, экспорте, CSV, общем PDF ковчега и Save Kit Summary. Выходы собираются штатной
-/// подготовкой (`ArkState`, `PlanMarkdown.summary`) из синтетического состояния до и после заполнения карты.
+/// появляются в collection.json, экспорте, CSV, общем PDF ковчега и Save Kit Summary. Карта — в `KeysVault.app` (в
+/// тестовом хосте он указывает на тестовую запись); книга — штатным `ArkState.save` после карты; выходы — штатной
+/// подготовкой (`ArkState`, `PlanMarkdown.summary`) с картой и после её стирания — должны совпасть байт в байт.
 @MainActor @Test func keysMapNeverLeaksIntoArkOutputsOrKitSummary() async throws {
+    let vault = KeysVault.app
+    #expect(vault.account.hasPrefix("test-host-"))   // настоящая карта «map» в тестах не трогается
+    defer { eraseAndCheck(vault) }
     let suite = "keys-test-" + UUID().uuidString
     let defaults = try #require(UserDefaults(suiteName: suite))
     defer { defaults.removePersistentDomain(forName: suite) }
-    let kit = FileManager.default.temporaryDirectory.appendingPathComponent("keys-\(UUID().uuidString)", isDirectory: true)
-    defer { try? FileManager.default.removeItem(at: kit) }
-    let vault = testVault()
-    defer { eraseAndCheck(vault) }
+    let fm = FileManager.default
+    let kit = fm.temporaryDirectory.appendingPathComponent("keys-\(UUID().uuidString)", isDirectory: true)
+    let cache = fm.temporaryDirectory.appendingPathComponent("keys-catalog-\(UUID().uuidString)", isDirectory: true)
+    defer { try? fm.removeItem(at: kit); try? fm.removeItem(at: cache) }
 
-    // Обычная книга — синтетическое состояние ковчега в изолированном домене, в формате lists.* экрана.
-    let book = OwnItems.make(title: "Мій щоденник", creator: "Я", year: 2001)
-    defaults.set(OwnItems.encode(["books": [book]]), forKey: "lists.own")
-    defaults.set(book.id, forKey: "lists.have")
-    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs())
+    // Каталог — встроенный из бандла с пустым временным last-good, без сети: не зависит от Application Support хоста.
+    let builtIn = try Data(contentsOf: try #require(Bundle.main.url(forResource: "catalog", withExtension: "json")))
+    let catalogs = CatalogStore(directory: cache, builtIn: builtIn, fetch: { _ in throw URLError(.notConnectedToInternet) })
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: catalogs, defaults: defaults)
     m.load()
     m.manual = .init(memoryGB: 24, arch: .arm64, freeGB: 300)
     m.resetBudget()
     await m.loadCatalog()
     let date = Date(timeIntervalSince1970: 1_800_000_000)
+
+    // Карта: текст, свой вопрос, флажки, «є», подтверждённые проверки, скрытая позиция.
+    let place = "SENTINEL-синя-тека-7f3", question = "SENTINEL-де-ключ-від-дачі-7f3"
+    var map = KeysMap()
+    map.update("keys.apple-recovery") { $0.location = place; $0.inVault = true; $0.split = true; $0.have = true }
+    map.confirm("keys.apple-recovery", .vault)
+    map.confirm("keys.apple-recovery", .drill)
+    let added = map.addOwn(question: question, group: .family)
+    let own = try #require(added)
+    map.update(own) { $0.location = place }
+    map.setHidden("keys.banks", true)
+
+    // Домен настроек приложения — типизированно до и после записи карты: ни ключа, ни значения не прибавилось.
+    let appDomain = try #require(Bundle.main.bundleIdentifier)
+    let appBefore = domain(appDomain)
+    try vault.save(map)
+    #expect(domain(appDomain) == appBefore)
+    #expect(try vault.load() == map)
+
+    // Обычная книга — после карты, штатным путём экрана.
+    let book = OwnItems.make(title: "Мій щоденник", creator: "Я", year: 2001)
+    ArkState.save(book, replacing: book.id, in: MediaList.books.rawValue, defaults: defaults)
 
     func outputs() throws -> [String: String] {
         let state = ArkState(defaults: defaults)
@@ -156,42 +192,24 @@ private func plistContains(_ v: Any, _ needle: String) -> Bool {
                 "PDF bytes": String(decoding: pdf, as: UTF8.self),
                 "Kit Summary": try #require(PlanMarkdown.summary(m, date: date))]
     }
-    let before = try outputs()
-    let domainBefore = defaults.persistentDomain(forName: suite) as NSDictionary?
-    let appDomain = try #require(Bundle.main.bundleIdentifier)
+    let withMap = try outputs()
 
-    // Карта: текст, свой вопрос, флажки, «є», подтверждённые проверки, скрытая позиция — в Keychain.
-    let place = "SENTINEL-синя-тека-7f3", question = "SENTINEL-де-ключ-від-дачі-7f3"
-    var map = KeysMap()
-    map.update("keys.apple-recovery") { $0.location = place; $0.inVault = true; $0.split = true; $0.have = true }
-    map.confirm("keys.apple-recovery", .vault)
-    map.confirm("keys.apple-recovery", .drill)
-    let added = map.addOwn(question: question, group: .family)
-    let own = try #require(added)
-    map.update(own) { $0.location = place }
-    map.setHidden("keys.banks", true)
-    try vault.save(map)
-    #expect(try vault.load() == map)
-
-    let after = try outputs()
-    #expect(after["PDF"] == before["PDF"] && after["CSV"] == before["CSV"] && after["export"] == before["export"]
-        && after["collection.json"] == before["collection.json"] && after["Kit Summary"] == before["Kit Summary"])
     // Проверка не пустая: книга дошла до описи, CSV и PDF, план — до Summary.
-    for name in ["collection.json", "export", "CSV"] { #expect(after[name]?.contains(book.id) == true || after[name]?.contains("Мій щоденник") == true, "\(name)") }
-    #expect(after["CSV"]?.contains("\"Мій щоденник\"") == true)
-    #expect(after["PDF"]?.contains("Мій щоденник") == true)
+    for name in ["collection.json", "export"] { #expect(withMap[name]?.contains(book.id) == true, "\(name)") }
+    #expect(withMap["CSV"]?.contains("\"Мій щоденник\"") == true)
+    #expect(withMap["PDF"]?.contains("Мій щоденник") == true)
     guard case .success(let plan)? = m.plan, case .model(let model, _, _, _) = plan.model else { Issue.record("no plan"); return }
-    #expect(after["Kit Summary"]?.contains(model.hfURL.absoluteString) == true)
-    for (name, text) in after {
+    #expect(withMap["Kit Summary"]?.contains(model.hfURL.absoluteString) == true)
+    for (name, text) in withMap {
         for marker in [place, question, own, "SENTINEL", "keys.", "vaultChecked", "drillChecked", "inVault"] {
             #expect(!text.contains(marker), "\(marker) in \(name)")
         }
     }
 
-    // Настройки: изолированный домен ковчега не изменился (ключи и типизированные значения, Data тоже); в домене
-    // приложения нет ни меток карты (строки и байты Data), ни ключей «keys…».
-    #expect(defaults.persistentDomain(forName: suite) as NSDictionary? == domainBefore)
-    let app = UserDefaults.standard.persistentDomain(forName: appDomain) ?? [:]
-    #expect(!plistContains(app, "SENTINEL") && !plistContains(app, own))
-    #expect(!app.keys.contains { $0.lowercased().hasPrefix("keys") })
+    // Без карты выходы те же: экспорт ничего не берёт из Keychain.
+    eraseAndCheck(vault)
+    let withoutMap = try outputs()
+    for name in ["collection.json", "export", "CSV", "PDF", "Kit Summary"] {
+        #expect(withMap[name] == withoutMap[name], "\(name)")
+    }
 }

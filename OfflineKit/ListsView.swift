@@ -276,6 +276,19 @@ struct ArkState {
         (MediaList.allCases.map(ArkSection.list) + chapters.map(ArkSection.chapter)).map { ($0, $0.items(own: own, hidden: hidden)) }
     }
     var csv: Data { ArkCSV.render(sections, have: have) }
+
+    /// Своя позиция в разделе `key`: новая — в конец, с тем же id — заменяется, nil — удаляется. Пишет `lists.own`.
+    static func save(_ new: MediaItem?, replacing id: String, in key: String, defaults: UserDefaults = .standard) {
+        var all = OwnItems.decode(defaults.data(forKey: "lists.own") ?? Data())
+        var mine = all[key] ?? []
+        if let i = mine.firstIndex(where: { $0.id == id }) {
+            if let new { mine[i] = new } else { mine.remove(at: i) }
+        } else if let new {
+            mine.append(new)
+        }
+        all[key] = mine
+        defaults.set(OwnItems.encode(all), forKey: "lists.own")
+    }
     @MainActor func pdf(date: Date) -> Data { ArkPDF.render(sections, have: have, date: date) }
 }
 
@@ -603,15 +616,7 @@ struct ListsView: View {
 
     /// Добавить (`replacing` пустой), заменить или удалить (`new == nil`) свою позицию открытого раздела.
     private func save(_ new: MediaItem?, replacing id: String) {
-        var all = OwnItems.decode(ownData)
-        var mine = all[selection] ?? []
-        if let i = mine.firstIndex(where: { $0.id == id }) {
-            if let new { mine[i] = new } else { mine.remove(at: i) }
-        } else if let new {
-            mine.append(new)
-        }
-        all[selection] = mine
-        ownData = OwnItems.encode(all)
+        ArkState.save(new, replacing: id, in: selection)
     }
 
     /// Новая глава (пустой id) или новое имя существующей. Новая сразу открывается.
