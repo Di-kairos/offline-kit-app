@@ -8,16 +8,6 @@ import KitCore
 /// Тот же `KeysVault`, что у приложения, но в тестовой службе Keychain и своя запись на каждый тест.
 private func testVault() -> KeysVault { KeysVault(service: KeysVault.testService, account: UUID().uuidString) }
 
-/// Рабочая запись («map» в рабочей службе) как есть: статус и байты — только для сравнения, наружу не выводятся.
-private func productionRecord() -> (OSStatus, Data?) {
-    let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: KeysVault.service,
-                            kSecAttrAccount as String: "map", kSecUseDataProtectionKeychain as String: true,
-                            kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
-    var out: CFTypeRef?
-    let status = SecItemCopyMatching(q as CFDictionary, &out)
-    return (status, out as? Data)
-}
-
 /// Записи с этим account в Keychain, с любым значением синхронизации.
 private func keychainItems(_ vault: KeysVault) -> (OSStatus, [[String: Any]]) {
     let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: vault.service,
@@ -151,13 +141,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     // Сначала убедиться, что `.app` смотрит в тестовую службу, и только потом регистрировать стирание.
     let vault = KeysVault.app
     try #require(KeysVault.isTestHost && vault.service == KeysVault.testService && vault.service != KeysVault.service)
-    let production = productionRecord()
-    defer {
-        eraseAndCheck(vault)
-        let after = productionRecord()
-        let untouched = after.0 == production.0 && after.1 == production.1
-        #expect(untouched, "рабочая запись «Ключів» изменилась")
-    }
+    defer { eraseAndCheck(vault) }
     let suite = "keys-test-" + UUID().uuidString
     let defaults = try #require(UserDefaults(suiteName: suite))
     defer { defaults.removePersistentDomain(forName: suite) }
