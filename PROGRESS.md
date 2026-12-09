@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: ba0cd58
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 35/35"
+head: c196af7
+tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 41/41"
 last_session: 06
 last_reviewed: 2026-12-08
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) и Pack 1.1–1.3 (ревью Codex) готовы; дальше Pack 2 — UI, Touch ID, печать"
+  - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B (UI за Touch ID, печать) готовы; дальше — ревью Codex Pack 2"
   - "Pack 5B (D-018): ковчег по жанрам — сначала найти полные списки жанров (музыка, литература, фильмы; примеры Di-kairos — не финал), музыка по 50 альбомов, книги и фильмы по 100"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
@@ -69,7 +69,8 @@ S07: «Латиноамериканська музика» 50/50 (музыка 3
 S07: «Ключі» Pack 1 — модель карты в Keychain этого Mac (D-020); `a9a9a1b` feat: Keys map model in device-only Keychain (Pack 1).
 S07: «Ключі» Pack 1.1 — 5 пунктов ревью Codex; `b319343` fix: Keys Pack 1.1 after Codex review.
 S07: «Ключі» Pack 1.2 — повторное ревью Codex; `8dbd16e` fix: Keys Pack 1.2 after second Codex review.
-S07: «Ключі» Pack 1.3 — отдельная служба Keychain для тестов; `ceea6c1` fix: Keys Pack 1.3 — separate Keychain service for tests. HEAD `90dffd2` fix: Keys tests no longer read the production Keychain record.
+S07: «Ключі» Pack 1.3 — отдельная служба Keychain для тестов; `ceea6c1` fix: Keys Pack 1.3 — separate Keychain service for tests. `90dffd2` fix: Keys tests no longer read the production Keychain record.
+S07: «Ключі» Pack 2A `0da233e` feat: Keys section UI behind Touch ID; HEAD `c196af7` feat: print the Keys map via the system dialog (Pack 2B).
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
