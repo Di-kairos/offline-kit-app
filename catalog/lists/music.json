@@ -16,21 +16,6 @@
  },
  {
   "creator": {
-   "en": "Eduardo di Capua",
-   "ru": "Eduardo di Capua",
-   "uk": "Едуардо ді Капуа"
-  },
-  "genre": "pop",
-  "id": "ark:o-sole-mio",
-  "title": {
-   "en": "'O sole mio",
-   "ru": "'O sole mio",
-   "uk": "'O sole mio"
-  },
-  "year": 1898
- },
- {
-  "creator": {
    "en": "Daniel Alomía Robles, Peru",
    "ru": "Даниэль Аломия Роблес, Перу",
    "uk": "Даніель Аломія Роблес, Перу"
@@ -151,6 +136,21 @@
  },
  {
   "creator": {
+   "en": "Comedian Harmonists",
+   "ru": "Comedian Harmonists",
+   "uk": "Comedian Harmonists"
+  },
+  "genre": "pop",
+  "id": "ark:comedian-harmonists",
+  "title": {
+   "en": "Comedian Harmonists",
+   "ru": "Comedian Harmonists",
+   "uk": "Comedian Harmonists"
+  },
+  "year": 1930
+ },
+ {
+  "creator": {
    "en": "Markos Vamvakaris",
    "ru": "Markos Vamvakaris",
    "uk": "Маркос Вамвакаріс"
@@ -266,6 +266,21 @@
    "en": "The Charlie Parker Story",
    "ru": "The Charlie Parker Story",
    "uk": "The Charlie Parker Story"
+  },
+  "year": 1945
+ },
+ {
+  "creator": {
+   "en": "Bing Crosby",
+   "ru": "Bing Crosby",
+   "uk": "Бінг Кросбі"
+  },
+  "genre": "pop",
+  "id": "Q1762919",
+  "title": {
+   "en": "Merry Christmas",
+   "ru": "Merry Christmas",
+   "uk": "Merry Christmas"
   },
   "year": 1945
  },
@@ -421,6 +436,21 @@
  },
  {
   "creator": {
+   "en": "Frank Sinatra",
+   "ru": "Frank Sinatra",
+   "uk": "Френк Сінатра"
+  },
+  "genre": "pop",
+  "id": "Q221573",
+  "title": {
+   "en": "In the Wee Small Hours",
+   "ru": "In the Wee Small Hours",
+   "uk": "In the Wee Small Hours"
+  },
+  "year": 1955
+ },
+ {
+  "creator": {
    "en": "Elvis Presley",
    "ru": "Elvis Presley",
    "uk": "Елвіс Преслі"
@@ -571,18 +601,18 @@
  },
  {
   "creator": {
-   "en": "Domenico Modugno",
-   "ru": "Domenico Modugno",
-   "uk": "Доменіко Модуньо"
+   "en": "Nat King Cole",
+   "ru": "Nat King Cole",
+   "uk": "Нет Кінг Коул"
   },
   "genre": "pop",
-  "id": "ark:volare",
+  "id": "Q6690872",
   "title": {
-   "en": "Nel blu, dipinto di blu (Volare)",
-   "ru": "Nel blu, dipinto di blu (Volare)",
-   "uk": "Nel blu, dipinto di blu (Volare)"
+   "en": "Love Is the Thing",
+   "ru": "Love Is the Thing",
+   "uk": "Love Is the Thing"
   },
-  "year": 1958
+  "year": 1957
  },
  {
   "creator": {
@@ -626,6 +656,21 @@
    "en": "El mejor mariachi del mundo",
    "ru": "El mejor mariachi del mundo",
    "uk": "El mejor mariachi del mundo"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Domenico Modugno",
+   "ru": "Domenico Modugno",
+   "uk": "Доменіко Модуньйо"
+  },
+  "genre": "pop",
+  "id": "Q3824472",
+  "title": {
+   "en": "La strada dei successi",
+   "ru": "La strada dei successi",
+   "uk": "La strada dei successi"
   },
   "year": 1958
  },
@@ -841,21 +886,6 @@
  },
  {
   "creator": {
-   "en": "Kyu Sakamoto",
-   "ru": "Kyu Sakamoto",
-   "uk": "Кю Сакамото"
-  },
-  "genre": "pop",
-  "id": "ark:sukiyaki",
-  "title": {
-   "en": "Ue o Muite Arukō (Sukiyaki)",
-   "ru": "Ue o Muite Arukō (Sukiyaki)",
-   "uk": "Уе о муйте аруко («Сукіякі»)"
-  },
-  "year": 1961
- },
- {
-  "creator": {
    "en": "Bill Evans Trio",
    "ru": "Bill Evans Trio",
    "uk": "Тріо Білла Еванса"
@@ -941,6 +971,51 @@
    "en": "The Chieftains",
    "ru": "The Chieftains",
    "uk": "The Chieftains"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Roberto Murolo",
+   "ru": "Roberto Murolo",
+   "uk": "Роберто Муроло"
+  },
+  "genre": "pop",
+  "id": "ark:murolo-napoletana",
+  "title": {
+   "en": "Napoletana. Antologia cronologica della canzone partenopea",
+   "ru": "Napoletana. Antologia cronologica della canzone partenopea",
+   "uk": "Napoletana. Antologia cronologica della canzone partenopea"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Kyu Sakamoto",
+   "ru": "Kyu Sakamoto",
+   "uk": "Кю Сакамото"
+  },
+  "genre": "pop",
+  "id": "Q7635864",
+  "title": {
+   "en": "Sukiyaki and Other Japanese Hits",
+   "ru": "Sukiyaki and Other Japanese Hits",
+   "uk": "Sukiyaki and Other Japanese Hits"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Barbra Streisand",
+   "ru": "Barbra Streisand",
+   "uk": "Барбра Стрейзанд"
+  },
+  "genre": "pop",
+  "id": "Q1699113",
+  "title": {
+   "en": "The Barbra Streisand Album",
+   "ru": "The Barbra Streisand Album",
+   "uk": "The Barbra Streisand Album"
   },
   "year": 1963
  },
@@ -1096,18 +1171,33 @@
  },
  {
   "creator": {
-   "en": "The Beach Boys",
-   "ru": "The Beach Boys",
-   "uk": "The Beach Boys"
+   "en": "France Gall",
+   "ru": "France Gall",
+   "uk": "Франс Галль"
   },
   "genre": "pop",
-  "id": "ark:pet-sounds",
+  "id": "Q3400382",
   "title": {
-   "en": "Pet Sounds",
-   "ru": "Pet Sounds",
-   "uk": "Pet Sounds"
+   "en": "Poupée de cire, poupée de son",
+   "ru": "Poupée de cire, poupée de son",
+   "uk": "Poupée de cire, poupée de son"
   },
-  "year": 1966
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Roberto Carlos",
+   "ru": "Roberto Carlos",
+   "uk": "Роберто Карлос"
+  },
+  "genre": "pop",
+  "id": "Q10310924",
+  "title": {
+   "en": "Jovem Guarda",
+   "ru": "Jovem Guarda",
+   "uk": "Jovem Guarda"
+  },
+  "year": 1965
  },
  {
   "creator": {
@@ -1121,6 +1211,36 @@
    "en": "Astigmatic",
    "ru": "Astigmatic",
    "uk": "Astigmatic"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "The Beach Boys",
+   "ru": "The Beach Boys",
+   "uk": "The Beach Boys"
+  },
+  "genre": "pop",
+  "id": "Q212863",
+  "title": {
+   "en": "Pet Sounds",
+   "ru": "Pet Sounds",
+   "uk": "Pet Sounds"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "Mina",
+   "ru": "Mina",
+   "uk": "Міна"
+  },
+  "genre": "pop",
+  "id": "Q3976300",
+  "title": {
+   "en": "Studio Uno 66",
+   "ru": "Studio Uno 66",
+   "uk": "Studio Uno 66"
   },
   "year": 1966
  },
@@ -1186,21 +1306,6 @@
  },
  {
   "creator": {
-   "en": "Fairuz",
-   "ru": "Fairuz",
-   "uk": "Файруз"
-  },
-  "genre": "pop",
-  "id": "ark:zahrat-al-madaen",
-  "title": {
-   "en": "Zahrat al-Mada'en (Flower of Cities)",
-   "ru": "Zahrat al-Mada'en (Flower of Cities)",
-   "uk": "Захрат аль-Мадаїн («Квітка міст»)"
-  },
-  "year": 1967
- },
- {
-  "creator": {
    "en": "The Velvet Underground",
    "ru": "The Velvet Underground, Нико",
    "uk": "The Velvet Underground"
@@ -1241,6 +1346,21 @@
    "en": "Live at the United Nations, 23 October 1966",
    "ru": "Live at the United Nations, 23 October 1966",
    "uk": "Live at the United Nations, 23 October 1966"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Fairuz",
+   "ru": "Fairuz",
+   "uk": "Фейруз"
+  },
+  "genre": "pop",
+  "id": "ark:fairuz-al-quds",
+  "title": {
+   "en": "Al Quds Fil Bal",
+   "ru": "Al Quds Fil Bal",
+   "uk": "Аль-Кудс філ-баль"
   },
   "year": 1967
  },
@@ -1426,21 +1546,6 @@
  },
  {
   "creator": {
-   "en": "Volodymyr Ivasyuk",
-   "ru": "Volodymyr Ivasyuk",
-   "uk": "Володимир Івасюк"
-  },
-  "genre": "pop",
-  "id": "ark:chervona-ruta",
-  "title": {
-   "en": "Chervona Ruta",
-   "ru": "Chervona Ruta",
-   "uk": "Червона рута"
-  },
-  "year": 1970
- },
- {
-  "creator": {
    "en": "Creedence Clearwater Revival",
    "ru": "Creedence Clearwater Revival",
    "uk": "Creedence Clearwater Revival"
@@ -1466,6 +1571,21 @@
    "en": "Piano Rags by Scott Joplin",
    "ru": "Piano Rags by Scott Joplin",
    "uk": "Piano Rags by Scott Joplin"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Carpenters",
+   "ru": "Carpenters",
+   "uk": "Carpenters"
+  },
+  "genre": "pop",
+  "id": "Q868020",
+  "title": {
+   "en": "Close to You",
+   "ru": "Close to You",
+   "uk": "Close to You"
   },
   "year": 1970
  },
@@ -1621,6 +1741,21 @@
  },
  {
   "creator": {
+   "en": "Serge Gainsbourg",
+   "ru": "Serge Gainsbourg",
+   "uk": "Серж Генсбур"
+  },
+  "genre": "pop",
+  "id": "Q1036873",
+  "title": {
+   "en": "Histoire de Melody Nelson",
+   "ru": "Histoire de Melody Nelson",
+   "uk": "Histoire de Melody Nelson"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
    "en": "David Bowie",
    "ru": "David Bowie",
    "uk": "Девід Бові"
@@ -1666,6 +1801,21 @@
  },
  {
   "creator": {
+   "en": "Sofia Rotaru",
+   "ru": "Sofia Rotaru",
+   "uk": "Софія Ротару"
+  },
+  "genre": "pop",
+  "id": "ark:rotaru-1972",
+  "title": {
+   "en": "Sofia Rotaru",
+   "ru": "Sofia Rotaru",
+   "uk": "Софія Ротару"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
    "en": "Paco de Lucía",
    "ru": "Paco de Lucía",
    "uk": "Пако де Лусія"
@@ -1691,6 +1841,21 @@
    "en": "The Soul of Mbira",
    "ru": "The Soul of Mbira",
    "uk": "The Soul of Mbira"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Elton John",
+   "ru": "Elton John",
+   "uk": "Елтон Джон"
+  },
+  "genre": "pop",
+  "id": "Q827363",
+  "title": {
+   "en": "Goodbye Yellow Brick Road",
+   "ru": "Goodbye Yellow Brick Road",
+   "uk": "Goodbye Yellow Brick Road"
   },
   "year": 1973
  },
@@ -1801,6 +1966,21 @@
  },
  {
   "creator": {
+   "en": "Dalida",
+   "ru": "Dalida",
+   "uk": "Даліда"
+  },
+  "genre": "pop",
+  "id": "Q109733972",
+  "title": {
+   "en": "Gigi l'amoroso",
+   "ru": "Gigi l'amoroso",
+   "uk": "Gigi l'amoroso"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
    "en": "Queen",
    "ru": "Queen",
    "uk": "Queen"
@@ -1891,6 +2071,21 @@
  },
  {
   "creator": {
+   "en": "Googoosh",
+   "ru": "Googoosh",
+   "uk": "Гугуш"
+  },
+  "genre": "pop",
+  "id": "ark:googoosh-pol",
+  "title": {
+   "en": "Pol",
+   "ru": "Pol",
+   "uk": "Pol"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
    "en": "Fela Kuti & Africa 70",
    "ru": "Фела Кути и Africa 70",
    "uk": "Фела Куті і Africa 70"
@@ -1901,21 +2096,6 @@
    "en": "Zombie",
    "ru": "Zombie",
    "uk": "Zombie"
-  },
-  "year": 1976
- },
- {
-  "creator": {
-   "en": "ABBA",
-   "ru": "ABBA",
-   "uk": "ABBA"
-  },
-  "genre": "pop",
-  "id": "ark:arrival-abba",
-  "title": {
-   "en": "Arrival",
-   "ru": "Arrival",
-   "uk": "Arrival"
   },
   "year": 1976
  },
@@ -1966,6 +2146,36 @@
  },
  {
   "creator": {
+   "en": "ABBA",
+   "ru": "ABBA",
+   "uk": "ABBA"
+  },
+  "genre": "pop",
+  "id": "Q162392",
+  "title": {
+   "en": "Arrival",
+   "ru": "Arrival",
+   "uk": "Arrival"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Abdel Halim Hafez",
+   "ru": "Abdel Halim Hafez",
+   "uk": "Абдель Халім Хафез"
+  },
+  "genre": "pop",
+  "id": "ark:halim-qariat-al-fingan",
+  "title": {
+   "en": "Qariat al-Fingan",
+   "ru": "Qariat al-Fingan",
+   "uk": "Qariat al-Fingan"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "Kraftwerk",
    "ru": "Kraftwerk",
    "uk": "Kraftwerk"
@@ -2006,21 +2216,6 @@
    "en": "Rumours",
    "ru": "Rumours",
    "uk": "Rumours"
-  },
-  "year": 1977
- },
- {
-  "creator": {
-   "en": "Teresa Teng",
-   "ru": "Teresa Teng",
-   "uk": "Тереза Тенг"
-  },
-  "genre": "pop",
-  "id": "ark:moon-represents",
-  "title": {
-   "en": "The Moon Represents My Heart",
-   "ru": "The Moon Represents My Heart",
-   "uk": "Місяць — моє серце"
   },
   "year": 1977
  },
@@ -2101,6 +2296,21 @@
  },
  {
   "creator": {
+   "en": "Alla Pugacheva",
+   "ru": "Alla Pugacheva",
+   "uk": "Алла Пугачова"
+  },
+  "genre": "pop",
+  "id": "Q4191541",
+  "title": {
+   "en": "Zerkalo dushi",
+   "ru": "Zerkalo dushi",
+   "uk": "Дзеркало душі"
+  },
+  "year": 1978
+ },
+ {
+  "creator": {
    "en": "The Clash",
    "ru": "The Clash",
    "uk": "The Clash"
@@ -2176,6 +2386,21 @@
  },
  {
   "creator": {
+   "en": "Nazia Hassan",
+   "ru": "Nazia Hassan",
+   "uk": "Назія Хассан"
+  },
+  "genre": "pop",
+  "id": "ark:nazia-disco-deewane",
+  "title": {
+   "en": "Disco Deewane",
+   "ru": "Disco Deewane",
+   "uk": "Disco Deewane"
+  },
+  "year": 1981
+ },
+ {
+  "creator": {
    "en": "Grandmaster Flash and the Furious Five",
    "ru": "Grandmaster Flash and the Furious Five",
    "uk": "Grandmaster Flash and the Furious Five"
@@ -2186,21 +2411,6 @@
    "en": "The Message",
    "ru": "The Message",
    "uk": "The Message"
-  },
-  "year": 1982
- },
- {
-  "creator": {
-   "en": "Michael Jackson",
-   "ru": "Майкл Джексон",
-   "uk": "Майкл Джексон"
-  },
-  "genre": "pop",
-  "id": "Q44320",
-  "title": {
-   "en": "Thriller",
-   "ru": "Thriller",
-   "uk": "Thriller"
   },
   "year": 1982
  },
@@ -2221,6 +2431,21 @@
  },
  {
   "creator": {
+   "en": "Michael Jackson",
+   "ru": "Майкл Джексон",
+   "uk": "Майкл Джексон"
+  },
+  "genre": "pop",
+  "id": "Q44320",
+  "title": {
+   "en": "Thriller",
+   "ru": "Thriller",
+   "uk": "Thriller"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
    "en": "Djivan Gasparyan",
    "ru": "Djivan Gasparyan",
    "uk": "Дживан Гаспарян"
@@ -2231,6 +2456,21 @@
    "en": "I Will Not Be Sad in This World",
    "ru": "I Will Not Be Sad in This World",
    "uk": "I Will Not Be Sad in This World"
+  },
+  "year": 1983
+ },
+ {
+  "creator": {
+   "en": "Teresa Teng",
+   "ru": "Teresa Teng",
+   "uk": "Тереза Тенг"
+  },
+  "genre": "pop",
+  "id": "ark:teng-dandan-youqing",
+  "title": {
+   "en": "Dan Dan You Qing (Light Exquisite Feeling)",
+   "ru": "Dan Dan You Qing (Light Exquisite Feeling)",
+   "uk": "Dan Dan You Qing (Легке витончене почуття)"
   },
   "year": 1983
  },
@@ -2311,6 +2551,51 @@
  },
  {
   "creator": {
+   "en": "Kate Bush",
+   "ru": "Kate Bush",
+   "uk": "Кейт Буш"
+  },
+  "genre": "pop",
+  "id": "Q1055992",
+  "title": {
+   "en": "Hounds of Love",
+   "ru": "Hounds of Love",
+   "uk": "Hounds of Love"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "Whitney Houston",
+   "ru": "Whitney Houston",
+   "uk": "Вітні Г'юстон"
+  },
+  "genre": "pop",
+  "id": "Q220749",
+  "title": {
+   "en": "Whitney Houston",
+   "ru": "Whitney Houston",
+   "uk": "Whitney Houston"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "a-ha",
+   "ru": "a-ha",
+   "uk": "a-ha"
+  },
+  "genre": "pop",
+  "id": "Q426283",
+  "title": {
+   "en": "Hunting High and Low",
+   "ru": "Hunting High and Low",
+   "uk": "Hunting High and Low"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
    "en": "The Smiths",
    "ru": "The Smiths",
    "uk": "The Smiths"
@@ -2386,6 +2671,21 @@
  },
  {
   "creator": {
+   "en": "Pet Shop Boys",
+   "ru": "Pet Shop Boys",
+   "uk": "Pet Shop Boys"
+  },
+  "genre": "pop",
+  "id": "Q344590",
+  "title": {
+   "en": "Actually",
+   "ru": "Actually",
+   "uk": "Actually"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
    "en": "Kino",
    "ru": "Kino",
    "uk": "Кіно"
@@ -2411,6 +2711,36 @@
    "en": "Kaira",
    "ru": "Kaira",
    "uk": "Kaira"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Hibari Misora",
+   "ru": "Hibari Misora",
+   "uk": "Хібарі Місора"
+  },
+  "genre": "pop",
+  "id": "ark:misora-kawa-no-nagare",
+  "title": {
+   "en": "Kawa no Nagare no Yō ni: Fushichō Part II",
+   "ru": "Kawa no Nagare no Yō ni: Fushichō Part II",
+   "uk": "Kawa no Nagare no Yō ni: Fushichō Part II"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Mecano",
+   "ru": "Mecano",
+   "uk": "Mecano"
+  },
+  "genre": "pop",
+  "id": "Q5263674",
+  "title": {
+   "en": "Descanso dominical",
+   "ru": "Descanso dominical",
+   "uk": "Descanso dominical"
   },
   "year": 1988
  },
@@ -2506,6 +2836,21 @@
  },
  {
   "creator": {
+   "en": "Madonna",
+   "ru": "Madonna",
+   "uk": "Мадонна"
+  },
+  "genre": "pop",
+  "id": "Q252447",
+  "title": {
+   "en": "Like a Prayer",
+   "ru": "Like a Prayer",
+   "uk": "Like a Prayer"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
    "en": "Soda Stereo",
    "ru": "Soda Stereo",
    "uk": "Soda Stereo"
@@ -2581,6 +2926,21 @@
  },
  {
   "creator": {
+   "en": "Sezen Aksu",
+   "ru": "Sezen Aksu",
+   "uk": "Сезен Аксу"
+  },
+  "genre": "pop",
+  "id": "Q6097541",
+  "title": {
+   "en": "Gülümse",
+   "ru": "Gülümse",
+   "uk": "Gülümse"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
    "en": "Khaled",
    "ru": "Khaled",
    "uk": "Халед"
@@ -2611,6 +2971,36 @@
  },
  {
   "creator": {
+   "en": "Seo Taiji and Boys",
+   "ru": "Seo Taiji and Boys",
+   "uk": "Seo Taiji and Boys"
+  },
+  "genre": "pop",
+  "id": "Q15618113",
+  "title": {
+   "en": "Seo Taiji and Boys",
+   "ru": "Seo Taiji and Boys",
+   "uk": "Seo Taiji and Boys"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
+   "en": "Warda",
+   "ru": "Warda",
+   "uk": "Варда"
+  },
+  "genre": "pop",
+  "id": "ark:warda-batwanes-beek",
+  "title": {
+   "en": "Batwanes Beek",
+   "ru": "Batwanes Beek",
+   "uk": "Batwanes Beek"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
    "en": "Cassandra Wilson",
    "ru": "Cassandra Wilson",
    "uk": "Кассандра Вілсон"
@@ -2636,6 +3026,21 @@
    "en": "60 Horses in My Herd",
    "ru": "60 Horses in My Herd",
    "uk": "60 Horses in My Herd"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Björk",
+   "ru": "Björk",
+   "uk": "Бйорк"
+  },
+  "genre": "pop",
+  "id": "Q753601",
+  "title": {
+   "en": "Debut",
+   "ru": "Debut",
+   "uk": "Debut"
   },
   "year": 1993
  },
@@ -2698,6 +3103,66 @@
    "uk": "Ouzbékistan: Monâjât Yultchieva"
   },
   "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Faye Wong",
+   "ru": "Faye Wong",
+   "uk": "Фей Вонг"
+  },
+  "genre": "pop",
+  "id": "ark:faye-wong-restless",
+  "title": {
+   "en": "Restless (Fuzao)",
+   "ru": "Restless (Fuzao)",
+   "uk": "Restless (Fuzao)"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Celine Dion",
+   "ru": "Celine Dion",
+   "uk": "Селін Діон"
+  },
+  "genre": "pop",
+  "id": "Q904457",
+  "title": {
+   "en": "Falling into You",
+   "ru": "Falling into You",
+   "uk": "Falling into You"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Amr Diab",
+   "ru": "Amr Diab",
+   "uk": "Амр Діаб"
+  },
+  "genre": "pop",
+  "id": "ark:amr-diab-nour-el-ein",
+  "title": {
+   "en": "Nour El Ein",
+   "ru": "Nour El Ein",
+   "uk": "Nour El Ein"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Spice Girls",
+   "ru": "Spice Girls",
+   "uk": "Spice Girls"
+  },
+  "genre": "pop",
+  "id": "Q818781",
+  "title": {
+   "en": "Spice",
+   "ru": "Spice",
+   "uk": "Spice"
+  },
+  "year": 1996
  },
  {
   "creator": {
@@ -2791,6 +3256,21 @@
  },
  {
   "creator": {
+   "en": "Hikaru Utada",
+   "ru": "Hikaru Utada",
+   "uk": "Хікару Утада"
+  },
+  "genre": "pop",
+  "id": "Q645514",
+  "title": {
+   "en": "First Love",
+   "ru": "First Love",
+   "uk": "First Love"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
    "en": "Guan Pinghu",
    "ru": "Guan Pinghu",
    "uk": "Ґуань Пінху"
@@ -2846,6 +3326,36 @@
    "en": "Black Sea Winds: The Kobzari from Ukraine",
    "ru": "Black Sea Winds: The Kobzari from Ukraine",
    "uk": "Black Sea Winds: The Kobzari from Ukraine"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Jay Chou",
+   "ru": "Jay Chou",
+   "uk": "Джей Чоу"
+  },
+  "genre": "pop",
+  "id": "ark:jay-chou-fantasy",
+  "title": {
+   "en": "Fantasy",
+   "ru": "Fantasy",
+   "uk": "Fantasy"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Kylie Minogue",
+   "ru": "Kylie Minogue",
+   "uk": "Кайлі Міноуг"
+  },
+  "genre": "pop",
+  "id": "ark:kylie-fever",
+  "title": {
+   "en": "Fever",
+   "ru": "Fever",
+   "uk": "Fever"
   },
   "year": 2001
  },
@@ -2911,6 +3421,21 @@
  },
  {
   "creator": {
+   "en": "Ruslana",
+   "ru": "Ruslana",
+   "uk": "Руслана"
+  },
+  "genre": "pop",
+  "id": "Q257393",
+  "title": {
+   "en": "Wild Dances",
+   "ru": "Wild Dances",
+   "uk": "Wild Dances"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
    "en": "Egschiglen",
    "ru": "Egschiglen",
    "uk": "Егшиґлен"
@@ -2923,6 +3448,36 @@
    "uk": "Gereg"
   },
   "year": 2007
+ },
+ {
+  "creator": {
+   "en": "Lady Gaga",
+   "ru": "Леди Гага",
+   "uk": "Леді Гага"
+  },
+  "genre": "pop",
+  "id": "Q131182",
+  "title": {
+   "en": "The Fame",
+   "ru": "The Fame",
+   "uk": "The Fame"
+  },
+  "year": 2008
+ },
+ {
+  "creator": {
+   "en": "PJ Harvey",
+   "ru": "PJ Harvey",
+   "uk": "Пі Джей Гарві"
+  },
+  "genre": "rock",
+  "id": "Q734093",
+  "title": {
+   "en": "Let England Shake",
+   "ru": "Let England Shake",
+   "uk": "Let England Shake"
+  },
+  "year": 2011
  },
  {
   "creator": {
@@ -2941,18 +3496,48 @@
  },
  {
   "creator": {
-   "en": "PJ Harvey",
-   "ru": "PJ Harvey",
-   "uk": "Пі Джей Гарві"
+   "en": "Stromae",
+   "ru": "Stromae",
+   "uk": "Stromae"
   },
-  "genre": "rock",
-  "id": "Q734093",
+  "genre": "pop",
+  "id": "Q14566706",
   "title": {
-   "en": "Let England Shake",
-   "ru": "Let England Shake",
-   "uk": "Let England Shake"
+   "en": "Racine carrée",
+   "ru": "Racine carrée",
+   "uk": "Racine carrée"
   },
-  "year": 2011
+  "year": 2013
+ },
+ {
+  "creator": {
+   "en": "Lorde",
+   "ru": "Lorde",
+   "uk": "Лорд"
+  },
+  "genre": "pop",
+  "id": "Q15042463",
+  "title": {
+   "en": "Pure Heroine",
+   "ru": "Pure Heroine",
+   "uk": "Pure Heroine"
+  },
+  "year": 2013
+ },
+ {
+  "creator": {
+   "en": "Taylor Swift",
+   "ru": "Taylor Swift",
+   "uk": "Тейлор Свіфт"
+  },
+  "genre": "pop",
+  "id": "Q17544553",
+  "title": {
+   "en": "1989",
+   "ru": "1989",
+   "uk": "1989"
+  },
+  "year": 2014
  },
  {
   "creator": {
@@ -3011,6 +3596,21 @@
    "en": "Lemonade",
    "ru": "Lemonade",
    "uk": "Lemonade"
+  },
+  "year": 2016
+ },
+ {
+  "creator": {
+   "en": "BTS",
+   "ru": "BTS",
+   "uk": "BTS"
+  },
+  "genre": "pop",
+  "id": "Q27157287",
+  "title": {
+   "en": "Wings",
+   "ru": "Wings",
+   "uk": "Wings"
   },
   "year": 2016
  }
