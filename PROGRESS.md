@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: e5f1c5d
+head: 8595e89
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 26"
 last_session: 06
 last_reviewed: 2026-12-08
@@ -58,6 +58,7 @@ D-013: ковчег — по 100 в списке (черновик +50 — Claud
 D-015: шампанское золото Rubis.
 D-016: меню — «Огляд», группы «Офлайн-набір» и «Ковчег»; `-section overview|myMac|kit|downloads|check|ark`, `-appearance dark|light`.
 D-013 закрыт: ковчег 4×100.
+S07: D-019 — жанры ковчега утверждены (59, ~4 600 позиций); HEAD `8595e89` feat: Ark genres catalog and genre for every list item (D-019).
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
