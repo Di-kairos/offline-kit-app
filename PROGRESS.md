@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 2b0d19a
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 53/53"
+head: a705ba3
+tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 56/56"
 last_session: 06
 last_reviewed: 2026-12-08
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -73,7 +73,7 @@ S07: «Ключі» Pack 1 — модель карты в Keychain этого Ma
 S07: «Ключі» Pack 1.1 — 5 пунктов ревью Codex; `b319343` fix: Keys Pack 1.1 after Codex review.
 S07: «Ключі» Pack 1.2 — повторное ревью Codex; `8dbd16e` fix: Keys Pack 1.2 after second Codex review.
 S07: «Ключі» Pack 1.3 — отдельная служба Keychain для тестов; `ceea6c1` fix: Keys Pack 1.3 — separate Keychain service for tests. `90dffd2` fix: Keys tests no longer read the production Keychain record.
-S07: «Ключі» Pack 2A `0da233e` feat: Keys section UI behind Touch ID; `c196af7` feat: print the Keys map via the system dialog (Pack 2B). `351976e` fix: Keys Pack 2.1 after Codex review. `71b1e59` fix: Keys Pack 2.2 after second Codex review. `3c616b0` feat: clearer Keys rows (Pack 2.3). HEAD `2b0d19a` feat: Keys note for non-technical users (Pack 2.4).
+S07: «Ключі» Pack 2A `0da233e` feat: Keys section UI behind Touch ID; `c196af7` feat: print the Keys map via the system dialog (Pack 2B). `351976e` fix: Keys Pack 2.1 after Codex review. `71b1e59` fix: Keys Pack 2.2 after second Codex review. `3c616b0` feat: clearer Keys rows (Pack 2.3). `2b0d19a` feat: Keys note for non-technical users (Pack 2.4). `5739213` fix: Keys draft lives in the session; reject over-long locations. HEAD `a705ba3` feat: Keys questions in plain words (Pack 2.4, item 9).
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
