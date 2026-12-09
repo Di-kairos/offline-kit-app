@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: a42a20d
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 57/57"
+head: 496b8e9
+tests: "swift test KitCore 110/110; xcodebuild test OfflineKit 57/57"
 last_session: 08
 last_reviewed: 2026-12-09
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,6 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт — Pack 1 KitCore 496b8e9 (разбор + сопоставление, cases.json); дальше Pack 2 UI «Імпортувати з Rubis…» + предпросмотр, ревью Codex, юзабилити; aliases в каталоге — отдельно с сессией полок"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
   - "Pack 5B (D-019): музыка 9/15 жанров по 50 (469); дальше хип-хоп, авторская, африканская, театр и кино, регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
