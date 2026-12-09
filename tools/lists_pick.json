@@ -3396,6 +3396,19 @@
    "genre": "electronic"
   },
   {
+   "id": "Q1132705",
+   "title": {
+    "en": "Sugarhill Gang",
+    "uk": "Sugarhill Gang"
+   },
+   "creator": {
+    "en": "The Sugarhill Gang",
+    "uk": "The Sugarhill Gang"
+   },
+   "year": 1980,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:nazia-disco-deewane",
    "title": {
     "en": "Disco Deewane",
@@ -3948,6 +3961,19 @@
    "genre": "electronic"
   },
   {
+   "id": "Q521828",
+   "title": {
+    "en": "Raising Hell",
+    "uk": "Raising Hell"
+   },
+   "creator": {
+    "en": "Run-D.M.C.",
+    "uk": "Run-D.M.C."
+   },
+   "year": 1986,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:joshua-tree",
    "title": {
     "en": "The Joshua Tree",
@@ -4037,6 +4063,32 @@
    },
    "year": 1987,
    "genre": "metal"
+  },
+  {
+   "id": "Q1643785",
+   "title": {
+    "en": "Paid in Full",
+    "uk": "Paid in Full"
+   },
+   "creator": {
+    "en": "Eric B. & Rakim",
+    "uk": "Eric B. & Rakim"
+   },
+   "year": 1987,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q2706654",
+   "title": {
+    "en": "Criminal Minded",
+    "uk": "Criminal Minded"
+   },
+   "creator": {
+    "en": "Boogie Down Productions",
+    "uk": "Boogie Down Productions"
+   },
+   "year": 1987,
+   "genre": "hip-hop"
   },
   {
    "id": "Q2725250",
@@ -4141,6 +4193,45 @@
    },
    "year": 1988,
    "genre": "metal"
+  },
+  {
+   "id": "Q926127",
+   "title": {
+    "en": "It Takes a Nation of Millions to Hold Us Back",
+    "uk": "It Takes a Nation of Millions to Hold Us Back"
+   },
+   "creator": {
+    "en": "Public Enemy",
+    "uk": "Public Enemy"
+   },
+   "year": 1988,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q644326",
+   "title": {
+    "en": "Straight Outta Compton",
+    "uk": "Straight Outta Compton"
+   },
+   "creator": {
+    "en": "N.W.A",
+    "uk": "N.W.A"
+   },
+   "year": 1988,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q6710319",
+   "title": {
+    "en": "Lyte as a Rock",
+    "uk": "Lyte as a Rock"
+   },
+   "creator": {
+    "en": "MC Lyte",
+    "uk": "MC Lyte"
+   },
+   "year": 1988,
+   "genre": "hip-hop"
   },
   {
    "id": "Q909006",
@@ -4310,6 +4401,45 @@
    },
    "year": 1989,
    "genre": "electronic"
+  },
+  {
+   "id": "Q1079807",
+   "title": {
+    "en": "3 Feet High and Rising",
+    "uk": "3 Feet High and Rising"
+   },
+   "creator": {
+    "en": "De La Soul",
+    "uk": "De La Soul"
+   },
+   "year": 1989,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q977418",
+   "title": {
+    "en": "Paul's Boutique",
+    "uk": "Paul's Boutique"
+   },
+   "creator": {
+    "en": "Beastie Boys",
+    "uk": "Beastie Boys"
+   },
+   "year": 1989,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q640238",
+   "title": {
+    "en": "All Hail the Queen",
+    "uk": "All Hail the Queen"
+   },
+   "creator": {
+    "en": "Queen Latifah",
+    "uk": "Queen Latifah"
+   },
+   "year": 1989,
+   "genre": "hip-hop"
   },
   {
    "id": "ark:soda-stereo-cancion-animal",
@@ -4509,6 +4639,32 @@
    "genre": "electronic"
   },
   {
+   "id": "Q1090876",
+   "title": {
+    "en": "The Low End Theory",
+    "uk": "The Low End Theory"
+   },
+   "creator": {
+    "en": "A Tribe Called Quest",
+    "uk": "A Tribe Called Quest"
+   },
+   "year": 1991,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q3285569",
+   "title": {
+    "en": "We Can't Be Stopped",
+    "uk": "We Can't Be Stopped"
+   },
+   "creator": {
+    "en": "Geto Boys",
+    "uk": "Geto Boys"
+   },
+   "year": 1991,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:didi",
    "title": {
     "en": "Didi",
@@ -4665,6 +4821,19 @@
    "genre": "electronic"
   },
   {
+   "id": "Q749154",
+   "title": {
+    "en": "The Chronic",
+    "uk": "The Chronic"
+   },
+   "creator": {
+    "en": "Dr. Dre",
+    "uk": "Dr. Dre"
+   },
+   "year": 1992,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:wilson-blue-light",
    "title": {
     "en": "Blue Light ’til Dawn",
@@ -4754,6 +4923,32 @@
    },
    "year": 1993,
    "genre": "electronic"
+  },
+  {
+   "id": "Q679150",
+   "title": {
+    "en": "Enter the Wu-Tang (36 Chambers)",
+    "uk": "Enter the Wu-Tang (36 Chambers)"
+   },
+   "creator": {
+    "en": "Wu-Tang Clan",
+    "uk": "Wu-Tang Clan"
+   },
+   "year": 1993,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "ark:age-of-truth",
+   "title": {
+    "en": "Age of Truth",
+    "uk": "Age of Truth"
+   },
+   "creator": {
+    "en": "Prophets of Da City",
+    "uk": "Prophets of Da City"
+   },
+   "year": 1993,
+   "genre": "hip-hop"
   },
   {
    "id": "ark:cafe-tacvba-re",
@@ -4977,6 +5172,45 @@
    "genre": "electronic"
   },
   {
+   "id": "Q847541",
+   "title": {
+    "en": "Illmatic",
+    "uk": "Illmatic"
+   },
+   "creator": {
+    "en": "Nas",
+    "uk": "Nas"
+   },
+   "year": 1994,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q529999",
+   "title": {
+    "en": "Ready to Die",
+    "uk": "Ready to Die"
+   },
+   "creator": {
+    "en": "The Notorious B.I.G.",
+    "uk": "The Notorious B.I.G."
+   },
+   "year": 1994,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q7623422",
+   "title": {
+    "en": "Stress: The Extinction Agenda",
+    "uk": "Stress: The Extinction Agenda"
+   },
+   "creator": {
+    "en": "Organized Konfusion",
+    "uk": "Organized Konfusion"
+   },
+   "year": 1994,
+   "genre": "hip-hop"
+  },
+  {
    "id": "Q1811946",
    "title": {
     "en": "Slaughter of the Soul",
@@ -5001,6 +5235,45 @@
    },
    "year": 1995,
    "genre": "electronic"
+  },
+  {
+   "id": "Q637860",
+   "title": {
+    "en": "Me Against the World",
+    "uk": "Me Against the World"
+   },
+   "creator": {
+    "en": "2Pac",
+    "uk": "2Pac"
+   },
+   "year": 1995,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q2300766",
+   "title": {
+    "en": "The Infamous",
+    "uk": "The Infamous"
+   },
+   "creator": {
+    "en": "Mobb Deep",
+    "uk": "Mobb Deep"
+   },
+   "year": 1995,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "ark:salaam-pbs",
+   "title": {
+    "en": "Salaam",
+    "uk": "Salaam"
+   },
+   "creator": {
+    "en": "Positive Black Soul",
+    "uk": "Positive Black Soul"
+   },
+   "year": 1995,
+   "genre": "hip-hop"
   },
   {
    "id": "ark:faye-wong-restless",
@@ -5146,6 +5419,19 @@
    "genre": "electronic"
   },
   {
+   "id": "Q1631443",
+   "title": {
+    "en": "Ridin' Dirty",
+    "uk": "Ridin' Dirty"
+   },
+   "creator": {
+    "en": "UGK",
+    "uk": "UGK"
+   },
+   "year": 1996,
+   "genre": "hip-hop"
+  },
+  {
    "id": "Q202996",
    "title": {
     "en": "OK Computer",
@@ -5278,6 +5564,45 @@
    "genre": "electronic"
   },
   {
+   "id": "Q1445719",
+   "title": {
+    "en": "Sobrevivendo no Inferno",
+    "uk": "Sobrevivendo no Inferno"
+   },
+   "creator": {
+    "en": "Racionais MC's",
+    "uk": "Racionais MC's"
+   },
+   "year": 1997,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q920654",
+   "title": {
+    "en": "L'École du micro d'argent",
+    "uk": "L'École du micro d'argent"
+   },
+   "creator": {
+    "en": "IAM",
+    "uk": "IAM"
+   },
+   "year": 1997,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q240228",
+   "title": {
+    "en": "Supa Dupa Fly",
+    "uk": "Supa Dupa Fly"
+   },
+   "creator": {
+    "en": "Missy Elliott",
+    "uk": "Міссі Елліотт"
+   },
+   "year": 1997,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:miseducation",
    "title": {
     "en": "The Miseducation of Lauryn Hill",
@@ -5317,6 +5642,45 @@
    "genre": "electronic"
   },
   {
+   "id": "Q623242",
+   "title": {
+    "en": "Aquemini",
+    "uk": "Aquemini"
+   },
+   "creator": {
+    "en": "OutKast",
+    "uk": "OutKast"
+   },
+   "year": 1998,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q25392199",
+   "title": {
+    "en": "Bambule",
+    "uk": "Bambule"
+   },
+   "creator": {
+    "en": "Absolute Beginner",
+    "uk": "Absolute Beginner"
+   },
+   "year": 1998,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q12107133",
+   "title": {
+    "en": "Zroby meni hip-hop",
+    "uk": "Зроби мені хіп-хоп"
+   },
+   "creator": {
+    "en": "TNMK",
+    "uk": "ТНМК"
+   },
+   "year": 1998,
+   "genre": "hip-hop"
+  },
+  {
    "id": "Q645514",
    "title": {
     "en": "First Love",
@@ -5343,6 +5707,45 @@
    "genre": "electronic"
   },
   {
+   "id": "Q1061660",
+   "title": {
+    "en": "Things Fall Apart",
+    "uk": "Things Fall Apart"
+   },
+   "creator": {
+    "en": "The Roots",
+    "uk": "The Roots"
+   },
+   "year": 1999,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "ark:respect-rhymester",
+   "title": {
+    "en": "Respect",
+    "uk": "リスペクト"
+   },
+   "creator": {
+    "en": "RHYMESTER",
+    "uk": "RHYMESTER"
+   },
+   "year": 1999,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q16175003",
+   "title": {
+    "en": "Year of the Tiger",
+    "uk": "Year of the Tiger"
+   },
+   "creator": {
+    "en": "Drunken Tiger",
+    "uk": "Drunken Tiger"
+   },
+   "year": 1999,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:guan-pinghu-qin",
    "title": {
     "en": "Ancient Qin Solos (Treasure Edition)",
@@ -5367,6 +5770,19 @@
    },
    "year": 2000,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q153607",
+   "title": {
+    "en": "The Marshall Mathers LP",
+    "uk": "The Marshall Mathers LP"
+   },
+   "creator": {
+    "en": "Eminem",
+    "uk": "Eminem"
+   },
+   "year": 2000,
+   "genre": "hip-hop"
   },
   {
    "id": "ark:discovery",
@@ -5501,6 +5917,19 @@
    "genre": "metal"
   },
   {
+   "id": "Q1088473",
+   "title": {
+    "en": "The Blueprint",
+    "uk": "The Blueprint"
+   },
+   "creator": {
+    "en": "JAY-Z",
+    "uk": "JAY-Z"
+   },
+   "year": 2001,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:shemekia-talking-to-strangers",
    "title": {
     "en": "Talking to Strangers",
@@ -5538,6 +5967,32 @@
    },
    "year": 2003,
    "genre": "jazz"
+  },
+  {
+   "id": "Q252406",
+   "title": {
+    "en": "Boy in da Corner",
+    "uk": "Boy in da Corner"
+   },
+   "creator": {
+    "en": "Dizzee Rascal",
+    "uk": "Dizzee Rascal"
+   },
+   "year": 2003,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q2292807",
+   "title": {
+    "en": "Trap Muzik",
+    "uk": "Trap Muzik"
+   },
+   "creator": {
+    "en": "T.I.",
+    "uk": "T.I."
+   },
+   "year": 2003,
+   "genre": "hip-hop"
   },
   {
    "id": "Q526196",
@@ -5631,6 +6086,32 @@
    "genre": "metal"
   },
   {
+   "id": "Q2333298",
+   "title": {
+    "en": "Madvillainy",
+    "uk": "Madvillainy"
+   },
+   "creator": {
+    "en": "Madvillain",
+    "uk": "Madvillain"
+   },
+   "year": 2004,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q747526",
+   "title": {
+    "en": "The College Dropout",
+    "uk": "The College Dropout"
+   },
+   "creator": {
+    "en": "Kanye West",
+    "uk": "Каньє Вест"
+   },
+   "year": 2004,
+   "genre": "hip-hop"
+  },
+  {
    "id": "Q3088296",
    "title": {
     "en": "From Mars to Sirius",
@@ -5681,6 +6162,19 @@
    },
    "year": 2006,
    "genre": "metal"
+  },
+  {
+   "id": "Q4346634",
+   "title": {
+    "en": "Donuts",
+    "uk": "Donuts"
+   },
+   "creator": {
+    "en": "J Dilla",
+    "uk": "J Dilla"
+   },
+   "year": 2006,
+   "genre": "hip-hop"
   },
   {
    "id": "Q27998987",
@@ -5774,6 +6268,19 @@
    "genre": "metal"
   },
   {
+   "id": "Q123853348",
+   "title": {
+    "en": "Talk About It",
+    "uk": "Talk About It"
+   },
+   "creator": {
+    "en": "M.I Abaga",
+    "uk": "M.I Abaga"
+   },
+   "year": 2008,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:chico-trujillo-chico-de-oro",
    "title": {
     "en": "Chico de Oro",
@@ -5798,6 +6305,19 @@
    },
    "year": 2010,
    "genre": "electronic"
+  },
+  {
+   "id": "Q3726365",
+   "title": {
+    "en": "Entren los que quieran",
+    "uk": "Entren los que quieran"
+   },
+   "creator": {
+    "en": "Calle 13",
+    "uk": "Calle 13"
+   },
+   "year": 2010,
+   "genre": "hip-hop"
   },
   {
    "id": "Q734093",
@@ -5986,6 +6506,19 @@
    "genre": "jazz"
   },
   {
+   "id": "Q20664846",
+   "title": {
+    "en": "DS2",
+    "uk": "DS2"
+   },
+   "creator": {
+    "en": "Future",
+    "uk": "Future"
+   },
+   "year": 2015,
+   "genre": "hip-hop"
+  },
+  {
    "id": "Q27157287",
    "title": {
     "en": "Wings",
@@ -6051,6 +6584,19 @@
    "genre": "metal"
   },
   {
+   "id": "Q27889395",
+   "title": {
+    "en": "Atrocity Exhibition",
+    "uk": "Atrocity Exhibition"
+   },
+   "creator": {
+    "en": "Danny Brown",
+    "uk": "Денні Браун"
+   },
+   "year": 2016,
+   "genre": "hip-hop"
+  },
+  {
    "id": "Q30639234",
    "title": {
     "en": "Black Origami",
@@ -6077,6 +6623,58 @@
    "genre": "electronic"
   },
   {
+   "id": "Q61978178",
+   "title": {
+    "en": "Grey Area",
+    "uk": "Grey Area"
+   },
+   "creator": {
+    "en": "Little Simz",
+    "uk": "Little Simz"
+   },
+   "year": 2019,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "ark:pushka",
+   "title": {
+    "en": "Pushka",
+    "uk": "Пушка"
+   },
+   "creator": {
+    "en": "alyona alyona",
+    "uk": "alyona alyona"
+   },
+   "year": 2019,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q96054303",
+   "title": {
+    "en": "RTJ4",
+    "uk": "RTJ4"
+   },
+   "creator": {
+    "en": "Run the Jewels",
+    "uk": "Run the Jewels"
+   },
+   "year": 2020,
+   "genre": "hip-hop"
+  },
+  {
+   "id": "Q107278084",
+   "title": {
+    "en": "Call Me If You Get Lost",
+    "uk": "Call Me If You Get Lost"
+   },
+   "creator": {
+    "en": "Tyler, the Creator",
+    "uk": "Tyler, the Creator"
+   },
+   "year": 2021,
+   "genre": "hip-hop"
+  },
+  {
    "id": "ark:meeting-with-the-king",
    "title": {
     "en": "Meeting with the King",
@@ -6088,6 +6686,19 @@
    },
    "year": 2022,
    "genre": "electronic"
+  },
+  {
+   "id": "Q113642092",
+   "title": {
+    "en": "The Forever Story",
+    "uk": "The Forever Story"
+   },
+   "creator": {
+    "en": "JID",
+    "uk": "JID"
+   },
+   "year": 2022,
+   "genre": "hip-hop"
   }
  ],
  "classical": [
