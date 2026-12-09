@@ -1,0 +1,494 @@
+{
+ "music": {
+  "quota": 50,
+  "genres": [
+   {
+    "id": "rock",
+    "title": {
+     "en": "Rock",
+     "ru": "Rock",
+     "uk": "Рок"
+    }
+   },
+   {
+    "id": "metal",
+    "title": {
+     "en": "Metal",
+     "ru": "Metal",
+     "uk": "Метал"
+    }
+   },
+   {
+    "id": "pop",
+    "title": {
+     "en": "Pop",
+     "ru": "Pop",
+     "uk": "Поп і естрада"
+    }
+   },
+   {
+    "id": "electronic",
+    "title": {
+     "en": "Electronic",
+     "ru": "Electronic",
+     "uk": "Електроніка"
+    }
+   },
+   {
+    "id": "hip-hop",
+    "title": {
+     "en": "Hip-Hop",
+     "ru": "Hip-Hop",
+     "uk": "Хіп-хоп"
+    }
+   },
+   {
+    "id": "soul-funk-rnb",
+    "title": {
+     "en": "Soul, Funk & R&B",
+     "ru": "Soul, Funk & R&B",
+     "uk": "Соул, фанк і R&B"
+    }
+   },
+   {
+    "id": "jazz",
+    "title": {
+     "en": "Jazz & Ragtime",
+     "ru": "Jazz & Ragtime",
+     "uk": "Джаз і регтайм"
+    }
+   },
+   {
+    "id": "blues",
+    "title": {
+     "en": "Blues",
+     "ru": "Blues",
+     "uk": "Блюз"
+    }
+   },
+   {
+    "id": "reggae-caribbean",
+    "title": {
+     "en": "Reggae & Caribbean",
+     "ru": "Reggae & Caribbean",
+     "uk": "Реггі та карибська музика"
+    }
+   },
+   {
+    "id": "latin",
+    "title": {
+     "en": "Latin American",
+     "ru": "Latin American",
+     "uk": "Латиноамериканська музика"
+    }
+   },
+   {
+    "id": "country",
+    "title": {
+     "en": "Country & Americana",
+     "ru": "Country & Americana",
+     "uk": "Кантрі та американа"
+    }
+   },
+   {
+    "id": "traditional",
+    "title": {
+     "en": "Traditional Music of the World",
+     "ru": "Traditional Music of the World",
+     "uk": "Традиційна музика світу"
+    }
+   },
+   {
+    "id": "singer-songwriter",
+    "title": {
+     "en": "Singer-Songwriter & Folk Revival",
+     "ru": "Singer-Songwriter & Folk Revival",
+     "uk": "Авторська пісня і фолк-відродження"
+    }
+   },
+   {
+    "id": "african-popular",
+    "title": {
+     "en": "African Popular",
+     "ru": "African Popular",
+     "uk": "Африканська популярна музика"
+    }
+   },
+   {
+    "id": "stage-screen",
+    "title": {
+     "en": "Stage & Screen",
+     "ru": "Stage & Screen",
+     "uk": "Сцена та екран"
+    }
+   }
+  ]
+ },
+ "classical": {
+  "quota": 50,
+  "genres": [
+   {
+    "id": "orchestral",
+    "title": {
+     "en": "Orchestral",
+     "ru": "Orchestral",
+     "uk": "Оркестрова музика"
+    }
+   },
+   {
+    "id": "concerto",
+    "title": {
+     "en": "Concerto",
+     "ru": "Concerto",
+     "uk": "Інструментальний концерт"
+    }
+   },
+   {
+    "id": "opera",
+    "title": {
+     "en": "Opera & Music Theatre",
+     "ru": "Opera & Music Theatre",
+     "uk": "Опера та музичний театр"
+    }
+   },
+   {
+    "id": "ballet-stage-screen",
+    "title": {
+     "en": "Ballet, Stage & Screen",
+     "ru": "Ballet, Stage & Screen",
+     "uk": "Балет, сцена та екран"
+    }
+   },
+   {
+    "id": "sacred",
+    "title": {
+     "en": "Sacred Music & Oratorio",
+     "ru": "Sacred Music & Oratorio",
+     "uk": "Духовна музика й ораторія"
+    }
+   },
+   {
+    "id": "choral",
+    "title": {
+     "en": "Secular Choral",
+     "ru": "Secular Choral",
+     "uk": "Світська хорова музика"
+    }
+   },
+   {
+    "id": "song",
+    "title": {
+     "en": "Art Song",
+     "ru": "Art Song",
+     "uk": "Камерно-вокальна музика"
+    }
+   },
+   {
+    "id": "chamber",
+    "title": {
+     "en": "Chamber & Ensemble",
+     "ru": "Chamber & Ensemble",
+     "uk": "Камерна й ансамблева музика"
+    }
+   },
+   {
+    "id": "keyboard",
+    "title": {
+     "en": "Solo Keyboard",
+     "ru": "Solo Keyboard",
+     "uk": "Клавішні соло"
+    }
+   },
+   {
+    "id": "solo",
+    "title": {
+     "en": "Other Solo Instruments",
+     "ru": "Other Solo Instruments",
+     "uk": "Інші інструменти соло"
+    }
+   },
+   {
+    "id": "electroacoustic",
+    "title": {
+     "en": "Electroacoustic & Open Form",
+     "ru": "Electroacoustic & Open Form",
+     "uk": "Електроакустика та відкрита форма"
+    }
+   }
+  ]
+ },
+ "books": {
+  "quota": 100,
+  "genres": [
+   {
+    "id": "epic",
+    "title": {
+     "en": "Epic, Myth & Folklore",
+     "ru": "Epic, Myth & Folklore",
+     "uk": "Епос, міф і фольклор"
+    }
+   },
+   {
+    "id": "poetry",
+    "title": {
+     "en": "Poetry",
+     "ru": "Poetry",
+     "uk": "Поезія"
+    }
+   },
+   {
+    "id": "drama",
+    "title": {
+     "en": "Drama",
+     "ru": "Drama",
+     "uk": "Драматургія"
+    }
+   },
+   {
+    "id": "literary",
+    "title": {
+     "en": "Literary & Experimental Fiction",
+     "ru": "Literary & Experimental Fiction",
+     "uk": "Художня й експериментальна проза"
+    }
+   },
+   {
+    "id": "historical",
+    "title": {
+     "en": "Historical Fiction",
+     "ru": "Historical Fiction",
+     "uk": "Історична проза"
+    }
+   },
+   {
+    "id": "sci-fi",
+    "title": {
+     "en": "Science Fiction & Dystopia",
+     "ru": "Science Fiction & Dystopia",
+     "uk": "Фантастика й антиутопія"
+    }
+   },
+   {
+    "id": "fantasy",
+    "title": {
+     "en": "Fantasy & Magical Realism",
+     "ru": "Fantasy & Magical Realism",
+     "uk": "Фентезі та магічний реалізм"
+    }
+   },
+   {
+    "id": "horror",
+    "title": {
+     "en": "Horror & Gothic",
+     "ru": "Horror & Gothic",
+     "uk": "Горор і готика"
+    }
+   },
+   {
+    "id": "crime",
+    "title": {
+     "en": "Crime, Mystery & Thriller",
+     "ru": "Crime, Mystery & Thriller",
+     "uk": "Детектив, кримінал і трилер"
+    }
+   },
+   {
+    "id": "adventure",
+    "title": {
+     "en": "Adventure & Western",
+     "ru": "Adventure & Western",
+     "uk": "Пригоди та вестерн"
+    }
+   },
+   {
+    "id": "romance",
+    "title": {
+     "en": "Romance",
+     "ru": "Romance",
+     "uk": "Любовний роман"
+    }
+   },
+   {
+    "id": "satire",
+    "title": {
+     "en": "Satire, Humour & Parable",
+     "ru": "Satire, Humour & Parable",
+     "uk": "Сатира, гумор і притча"
+    }
+   },
+   {
+    "id": "children",
+    "title": {
+     "en": "Children's & Young Adult",
+     "ru": "Children's & Young Adult",
+     "uk": "Дитяча та підліткова"
+    }
+   },
+   {
+    "id": "graphic",
+    "title": {
+     "en": "Graphic Literature",
+     "ru": "Graphic Literature",
+     "uk": "Графічна література"
+    }
+   },
+   {
+    "id": "philosophy",
+    "title": {
+     "en": "Philosophy & Essays",
+     "ru": "Philosophy & Essays",
+     "uk": "Філософія та есеїстика"
+    }
+   },
+   {
+    "id": "memoir",
+    "title": {
+     "en": "Memoir, Diaries & Travel",
+     "ru": "Memoir, Diaries & Travel",
+     "uk": "Мемуари, щоденники, подорожі"
+    }
+   },
+   {
+    "id": "nonfiction",
+    "title": {
+     "en": "Science, History & Society",
+     "ru": "Science, History & Society",
+     "uk": "Наука, історія, суспільство"
+    }
+   }
+  ]
+ },
+ "films": {
+  "quota": 100,
+  "genres": [
+   {
+    "id": "drama",
+    "title": {
+     "en": "Drama",
+     "ru": "Drama",
+     "uk": "Драма"
+    }
+   },
+   {
+    "id": "comedy",
+    "title": {
+     "en": "Comedy",
+     "ru": "Comedy",
+     "uk": "Комедія"
+    }
+   },
+   {
+    "id": "romance",
+    "title": {
+     "en": "Romance",
+     "ru": "Romance",
+     "uk": "Мелодрама"
+    }
+   },
+   {
+    "id": "action",
+    "title": {
+     "en": "Action & Adventure",
+     "ru": "Action & Adventure",
+     "uk": "Бойовик і пригоди"
+    }
+   },
+   {
+    "id": "thriller",
+    "title": {
+     "en": "Thriller & Mystery",
+     "ru": "Thriller & Mystery",
+     "uk": "Трилер і детектив"
+    }
+   },
+   {
+    "id": "crime",
+    "title": {
+     "en": "Crime & Noir",
+     "ru": "Crime & Noir",
+     "uk": "Кримінал і нуар"
+    }
+   },
+   {
+    "id": "sci-fi",
+    "title": {
+     "en": "Science Fiction",
+     "ru": "Science Fiction",
+     "uk": "Наукова фантастика"
+    }
+   },
+   {
+    "id": "fantasy",
+    "title": {
+     "en": "Fantasy",
+     "ru": "Fantasy",
+     "uk": "Фентезі"
+    }
+   },
+   {
+    "id": "horror",
+    "title": {
+     "en": "Horror",
+     "ru": "Horror",
+     "uk": "Горор"
+    }
+   },
+   {
+    "id": "historical",
+    "title": {
+     "en": "Historical",
+     "ru": "Historical",
+     "uk": "Історичне кіно"
+    }
+   },
+   {
+    "id": "war",
+    "title": {
+     "en": "War",
+     "ru": "War",
+     "uk": "Воєнне кіно"
+    }
+   },
+   {
+    "id": "western",
+    "title": {
+     "en": "Western",
+     "ru": "Western",
+     "uk": "Вестерн"
+    }
+   },
+   {
+    "id": "musical",
+    "title": {
+     "en": "Musical",
+     "ru": "Musical",
+     "uk": "Мюзикл"
+    }
+   },
+   {
+    "id": "documentary",
+    "title": {
+     "en": "Documentary",
+     "ru": "Documentary",
+     "uk": "Документальне кіно"
+    }
+   },
+   {
+    "id": "animation",
+    "title": {
+     "en": "Animation",
+     "ru": "Animation",
+     "uk": "Анімація"
+    }
+   },
+   {
+    "id": "experimental",
+    "title": {
+     "en": "Experimental",
+     "ru": "Experimental",
+     "uk": "Експериментальне кіно"
+    }
+   }
+  ]
+ }
+}

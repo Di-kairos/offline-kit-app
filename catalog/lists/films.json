@@ -5,6 +5,7 @@
    "ru": "Огюст и Луи Люмьер",
    "uk": "Оґюст і Луї Люм'єр"
   },
+  "genre": "documentary",
   "id": "ark:arrival-train",
   "title": {
    "en": "The Arrival of a Train at La Ciotat",
@@ -19,6 +20,7 @@
    "ru": "Жорж Мельес",
    "uk": "Жорж Мельєс"
   },
+  "genre": "sci-fi",
   "id": "ark:trip-to-the-moon",
   "title": {
    "en": "A Trip to the Moon",
@@ -33,6 +35,7 @@
    "ru": "Edwin S. Porter",
    "uk": "Едвін Портер"
   },
+  "genre": "western",
   "id": "ark:great-train-robbery",
   "title": {
    "en": "The Great Train Robbery",
@@ -47,6 +50,7 @@
    "ru": "Robert Wiene",
    "uk": "Роберт Віне"
   },
+  "genre": "horror",
   "id": "ark:caligari",
   "title": {
    "en": "The Cabinet of Dr. Caligari",
@@ -61,6 +65,7 @@
    "ru": "Фридрих Вильгельм Мурнау",
    "uk": "Фрідріх Вільгельм Мурнау"
   },
+  "genre": "horror",
   "id": "ark:nosferatu",
   "title": {
    "en": "Nosferatu",
@@ -75,6 +80,7 @@
    "ru": "Robert J. Flaherty",
    "uk": "Роберт Флаерті"
   },
+  "genre": "documentary",
   "id": "ark:nanook",
   "title": {
    "en": "Nanook of the North",
@@ -89,6 +95,7 @@
    "ru": "Сергей Эйзенштейн",
    "uk": "Сергій Ейзенштейн"
   },
+  "genre": "historical",
   "id": "ark:potemkin",
   "title": {
    "en": "Battleship Potemkin",
@@ -103,6 +110,7 @@
    "ru": "Бастер Китон",
    "uk": "Бастер Кітон"
   },
+  "genre": "comedy",
   "id": "ark:the-general",
   "title": {
    "en": "The General",
@@ -117,6 +125,7 @@
    "ru": "Фриц Ланг",
    "uk": "Фріц Ланг"
   },
+  "genre": "sci-fi",
   "id": "ark:metropolis",
   "title": {
    "en": "Metropolis",
@@ -131,6 +140,7 @@
    "ru": "Carl Theodor Dreyer",
    "uk": "Карл Теодор Дреєр"
   },
+  "genre": "drama",
   "id": "ark:joan-of-arc",
   "title": {
    "en": "The Passion of Joan of Arc",
@@ -145,6 +155,7 @@
    "ru": "Дзига Вертов",
    "uk": "Дзиґа Вертов"
   },
+  "genre": "documentary",
   "id": "ark:man-with-camera",
   "title": {
    "en": "Man with a Movie Camera",
@@ -159,6 +170,7 @@
    "ru": "Luis Buñuel",
    "uk": "Луїс Бунюель"
   },
+  "genre": "experimental",
   "id": "ark:un-chien-andalou",
   "title": {
    "en": "Un Chien Andalou",
@@ -173,6 +185,7 @@
    "ru": "Александр Довженко",
    "uk": "Олександр Довженко"
   },
+  "genre": "drama",
   "id": "ark:earth-dovzhenko",
   "title": {
    "en": "Earth",
@@ -187,6 +200,7 @@
    "ru": "Merian C. Cooper, Ernest B. Schoedsack",
    "uk": "Меріан Купер, Ернест Шодсак"
   },
+  "genre": "action",
   "id": "ark:king-kong",
   "title": {
    "en": "King Kong",
@@ -201,6 +215,7 @@
    "ru": "Чарли Чаплин",
    "uk": "Чарлі Чаплін"
   },
+  "genre": "comedy",
   "id": "ark:modern-times",
   "title": {
    "en": "Modern Times",
@@ -215,6 +230,7 @@
    "ru": "Уолт Дисней",
    "uk": "Волт Дісней"
   },
+  "genre": "animation",
   "id": "ark:snow-white",
   "title": {
    "en": "Snow White and the Seven Dwarfs",
@@ -229,6 +245,7 @@
    "ru": "Жан Ренуар",
    "uk": "Жан Ренуар"
   },
+  "genre": "war",
   "id": "ark:grand-illusion",
   "title": {
    "en": "Grand Illusion",
@@ -243,6 +260,7 @@
    "ru": "Виктор Флеминг",
    "uk": "Віктор Флемінг"
   },
+  "genre": "musical",
   "id": "ark:wizard-of-oz",
   "title": {
    "en": "The Wizard of Oz",
@@ -257,6 +275,7 @@
    "ru": "John Ford",
    "uk": "Джон Форд"
   },
+  "genre": "western",
   "id": "ark:stagecoach",
   "title": {
    "en": "Stagecoach",
@@ -271,6 +290,7 @@
    "ru": "Орсон Уэллс",
    "uk": "Орсон Веллс"
   },
+  "genre": "drama",
   "id": "Q24815",
   "title": {
    "en": "Citizen Kane",
@@ -285,6 +305,7 @@
    "ru": "Майкл Кёртис",
    "uk": "Майкл Кертіс"
   },
+  "genre": "romance",
   "id": "Q132689",
   "title": {
    "en": "Casablanca",
@@ -299,6 +320,7 @@
    "ru": "Roberto Rossellini",
    "uk": "Роберто Росселліні"
   },
+  "genre": "war",
   "id": "ark:rome-open-city",
   "title": {
    "en": "Rome, Open City",
@@ -313,6 +335,7 @@
    "ru": "Marcel Carné",
    "uk": "Марсель Карне"
   },
+  "genre": "romance",
   "id": "ark:children-of-paradise",
   "title": {
    "en": "Children of Paradise",
@@ -327,6 +350,7 @@
    "ru": "Frank Capra",
    "uk": "Френк Капра"
   },
+  "genre": "fantasy",
   "id": "ark:wonderful-life",
   "title": {
    "en": "It's a Wonderful Life",
@@ -341,6 +365,7 @@
    "ru": "Витторио Де Сика",
    "uk": "Вітторіо Де Сіка"
   },
+  "genre": "drama",
   "id": "ark:bicycle-thieves",
   "title": {
    "en": "Bicycle Thieves",
@@ -355,6 +380,7 @@
    "ru": "Carol Reed",
    "uk": "Керол Рід"
   },
+  "genre": "crime",
   "id": "ark:third-man",
   "title": {
    "en": "The Third Man",
@@ -369,6 +395,7 @@
    "ru": "Gene Kelly, Stanley Donen",
    "uk": "Джин Келлі, Стенлі Донен"
   },
+  "genre": "musical",
   "id": "ark:singin-in-the-rain",
   "title": {
    "en": "Singin' in the Rain",
@@ -383,6 +410,7 @@
    "ru": "Ясудзиро Одзу",
    "uk": "Ясудзіро Одзу"
   },
+  "genre": "drama",
   "id": "ark:tokyo-story",
   "title": {
    "en": "Tokyo Story",
@@ -397,6 +425,7 @@
    "ru": "Kenji Mizoguchi",
    "uk": "Кендзі Мідзоґуті"
   },
+  "genre": "fantasy",
   "id": "ark:ugetsu",
   "title": {
    "en": "Ugetsu",
@@ -411,6 +440,7 @@
    "ru": "Henri-Georges Clouzot",
    "uk": "Анрі-Жорж Клузо"
   },
+  "genre": "thriller",
   "id": "ark:wages-of-fear",
   "title": {
    "en": "The Wages of Fear",
@@ -425,6 +455,7 @@
    "ru": "Акира Куросава",
    "uk": "Куросава Акіра"
   },
+  "genre": "action",
   "id": "Q189540",
   "title": {
    "en": "Seven Samurai",
@@ -439,6 +470,7 @@
    "ru": "Сатьяджит Рай",
    "uk": "Сатьяджит Рай"
   },
+  "genre": "drama",
   "id": "ark:pather-panchali",
   "title": {
    "en": "Pather Panchali",
@@ -453,6 +485,7 @@
    "ru": "Ингмар Бергман",
    "uk": "Інгмар Бергман"
   },
+  "genre": "fantasy",
   "id": "ark:seventh-seal",
   "title": {
    "en": "The Seventh Seal",
@@ -467,6 +500,7 @@
    "ru": "Сидни Люмет",
    "uk": "Сідні Люмет"
   },
+  "genre": "drama",
   "id": "Q2345",
   "title": {
    "en": "12 Angry Men",
@@ -481,6 +515,7 @@
    "ru": "Mehboob Khan",
    "uk": "Мехбуб Хан"
   },
+  "genre": "drama",
   "id": "ark:mother-india",
   "title": {
    "en": "Mother India",
@@ -495,6 +530,7 @@
    "ru": "Mikhail Kalatozov",
    "uk": "Михайло Калатозов"
   },
+  "genre": "war",
   "id": "ark:cranes-are-flying",
   "title": {
    "en": "The Cranes Are Flying",
@@ -509,6 +545,7 @@
    "ru": "Альфред Хичкок",
    "uk": "Альфред Гічкок"
   },
+  "genre": "thriller",
   "id": "Q202548",
   "title": {
    "en": "Vertigo",
@@ -523,6 +560,7 @@
    "ru": "Франсуа Трюффо",
    "uk": "Франсуа Трюффо"
   },
+  "genre": "drama",
   "id": "ark:400-blows",
   "title": {
    "en": "The 400 Blows",
@@ -537,6 +575,7 @@
    "ru": "Билли Уайлдер",
    "uk": "Біллі Вайлдер"
   },
+  "genre": "comedy",
   "id": "Q190086",
   "title": {
    "en": "Some Like It Hot",
@@ -551,6 +590,7 @@
    "ru": "Marcel Camus",
    "uk": "Марсель Камю"
   },
+  "genre": "musical",
   "id": "ark:black-orpheus",
   "title": {
    "en": "Black Orpheus",
@@ -565,6 +605,7 @@
    "ru": "Jean-Luc Godard",
    "uk": "Жан-Люк Годар"
   },
+  "genre": "crime",
   "id": "ark:breathless",
   "title": {
    "en": "Breathless",
@@ -579,6 +620,7 @@
    "ru": "Michelangelo Antonioni",
    "uk": "Мікеланджело Антоніоні"
   },
+  "genre": "drama",
   "id": "ark:lavventura",
   "title": {
    "en": "L'Avventura",
@@ -593,6 +635,7 @@
    "ru": "Дэвид Лин",
    "uk": "Девід Лін"
   },
+  "genre": "war",
   "id": "Q228186",
   "title": {
    "en": "Lawrence of Arabia",
@@ -607,6 +650,7 @@
    "ru": "Agnès Varda",
    "uk": "Аньєс Варда"
   },
+  "genre": "drama",
   "id": "ark:cleo-5-to-7",
   "title": {
    "en": "Cléo from 5 to 7",
@@ -621,6 +665,7 @@
    "ru": "Федерико Феллини",
    "uk": "Федеріко Фелліні"
   },
+  "genre": "drama",
   "id": "ark:8-and-a-half",
   "title": {
    "en": "8½",
@@ -635,6 +680,7 @@
    "ru": "Сергей Параджанов",
    "uk": "Сергій Параджанов"
   },
+  "genre": "romance",
   "id": "ark:shadows-forgotten-ancestors",
   "title": {
    "en": "Shadows of Forgotten Ancestors",
@@ -649,6 +695,7 @@
    "ru": "Robert Wise",
    "uk": "Роберт Вайз"
   },
+  "genre": "musical",
   "id": "ark:sound-of-music",
   "title": {
    "en": "The Sound of Music",
@@ -663,6 +710,7 @@
    "ru": "Андрей Тарковский",
    "uk": "Андрій Тарковський"
   },
+  "genre": "historical",
   "id": "ark:andrei-rublev",
   "title": {
    "en": "Andrei Rublev",
@@ -677,6 +725,7 @@
    "ru": "Серджо Леоне",
    "uk": "Серджо Леоне"
   },
+  "genre": "western",
   "id": "Q41483",
   "title": {
    "en": "The Good, the Bad and the Ugly",
@@ -691,6 +740,7 @@
    "ru": "Ousmane Sembène",
    "uk": "Усман Сембен"
   },
+  "genre": "drama",
   "id": "ark:black-girl",
   "title": {
    "en": "Black Girl",
@@ -705,6 +755,7 @@
    "ru": "Gillo Pontecorvo",
    "uk": "Джилло Понтекорво"
   },
+  "genre": "war",
   "id": "ark:battle-of-algiers",
   "title": {
    "en": "The Battle of Algiers",
@@ -719,6 +770,7 @@
    "ru": "Стэнли Кубрик",
    "uk": "Стенлі Кубрик"
   },
+  "genre": "sci-fi",
   "id": "Q103474",
   "title": {
    "en": "2001: A Space Odyssey",
@@ -733,6 +785,7 @@
    "ru": "Фрэнсис Форд Коппола",
    "uk": "Френсіс Форд Коппола"
   },
+  "genre": "crime",
   "id": "Q47703",
   "title": {
    "en": "The Godfather",
@@ -747,6 +800,7 @@
    "ru": "Werner Herzog",
    "uk": "Вернер Герцог"
   },
+  "genre": "historical",
   "id": "ark:aguirre",
   "title": {
    "en": "Aguirre, the Wrath of God",
@@ -761,6 +815,7 @@
    "ru": "Leonid Bykov",
    "uk": "Леонід Биков"
   },
+  "genre": "war",
   "id": "ark:only-old-men",
   "title": {
    "en": "Only Old Men Are Going to Battle",
@@ -775,6 +830,7 @@
    "ru": "Милош Форман",
    "uk": "Мілош Форман"
   },
+  "genre": "drama",
   "id": "Q171669",
   "title": {
    "en": "One Flew Over the Cuckoo's Nest",
@@ -789,6 +845,7 @@
    "ru": "Юрий Норштейн",
    "uk": "Юрій Норштейн"
   },
+  "genre": "animation",
   "id": "ark:hedgehog-fog",
   "title": {
    "en": "Hedgehog in the Fog",
@@ -803,6 +860,7 @@
    "ru": "Ramesh Sippy",
    "uk": "Рамеш Сіппі"
   },
+  "genre": "action",
   "id": "ark:sholay",
   "title": {
    "en": "Sholay",
@@ -817,6 +875,7 @@
    "ru": "Chantal Akerman",
    "uk": "Шанталь Акерман"
   },
+  "genre": "drama",
   "id": "ark:jeanne-dielman",
   "title": {
    "en": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
@@ -831,6 +890,7 @@
    "ru": "Martin Scorsese",
    "uk": "Мартін Скорсезе"
   },
+  "genre": "crime",
   "id": "ark:taxi-driver",
   "title": {
    "en": "Taxi Driver",
@@ -845,6 +905,7 @@
    "ru": "Джордж Лукас",
    "uk": "Джордж Лукас"
   },
+  "genre": "sci-fi",
   "id": "Q17738",
   "title": {
    "en": "Star Wars: Episode IV – A New Hope",
@@ -859,6 +920,7 @@
    "ru": "Ridley Scott",
    "uk": "Рідлі Скотт"
   },
+  "genre": "sci-fi",
   "id": "ark:blade-runner",
   "title": {
    "en": "Blade Runner",
@@ -873,6 +935,7 @@
    "ru": "Роберт Земекис",
    "uk": "Роберт Земекіс"
   },
+  "genre": "sci-fi",
   "id": "Q91540",
   "title": {
    "en": "Back to the Future",
@@ -887,6 +950,7 @@
    "ru": "Elem Klimov",
    "uk": "Елем Климов"
   },
+  "genre": "war",
   "id": "ark:come-and-see",
   "title": {
    "en": "Come and See",
@@ -901,6 +965,7 @@
    "ru": "Wim Wenders",
    "uk": "Вім Вендерс"
   },
+  "genre": "fantasy",
   "id": "ark:wings-of-desire",
   "title": {
    "en": "Wings of Desire",
@@ -915,6 +980,7 @@
    "ru": "Souleymane Cissé",
    "uk": "Сулейман Сіссе"
   },
+  "genre": "fantasy",
   "id": "ark:yeelen",
   "title": {
    "en": "Yeelen",
@@ -929,6 +995,7 @@
    "ru": "Giuseppe Tornatore",
    "uk": "Джузеппе Торнаторе"
   },
+  "genre": "drama",
   "id": "ark:cinema-paradiso",
   "title": {
    "en": "Cinema Paradiso",
@@ -943,6 +1010,7 @@
    "ru": "Isao Takahata",
    "uk": "Ісао Такахата"
   },
+  "genre": "animation",
   "id": "ark:grave-of-fireflies",
   "title": {
    "en": "Grave of the Fireflies",
@@ -957,6 +1025,7 @@
    "ru": "Abbas Kiarostami",
    "uk": "Аббас Кіаростамі"
   },
+  "genre": "documentary",
   "id": "ark:close-up",
   "title": {
    "en": "Close-Up",
@@ -971,6 +1040,7 @@
    "ru": "Стивен Спилберг",
    "uk": "Стівен Спілберґ"
   },
+  "genre": "historical",
   "id": "Q483941",
   "title": {
    "en": "Schindler's List",
@@ -985,6 +1055,7 @@
    "ru": "Chen Kaige",
    "uk": "Чень Кайге"
   },
+  "genre": "historical",
   "id": "ark:farewell-my-concubine",
   "title": {
    "en": "Farewell My Concubine",
@@ -999,6 +1070,7 @@
    "ru": "Jane Campion",
    "uk": "Джейн Кемпіон"
   },
+  "genre": "romance",
   "id": "ark:the-piano",
   "title": {
    "en": "The Piano",
@@ -1013,6 +1085,7 @@
    "ru": "Фрэнк Дарабонт",
    "uk": "Френк Дарабонт"
   },
+  "genre": "drama",
   "id": "Q172241",
   "title": {
    "en": "The Shawshank Redemption",
@@ -1027,6 +1100,7 @@
    "ru": "Роджер Аллерс, Роб Минкофф",
    "uk": "Роджер Аллерс, Роб Мінкофф"
   },
+  "genre": "animation",
   "id": "ark:lion-king",
   "title": {
    "en": "The Lion King",
@@ -1041,6 +1115,7 @@
    "ru": "Чжан Имоу",
    "uk": "Чжан Імоу"
   },
+  "genre": "historical",
   "id": "ark:to-live",
   "title": {
    "en": "To Live",
@@ -1055,6 +1130,7 @@
    "ru": "Krzysztof Kieślowski",
    "uk": "Кшиштоф Кесльовський"
   },
+  "genre": "drama",
   "id": "ark:three-colours-red",
   "title": {
    "en": "Three Colours: Red",
@@ -1069,6 +1145,7 @@
    "ru": "Quentin Tarantino",
    "uk": "Квентін Тарантіно"
   },
+  "genre": "crime",
   "id": "ark:pulp-fiction",
   "title": {
    "en": "Pulp Fiction",
@@ -1083,6 +1160,7 @@
    "ru": "Джон Лассетер",
    "uk": "Джон Лассетер"
   },
+  "genre": "animation",
   "id": "ark:toy-story",
   "title": {
    "en": "Toy Story",
@@ -1097,6 +1175,7 @@
    "ru": "Роберто Бениньи",
    "uk": "Роберто Беніньї"
   },
+  "genre": "historical",
   "id": "Q19355",
   "title": {
    "en": "Life Is Beautiful",
@@ -1111,6 +1190,7 @@
    "ru": "Джеймс Кэмерон",
    "uk": "Джеймс Камерон"
   },
+  "genre": "romance",
   "id": "Q44578",
   "title": {
    "en": "Titanic",
@@ -1125,6 +1205,7 @@
    "ru": "Walter Salles",
    "uk": "Валтер Саллес"
   },
+  "genre": "drama",
   "id": "ark:central-station",
   "title": {
    "en": "Central Station",
@@ -1139,6 +1220,7 @@
    "ru": "Лана Вачовски, Лилли Вачовски",
    "uk": "Лана Вачовскі, Ліллі Вачовскі"
   },
+  "genre": "sci-fi",
   "id": "Q83495",
   "title": {
    "en": "The Matrix",
@@ -1153,6 +1235,7 @@
    "ru": "Вонг Кар-вай",
    "uk": "Вонг Карвай"
   },
+  "genre": "romance",
   "id": "ark:in-the-mood-for-love",
   "title": {
    "en": "In the Mood for Love",
@@ -1167,6 +1250,7 @@
    "ru": "Alejandro González Iñárritu",
    "uk": "Алехандро Гонсалес Іньярріту"
   },
+  "genre": "drama",
   "id": "ark:amores-perros",
   "title": {
    "en": "Amores perros",
@@ -1181,6 +1265,7 @@
    "ru": "Edward Yang",
    "uk": "Едвард Ян"
   },
+  "genre": "drama",
   "id": "ark:yi-yi",
   "title": {
    "en": "Yi Yi",
@@ -1195,6 +1280,7 @@
    "ru": "Хаяо Миядзаки",
    "uk": "Хаяо Міядзакі"
   },
+  "genre": "animation",
   "id": "Q155653",
   "title": {
    "en": "Spirited Away",
@@ -1209,6 +1295,7 @@
    "ru": "Жан-Пьер Жёне",
    "uk": "Жан-П'єр Жене"
   },
+  "genre": "comedy",
   "id": "ark:amelie",
   "title": {
    "en": "Amélie",
@@ -1223,6 +1310,7 @@
    "ru": "Fernando Meirelles, Kátia Lund",
    "uk": "Фернанду Мейрелліш, Кетія Лунд"
   },
+  "genre": "crime",
   "id": "ark:city-of-god",
   "title": {
    "en": "City of God",
@@ -1237,6 +1325,7 @@
    "ru": "Питер Джексон",
    "uk": "Пітер Джексон"
   },
+  "genre": "fantasy",
   "id": "Q131074",
   "title": {
    "en": "The Lord of the Rings: The Return of the King",
@@ -1251,6 +1340,7 @@
    "ru": "Park Chan-wook",
    "uk": "Пак Чхан Ук"
   },
+  "genre": "thriller",
   "id": "ark:oldboy",
   "title": {
    "en": "Oldboy",
@@ -1265,6 +1355,7 @@
    "ru": "Guillermo del Toro",
    "uk": "Гільєрмо дель Торо"
   },
+  "genre": "fantasy",
   "id": "ark:pans-labyrinth",
   "title": {
    "en": "Pan's Labyrinth",
@@ -1279,6 +1370,7 @@
    "ru": "Florian Henckel von Donnersmarck",
    "uk": "Флоріан Генкель фон Доннерсмарк"
   },
+  "genre": "thriller",
   "id": "ark:lives-of-others",
   "title": {
    "en": "The Lives of Others",
@@ -1293,6 +1385,7 @@
    "ru": "Alfonso Cuarón",
    "uk": "Альфонсо Куарон"
   },
+  "genre": "sci-fi",
   "id": "ark:children-of-men",
   "title": {
    "en": "Children of Men",
@@ -1307,6 +1400,7 @@
    "ru": "Marjane Satrapi, Vincent Paronnaud",
    "uk": "Марджан Сатрапі, Венсан Паронно"
   },
+  "genre": "animation",
   "id": "ark:persepolis",
   "title": {
    "en": "Persepolis",
@@ -1321,6 +1415,7 @@
    "ru": "Эндрю Стэнтон",
    "uk": "Ендрю Стентон"
   },
+  "genre": "animation",
   "id": "ark:wall-e",
   "title": {
    "en": "WALL-E",
@@ -1335,6 +1430,7 @@
    "ru": "Pete Docter, Bob Peterson",
    "uk": "Піт Доктер, Боб Пітерсон"
   },
+  "genre": "animation",
   "id": "ark:up",
   "title": {
    "en": "Up",
@@ -1349,6 +1445,7 @@
    "ru": "Асгар Фархади",
    "uk": "Асгар Фархаді"
   },
+  "genre": "drama",
   "id": "ark:a-separation",
   "title": {
    "en": "A Separation",
@@ -1363,6 +1460,7 @@
    "ru": "Кристофер Нолан",
    "uk": "Крістофер Нолан"
   },
+  "genre": "sci-fi",
   "id": "Q13417189",
   "title": {
    "en": "Interstellar",
@@ -1377,6 +1475,7 @@
    "ru": "Abderrahmane Sissako",
    "uk": "Абдеррахман Сіссако"
   },
+  "genre": "drama",
   "id": "ark:timbuktu",
   "title": {
    "en": "Timbuktu",
@@ -1391,6 +1490,7 @@
    "ru": "Пон Джун Хо",
    "uk": "Пон Джун Хо"
   },
+  "genre": "thriller",
   "id": "Q61448040",
   "title": {
    "en": "Parasite",

@@ -5,6 +5,7 @@
    "ru": "Ancient Greece",
    "uk": "Стародавня Греція"
   },
+  "genre": "song",
   "id": "ark:seikilos",
   "title": {
    "en": "Seikilos epitaph",
@@ -19,6 +20,7 @@
    "ru": "Japanese court music (gagaku)",
    "uk": "Японська придворна музика (ґаґаку)"
   },
+  "genre": "orchestral",
   "id": "ark:etenraku",
   "title": {
    "en": "Etenraku",
@@ -33,6 +35,7 @@
    "ru": "Средневековое церковное пение",
    "uk": "Середньовічний церковний спів"
   },
+  "genre": "sacred",
   "id": "ark:gregorian-chant",
   "title": {
    "en": "Gregorian chant",
@@ -47,6 +50,7 @@
    "ru": "Хильдегарда Бингенская",
    "uk": "Гільдеґарда Бінґенська"
   },
+  "genre": "opera",
   "id": "ark:ordo-virtutum",
   "title": {
    "en": "Ordo Virtutum",
@@ -61,6 +65,7 @@
    "ru": "Pérotin",
    "uk": "Перотін"
   },
+  "genre": "sacred",
   "id": "ark:viderunt-omnes",
   "title": {
    "en": "Viderunt omnes",
@@ -75,6 +80,7 @@
    "ru": "Guillaume de Machaut",
    "uk": "Гійом де Машо"
   },
+  "genre": "sacred",
   "id": "ark:machaut-messe",
   "title": {
    "en": "Messe de Nostre Dame",
@@ -89,6 +95,7 @@
    "ru": "Josquin des Prez",
    "uk": "Жоскен Депре"
   },
+  "genre": "sacred",
   "id": "ark:josquin-ave-maria",
   "title": {
    "en": "Ave Maria … virgo serena",
@@ -103,6 +110,7 @@
    "ru": "Джованни Пьерлуиджи да Палестрина",
    "uk": "Джованні П'єрлуїджі да Палестрина"
   },
+  "genre": "sacred",
   "id": "ark:missa-papae-marcelli",
   "title": {
    "en": "Missa Papae Marcelli",
@@ -117,6 +125,7 @@
    "ru": "Thomas Tallis",
    "uk": "Томас Талліс"
   },
+  "genre": "sacred",
   "id": "ark:spem-in-alium",
   "title": {
    "en": "Spem in alium",
@@ -131,6 +140,7 @@
    "ru": "Клаудио Монтеверди",
    "uk": "Клаудіо Монтеверді"
   },
+  "genre": "opera",
   "id": "ark:lorfeo",
   "title": {
    "en": "L'Orfeo",
@@ -145,6 +155,7 @@
    "ru": "Грегорио Аллегри",
    "uk": "Ґреґоріо Аллеґрі"
   },
+  "genre": "sacred",
   "id": "ark:miserere-allegri",
   "title": {
    "en": "Miserere",
@@ -159,6 +170,7 @@
    "ru": "Генри Пёрселл",
    "uk": "Генрі Перселл"
   },
+  "genre": "opera",
   "id": "ark:dido-aeneas",
   "title": {
    "en": "Dido and Aeneas",
@@ -173,6 +185,7 @@
    "ru": "Johann Pachelbel",
    "uk": "Йоганн Пахельбель"
   },
+  "genre": "chamber",
   "id": "ark:pachelbel-canon",
   "title": {
    "en": "Canon in D",
@@ -187,6 +200,7 @@
    "ru": "Arcangelo Corelli",
    "uk": "Арканджело Кореллі"
   },
+  "genre": "concerto",
   "id": "ark:christmas-concerto",
   "title": {
    "en": "Christmas Concerto, Op. 6 No. 8",
@@ -201,6 +215,7 @@
    "ru": "Иоганн Себастьян Бах",
    "uk": "Йоганн Себастьян Бах"
   },
+  "genre": "concerto",
   "id": "openopus:9664",
   "title": {
    "en": "Brandenburg Concerto No. 2 in F major, BWV 1047",
@@ -215,6 +230,7 @@
    "ru": "Антонио Вивальди",
    "uk": "Антоніо Вівальді"
   },
+  "genre": "concerto",
   "id": "openopus:28102",
   "title": {
    "en": "The Four Seasons",
@@ -229,6 +245,7 @@
    "ru": "Jean-Philippe Rameau",
    "uk": "Жан-Філіп Рамо"
   },
+  "genre": "opera",
   "id": "ark:indes-galantes",
   "title": {
    "en": "Les Indes galantes",
@@ -243,6 +260,7 @@
    "ru": "Giovanni Battista Pergolesi",
    "uk": "Джованні Баттіста Перголезі"
   },
+  "genre": "sacred",
   "id": "ark:stabat-mater-pergolesi",
   "title": {
    "en": "Stabat Mater",
@@ -257,6 +275,7 @@
    "ru": "Георг Фридрих Гендель",
    "uk": "Георг Фрідріх Гендель"
   },
+  "genre": "sacred",
   "id": "openopus:28083",
   "title": {
    "en": "Messiah, HWV 56",
@@ -271,6 +290,7 @@
    "ru": "Christoph Willibald Gluck",
    "uk": "Крістоф Віллібальд Глюк"
   },
+  "genre": "opera",
   "id": "ark:orfeo-gluck",
   "title": {
    "en": "Orfeo ed Euridice",
@@ -285,6 +305,7 @@
    "ru": "Luigi Boccherini",
    "uk": "Луїджі Боккеріні"
   },
+  "genre": "chamber",
   "id": "ark:boccherini-minuet",
   "title": {
    "en": "Minuet, String Quintet Op. 11 No. 5",
@@ -299,6 +320,7 @@
    "ru": "Вольфганг Амадей Моцарт",
    "uk": "Вольфганг Амадей Моцарт"
   },
+  "genre": "opera",
   "id": "openopus:23566",
   "title": {
    "en": "The Magic Flute, K. 620",
@@ -313,6 +335,7 @@
    "ru": "Dmytro Bortniansky",
    "uk": "Дмитро Бортнянський"
   },
+  "genre": "sacred",
   "id": "ark:bortniansky-32",
   "title": {
    "en": "Choral Concerto No. 32",
@@ -327,6 +350,7 @@
    "ru": "Йозеф Гайдн",
    "uk": "Йозеф Гайдн"
   },
+  "genre": "sacred",
   "id": "ark:creation-haydn",
   "title": {
    "en": "The Creation",
@@ -341,6 +365,7 @@
    "ru": "Джоаккино Россини",
    "uk": "Джоаккіно Россіні"
   },
+  "genre": "opera",
   "id": "ark:barber-seville",
   "title": {
    "en": "The Barber of Seville",
@@ -355,6 +380,7 @@
    "ru": "Niccolò Paganini",
    "uk": "Нікколо Паганіні"
   },
+  "genre": "solo",
   "id": "ark:paganini-caprices",
   "title": {
    "en": "24 Caprices, Op. 1",
@@ -369,6 +395,7 @@
    "ru": "Carl Maria von Weber",
    "uk": "Карл Марія фон Вебер"
   },
+  "genre": "opera",
   "id": "ark:freischutz",
   "title": {
    "en": "Der Freischütz",
@@ -383,6 +410,7 @@
    "ru": "Франц Шуберт",
    "uk": "Франц Шуберт"
   },
+  "genre": "orchestral",
   "id": "openopus:20766",
   "title": {
    "en": "Symphony No. 8 in B minor, “Unfinished”",
@@ -397,6 +425,7 @@
    "ru": "Людвиг ван Бетховен",
    "uk": "Людвіг ван Бетховен"
   },
+  "genre": "orchestral",
   "id": "openopus:16238",
   "title": {
    "en": "Symphony No. 9 in D minor, Op. 125, “Choral”",
@@ -411,6 +440,7 @@
    "ru": "Hector Berlioz",
    "uk": "Гектор Берліоз"
   },
+  "genre": "orchestral",
   "id": "ark:symphonie-fantastique",
   "title": {
    "en": "Symphonie fantastique",
@@ -425,6 +455,7 @@
    "ru": "Фредерик Шопен",
    "uk": "Фридерик Шопен"
   },
+  "genre": "keyboard",
   "id": "openopus:17109",
   "title": {
    "en": "Nocturnes, Op. 9",
@@ -439,6 +470,7 @@
    "ru": "Robert Schumann",
    "uk": "Роберт Шуман"
   },
+  "genre": "keyboard",
   "id": "ark:kinderszenen",
   "title": {
    "en": "Kinderszenen (Scenes from Childhood)",
@@ -453,6 +485,7 @@
    "ru": "Felix Mendelssohn",
    "uk": "Фелікс Мендельсон"
   },
+  "genre": "concerto",
   "id": "ark:mendelssohn-violin",
   "title": {
    "en": "Violin Concerto in E minor",
@@ -467,6 +500,7 @@
    "ru": "Clara Schumann",
    "uk": "Клара Шуман"
   },
+  "genre": "chamber",
   "id": "ark:clara-piano-trio",
   "title": {
    "en": "Piano Trio in G minor",
@@ -481,6 +515,7 @@
    "ru": "Franz Liszt",
    "uk": "Ференц Ліст"
   },
+  "genre": "keyboard",
   "id": "ark:hungarian-rhapsody-2",
   "title": {
    "en": "Hungarian Rhapsody No. 2",
@@ -495,6 +530,7 @@
    "ru": "Джузеппе Верди",
    "uk": "Джузеппе Верді"
   },
+  "genre": "opera",
   "id": "openopus:2678",
   "title": {
    "en": "La traviata",
@@ -509,6 +545,7 @@
    "ru": "Jacques Offenbach",
    "uk": "Жак Оффенбах"
   },
+  "genre": "opera",
   "id": "ark:orpheus-underworld",
   "title": {
    "en": "Orpheus in the Underworld",
@@ -523,6 +560,7 @@
    "ru": "Иоганн Штраус (сын)",
    "uk": "Йоганн Штраус (син)"
   },
+  "genre": "choral",
   "id": "openopus:18889",
   "title": {
    "en": "The Blue Danube, Op. 314",
@@ -537,6 +575,7 @@
    "ru": "Johannes Brahms",
    "uk": "Йоганнес Брамс"
   },
+  "genre": "sacred",
   "id": "ark:german-requiem",
   "title": {
    "en": "A German Requiem",
@@ -551,6 +590,7 @@
    "ru": "Рихард Вагнер",
    "uk": "Ріхард Вагнер"
   },
+  "genre": "opera",
   "id": "openopus:15735",
   "title": {
    "en": "Die Walküre",
@@ -565,6 +605,7 @@
    "ru": "Модест Мусоргский",
    "uk": "Модест Мусоргський"
   },
+  "genre": "keyboard",
   "id": "ark:pictures-exhibition",
   "title": {
    "en": "Pictures at an Exhibition",
@@ -579,6 +620,7 @@
    "ru": "Бедржих Сметана",
    "uk": "Бедржих Сметана"
   },
+  "genre": "orchestral",
   "id": "ark:vltava",
   "title": {
    "en": "Vltava (The Moldau)",
@@ -593,6 +635,7 @@
    "ru": "Жорж Бизе",
    "uk": "Жорж Бізе"
   },
+  "genre": "opera",
   "id": "ark:carmen",
   "title": {
    "en": "Carmen",
@@ -607,6 +650,7 @@
    "ru": "Эдвард Григ",
    "uk": "Едвард Ґріґ"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:peer-gynt",
   "title": {
    "en": "Peer Gynt",
@@ -621,6 +665,7 @@
    "ru": "Пётр Ильич Чайковский",
    "uk": "Петро Ілліч Чайковський"
   },
+  "genre": "ballet-stage-screen",
   "id": "openopus:7525",
   "title": {
    "en": "Swan Lake",
@@ -635,6 +680,7 @@
    "ru": "Camille Saint-Saëns",
    "uk": "Каміль Сен-Санс"
   },
+  "genre": "chamber",
   "id": "ark:carnival-animals",
   "title": {
    "en": "The Carnival of the Animals",
@@ -649,6 +695,7 @@
    "ru": "Николай Римский-Корсаков",
    "uk": "Микола Римський-Корсаков"
   },
+  "genre": "orchestral",
   "id": "ark:scheherazade",
   "title": {
    "en": "Scheherazade",
@@ -663,6 +710,7 @@
    "ru": "Gabriel Fauré",
    "uk": "Габріель Форе"
   },
+  "genre": "sacred",
   "id": "ark:faure-requiem",
   "title": {
    "en": "Requiem",
@@ -677,6 +725,7 @@
    "ru": "Erik Satie",
    "uk": "Ерік Саті"
   },
+  "genre": "keyboard",
   "id": "ark:gymnopedies",
   "title": {
    "en": "Gymnopédies",
@@ -691,6 +740,7 @@
    "ru": "Николай Лысенко",
    "uk": "Микола Лисенко"
   },
+  "genre": "opera",
   "id": "ark:natalka-poltavka",
   "title": {
    "en": "Natalka Poltavka",
@@ -705,6 +755,7 @@
    "ru": "Isaac Albéniz",
    "uk": "Ісаак Альбеніс"
   },
+  "genre": "keyboard",
   "id": "ark:asturias",
   "title": {
    "en": "Asturias (Leyenda)",
@@ -719,6 +770,7 @@
    "ru": "Антонин Дворжак",
    "uk": "Антонін Дворжак"
   },
+  "genre": "orchestral",
   "id": "openopus:22368",
   "title": {
    "en": "Symphony No. 9 in E minor, “From the New World”",
@@ -733,6 +785,7 @@
    "ru": "Клод Дебюсси",
    "uk": "Клод Дебюссі"
   },
+  "genre": "orchestral",
   "id": "openopus:13215",
   "title": {
    "en": "Prelude to the Afternoon of a Faun",
@@ -747,6 +800,7 @@
    "ru": "Richard Strauss",
    "uk": "Ріхард Штраус"
   },
+  "genre": "orchestral",
   "id": "ark:zarathustra",
   "title": {
    "en": "Also sprach Zarathustra",
@@ -761,6 +815,7 @@
    "ru": "Эдуард Элгар",
    "uk": "Едвард Елгар"
   },
+  "genre": "orchestral",
   "id": "ark:enigma",
   "title": {
    "en": "Enigma Variations",
@@ -775,6 +830,7 @@
    "ru": "Jean Sibelius",
    "uk": "Ян Сібеліус"
   },
+  "genre": "orchestral",
   "id": "ark:finlandia",
   "title": {
    "en": "Finlandia",
@@ -789,6 +845,7 @@
    "ru": "Сергей Рахманинов",
    "uk": "Сергій Рахманінов"
   },
+  "genre": "concerto",
   "id": "Q210224",
   "title": {
    "en": "Piano Concerto No. 2 in C minor, Op. 18",
@@ -803,6 +860,7 @@
    "ru": "Джакомо Пуччини",
    "uk": "Джакомо Пуччіні"
   },
+  "genre": "opera",
   "id": "openopus:16529",
   "title": {
    "en": "Madama Butterfly",
@@ -817,6 +875,7 @@
    "ru": "Gustav Mahler",
    "uk": "Густав Малер"
   },
+  "genre": "orchestral",
   "id": "ark:mahler-5",
   "title": {
    "en": "Symphony No. 5",
@@ -831,6 +890,7 @@
    "ru": "Arnold Schoenberg",
    "uk": "Арнольд Шенберг"
   },
+  "genre": "song",
   "id": "ark:pierrot-lunaire",
   "title": {
    "en": "Pierrot lunaire",
@@ -845,6 +905,7 @@
    "ru": "Игорь Стравинский",
    "uk": "Ігор Стравінський"
   },
+  "genre": "ballet-stage-screen",
   "id": "openopus:22505",
   "title": {
    "en": "The Rite of Spring",
@@ -859,6 +920,7 @@
    "ru": "Manuel de Falla",
    "uk": "Мануель де Фалья"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:amor-brujo",
   "title": {
    "en": "El amor brujo",
@@ -873,6 +935,7 @@
    "ru": "Николай Леонтович",
    "uk": "Микола Леонтович"
   },
+  "genre": "choral",
   "id": "ark:shchedryk",
   "title": {
    "en": "Shchedryk (Carol of the Bells)",
@@ -887,6 +950,7 @@
    "ru": "Густав Холст",
    "uk": "Густав Голст"
   },
+  "genre": "orchestral",
   "id": "ark:planets",
   "title": {
    "en": "The Planets",
@@ -901,6 +965,7 @@
    "ru": "Ralph Vaughan Williams",
    "uk": "Рейф Воан-Вільямс"
   },
+  "genre": "concerto",
   "id": "ark:lark-ascending",
   "title": {
    "en": "The Lark Ascending",
@@ -915,6 +980,7 @@
    "ru": "Джордж Гершвин",
    "uk": "Джордж Ґершвін"
   },
+  "genre": "concerto",
   "id": "openopus:15562",
   "title": {
    "en": "Rhapsody in Blue",
@@ -929,6 +995,7 @@
    "ru": "Leoš Janáček",
    "uk": "Леош Яначек"
   },
+  "genre": "orchestral",
   "id": "ark:sinfonietta",
   "title": {
    "en": "Sinfonietta",
@@ -943,6 +1010,7 @@
    "ru": "Морис Равель",
    "uk": "Моріс Равель"
   },
+  "genre": "ballet-stage-screen",
   "id": "openopus:5044",
   "title": {
    "en": "Boléro",
@@ -957,6 +1025,7 @@
    "ru": "Сергей Прокофьев",
    "uk": "Сергій Прокоф'єв"
   },
+  "genre": "orchestral",
   "id": "ark:peter-wolf",
   "title": {
    "en": "Peter and the Wolf",
@@ -971,6 +1040,7 @@
    "ru": "Сэмюел Барбер",
    "uk": "Семюел Барбер"
   },
+  "genre": "orchestral",
   "id": "Q346715",
   "title": {
    "en": "Adagio for Strings",
@@ -985,6 +1055,7 @@
    "ru": "Карл Орф",
    "uk": "Карл Орф"
   },
+  "genre": "choral",
   "id": "ark:carmina-burana",
   "title": {
    "en": "Carmina Burana",
@@ -999,6 +1070,7 @@
    "ru": "Эйтор Вила-Лобос",
    "uk": "Ейтор Віла-Лобос"
   },
+  "genre": "song",
   "id": "ark:bachianas-5",
   "title": {
    "en": "Bachianas Brasileiras No. 5",
@@ -1013,6 +1085,7 @@
    "ru": "Silvestre Revueltas",
    "uk": "Сільвестре Ревуельтас"
   },
+  "genre": "orchestral",
   "id": "ark:sensemaya",
   "title": {
    "en": "Sensemayá",
@@ -1027,6 +1100,7 @@
    "ru": "Joaquín Rodrigo",
    "uk": "Хоакін Родріго"
   },
+  "genre": "concerto",
   "id": "ark:aranjuez",
   "title": {
    "en": "Concierto de Aranjuez",
@@ -1041,6 +1115,7 @@
    "ru": "Дмитрий Шостакович",
    "uk": "Дмитро Шостакович"
   },
+  "genre": "orchestral",
   "id": "ark:shostakovich-7",
   "title": {
    "en": "Symphony No. 7 “Leningrad”",
@@ -1055,6 +1130,7 @@
    "ru": "Оливье Мессиан",
    "uk": "Олів'є Мессіан"
   },
+  "genre": "chamber",
   "id": "ark:quartet-end-of-time",
   "title": {
    "en": "Quartet for the End of Time",
@@ -1069,6 +1145,7 @@
    "ru": "Aram Khachaturian",
    "uk": "Арам Хачатурян"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:gayane",
   "title": {
    "en": "Gayane",
@@ -1083,6 +1160,7 @@
    "ru": "Alberto Ginastera",
    "uk": "Альберто Хінастера"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:estancia",
   "title": {
    "en": "Estancia",
@@ -1097,6 +1175,7 @@
    "ru": "Béla Bartók",
    "uk": "Бела Барток"
   },
+  "genre": "orchestral",
   "id": "ark:concerto-orchestra",
   "title": {
    "en": "Concerto for Orchestra",
@@ -1111,6 +1190,7 @@
    "ru": "Aaron Copland",
    "uk": "Аарон Копленд"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:appalachian-spring",
   "title": {
    "en": "Appalachian Spring",
@@ -1125,6 +1205,7 @@
    "ru": "Бенджамин Бриттен",
    "uk": "Бенджамін Бріттен"
   },
+  "genre": "orchestral",
   "id": "ark:young-persons-guide",
   "title": {
    "en": "The Young Person's Guide to the Orchestra",
@@ -1139,6 +1220,7 @@
    "ru": "John Cage",
    "uk": "Джон Кейдж"
   },
+  "genre": "electroacoustic",
   "id": "ark:four-thirty-three",
   "title": {
    "en": "4′33″",
@@ -1153,6 +1235,7 @@
    "ru": "Leonard Bernstein",
    "uk": "Леонард Бернстайн"
   },
+  "genre": "opera",
   "id": "ark:west-side-story",
   "title": {
    "en": "West Side Story",
@@ -1167,6 +1250,7 @@
    "ru": "György Ligeti",
    "uk": "Дьордь Лігеті"
   },
+  "genre": "orchestral",
   "id": "ark:atmospheres",
   "title": {
    "en": "Atmosphères",
@@ -1181,6 +1265,7 @@
    "ru": "Тору Такэмицу",
    "uk": "Тору Такеміцу"
   },
+  "genre": "concerto",
   "id": "ark:november-steps",
   "title": {
    "en": "November Steps",
@@ -1195,6 +1280,7 @@
    "ru": "Хенрик Гурецкий",
    "uk": "Генрик Гурецький"
   },
+  "genre": "orchestral",
   "id": "ark:gorecki-3",
   "title": {
    "en": "Symphony No. 3 “Symphony of Sorrowful Songs”",
@@ -1209,6 +1295,7 @@
    "ru": "Steve Reich",
    "uk": "Стів Райх"
   },
+  "genre": "chamber",
   "id": "ark:music-18-musicians",
   "title": {
    "en": "Music for 18 Musicians",
@@ -1223,6 +1310,7 @@
    "ru": "Valentyn Silvestrov",
    "uk": "Валентин Сильвестров"
   },
+  "genre": "song",
   "id": "ark:silent-songs",
   "title": {
    "en": "Silent Songs",
@@ -1237,6 +1325,7 @@
    "ru": "Арво Пярт",
    "uk": "Арво Пярт"
   },
+  "genre": "chamber",
   "id": "ark:spiegel-im-spiegel",
   "title": {
    "en": "Spiegel im Spiegel",
@@ -1251,6 +1340,7 @@
    "ru": "Мирослав Скорик",
    "uk": "Мирослав Скорик"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:skoryk-melody",
   "title": {
    "en": "Melody",
@@ -1265,6 +1355,7 @@
    "ru": "Philip Glass",
    "uk": "Філіп Гласс"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:koyaanisqatsi",
   "title": {
    "en": "Koyaanisqatsi",
@@ -1279,6 +1370,7 @@
    "ru": "Ryuichi Sakamoto",
    "uk": "Рюїті Сакамото"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:merry-christmas-lawrence",
   "title": {
    "en": "Merry Christmas, Mr. Lawrence",
@@ -1293,6 +1385,7 @@
    "ru": "Эннио Морриконе",
    "uk": "Енніо Морріконе"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:the-mission",
   "title": {
    "en": "The Mission",
@@ -1307,6 +1400,7 @@
    "ru": "Джон Уильямс",
    "uk": "Джон Вільямс"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:schindler-theme",
   "title": {
    "en": "Theme from Schindler's List",
@@ -1321,6 +1415,7 @@
    "ru": "Карл Дженкинс",
    "uk": "Карл Дженкінс"
   },
+  "genre": "sacred",
   "id": "ark:armed-man",
   "title": {
    "en": "The Armed Man: A Mass for Peace",
@@ -1335,6 +1430,7 @@
    "ru": "Tan Dun",
    "uk": "Тань Дунь"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:crouching-tiger",
   "title": {
    "en": "Crouching Tiger, Hidden Dragon",
@@ -1349,6 +1445,7 @@
    "ru": "Kaija Saariaho",
    "uk": "Кайя Сааріахо"
   },
+  "genre": "opera",
   "id": "ark:lamour-de-loin",
   "title": {
    "en": "L'Amour de loin",
@@ -1363,6 +1460,7 @@
    "ru": "Макс Рихтер",
    "uk": "Макс Ріхтер"
   },
+  "genre": "chamber",
   "id": "ark:nature-of-daylight",
   "title": {
    "en": "On the Nature of Daylight",
@@ -1377,6 +1475,7 @@
    "ru": "Joe Hisaishi",
    "uk": "Дзьо Хісайсі"
   },
+  "genre": "ballet-stage-screen",
   "id": "ark:merry-go-round-life",
   "title": {
    "en": "Merry-Go-Round of Life (Howl's Moving Castle)",
@@ -1391,6 +1490,7 @@
    "ru": "Ludovico Einaudi",
    "uk": "Людовіко Ейнауді"
   },
+  "genre": "keyboard",
   "id": "ark:nuvole-bianche",
   "title": {
    "en": "Nuvole bianche",

@@ -13,7 +13,8 @@
     "ru": "Песни аборигенов Арнемленда, Австралия",
     "uk": "Пісні аборигенів Арнемленду, Австралія"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:navajo-night-chant",
@@ -27,7 +28,8 @@
     "ru": "Традиция навахо",
     "uk": "Традиція навахо"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:tsuru-no-sugomori",
@@ -41,7 +43,8 @@
     "ru": "Японская флейта сякухати, Горо Ямагути",
     "uk": "Японська флейта сякухаті, Ґоро Ямаґуті"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:liu-shui",
@@ -55,7 +58,8 @@
     "ru": "Китайский цинь, Гуань Пинху",
     "uk": "Китайський цінь, Ґуань Пінху"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:puspawarna",
@@ -69,7 +73,8 @@
     "ru": "Яванский придворный гамелан",
     "uk": "Яванський придворний гамелан"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:chakrulo",
@@ -83,7 +88,8 @@
     "ru": "Грузинское многоголосие",
     "uk": "Грузинське багатоголосся"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:mugham",
@@ -97,7 +103,8 @@
     "ru": "Азербайджанская традиция, Камиль Джалилов",
     "uk": "Азербайджанська традиція, Каміль Джалілов"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:el-cascabel",
@@ -111,7 +118,8 @@
     "ru": "Лоренсо Барселата и «Мариачи Мехико»",
     "uk": "Лоренсо Барселата і «Маріачі Мехіко»"
    },
-   "year": null
+   "year": null,
+   "genre": "latin"
   },
   {
    "id": "ark:izlel-delyo",
@@ -125,7 +133,8 @@
     "ru": "Валя Балканска, Болгария",
     "uk": "Валя Балканська, Болгарія"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:duma-marusia",
@@ -139,7 +148,8 @@
     "ru": "Украинские кобзари",
     "uk": "Українські кобзарі"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:mbuti-initiation",
@@ -151,7 +161,8 @@
     "en": "Mbuti people, Congo",
     "uk": "Народ мбуті, Конго"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:ka-mate",
@@ -163,7 +174,8 @@
     "en": "Māori, Te Rauparaha",
     "uk": "Маорі, Те Раупараха"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:khoomei",
@@ -175,7 +187,8 @@
     "en": "Tuvan tradition",
     "uk": "Тувинська традиція"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:chunhyangga",
@@ -187,7 +200,8 @@
     "en": "Korean tradition",
     "uk": "Корейська традиція"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:greensleeves",
@@ -199,7 +213,8 @@
     "en": "English folk song",
     "uk": "Англійська народна пісня"
    },
-   "year": null
+   "year": null,
+   "genre": "traditional"
   },
   {
    "id": "ark:o-sole-mio",
@@ -211,7 +226,8 @@
     "en": "Eduardo di Capua",
     "uk": "Едуардо ді Капуа"
    },
-   "year": 1898
+   "year": 1898,
+   "genre": "pop"
   },
   {
    "id": "ark:maple-leaf-rag",
@@ -223,7 +239,8 @@
     "en": "Scott Joplin",
     "uk": "Скотт Джоплін"
    },
-   "year": 1899
+   "year": 1899,
+   "genre": "jazz"
   },
   {
    "id": "ark:el-condor-pasa",
@@ -237,7 +254,8 @@
     "ru": "Даниэль Аломия Роблес, Перу",
     "uk": "Даніель Аломія Роблес, Перу"
    },
-   "year": 1913
+   "year": 1913,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:chervona-kalyna",
@@ -249,7 +267,8 @@
     "en": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
     "uk": "Степан Чарнецький, Українські січові стрільці"
    },
-   "year": 1914
+   "year": 1914,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:st-louis-blues",
@@ -261,7 +280,8 @@
     "en": "Bessie Smith",
     "uk": "Бессі Сміт"
    },
-   "year": 1925
+   "year": 1925,
+   "genre": "blues"
   },
   {
    "id": "ark:dark-was-the-night",
@@ -275,7 +295,8 @@
     "ru": "Блайнд Вилли Джонсон",
     "uk": "Блайнд Віллі Джонсон"
    },
-   "year": 1927
+   "year": 1927,
+   "genre": "blues"
   },
   {
    "id": "ark:west-end-blues",
@@ -289,7 +310,8 @@
     "ru": "Луи Армстронг",
     "uk": "Луї Армстронг"
    },
-   "year": 1928
+   "year": 1928,
+   "genre": "jazz"
   },
   {
    "id": "ark:carinhoso",
@@ -301,7 +323,8 @@
     "en": "Pixinguinha",
     "uk": "Пішингінья"
    },
-   "year": 1928
+   "year": 1928,
+   "genre": "latin"
   },
   {
    "id": "ark:por-una-cabeza",
@@ -313,7 +336,8 @@
     "en": "Carlos Gardel",
     "uk": "Карлос Гардель"
    },
-   "year": 1935
+   "year": 1935,
+   "genre": "latin"
   },
   {
    "id": "ark:cross-road-blues",
@@ -325,7 +349,8 @@
     "en": "Robert Johnson",
     "uk": "Роберт Джонсон"
    },
-   "year": 1937
+   "year": 1937,
+   "genre": "blues"
   },
   {
    "id": "ark:minor-swing",
@@ -337,7 +362,8 @@
     "en": "Django Reinhardt, Stéphane Grappelli",
     "uk": "Джанго Рейнгардт, Стефан Граппеллі"
    },
-   "year": 1937
+   "year": 1937,
+   "genre": "jazz"
   },
   {
    "id": "ark:strange-fruit",
@@ -351,7 +377,8 @@
     "ru": "Билли Холидей",
     "uk": "Біллі Голідей"
    },
-   "year": 1939
+   "year": 1939,
+   "genre": "jazz"
   },
   {
    "id": "ark:take-the-a-train",
@@ -365,7 +392,8 @@
     "ru": "Оркестр Дюка Эллингтона",
     "uk": "Оркестр Дюка Еллінгтона"
    },
-   "year": 1941
+   "year": 1941,
+   "genre": "jazz"
   },
   {
    "id": "ark:ko-ko",
@@ -377,7 +405,8 @@
     "en": "Charlie Parker",
     "uk": "Чарлі Паркер"
    },
-   "year": 1946
+   "year": 1946,
+   "genre": "jazz"
   },
   {
    "id": "ark:la-vie-en-rose",
@@ -391,7 +420,8 @@
     "ru": "Эдит Пиаф",
     "uk": "Едіт Піаф"
    },
-   "year": 1947
+   "year": 1947,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:move-on-up",
@@ -403,7 +433,8 @@
     "en": "Mahalia Jackson",
     "uk": "Махалія Джексон"
    },
-   "year": 1947
+   "year": 1947,
+   "genre": "soul-funk-rnb"
   },
   {
    "id": "ark:this-land",
@@ -415,7 +446,8 @@
     "en": "Woody Guthrie",
     "uk": "Вуді Гатрі"
    },
-   "year": 1951
+   "year": 1951,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:barco-negro",
@@ -429,7 +461,8 @@
     "ru": "Амалия Родригеш",
     "uk": "Амалія Родріґеш"
    },
-   "year": 1955
+   "year": 1955,
+   "genre": "traditional"
   },
   {
    "id": "ark:three-ragas",
@@ -443,7 +476,8 @@
     "ru": "Рави Шанкар",
     "uk": "Раві Шанкар"
    },
-   "year": 1956
+   "year": 1956,
+   "genre": "traditional"
   },
   {
    "id": "ark:heartbreak-hotel",
@@ -457,7 +491,8 @@
     "ru": "Элвис Пресли",
     "uk": "Елвіс Преслі"
    },
-   "year": 1956
+   "year": 1956,
+   "genre": "rock"
   },
   {
    "id": "ark:calypso",
@@ -469,7 +504,8 @@
     "en": "Harry Belafonte",
     "uk": "Гаррі Белафонте"
    },
-   "year": 1956
+   "year": 1956,
+   "genre": "reggae-caribbean"
   },
   {
    "id": "ark:cole-porter-songbook",
@@ -481,7 +517,8 @@
     "en": "Ella Fitzgerald",
     "uk": "Елла Фіцджеральд"
    },
-   "year": 1956
+   "year": 1956,
+   "genre": "jazz"
   },
   {
    "id": "ark:johnny-b-goode",
@@ -495,7 +532,8 @@
     "ru": "Чак Берри",
     "uk": "Чак Беррі"
    },
-   "year": 1958
+   "year": 1958,
+   "genre": "rock"
   },
   {
    "id": "ark:volare",
@@ -507,10 +545,12 @@
     "en": "Domenico Modugno",
     "uk": "Доменіко Модуньо"
    },
-   "year": 1958
+   "year": 1958,
+   "genre": "pop"
   },
   {
-   "id": "Q283221"
+   "id": "Q283221",
+   "genre": "jazz"
   },
   {
    "id": "ark:adios-nonino",
@@ -524,7 +564,8 @@
     "ru": "Астор Пьяццолла",
     "uk": "Астор П'яццолла"
    },
-   "year": 1959
+   "year": 1959,
+   "genre": "latin"
   },
   {
    "id": "ark:ne-me-quitte-pas",
@@ -536,7 +577,8 @@
     "en": "Jacques Brel",
     "uk": "Жак Брель"
    },
-   "year": 1959
+   "year": 1959,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:whatd-i-say",
@@ -548,7 +590,8 @@
     "en": "Ray Charles",
     "uk": "Рей Чарльз"
    },
-   "year": 1959
+   "year": 1959,
+   "genre": "soul-funk-rnb"
   },
   {
    "id": "ark:pollera-colora",
@@ -560,7 +603,8 @@
     "en": "Juan Madera, Wilson Choperena, Colombia",
     "uk": "Хуан Мадера, Вільсон Чоперена, Колумбія"
    },
-   "year": 1960
+   "year": 1960,
+   "genre": "latin"
   },
   {
    "id": "ark:sukiyaki",
@@ -572,7 +616,8 @@
     "en": "Kyu Sakamoto",
     "uk": "Кю Сакамото"
    },
-   "year": 1961
+   "year": 1961,
+   "genre": "pop"
   },
   {
    "id": "ark:live-at-the-apollo",
@@ -584,7 +629,8 @@
     "en": "James Brown",
     "uk": "Джеймс Браун"
    },
-   "year": 1963
+   "year": 1963,
+   "genre": "soul-funk-rnb"
   },
   {
    "id": "ark:enta-omri",
@@ -598,7 +644,8 @@
     "ru": "Умм Кульсум",
     "uk": "Умм Кульсум"
    },
-   "year": 1964
+   "year": 1964,
+   "genre": "traditional"
   },
   {
    "id": "ark:getz-gilberto",
@@ -612,7 +659,8 @@
     "ru": "Стэн Гетц, Жуан Жилберту",
     "uk": "Стен Ґетц, Жуан Жілберту"
    },
-   "year": 1964
+   "year": 1964,
+   "genre": "jazz"
   },
   {
    "id": "ark:lag-jaa-gale",
@@ -624,7 +672,8 @@
     "en": "Lata Mangeshkar",
     "uk": "Лата Мангешкар"
    },
-   "year": 1964
+   "year": 1964,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:zorbas-dance",
@@ -636,7 +685,8 @@
     "en": "Mikis Theodorakis",
     "uk": "Мікіс Теодоракіс"
    },
-   "year": 1964
+   "year": 1964,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:a-love-supreme",
@@ -650,10 +700,12 @@
     "ru": "Джон Колтрейн",
     "uk": "Джон Колтрейн"
    },
-   "year": 1965
+   "year": 1965,
+   "genre": "jazz"
   },
   {
-   "id": "Q217211"
+   "id": "Q217211",
+   "genre": "rock"
   },
   {
    "id": "ark:pet-sounds",
@@ -665,10 +717,12 @@
     "en": "The Beach Boys",
     "uk": "The Beach Boys"
    },
-   "year": 1966
+   "year": 1966,
+   "genre": "pop"
   },
   {
-   "id": "Q169226"
+   "id": "Q169226",
+   "genre": "rock"
   },
   {
    "id": "Q640397",
@@ -682,7 +736,8 @@
     "ru": "The Jimi Hendrix Experience",
     "uk": "The Jimi Hendrix Experience"
    },
-   "year": 1967
+   "year": 1967,
+   "genre": "rock"
   },
   {
    "id": "ark:respect",
@@ -696,7 +751,8 @@
     "ru": "Арета Франклин",
     "uk": "Арета Франклін"
    },
-   "year": 1967
+   "year": 1967,
+   "genre": "soul-funk-rnb"
   },
   {
    "id": "ark:pata-pata",
@@ -708,7 +764,8 @@
     "en": "Miriam Makeba",
     "uk": "Міріам Макеба"
    },
-   "year": 1967
+   "year": 1967,
+   "genre": "african-popular"
   },
   {
    "id": "ark:zahrat-al-madaen",
@@ -720,7 +777,8 @@
     "en": "Fairuz",
     "uk": "Файруз"
    },
-   "year": 1967
+   "year": 1967,
+   "genre": "pop"
   },
   {
    "id": "ark:folsom-prison",
@@ -732,7 +790,8 @@
     "en": "Johnny Cash",
     "uk": "Джонні Кеш"
    },
-   "year": 1968
+   "year": 1968,
+   "genre": "country"
   },
   {
    "id": "ark:let-it-bleed",
@@ -744,7 +803,8 @@
     "en": "The Rolling Stones",
     "uk": "The Rolling Stones"
    },
-   "year": 1969
+   "year": 1969,
+   "genre": "rock"
   },
   {
    "id": "ark:yekermo-sew",
@@ -756,7 +816,8 @@
     "en": "Mulatu Astatke",
     "uk": "Мулату Астатке"
    },
-   "year": null
+   "year": null,
+   "genre": "jazz"
   },
   {
    "id": "ark:bridge-troubled-water",
@@ -768,7 +829,8 @@
     "en": "Simon & Garfunkel",
     "uk": "Simon & Garfunkel"
    },
-   "year": 1970
+   "year": 1970,
+   "genre": "rock"
   },
   {
    "id": "ark:chervona-ruta",
@@ -780,7 +842,8 @@
     "en": "Volodymyr Ivasyuk",
     "uk": "Володимир Івасюк"
    },
-   "year": 1970
+   "year": 1970,
+   "genre": "pop"
   },
   {
    "id": "Q901648",
@@ -794,7 +857,8 @@
     "ru": "Марвин Гэй",
     "uk": "Марвін Гей"
    },
-   "year": 1971
+   "year": 1971,
+   "genre": "soul-funk-rnb"
   },
   {
    "id": "ark:gracias-a-la-vida",
@@ -808,7 +872,8 @@
     "ru": "Мерседес Соса",
     "uk": "Мерседес Соса"
    },
-   "year": 1971
+   "year": 1971,
+   "genre": "singer-songwriter"
   },
   {
    "id": "Q201940",
@@ -822,7 +887,8 @@
     "ru": "Led Zeppelin",
     "uk": "Led Zeppelin"
    },
-   "year": 1971
+   "year": 1971,
+   "genre": "rock"
   },
   {
    "id": "ark:ziggy-stardust",
@@ -834,10 +900,12 @@
     "en": "David Bowie",
     "uk": "Девід Бові"
    },
-   "year": 1972
+   "year": 1972,
+   "genre": "rock"
   },
   {
-   "id": "Q150901"
+   "id": "Q150901",
+   "genre": "rock"
   },
   {
    "id": "ark:entre-dos-aguas",
@@ -851,7 +919,8 @@
     "ru": "Пако де Лусия",
     "uk": "Пако де Лусія"
    },
-   "year": 1973
+   "year": 1973,
+   "genre": "traditional"
   },
   {
    "id": "ark:elis-tom",
@@ -863,7 +932,8 @@
     "en": "Elis Regina, Tom Jobim",
     "uk": "Еліс Режина, Том Жобін"
    },
-   "year": 1974
+   "year": 1974,
+   "genre": "latin"
   },
   {
    "id": "ark:quimbara",
@@ -875,7 +945,8 @@
     "en": "Celia Cruz & Johnny Pacheco",
     "uk": "Селія Крус і Джонні Пачеко"
    },
-   "year": 1974
+   "year": 1974,
+   "genre": "latin"
   },
   {
    "id": "Q193477",
@@ -889,7 +960,8 @@
     "ru": "Queen",
     "uk": "Queen"
    },
-   "year": 1975
+   "year": 1975,
+   "genre": "rock"
   },
   {
    "id": "ark:zombie",
@@ -903,7 +975,8 @@
     "ru": "Фела Кути и Africa 70",
     "uk": "Фела Куті і Africa 70"
    },
-   "year": 1976
+   "year": 1976,
+   "genre": "african-popular"
   },
   {
    "id": "ark:arrival-abba",
@@ -917,7 +990,8 @@
     "ru": "ABBA",
     "uk": "ABBA"
    },
-   "year": 1976
+   "year": 1976,
+   "genre": "pop"
   },
   {
    "id": "ark:songs-key-of-life",
@@ -929,7 +1003,8 @@
     "en": "Stevie Wonder",
     "uk": "Стіві Вандер"
    },
-   "year": 1976
+   "year": 1976,
+   "genre": "soul-funk-rnb"
   },
   {
    "id": "ark:trans-europe-express",
@@ -943,7 +1018,8 @@
     "ru": "Kraftwerk",
     "uk": "Kraftwerk"
    },
-   "year": 1977
+   "year": 1977,
+   "genre": "electronic"
   },
   {
    "id": "ark:exodus",
@@ -957,7 +1033,8 @@
     "ru": "Боб Марли и The Wailers",
     "uk": "Боб Марлі і The Wailers"
    },
-   "year": 1977
+   "year": 1977,
+   "genre": "reggae-caribbean"
   },
   {
    "id": "ark:rumours",
@@ -969,7 +1046,8 @@
     "en": "Fleetwood Mac",
     "uk": "Fleetwood Mac"
    },
-   "year": 1977
+   "year": 1977,
+   "genre": "rock"
   },
   {
    "id": "ark:moon-represents",
@@ -981,7 +1059,8 @@
     "en": "Teresa Teng",
     "uk": "Тереза Тенг"
    },
-   "year": 1977
+   "year": 1977,
+   "genre": "pop"
   },
   {
    "id": "ark:music-for-airports",
@@ -993,7 +1072,8 @@
     "en": "Brian Eno",
     "uk": "Браян Іно"
    },
-   "year": 1978
+   "year": 1978,
+   "genre": "electronic"
   },
   {
    "id": "ark:london-calling",
@@ -1005,7 +1085,8 @@
     "en": "The Clash",
     "uk": "The Clash"
    },
-   "year": 1979
+   "year": 1979,
+   "genre": "rock"
   },
   {
    "id": "ark:leyenda-del-tiempo",
@@ -1017,7 +1098,8 @@
     "en": "Camarón de la Isla",
     "uk": "Камарон де ла Ісла"
    },
-   "year": 1979
+   "year": 1979,
+   "genre": "traditional"
   },
   {
    "id": "ark:the-message",
@@ -1031,10 +1113,12 @@
     "ru": "Grandmaster Flash and the Furious Five",
     "uk": "Grandmaster Flash and the Furious Five"
    },
-   "year": 1982
+   "year": 1982,
+   "genre": "hip-hop"
   },
   {
-   "id": "Q44320"
+   "id": "Q44320",
+   "genre": "pop"
   },
   {
    "id": "ark:purple-rain",
@@ -1046,7 +1130,8 @@
     "en": "Prince and the Revolution",
     "uk": "Прінс і The Revolution"
    },
-   "year": 1984
+   "year": 1984,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:mario-franco",
@@ -1058,7 +1143,8 @@
     "en": "Franco & TPOK Jazz",
     "uk": "Франко і TPOK Jazz"
    },
-   "year": 1985
+   "year": 1985,
+   "genre": "african-popular"
   },
   {
    "id": "ark:joshua-tree",
@@ -1070,7 +1156,8 @@
     "en": "U2",
     "uk": "U2"
    },
-   "year": 1987
+   "year": 1987,
+   "genre": "rock"
   },
   {
    "id": "ark:kaira",
@@ -1082,7 +1169,8 @@
     "en": "Toumani Diabaté",
     "uk": "Тумані Діабате"
    },
-   "year": 1988
+   "year": 1988,
+   "genre": "traditional"
   },
   {
    "id": "ark:mustt-mustt",
@@ -1096,7 +1184,8 @@
     "ru": "Нусрат Фатех Али Хан",
     "uk": "Нусрат Фатех Алі Хан"
    },
-   "year": 1990
+   "year": 1990,
+   "genre": "traditional"
   },
   {
    "id": "Q17444",
@@ -1110,7 +1199,8 @@
     "ru": "Nirvana",
     "uk": "Nirvana"
    },
-   "year": 1991
+   "year": 1991,
+   "genre": "rock"
   },
   {
    "id": "ark:didi",
@@ -1122,7 +1212,8 @@
     "en": "Khaled",
     "uk": "Халед"
    },
-   "year": 1992
+   "year": 1992,
+   "genre": "african-popular"
   },
   {
    "id": "ark:sodade",
@@ -1134,7 +1225,8 @@
     "en": "Cesária Évora",
     "uk": "Сезарія Евора"
    },
-   "year": 1992
+   "year": 1992,
+   "genre": "traditional"
   },
   {
    "id": "ark:talking-timbuktu",
@@ -1148,7 +1240,8 @@
     "ru": "Али Фарка Туре и Рай Кудер",
     "uk": "Алі Фарка Туре і Рай Кудер"
    },
-   "year": 1994
+   "year": 1994,
+   "genre": "blues"
   },
   {
    "id": "Q202996",
@@ -1162,7 +1255,8 @@
     "ru": "Radiohead",
     "uk": "Radiohead"
    },
-   "year": 1997
+   "year": 1997,
+   "genre": "rock"
   },
   {
    "id": "ark:buena-vista",
@@ -1176,7 +1270,8 @@
     "ru": "Buena Vista Social Club",
     "uk": "Buena Vista Social Club"
    },
-   "year": 1997
+   "year": 1997,
+   "genre": "latin"
   },
   {
    "id": "ark:miseducation",
@@ -1188,7 +1283,8 @@
     "en": "Lauryn Hill",
     "uk": "Лорін Гілл"
    },
-   "year": 1998
+   "year": 1998,
+   "genre": "hip-hop"
   },
   {
    "id": "ark:discovery",
@@ -1202,7 +1298,8 @@
     "ru": "Daft Punk",
     "uk": "Daft Punk"
    },
-   "year": 2001
+   "year": 2001,
+   "genre": "electronic"
   },
   {
    "id": "Q155169",
@@ -1216,7 +1313,8 @@
     "ru": "Адель",
     "uk": "Адель"
    },
-   "year": 2011
+   "year": 2011,
+   "genre": "pop"
   },
   {
    "id": "ark:to-pimp-a-butterfly",
@@ -1230,7 +1328,8 @@
     "ru": "Кендрик Ламар",
     "uk": "Кендрік Ламар"
    },
-   "year": 2015
+   "year": 2015,
+   "genre": "hip-hop"
   },
   {
    "id": "ark:lemonade",
@@ -1244,7 +1343,8 @@
     "ru": "Бейонсе",
     "uk": "Бейонсе"
    },
-   "year": 2016
+   "year": 2016,
+   "genre": "soul-funk-rnb"
   }
  ],
  "classical": [
@@ -1258,7 +1358,8 @@
     "en": "Ancient Greece",
     "uk": "Стародавня Греція"
    },
-   "year": null
+   "year": null,
+   "genre": "song"
   },
   {
    "id": "ark:etenraku",
@@ -1270,7 +1371,8 @@
     "en": "Japanese court music (gagaku)",
     "uk": "Японська придворна музика (ґаґаку)"
    },
-   "year": null
+   "year": null,
+   "genre": "orchestral"
   },
   {
    "id": "ark:gregorian-chant",
@@ -1284,7 +1386,8 @@
     "ru": "Средневековое церковное пение",
     "uk": "Середньовічний церковний спів"
    },
-   "year": null
+   "year": null,
+   "genre": "sacred"
   },
   {
    "id": "ark:ordo-virtutum",
@@ -1298,7 +1401,8 @@
     "ru": "Хильдегарда Бингенская",
     "uk": "Гільдеґарда Бінґенська"
    },
-   "year": null
+   "year": null,
+   "genre": "opera"
   },
   {
    "id": "ark:viderunt-omnes",
@@ -1310,7 +1414,8 @@
     "en": "Pérotin",
     "uk": "Перотін"
    },
-   "year": 1198
+   "year": 1198,
+   "genre": "sacred"
   },
   {
    "id": "ark:machaut-messe",
@@ -1322,7 +1427,8 @@
     "en": "Guillaume de Machaut",
     "uk": "Гійом де Машо"
    },
-   "year": null
+   "year": null,
+   "genre": "sacred"
   },
   {
    "id": "ark:josquin-ave-maria",
@@ -1334,7 +1440,8 @@
     "en": "Josquin des Prez",
     "uk": "Жоскен Депре"
    },
-   "year": null
+   "year": null,
+   "genre": "sacred"
   },
   {
    "id": "ark:missa-papae-marcelli",
@@ -1348,7 +1455,8 @@
     "ru": "Джованни Пьерлуиджи да Палестрина",
     "uk": "Джованні П'єрлуїджі да Палестрина"
    },
-   "year": 1567
+   "year": 1567,
+   "genre": "sacred"
   },
   {
    "id": "ark:spem-in-alium",
@@ -1360,7 +1468,8 @@
     "en": "Thomas Tallis",
     "uk": "Томас Талліс"
    },
-   "year": null
+   "year": null,
+   "genre": "sacred"
   },
   {
    "id": "ark:lorfeo",
@@ -1374,7 +1483,8 @@
     "ru": "Клаудио Монтеверди",
     "uk": "Клаудіо Монтеверді"
    },
-   "year": 1607
+   "year": 1607,
+   "genre": "opera"
   },
   {
    "id": "ark:miserere-allegri",
@@ -1388,7 +1498,8 @@
     "ru": "Грегорио Аллегри",
     "uk": "Ґреґоріо Аллеґрі"
    },
-   "year": 1638
+   "year": 1638,
+   "genre": "sacred"
   },
   {
    "id": "ark:dido-aeneas",
@@ -1402,7 +1513,8 @@
     "ru": "Генри Пёрселл",
     "uk": "Генрі Перселл"
    },
-   "year": 1689
+   "year": 1689,
+   "genre": "opera"
   },
   {
    "id": "ark:pachelbel-canon",
@@ -1414,7 +1526,8 @@
     "en": "Johann Pachelbel",
     "uk": "Йоганн Пахельбель"
    },
-   "year": null
+   "year": null,
+   "genre": "chamber"
   },
   {
    "id": "ark:christmas-concerto",
@@ -1426,7 +1539,8 @@
     "en": "Arcangelo Corelli",
     "uk": "Арканджело Кореллі"
    },
-   "year": 1714
+   "year": 1714,
+   "genre": "concerto"
   },
   {
    "id": "openopus:9664",
@@ -1440,7 +1554,8 @@
     "ru": "Иоганн Себастьян Бах",
     "uk": "Йоганн Себастьян Бах"
    },
-   "year": 1721
+   "year": 1721,
+   "genre": "concerto"
   },
   {
    "id": "openopus:28102",
@@ -1454,7 +1569,8 @@
     "ru": "Антонио Вивальди",
     "uk": "Антоніо Вівальді"
    },
-   "year": 1725
+   "year": 1725,
+   "genre": "concerto"
   },
   {
    "id": "ark:indes-galantes",
@@ -1466,7 +1582,8 @@
     "en": "Jean-Philippe Rameau",
     "uk": "Жан-Філіп Рамо"
    },
-   "year": 1735
+   "year": 1735,
+   "genre": "opera"
   },
   {
    "id": "ark:stabat-mater-pergolesi",
@@ -1478,7 +1595,8 @@
     "en": "Giovanni Battista Pergolesi",
     "uk": "Джованні Баттіста Перголезі"
    },
-   "year": 1736
+   "year": 1736,
+   "genre": "sacred"
   },
   {
    "id": "openopus:28083",
@@ -1492,7 +1610,8 @@
     "ru": "Георг Фридрих Гендель",
     "uk": "Георг Фрідріх Гендель"
    },
-   "year": 1742
+   "year": 1742,
+   "genre": "sacred"
   },
   {
    "id": "ark:orfeo-gluck",
@@ -1504,7 +1623,8 @@
     "en": "Christoph Willibald Gluck",
     "uk": "Крістоф Віллібальд Глюк"
    },
-   "year": 1762
+   "year": 1762,
+   "genre": "opera"
   },
   {
    "id": "ark:boccherini-minuet",
@@ -1516,7 +1636,8 @@
     "en": "Luigi Boccherini",
     "uk": "Луїджі Боккеріні"
    },
-   "year": 1771
+   "year": 1771,
+   "genre": "chamber"
   },
   {
    "id": "openopus:23566",
@@ -1530,7 +1651,8 @@
     "ru": "Вольфганг Амадей Моцарт",
     "uk": "Вольфганг Амадей Моцарт"
    },
-   "year": 1791
+   "year": 1791,
+   "genre": "opera"
   },
   {
    "id": "ark:bortniansky-32",
@@ -1542,7 +1664,8 @@
     "en": "Dmytro Bortniansky",
     "uk": "Дмитро Бортнянський"
    },
-   "year": null
+   "year": null,
+   "genre": "sacred"
   },
   {
    "id": "ark:creation-haydn",
@@ -1556,7 +1679,8 @@
     "ru": "Йозеф Гайдн",
     "uk": "Йозеф Гайдн"
    },
-   "year": 1798
+   "year": 1798,
+   "genre": "sacred"
   },
   {
    "id": "ark:barber-seville",
@@ -1570,7 +1694,8 @@
     "ru": "Джоаккино Россини",
     "uk": "Джоаккіно Россіні"
    },
-   "year": 1816
+   "year": 1816,
+   "genre": "opera"
   },
   {
    "id": "ark:paganini-caprices",
@@ -1582,7 +1707,8 @@
     "en": "Niccolò Paganini",
     "uk": "Нікколо Паганіні"
    },
-   "year": 1820
+   "year": 1820,
+   "genre": "solo"
   },
   {
    "id": "ark:freischutz",
@@ -1594,7 +1720,8 @@
     "en": "Carl Maria von Weber",
     "uk": "Карл Марія фон Вебер"
    },
-   "year": 1821
+   "year": 1821,
+   "genre": "opera"
   },
   {
    "id": "openopus:20766",
@@ -1608,7 +1735,8 @@
     "ru": "Франц Шуберт",
     "uk": "Франц Шуберт"
    },
-   "year": 1822
+   "year": 1822,
+   "genre": "orchestral"
   },
   {
    "id": "openopus:16238",
@@ -1622,7 +1750,8 @@
     "ru": "Людвиг ван Бетховен",
     "uk": "Людвіг ван Бетховен"
    },
-   "year": 1824
+   "year": 1824,
+   "genre": "orchestral"
   },
   {
    "id": "ark:symphonie-fantastique",
@@ -1634,7 +1763,8 @@
     "en": "Hector Berlioz",
     "uk": "Гектор Берліоз"
    },
-   "year": 1830
+   "year": 1830,
+   "genre": "orchestral"
   },
   {
    "id": "openopus:17109",
@@ -1648,7 +1778,8 @@
     "ru": "Фредерик Шопен",
     "uk": "Фридерик Шопен"
    },
-   "year": 1832
+   "year": 1832,
+   "genre": "keyboard"
   },
   {
    "id": "ark:kinderszenen",
@@ -1660,7 +1791,8 @@
     "en": "Robert Schumann",
     "uk": "Роберт Шуман"
    },
-   "year": 1839
+   "year": 1839,
+   "genre": "keyboard"
   },
   {
    "id": "ark:mendelssohn-violin",
@@ -1672,7 +1804,8 @@
     "en": "Felix Mendelssohn",
     "uk": "Фелікс Мендельсон"
    },
-   "year": 1845
+   "year": 1845,
+   "genre": "concerto"
   },
   {
    "id": "ark:clara-piano-trio",
@@ -1684,7 +1817,8 @@
     "en": "Clara Schumann",
     "uk": "Клара Шуман"
    },
-   "year": 1847
+   "year": 1847,
+   "genre": "chamber"
   },
   {
    "id": "ark:hungarian-rhapsody-2",
@@ -1696,7 +1830,8 @@
     "en": "Franz Liszt",
     "uk": "Ференц Ліст"
    },
-   "year": 1851
+   "year": 1851,
+   "genre": "keyboard"
   },
   {
    "id": "openopus:2678",
@@ -1710,7 +1845,8 @@
     "ru": "Джузеппе Верди",
     "uk": "Джузеппе Верді"
    },
-   "year": 1853
+   "year": 1853,
+   "genre": "opera"
   },
   {
    "id": "ark:orpheus-underworld",
@@ -1722,7 +1858,8 @@
     "en": "Jacques Offenbach",
     "uk": "Жак Оффенбах"
    },
-   "year": 1858
+   "year": 1858,
+   "genre": "opera"
   },
   {
    "id": "openopus:18889",
@@ -1736,7 +1873,8 @@
     "ru": "Иоганн Штраус (сын)",
     "uk": "Йоганн Штраус (син)"
    },
-   "year": 1867
+   "year": 1867,
+   "genre": "choral"
   },
   {
    "id": "ark:german-requiem",
@@ -1748,7 +1886,8 @@
     "en": "Johannes Brahms",
     "uk": "Йоганнес Брамс"
    },
-   "year": 1868
+   "year": 1868,
+   "genre": "sacred"
   },
   {
    "id": "openopus:15735",
@@ -1762,7 +1901,8 @@
     "ru": "Рихард Вагнер",
     "uk": "Ріхард Вагнер"
    },
-   "year": 1870
+   "year": 1870,
+   "genre": "opera"
   },
   {
    "id": "ark:pictures-exhibition",
@@ -1776,7 +1916,8 @@
     "ru": "Модест Мусоргский",
     "uk": "Модест Мусоргський"
    },
-   "year": 1874
+   "year": 1874,
+   "genre": "keyboard"
   },
   {
    "id": "ark:vltava",
@@ -1790,7 +1931,8 @@
     "ru": "Бедржих Сметана",
     "uk": "Бедржих Сметана"
    },
-   "year": 1874
+   "year": 1874,
+   "genre": "orchestral"
   },
   {
    "id": "ark:carmen",
@@ -1804,7 +1946,8 @@
     "ru": "Жорж Бизе",
     "uk": "Жорж Бізе"
    },
-   "year": 1875
+   "year": 1875,
+   "genre": "opera"
   },
   {
    "id": "ark:peer-gynt",
@@ -1818,7 +1961,8 @@
     "ru": "Эдвард Григ",
     "uk": "Едвард Ґріґ"
    },
-   "year": 1876
+   "year": 1876,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "openopus:7525",
@@ -1832,7 +1976,8 @@
     "ru": "Пётр Ильич Чайковский",
     "uk": "Петро Ілліч Чайковський"
    },
-   "year": 1877
+   "year": 1877,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:carnival-animals",
@@ -1844,7 +1989,8 @@
     "en": "Camille Saint-Saëns",
     "uk": "Каміль Сен-Санс"
    },
-   "year": 1886
+   "year": 1886,
+   "genre": "chamber"
   },
   {
    "id": "ark:scheherazade",
@@ -1858,7 +2004,8 @@
     "ru": "Николай Римский-Корсаков",
     "uk": "Микола Римський-Корсаков"
    },
-   "year": 1888
+   "year": 1888,
+   "genre": "orchestral"
   },
   {
    "id": "ark:faure-requiem",
@@ -1870,7 +2017,8 @@
     "en": "Gabriel Fauré",
     "uk": "Габріель Форе"
    },
-   "year": 1888
+   "year": 1888,
+   "genre": "sacred"
   },
   {
    "id": "ark:gymnopedies",
@@ -1882,7 +2030,8 @@
     "en": "Erik Satie",
     "uk": "Ерік Саті"
    },
-   "year": 1888
+   "year": 1888,
+   "genre": "keyboard"
   },
   {
    "id": "ark:natalka-poltavka",
@@ -1896,7 +2045,8 @@
     "ru": "Николай Лысенко",
     "uk": "Микола Лисенко"
    },
-   "year": 1889
+   "year": 1889,
+   "genre": "opera"
   },
   {
    "id": "ark:asturias",
@@ -1908,7 +2058,8 @@
     "en": "Isaac Albéniz",
     "uk": "Ісаак Альбеніс"
    },
-   "year": 1892
+   "year": 1892,
+   "genre": "keyboard"
   },
   {
    "id": "openopus:22368",
@@ -1922,7 +2073,8 @@
     "ru": "Антонин Дворжак",
     "uk": "Антонін Дворжак"
    },
-   "year": 1893
+   "year": 1893,
+   "genre": "orchestral"
   },
   {
    "id": "openopus:13215",
@@ -1936,7 +2088,8 @@
     "ru": "Клод Дебюсси",
     "uk": "Клод Дебюссі"
    },
-   "year": 1894
+   "year": 1894,
+   "genre": "orchestral"
   },
   {
    "id": "ark:zarathustra",
@@ -1948,7 +2101,8 @@
     "en": "Richard Strauss",
     "uk": "Ріхард Штраус"
    },
-   "year": 1896
+   "year": 1896,
+   "genre": "orchestral"
   },
   {
    "id": "ark:enigma",
@@ -1962,7 +2116,8 @@
     "ru": "Эдуард Элгар",
     "uk": "Едвард Елгар"
    },
-   "year": 1899
+   "year": 1899,
+   "genre": "orchestral"
   },
   {
    "id": "ark:finlandia",
@@ -1974,7 +2129,8 @@
     "en": "Jean Sibelius",
     "uk": "Ян Сібеліус"
    },
-   "year": 1899
+   "year": 1899,
+   "genre": "orchestral"
   },
   {
    "id": "Q210224",
@@ -1988,7 +2144,8 @@
     "ru": "Сергей Рахманинов",
     "uk": "Сергій Рахманінов"
    },
-   "year": 1901
+   "year": 1901,
+   "genre": "concerto"
   },
   {
    "id": "openopus:16529",
@@ -2002,7 +2159,8 @@
     "ru": "Джакомо Пуччини",
     "uk": "Джакомо Пуччіні"
    },
-   "year": 1904
+   "year": 1904,
+   "genre": "opera"
   },
   {
    "id": "ark:mahler-5",
@@ -2014,7 +2172,8 @@
     "en": "Gustav Mahler",
     "uk": "Густав Малер"
    },
-   "year": 1904
+   "year": 1904,
+   "genre": "orchestral"
   },
   {
    "id": "ark:pierrot-lunaire",
@@ -2026,7 +2185,8 @@
     "en": "Arnold Schoenberg",
     "uk": "Арнольд Шенберг"
    },
-   "year": 1912
+   "year": 1912,
+   "genre": "song"
   },
   {
    "id": "openopus:22505",
@@ -2040,7 +2200,8 @@
     "ru": "Игорь Стравинский",
     "uk": "Ігор Стравінський"
    },
-   "year": 1913
+   "year": 1913,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:amor-brujo",
@@ -2052,7 +2213,8 @@
     "en": "Manuel de Falla",
     "uk": "Мануель де Фалья"
    },
-   "year": 1915
+   "year": 1915,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:shchedryk",
@@ -2066,7 +2228,8 @@
     "ru": "Николай Леонтович",
     "uk": "Микола Леонтович"
    },
-   "year": 1916
+   "year": 1916,
+   "genre": "choral"
   },
   {
    "id": "ark:planets",
@@ -2080,7 +2243,8 @@
     "ru": "Густав Холст",
     "uk": "Густав Голст"
    },
-   "year": 1918
+   "year": 1918,
+   "genre": "orchestral"
   },
   {
    "id": "ark:lark-ascending",
@@ -2092,7 +2256,8 @@
     "en": "Ralph Vaughan Williams",
     "uk": "Рейф Воан-Вільямс"
    },
-   "year": 1920
+   "year": 1920,
+   "genre": "concerto"
   },
   {
    "id": "openopus:15562",
@@ -2106,7 +2271,8 @@
     "ru": "Джордж Гершвин",
     "uk": "Джордж Ґершвін"
    },
-   "year": 1924
+   "year": 1924,
+   "genre": "concerto"
   },
   {
    "id": "ark:sinfonietta",
@@ -2118,7 +2284,8 @@
     "en": "Leoš Janáček",
     "uk": "Леош Яначек"
    },
-   "year": 1926
+   "year": 1926,
+   "genre": "orchestral"
   },
   {
    "id": "openopus:5044",
@@ -2132,7 +2299,8 @@
     "ru": "Морис Равель",
     "uk": "Моріс Равель"
    },
-   "year": 1928
+   "year": 1928,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:peter-wolf",
@@ -2146,7 +2314,8 @@
     "ru": "Сергей Прокофьев",
     "uk": "Сергій Прокоф'єв"
    },
-   "year": 1936
+   "year": 1936,
+   "genre": "orchestral"
   },
   {
    "id": "Q346715",
@@ -2160,7 +2329,8 @@
     "ru": "Сэмюел Барбер",
     "uk": "Семюел Барбер"
    },
-   "year": 1936
+   "year": 1936,
+   "genre": "orchestral"
   },
   {
    "id": "ark:carmina-burana",
@@ -2174,7 +2344,8 @@
     "ru": "Карл Орф",
     "uk": "Карл Орф"
    },
-   "year": 1937
+   "year": 1937,
+   "genre": "choral"
   },
   {
    "id": "ark:bachianas-5",
@@ -2188,7 +2359,8 @@
     "ru": "Эйтор Вила-Лобос",
     "uk": "Ейтор Віла-Лобос"
    },
-   "year": 1938
+   "year": 1938,
+   "genre": "song"
   },
   {
    "id": "ark:sensemaya",
@@ -2200,7 +2372,8 @@
     "en": "Silvestre Revueltas",
     "uk": "Сільвестре Ревуельтас"
    },
-   "year": 1938
+   "year": 1938,
+   "genre": "orchestral"
   },
   {
    "id": "ark:aranjuez",
@@ -2212,7 +2385,8 @@
     "en": "Joaquín Rodrigo",
     "uk": "Хоакін Родріго"
    },
-   "year": 1940
+   "year": 1940,
+   "genre": "concerto"
   },
   {
    "id": "ark:shostakovich-7",
@@ -2226,7 +2400,8 @@
     "ru": "Дмитрий Шостакович",
     "uk": "Дмитро Шостакович"
    },
-   "year": 1941
+   "year": 1941,
+   "genre": "orchestral"
   },
   {
    "id": "ark:quartet-end-of-time",
@@ -2240,7 +2415,8 @@
     "ru": "Оливье Мессиан",
     "uk": "Олів'є Мессіан"
    },
-   "year": 1941
+   "year": 1941,
+   "genre": "chamber"
   },
   {
    "id": "ark:gayane",
@@ -2252,7 +2428,8 @@
     "en": "Aram Khachaturian",
     "uk": "Арам Хачатурян"
    },
-   "year": 1942
+   "year": 1942,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:estancia",
@@ -2264,7 +2441,8 @@
     "en": "Alberto Ginastera",
     "uk": "Альберто Хінастера"
    },
-   "year": 1943
+   "year": 1943,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:concerto-orchestra",
@@ -2276,7 +2454,8 @@
     "en": "Béla Bartók",
     "uk": "Бела Барток"
    },
-   "year": 1944
+   "year": 1944,
+   "genre": "orchestral"
   },
   {
    "id": "ark:appalachian-spring",
@@ -2288,7 +2467,8 @@
     "en": "Aaron Copland",
     "uk": "Аарон Копленд"
    },
-   "year": 1944
+   "year": 1944,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:young-persons-guide",
@@ -2302,7 +2482,8 @@
     "ru": "Бенджамин Бриттен",
     "uk": "Бенджамін Бріттен"
    },
-   "year": 1946
+   "year": 1946,
+   "genre": "orchestral"
   },
   {
    "id": "ark:four-thirty-three",
@@ -2314,7 +2495,8 @@
     "en": "John Cage",
     "uk": "Джон Кейдж"
    },
-   "year": 1952
+   "year": 1952,
+   "genre": "electroacoustic"
   },
   {
    "id": "ark:west-side-story",
@@ -2326,7 +2508,8 @@
     "en": "Leonard Bernstein",
     "uk": "Леонард Бернстайн"
    },
-   "year": 1957
+   "year": 1957,
+   "genre": "opera"
   },
   {
    "id": "ark:atmospheres",
@@ -2338,7 +2521,8 @@
     "en": "György Ligeti",
     "uk": "Дьордь Лігеті"
    },
-   "year": 1961
+   "year": 1961,
+   "genre": "orchestral"
   },
   {
    "id": "ark:november-steps",
@@ -2352,7 +2536,8 @@
     "ru": "Тору Такэмицу",
     "uk": "Тору Такеміцу"
    },
-   "year": 1967
+   "year": 1967,
+   "genre": "concerto"
   },
   {
    "id": "ark:gorecki-3",
@@ -2366,7 +2551,8 @@
     "ru": "Хенрик Гурецкий",
     "uk": "Генрик Гурецький"
    },
-   "year": 1976
+   "year": 1976,
+   "genre": "orchestral"
   },
   {
    "id": "ark:music-18-musicians",
@@ -2378,7 +2564,8 @@
     "en": "Steve Reich",
     "uk": "Стів Райх"
    },
-   "year": 1976
+   "year": 1976,
+   "genre": "chamber"
   },
   {
    "id": "ark:silent-songs",
@@ -2390,7 +2577,8 @@
     "en": "Valentyn Silvestrov",
     "uk": "Валентин Сильвестров"
    },
-   "year": 1977
+   "year": 1977,
+   "genre": "song"
   },
   {
    "id": "ark:spiegel-im-spiegel",
@@ -2404,7 +2592,8 @@
     "ru": "Арво Пярт",
     "uk": "Арво Пярт"
    },
-   "year": 1978
+   "year": 1978,
+   "genre": "chamber"
   },
   {
    "id": "ark:skoryk-melody",
@@ -2418,7 +2607,8 @@
     "ru": "Мирослав Скорик",
     "uk": "Мирослав Скорик"
    },
-   "year": 1982
+   "year": 1982,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:koyaanisqatsi",
@@ -2430,7 +2620,8 @@
     "en": "Philip Glass",
     "uk": "Філіп Гласс"
    },
-   "year": 1982
+   "year": 1982,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:merry-christmas-lawrence",
@@ -2442,7 +2633,8 @@
     "en": "Ryuichi Sakamoto",
     "uk": "Рюїті Сакамото"
    },
-   "year": 1983
+   "year": 1983,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:the-mission",
@@ -2456,7 +2648,8 @@
     "ru": "Эннио Морриконе",
     "uk": "Енніо Морріконе"
    },
-   "year": 1986
+   "year": 1986,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:schindler-theme",
@@ -2470,7 +2663,8 @@
     "ru": "Джон Уильямс",
     "uk": "Джон Вільямс"
    },
-   "year": 1993
+   "year": 1993,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:armed-man",
@@ -2484,7 +2678,8 @@
     "ru": "Карл Дженкинс",
     "uk": "Карл Дженкінс"
    },
-   "year": 2000
+   "year": 2000,
+   "genre": "sacred"
   },
   {
    "id": "ark:crouching-tiger",
@@ -2496,7 +2691,8 @@
     "en": "Tan Dun",
     "uk": "Тань Дунь"
    },
-   "year": 2000
+   "year": 2000,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:lamour-de-loin",
@@ -2508,7 +2704,8 @@
     "en": "Kaija Saariaho",
     "uk": "Кайя Сааріахо"
    },
-   "year": 2000
+   "year": 2000,
+   "genre": "opera"
   },
   {
    "id": "ark:nature-of-daylight",
@@ -2522,7 +2719,8 @@
     "ru": "Макс Рихтер",
     "uk": "Макс Ріхтер"
    },
-   "year": 2004
+   "year": 2004,
+   "genre": "chamber"
   },
   {
    "id": "ark:merry-go-round-life",
@@ -2534,7 +2732,8 @@
     "en": "Joe Hisaishi",
     "uk": "Дзьо Хісайсі"
    },
-   "year": 2004
+   "year": 2004,
+   "genre": "ballet-stage-screen"
   },
   {
    "id": "ark:nuvole-bianche",
@@ -2546,7 +2745,8 @@
     "en": "Ludovico Einaudi",
     "uk": "Людовіко Ейнауді"
    },
-   "year": 2004
+   "year": 2004,
+   "genre": "keyboard"
   }
  ],
  "films": [
@@ -2562,7 +2762,8 @@
     "ru": "Огюст и Луи Люмьер",
     "uk": "Оґюст і Луї Люм'єр"
    },
-   "year": 1896
+   "year": 1896,
+   "genre": "documentary"
   },
   {
    "id": "ark:trip-to-the-moon",
@@ -2576,7 +2777,8 @@
     "ru": "Жорж Мельес",
     "uk": "Жорж Мельєс"
    },
-   "year": 1902
+   "year": 1902,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:great-train-robbery",
@@ -2588,7 +2790,8 @@
     "en": "Edwin S. Porter",
     "uk": "Едвін Портер"
    },
-   "year": 1903
+   "year": 1903,
+   "genre": "western"
   },
   {
    "id": "ark:caligari",
@@ -2600,7 +2803,8 @@
     "en": "Robert Wiene",
     "uk": "Роберт Віне"
    },
-   "year": 1920
+   "year": 1920,
+   "genre": "horror"
   },
   {
    "id": "ark:nosferatu",
@@ -2614,7 +2818,8 @@
     "ru": "Фридрих Вильгельм Мурнау",
     "uk": "Фрідріх Вільгельм Мурнау"
    },
-   "year": 1922
+   "year": 1922,
+   "genre": "horror"
   },
   {
    "id": "ark:nanook",
@@ -2626,7 +2831,8 @@
     "en": "Robert J. Flaherty",
     "uk": "Роберт Флаерті"
    },
-   "year": 1922
+   "year": 1922,
+   "genre": "documentary"
   },
   {
    "id": "ark:potemkin",
@@ -2640,7 +2846,8 @@
     "ru": "Сергей Эйзенштейн",
     "uk": "Сергій Ейзенштейн"
    },
-   "year": 1925
+   "year": 1925,
+   "genre": "historical"
   },
   {
    "id": "ark:the-general",
@@ -2654,7 +2861,8 @@
     "ru": "Бастер Китон",
     "uk": "Бастер Кітон"
    },
-   "year": 1926
+   "year": 1926,
+   "genre": "comedy"
   },
   {
    "id": "ark:metropolis",
@@ -2668,7 +2876,8 @@
     "ru": "Фриц Ланг",
     "uk": "Фріц Ланг"
    },
-   "year": 1927
+   "year": 1927,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:joan-of-arc",
@@ -2680,7 +2889,8 @@
     "en": "Carl Theodor Dreyer",
     "uk": "Карл Теодор Дреєр"
    },
-   "year": 1928
+   "year": 1928,
+   "genre": "drama"
   },
   {
    "id": "ark:man-with-camera",
@@ -2694,7 +2904,8 @@
     "ru": "Дзига Вертов",
     "uk": "Дзиґа Вертов"
    },
-   "year": 1929
+   "year": 1929,
+   "genre": "documentary"
   },
   {
    "id": "ark:un-chien-andalou",
@@ -2706,7 +2917,8 @@
     "en": "Luis Buñuel",
     "uk": "Луїс Бунюель"
    },
-   "year": 1929
+   "year": 1929,
+   "genre": "experimental"
   },
   {
    "id": "ark:earth-dovzhenko",
@@ -2720,7 +2932,8 @@
     "ru": "Александр Довженко",
     "uk": "Олександр Довженко"
    },
-   "year": 1930
+   "year": 1930,
+   "genre": "drama"
   },
   {
    "id": "ark:king-kong",
@@ -2732,7 +2945,8 @@
     "en": "Merian C. Cooper, Ernest B. Schoedsack",
     "uk": "Меріан Купер, Ернест Шодсак"
    },
-   "year": 1933
+   "year": 1933,
+   "genre": "action"
   },
   {
    "id": "ark:modern-times",
@@ -2746,7 +2960,8 @@
     "ru": "Чарли Чаплин",
     "uk": "Чарлі Чаплін"
    },
-   "year": 1936
+   "year": 1936,
+   "genre": "comedy"
   },
   {
    "id": "ark:snow-white",
@@ -2760,7 +2975,8 @@
     "ru": "Уолт Дисней",
     "uk": "Волт Дісней"
    },
-   "year": 1937
+   "year": 1937,
+   "genre": "animation"
   },
   {
    "id": "ark:grand-illusion",
@@ -2774,7 +2990,8 @@
     "ru": "Жан Ренуар",
     "uk": "Жан Ренуар"
    },
-   "year": 1937
+   "year": 1937,
+   "genre": "war"
   },
   {
    "id": "ark:wizard-of-oz",
@@ -2788,7 +3005,8 @@
     "ru": "Виктор Флеминг",
     "uk": "Віктор Флемінг"
    },
-   "year": 1939
+   "year": 1939,
+   "genre": "musical"
   },
   {
    "id": "ark:stagecoach",
@@ -2800,10 +3018,12 @@
     "en": "John Ford",
     "uk": "Джон Форд"
    },
-   "year": 1939
+   "year": 1939,
+   "genre": "western"
   },
   {
-   "id": "Q24815"
+   "id": "Q24815",
+   "genre": "drama"
   },
   {
    "id": "Q132689",
@@ -2817,7 +3037,8 @@
     "ru": "Майкл Кёртис",
     "uk": "Майкл Кертіс"
    },
-   "year": 1942
+   "year": 1942,
+   "genre": "romance"
   },
   {
    "id": "ark:rome-open-city",
@@ -2829,7 +3050,8 @@
     "en": "Roberto Rossellini",
     "uk": "Роберто Росселліні"
    },
-   "year": 1945
+   "year": 1945,
+   "genre": "war"
   },
   {
    "id": "ark:children-of-paradise",
@@ -2841,7 +3063,8 @@
     "en": "Marcel Carné",
     "uk": "Марсель Карне"
    },
-   "year": 1945
+   "year": 1945,
+   "genre": "romance"
   },
   {
    "id": "ark:wonderful-life",
@@ -2853,7 +3076,8 @@
     "en": "Frank Capra",
     "uk": "Френк Капра"
    },
-   "year": 1946
+   "year": 1946,
+   "genre": "fantasy"
   },
   {
    "id": "ark:bicycle-thieves",
@@ -2867,7 +3091,8 @@
     "ru": "Витторио Де Сика",
     "uk": "Вітторіо Де Сіка"
    },
-   "year": 1948
+   "year": 1948,
+   "genre": "drama"
   },
   {
    "id": "ark:third-man",
@@ -2879,7 +3104,8 @@
     "en": "Carol Reed",
     "uk": "Керол Рід"
    },
-   "year": 1949
+   "year": 1949,
+   "genre": "crime"
   },
   {
    "id": "ark:singin-in-the-rain",
@@ -2891,7 +3117,8 @@
     "en": "Gene Kelly, Stanley Donen",
     "uk": "Джин Келлі, Стенлі Донен"
    },
-   "year": 1952
+   "year": 1952,
+   "genre": "musical"
   },
   {
    "id": "ark:tokyo-story",
@@ -2905,7 +3132,8 @@
     "ru": "Ясудзиро Одзу",
     "uk": "Ясудзіро Одзу"
    },
-   "year": 1953
+   "year": 1953,
+   "genre": "drama"
   },
   {
    "id": "ark:ugetsu",
@@ -2917,7 +3145,8 @@
     "en": "Kenji Mizoguchi",
     "uk": "Кендзі Мідзоґуті"
    },
-   "year": 1953
+   "year": 1953,
+   "genre": "fantasy"
   },
   {
    "id": "ark:wages-of-fear",
@@ -2929,10 +3158,12 @@
     "en": "Henri-Georges Clouzot",
     "uk": "Анрі-Жорж Клузо"
    },
-   "year": 1953
+   "year": 1953,
+   "genre": "thriller"
   },
   {
-   "id": "Q189540"
+   "id": "Q189540",
+   "genre": "action"
   },
   {
    "id": "ark:pather-panchali",
@@ -2946,7 +3177,8 @@
     "ru": "Сатьяджит Рай",
     "uk": "Сатьяджит Рай"
    },
-   "year": 1955
+   "year": 1955,
+   "genre": "drama"
   },
   {
    "id": "ark:seventh-seal",
@@ -2960,10 +3192,12 @@
     "ru": "Ингмар Бергман",
     "uk": "Інгмар Бергман"
    },
-   "year": 1957
+   "year": 1957,
+   "genre": "fantasy"
   },
   {
-   "id": "Q2345"
+   "id": "Q2345",
+   "genre": "drama"
   },
   {
    "id": "ark:mother-india",
@@ -2975,7 +3209,8 @@
     "en": "Mehboob Khan",
     "uk": "Мехбуб Хан"
    },
-   "year": 1957
+   "year": 1957,
+   "genre": "drama"
   },
   {
    "id": "ark:cranes-are-flying",
@@ -2987,7 +3222,8 @@
     "en": "Mikhail Kalatozov",
     "uk": "Михайло Калатозов"
    },
-   "year": 1957
+   "year": 1957,
+   "genre": "war"
   },
   {
    "id": "Q202548",
@@ -3001,7 +3237,8 @@
     "ru": "Альфред Хичкок",
     "uk": "Альфред Гічкок"
    },
-   "year": 1958
+   "year": 1958,
+   "genre": "thriller"
   },
   {
    "id": "ark:400-blows",
@@ -3015,7 +3252,8 @@
     "ru": "Франсуа Трюффо",
     "uk": "Франсуа Трюффо"
    },
-   "year": 1959
+   "year": 1959,
+   "genre": "drama"
   },
   {
    "id": "Q190086",
@@ -3029,7 +3267,8 @@
     "ru": "Билли Уайлдер",
     "uk": "Біллі Вайлдер"
    },
-   "year": 1959
+   "year": 1959,
+   "genre": "comedy"
   },
   {
    "id": "ark:black-orpheus",
@@ -3041,7 +3280,8 @@
     "en": "Marcel Camus",
     "uk": "Марсель Камю"
    },
-   "year": 1959
+   "year": 1959,
+   "genre": "musical"
   },
   {
    "id": "ark:breathless",
@@ -3053,7 +3293,8 @@
     "en": "Jean-Luc Godard",
     "uk": "Жан-Люк Годар"
    },
-   "year": 1960
+   "year": 1960,
+   "genre": "crime"
   },
   {
    "id": "ark:lavventura",
@@ -3065,10 +3306,12 @@
     "en": "Michelangelo Antonioni",
     "uk": "Мікеланджело Антоніоні"
    },
-   "year": 1960
+   "year": 1960,
+   "genre": "drama"
   },
   {
-   "id": "Q228186"
+   "id": "Q228186",
+   "genre": "war"
   },
   {
    "id": "ark:cleo-5-to-7",
@@ -3080,7 +3323,8 @@
     "en": "Agnès Varda",
     "uk": "Аньєс Варда"
    },
-   "year": 1962
+   "year": 1962,
+   "genre": "drama"
   },
   {
    "id": "ark:8-and-a-half",
@@ -3094,7 +3338,8 @@
     "ru": "Федерико Феллини",
     "uk": "Федеріко Фелліні"
    },
-   "year": 1963
+   "year": 1963,
+   "genre": "drama"
   },
   {
    "id": "ark:shadows-forgotten-ancestors",
@@ -3108,7 +3353,8 @@
     "ru": "Сергей Параджанов",
     "uk": "Сергій Параджанов"
    },
-   "year": 1965
+   "year": 1965,
+   "genre": "romance"
   },
   {
    "id": "ark:sound-of-music",
@@ -3120,7 +3366,8 @@
     "en": "Robert Wise",
     "uk": "Роберт Вайз"
    },
-   "year": 1965
+   "year": 1965,
+   "genre": "musical"
   },
   {
    "id": "ark:andrei-rublev",
@@ -3134,7 +3381,8 @@
     "ru": "Андрей Тарковский",
     "uk": "Андрій Тарковський"
    },
-   "year": 1966
+   "year": 1966,
+   "genre": "historical"
   },
   {
    "id": "Q41483",
@@ -3148,7 +3396,8 @@
     "ru": "Серджо Леоне",
     "uk": "Серджо Леоне"
    },
-   "year": 1966
+   "year": 1966,
+   "genre": "western"
   },
   {
    "id": "ark:black-girl",
@@ -3160,7 +3409,8 @@
     "en": "Ousmane Sembène",
     "uk": "Усман Сембен"
    },
-   "year": 1966
+   "year": 1966,
+   "genre": "drama"
   },
   {
    "id": "ark:battle-of-algiers",
@@ -3172,13 +3422,16 @@
     "en": "Gillo Pontecorvo",
     "uk": "Джилло Понтекорво"
    },
-   "year": 1966
+   "year": 1966,
+   "genre": "war"
   },
   {
-   "id": "Q103474"
+   "id": "Q103474",
+   "genre": "sci-fi"
   },
   {
-   "id": "Q47703"
+   "id": "Q47703",
+   "genre": "crime"
   },
   {
    "id": "ark:aguirre",
@@ -3190,7 +3443,8 @@
     "en": "Werner Herzog",
     "uk": "Вернер Герцог"
    },
-   "year": 1972
+   "year": 1972,
+   "genre": "historical"
   },
   {
    "id": "ark:only-old-men",
@@ -3202,7 +3456,8 @@
     "en": "Leonid Bykov",
     "uk": "Леонід Биков"
    },
-   "year": 1973
+   "year": 1973,
+   "genre": "war"
   },
   {
    "id": "Q171669",
@@ -3216,7 +3471,8 @@
     "ru": "Милош Форман",
     "uk": "Мілош Форман"
    },
-   "year": 1975
+   "year": 1975,
+   "genre": "drama"
   },
   {
    "id": "ark:hedgehog-fog",
@@ -3230,7 +3486,8 @@
     "ru": "Юрий Норштейн",
     "uk": "Юрій Норштейн"
    },
-   "year": 1975
+   "year": 1975,
+   "genre": "animation"
   },
   {
    "id": "ark:sholay",
@@ -3242,7 +3499,8 @@
     "en": "Ramesh Sippy",
     "uk": "Рамеш Сіппі"
    },
-   "year": 1975
+   "year": 1975,
+   "genre": "action"
   },
   {
    "id": "ark:jeanne-dielman",
@@ -3254,7 +3512,8 @@
     "en": "Chantal Akerman",
     "uk": "Шанталь Акерман"
    },
-   "year": 1975
+   "year": 1975,
+   "genre": "drama"
   },
   {
    "id": "ark:taxi-driver",
@@ -3266,10 +3525,12 @@
     "en": "Martin Scorsese",
     "uk": "Мартін Скорсезе"
    },
-   "year": 1976
+   "year": 1976,
+   "genre": "crime"
   },
   {
-   "id": "Q17738"
+   "id": "Q17738",
+   "genre": "sci-fi"
   },
   {
    "id": "ark:blade-runner",
@@ -3281,7 +3542,8 @@
     "en": "Ridley Scott",
     "uk": "Рідлі Скотт"
    },
-   "year": 1982
+   "year": 1982,
+   "genre": "sci-fi"
   },
   {
    "id": "Q91540",
@@ -3295,7 +3557,8 @@
     "ru": "Роберт Земекис",
     "uk": "Роберт Земекіс"
    },
-   "year": 1985
+   "year": 1985,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:come-and-see",
@@ -3307,7 +3570,8 @@
     "en": "Elem Klimov",
     "uk": "Елем Климов"
    },
-   "year": 1985
+   "year": 1985,
+   "genre": "war"
   },
   {
    "id": "ark:wings-of-desire",
@@ -3319,7 +3583,8 @@
     "en": "Wim Wenders",
     "uk": "Вім Вендерс"
    },
-   "year": 1987
+   "year": 1987,
+   "genre": "fantasy"
   },
   {
    "id": "ark:yeelen",
@@ -3331,7 +3596,8 @@
     "en": "Souleymane Cissé",
     "uk": "Сулейман Сіссе"
    },
-   "year": 1987
+   "year": 1987,
+   "genre": "fantasy"
   },
   {
    "id": "ark:cinema-paradiso",
@@ -3343,7 +3609,8 @@
     "en": "Giuseppe Tornatore",
     "uk": "Джузеппе Торнаторе"
    },
-   "year": 1988
+   "year": 1988,
+   "genre": "drama"
   },
   {
    "id": "ark:grave-of-fireflies",
@@ -3355,7 +3622,8 @@
     "en": "Isao Takahata",
     "uk": "Ісао Такахата"
    },
-   "year": 1988
+   "year": 1988,
+   "genre": "animation"
   },
   {
    "id": "ark:close-up",
@@ -3367,10 +3635,12 @@
     "en": "Abbas Kiarostami",
     "uk": "Аббас Кіаростамі"
    },
-   "year": 1990
+   "year": 1990,
+   "genre": "documentary"
   },
   {
-   "id": "Q483941"
+   "id": "Q483941",
+   "genre": "historical"
   },
   {
    "id": "ark:farewell-my-concubine",
@@ -3382,7 +3652,8 @@
     "en": "Chen Kaige",
     "uk": "Чень Кайге"
    },
-   "year": 1993
+   "year": 1993,
+   "genre": "historical"
   },
   {
    "id": "ark:the-piano",
@@ -3394,7 +3665,8 @@
     "en": "Jane Campion",
     "uk": "Джейн Кемпіон"
    },
-   "year": 1993
+   "year": 1993,
+   "genre": "romance"
   },
   {
    "id": "Q172241",
@@ -3408,7 +3680,8 @@
     "ru": "Фрэнк Дарабонт",
     "uk": "Френк Дарабонт"
    },
-   "year": 1994
+   "year": 1994,
+   "genre": "drama"
   },
   {
    "id": "ark:lion-king",
@@ -3422,7 +3695,8 @@
     "ru": "Роджер Аллерс, Роб Минкофф",
     "uk": "Роджер Аллерс, Роб Мінкофф"
    },
-   "year": 1994
+   "year": 1994,
+   "genre": "animation"
   },
   {
    "id": "ark:to-live",
@@ -3436,7 +3710,8 @@
     "ru": "Чжан Имоу",
     "uk": "Чжан Імоу"
    },
-   "year": 1994
+   "year": 1994,
+   "genre": "historical"
   },
   {
    "id": "ark:three-colours-red",
@@ -3448,7 +3723,8 @@
     "en": "Krzysztof Kieślowski",
     "uk": "Кшиштоф Кесльовський"
    },
-   "year": 1994
+   "year": 1994,
+   "genre": "drama"
   },
   {
    "id": "ark:pulp-fiction",
@@ -3460,7 +3736,8 @@
     "en": "Quentin Tarantino",
     "uk": "Квентін Тарантіно"
    },
-   "year": 1994
+   "year": 1994,
+   "genre": "crime"
   },
   {
    "id": "ark:toy-story",
@@ -3474,7 +3751,8 @@
     "ru": "Джон Лассетер",
     "uk": "Джон Лассетер"
    },
-   "year": 1995
+   "year": 1995,
+   "genre": "animation"
   },
   {
    "id": "Q19355",
@@ -3488,7 +3766,8 @@
     "ru": "Роберто Бениньи",
     "uk": "Роберто Беніньї"
    },
-   "year": 1997
+   "year": 1997,
+   "genre": "historical"
   },
   {
    "id": "Q44578",
@@ -3502,7 +3781,8 @@
     "ru": "Джеймс Кэмерон",
     "uk": "Джеймс Камерон"
    },
-   "year": 1997
+   "year": 1997,
+   "genre": "romance"
   },
   {
    "id": "ark:central-station",
@@ -3514,7 +3794,8 @@
     "en": "Walter Salles",
     "uk": "Валтер Саллес"
    },
-   "year": 1998
+   "year": 1998,
+   "genre": "drama"
   },
   {
    "id": "Q83495",
@@ -3528,7 +3809,8 @@
     "ru": "Лана Вачовски, Лилли Вачовски",
     "uk": "Лана Вачовскі, Ліллі Вачовскі"
    },
-   "year": 1999
+   "year": 1999,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:in-the-mood-for-love",
@@ -3542,7 +3824,8 @@
     "ru": "Вонг Кар-вай",
     "uk": "Вонг Карвай"
    },
-   "year": 2000
+   "year": 2000,
+   "genre": "romance"
   },
   {
    "id": "ark:amores-perros",
@@ -3554,7 +3837,8 @@
     "en": "Alejandro González Iñárritu",
     "uk": "Алехандро Гонсалес Іньярріту"
    },
-   "year": 2000
+   "year": 2000,
+   "genre": "drama"
   },
   {
    "id": "ark:yi-yi",
@@ -3566,7 +3850,8 @@
     "en": "Edward Yang",
     "uk": "Едвард Ян"
    },
-   "year": 2000
+   "year": 2000,
+   "genre": "drama"
   },
   {
    "id": "Q155653",
@@ -3580,7 +3865,8 @@
     "ru": "Хаяо Миядзаки",
     "uk": "Хаяо Міядзакі"
    },
-   "year": 2001
+   "year": 2001,
+   "genre": "animation"
   },
   {
    "id": "ark:amelie",
@@ -3594,7 +3880,8 @@
     "ru": "Жан-Пьер Жёне",
     "uk": "Жан-П'єр Жене"
    },
-   "year": 2001
+   "year": 2001,
+   "genre": "comedy"
   },
   {
    "id": "ark:city-of-god",
@@ -3606,10 +3893,12 @@
     "en": "Fernando Meirelles, Kátia Lund",
     "uk": "Фернанду Мейрелліш, Кетія Лунд"
    },
-   "year": 2002
+   "year": 2002,
+   "genre": "crime"
   },
   {
-   "id": "Q131074"
+   "id": "Q131074",
+   "genre": "fantasy"
   },
   {
    "id": "ark:oldboy",
@@ -3621,7 +3910,8 @@
     "en": "Park Chan-wook",
     "uk": "Пак Чхан Ук"
    },
-   "year": 2003
+   "year": 2003,
+   "genre": "thriller"
   },
   {
    "id": "ark:pans-labyrinth",
@@ -3633,7 +3923,8 @@
     "en": "Guillermo del Toro",
     "uk": "Гільєрмо дель Торо"
    },
-   "year": 2006
+   "year": 2006,
+   "genre": "fantasy"
   },
   {
    "id": "ark:lives-of-others",
@@ -3645,7 +3936,8 @@
     "en": "Florian Henckel von Donnersmarck",
     "uk": "Флоріан Генкель фон Доннерсмарк"
    },
-   "year": 2006
+   "year": 2006,
+   "genre": "thriller"
   },
   {
    "id": "ark:children-of-men",
@@ -3657,7 +3949,8 @@
     "en": "Alfonso Cuarón",
     "uk": "Альфонсо Куарон"
    },
-   "year": 2006
+   "year": 2006,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:persepolis",
@@ -3669,7 +3962,8 @@
     "en": "Marjane Satrapi, Vincent Paronnaud",
     "uk": "Марджан Сатрапі, Венсан Паронно"
    },
-   "year": 2007
+   "year": 2007,
+   "genre": "animation"
   },
   {
    "id": "ark:wall-e",
@@ -3683,7 +3977,8 @@
     "ru": "Эндрю Стэнтон",
     "uk": "Ендрю Стентон"
    },
-   "year": 2008
+   "year": 2008,
+   "genre": "animation"
   },
   {
    "id": "ark:up",
@@ -3695,7 +3990,8 @@
     "en": "Pete Docter, Bob Peterson",
     "uk": "Піт Доктер, Боб Пітерсон"
    },
-   "year": 2009
+   "year": 2009,
+   "genre": "animation"
   },
   {
    "id": "ark:a-separation",
@@ -3709,7 +4005,8 @@
     "ru": "Асгар Фархади",
     "uk": "Асгар Фархаді"
    },
-   "year": 2011
+   "year": 2011,
+   "genre": "drama"
   },
   {
    "id": "Q13417189",
@@ -3723,7 +4020,8 @@
     "ru": "Кристофер Нолан",
     "uk": "Крістофер Нолан"
    },
-   "year": 2014
+   "year": 2014,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:timbuktu",
@@ -3735,7 +4033,8 @@
     "en": "Abderrahmane Sissako",
     "uk": "Абдеррахман Сіссако"
    },
-   "year": 2014
+   "year": 2014,
+   "genre": "drama"
   },
   {
    "id": "Q61448040",
@@ -3749,7 +4048,8 @@
     "ru": "Пон Джун Хо",
     "uk": "Пон Джун Хо"
    },
-   "year": 2019
+   "year": 2019,
+   "genre": "thriller"
   }
  ],
  "books": [
@@ -3765,7 +4065,8 @@
     "ru": "Древняя Месопотамия",
     "uk": "Стародавня Месопотамія"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:odyssey",
@@ -3779,7 +4080,8 @@
     "ru": "Гомер",
     "uk": "Гомер"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:sappho",
@@ -3791,7 +4093,8 @@
     "en": "Sappho",
     "uk": "Сапфо"
    },
-   "year": null
+   "year": null,
+   "genre": "poetry"
   },
   {
    "id": "ark:aesop",
@@ -3805,7 +4108,8 @@
     "ru": "Эзоп",
     "uk": "Езоп"
    },
-   "year": null
+   "year": null,
+   "genre": "satire"
   },
   {
    "id": "ark:analects",
@@ -3819,7 +4123,8 @@
     "ru": "Конфуций",
     "uk": "Конфуцій"
    },
-   "year": null
+   "year": null,
+   "genre": "philosophy"
   },
   {
    "id": "ark:oedipus",
@@ -3833,7 +4138,8 @@
     "ru": "Софокл",
     "uk": "Софокл"
    },
-   "year": null
+   "year": null,
+   "genre": "drama"
   },
   {
    "id": "ark:tao-te-ching",
@@ -3847,7 +4153,8 @@
     "ru": "Лао-цзы",
     "uk": "Лао-цзи"
    },
-   "year": null
+   "year": null,
+   "genre": "philosophy"
   },
   {
    "id": "ark:republic",
@@ -3861,7 +4168,8 @@
     "ru": "Платон",
     "uk": "Платон"
    },
-   "year": null
+   "year": null,
+   "genre": "philosophy"
   },
   {
    "id": "ark:ramayana",
@@ -3873,7 +4181,8 @@
     "en": "Valmiki",
     "uk": "Вальмікі"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:mahabharata",
@@ -3887,7 +4196,8 @@
     "ru": "Вьяса (предание)",
     "uk": "В'яса (переказ)"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "Q60220",
@@ -3901,7 +4211,8 @@
     "ru": "Вергилий",
     "uk": "Вергілій"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:metamorphoses",
@@ -3913,7 +4224,8 @@
     "en": "Ovid",
     "uk": "Овідій"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:li-bai",
@@ -3925,7 +4237,8 @@
     "en": "Li Bai",
     "uk": "Лі Бо"
    },
-   "year": null
+   "year": null,
+   "genre": "poetry"
   },
   {
    "id": "ark:1001-nights",
@@ -3939,7 +4252,8 @@
     "ru": "Арабские народные сказки",
     "uk": "Арабські народні казки"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:beowulf",
@@ -3951,7 +4265,8 @@
     "en": "Anglo-Saxon epic",
     "uk": "Англосаксонський епос"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:genji",
@@ -3965,7 +4280,8 @@
     "ru": "Мурасаки Сикибу",
     "uk": "Мурасакі Сікібу"
    },
-   "year": null
+   "year": null,
+   "genre": "literary"
   },
   {
    "id": "ark:shahnameh",
@@ -3977,7 +4293,8 @@
     "en": "Ferdowsi",
     "uk": "Фірдоусі"
    },
-   "year": 1010
+   "year": 1010,
+   "genre": "epic"
   },
   {
    "id": "ark:rubaiyat",
@@ -3989,7 +4306,8 @@
     "en": "Omar Khayyam",
     "uk": "Омар Хаям"
    },
-   "year": null
+   "year": null,
+   "genre": "poetry"
   },
   {
    "id": "Q47504",
@@ -4003,7 +4321,8 @@
     "ru": "Киевская Русь",
     "uk": "Київська Русь"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:sundiata",
@@ -4015,7 +4334,8 @@
     "en": "Mande oral tradition, Mali",
     "uk": "Усна традиція манде, Малі"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:masnavi",
@@ -4029,7 +4349,8 @@
     "ru": "Джалаладдин Руми",
     "uk": "Джалаледдін Румі"
    },
-   "year": null
+   "year": null,
+   "genre": "poetry"
   },
   {
    "id": "ark:divine-comedy",
@@ -4043,7 +4364,8 @@
     "ru": "Данте Алигьери",
     "uk": "Данте Аліг'єрі"
    },
-   "year": 1320
+   "year": 1320,
+   "genre": "poetry"
   },
   {
    "id": "ark:decameron",
@@ -4055,7 +4377,8 @@
     "en": "Giovanni Boccaccio",
     "uk": "Джованні Боккаччо"
    },
-   "year": 1353
+   "year": 1353,
+   "genre": "satire"
   },
   {
    "id": "ark:romance-three-kingdoms",
@@ -4067,7 +4390,8 @@
     "en": "Luo Guanzhong",
     "uk": "Ло Гуаньчжун"
    },
-   "year": null
+   "year": null,
+   "genre": "historical"
   },
   {
    "id": "ark:canterbury-tales",
@@ -4079,7 +4403,8 @@
     "en": "Geoffrey Chaucer",
     "uk": "Джеффрі Чосер"
    },
-   "year": null
+   "year": null,
+   "genre": "poetry"
   },
   {
    "id": "ark:popol-vuh",
@@ -4091,7 +4416,8 @@
     "en": "K'iche' Maya",
     "uk": "Майя кіче"
    },
-   "year": null
+   "year": null,
+   "genre": "epic"
   },
   {
    "id": "ark:montaigne-essays",
@@ -4103,7 +4429,8 @@
     "en": "Michel de Montaigne",
     "uk": "Мішель де Монтень"
    },
-   "year": 1580
+   "year": 1580,
+   "genre": "philosophy"
   },
   {
    "id": "ark:journey-west",
@@ -4117,13 +4444,16 @@
     "ru": "У Чэнъэнь",
     "uk": "У Ченьень"
    },
-   "year": 1592
+   "year": 1592,
+   "genre": "fantasy"
   },
   {
-   "id": "Q41567"
+   "id": "Q41567",
+   "genre": "drama"
   },
   {
-   "id": "Q480"
+   "id": "Q480",
+   "genre": "satire"
   },
   {
    "id": "ark:paradise-lost",
@@ -4135,7 +4465,8 @@
     "en": "John Milton",
     "uk": "Джон Мілтон"
    },
-   "year": 1667
+   "year": 1667,
+   "genre": "poetry"
   },
   {
    "id": "ark:narrow-road",
@@ -4147,7 +4478,8 @@
     "en": "Matsuo Bashō",
     "uk": "Мацуо Басьо"
    },
-   "year": 1702
+   "year": 1702,
+   "genre": "memoir"
   },
   {
    "id": "ark:robinson-crusoe",
@@ -4161,7 +4493,8 @@
     "ru": "Даниэль Дефо",
     "uk": "Данієль Дефо"
    },
-   "year": 1719
+   "year": 1719,
+   "genre": "adventure"
   },
   {
    "id": "ark:gulliver",
@@ -4175,7 +4508,8 @@
     "ru": "Джонатан Свифт",
     "uk": "Джонатан Свіфт"
    },
-   "year": 1726
+   "year": 1726,
+   "genre": "satire"
   },
   {
    "id": "ark:candide",
@@ -4187,7 +4521,8 @@
     "en": "Voltaire",
     "uk": "Вольтер"
    },
-   "year": 1759
+   "year": 1759,
+   "genre": "satire"
   },
   {
    "id": "ark:red-chamber",
@@ -4199,7 +4534,8 @@
     "en": "Cao Xueqin",
     "uk": "Цао Сюецінь"
    },
-   "year": 1791
+   "year": 1791,
+   "genre": "literary"
   },
   {
    "id": "ark:eneida",
@@ -4211,7 +4547,8 @@
     "en": "Ivan Kotliarevsky",
     "uk": "Іван Котляревський"
    },
-   "year": 1798
+   "year": 1798,
+   "genre": "poetry"
   },
   {
    "id": "ark:faust",
@@ -4225,7 +4562,8 @@
     "ru": "Иоганн Вольфганг Гёте",
     "uk": "Йоганн Вольфганг Гете"
    },
-   "year": 1808
+   "year": 1808,
+   "genre": "drama"
   },
   {
    "id": "ark:grimm",
@@ -4239,10 +4577,12 @@
     "ru": "Братья Гримм",
     "uk": "Брати Грімм"
    },
-   "year": 1812
+   "year": 1812,
+   "genre": "epic"
   },
   {
-   "id": "Q170583"
+   "id": "Q170583",
+   "genre": "romance"
   },
   {
    "id": "ark:frankenstein",
@@ -4254,10 +4594,12 @@
     "en": "Mary Shelley",
     "uk": "Мері Шеллі"
    },
-   "year": 1818
+   "year": 1818,
+   "genre": "sci-fi"
   },
   {
-   "id": "Q50948"
+   "id": "Q50948",
+   "genre": "poetry"
   },
   {
    "id": "ark:dikanka",
@@ -4271,7 +4613,8 @@
     "ru": "Николай Гоголь",
     "uk": "Микола Гоголь"
    },
-   "year": 1831
+   "year": 1831,
+   "genre": "fantasy"
   },
   {
    "id": "ark:andersen",
@@ -4285,7 +4628,8 @@
     "ru": "Ганс Христиан Андерсен",
     "uk": "Ганс Крістіан Андерсен"
    },
-   "year": 1835
+   "year": 1835,
+   "genre": "children"
   },
   {
    "id": "ark:kalevala",
@@ -4297,7 +4641,8 @@
     "en": "Elias Lönnrot",
     "uk": "Еліас Леннрот"
    },
-   "year": 1835
+   "year": 1835,
+   "genre": "epic"
   },
   {
    "id": "ark:kobzar",
@@ -4311,7 +4656,8 @@
     "ru": "Тарас Шевченко",
     "uk": "Тарас Шевченко"
    },
-   "year": 1840
+   "year": 1840,
+   "genre": "poetry"
   },
   {
    "id": "Q62879",
@@ -4325,7 +4671,8 @@
     "ru": "Чарльз Диккенс",
     "uk": "Чарльз Діккенс"
    },
-   "year": 1843
+   "year": 1843,
+   "genre": "satire"
   },
   {
    "id": "ark:three-musketeers",
@@ -4337,7 +4684,8 @@
     "en": "Alexandre Dumas",
     "uk": "Александр Дюма"
    },
-   "year": 1844
+   "year": 1844,
+   "genre": "adventure"
   },
   {
    "id": "ark:jane-eyre",
@@ -4349,7 +4697,8 @@
     "en": "Charlotte Brontë",
     "uk": "Шарлотта Бронте"
    },
-   "year": 1847
+   "year": 1847,
+   "genre": "romance"
   },
   {
    "id": "ark:moby-dick",
@@ -4361,7 +4710,8 @@
     "en": "Herman Melville",
     "uk": "Герман Мелвілл"
    },
-   "year": 1851
+   "year": 1851,
+   "genre": "literary"
   },
   {
    "id": "ark:madame-bovary",
@@ -4373,7 +4723,8 @@
     "en": "Gustave Flaubert",
     "uk": "Гюстав Флобер"
    },
-   "year": 1857
+   "year": 1857,
+   "genre": "literary"
   },
   {
    "id": "ark:origin-of-species",
@@ -4385,19 +4736,24 @@
     "en": "Charles Darwin",
     "uk": "Чарлз Дарвін"
    },
-   "year": 1859
+   "year": 1859,
+   "genre": "nonfiction"
   },
   {
-   "id": "Q180736"
+   "id": "Q180736",
+   "genre": "historical"
   },
   {
-   "id": "Q92640"
+   "id": "Q92640",
+   "genre": "children"
   },
   {
-   "id": "Q165318"
+   "id": "Q165318",
+   "genre": "literary"
   },
   {
-   "id": "Q161531"
+   "id": "Q161531",
+   "genre": "historical"
   },
   {
    "id": "Q183565",
@@ -4411,7 +4767,8 @@
     "ru": "Жюль Верн",
     "uk": "Жуль Верн"
    },
-   "year": 1870
+   "year": 1870,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:treasure-island",
@@ -4423,7 +4780,8 @@
     "en": "Robert Louis Stevenson",
     "uk": "Роберт Луїс Стівенсон"
    },
-   "year": 1883
+   "year": 1883,
+   "genre": "children"
   },
   {
    "id": "ark:pinocchio",
@@ -4435,7 +4793,8 @@
     "en": "Carlo Collodi",
     "uk": "Карло Коллоді"
    },
-   "year": 1883
+   "year": 1883,
+   "genre": "children"
   },
   {
    "id": "ark:zakhar-berkut",
@@ -4447,10 +4806,12 @@
     "en": "Ivan Franko",
     "uk": "Іван Франко"
    },
-   "year": 1883
+   "year": 1883,
+   "genre": "historical"
   },
   {
-   "id": "Q215410"
+   "id": "Q215410",
+   "genre": "children"
   },
   {
    "id": "ark:jungle-book",
@@ -4462,7 +4823,8 @@
     "en": "Rudyard Kipling",
     "uk": "Редьярд Кіплінг"
    },
-   "year": 1894
+   "year": 1894,
+   "genre": "children"
   },
   {
    "id": "ark:cherry-orchard",
@@ -4476,7 +4838,8 @@
     "ru": "Антон Чехов",
     "uk": "Антон Чехов"
    },
-   "year": 1904
+   "year": 1904,
+   "genre": "drama"
   },
   {
    "id": "ark:gitanjali",
@@ -4488,7 +4851,8 @@
     "en": "Rabindranath Tagore",
     "uk": "Рабіндранат Тагор"
    },
-   "year": 1910
+   "year": 1910,
+   "genre": "poetry"
   },
   {
    "id": "ark:forest-song",
@@ -4502,7 +4866,8 @@
     "ru": "Леся Украинка",
     "uk": "Леся Українка"
    },
-   "year": 1911
+   "year": 1911,
+   "genre": "drama"
   },
   {
    "id": "ark:in-search-of-lost-time",
@@ -4514,7 +4879,8 @@
     "en": "Marcel Proust",
     "uk": "Марсель Пруст"
    },
-   "year": 1913
+   "year": 1913,
+   "genre": "literary"
   },
   {
    "id": "ark:metamorphosis",
@@ -4526,7 +4892,8 @@
     "en": "Franz Kafka",
     "uk": "Франц Кафка"
    },
-   "year": 1915
+   "year": 1915,
+   "genre": "fantasy"
   },
   {
    "id": "ark:ah-q",
@@ -4538,7 +4905,8 @@
     "en": "Lu Xun",
     "uk": "Лу Сінь"
    },
-   "year": 1921
+   "year": 1921,
+   "genre": "satire"
   },
   {
    "id": "ark:ulysses",
@@ -4550,7 +4918,8 @@
     "en": "James Joyce",
     "uk": "Джеймс Джойс"
    },
-   "year": 1922
+   "year": 1922,
+   "genre": "literary"
   },
   {
    "id": "ark:great-gatsby",
@@ -4562,7 +4931,8 @@
     "en": "F. Scott Fitzgerald",
     "uk": "Френсіс Скотт Фіцджеральд"
    },
-   "year": 1925
+   "year": 1925,
+   "genre": "literary"
   },
   {
    "id": "ark:mrs-dalloway",
@@ -4574,7 +4944,8 @@
     "en": "Virginia Woolf",
     "uk": "Вірджинія Вулф"
    },
-   "year": 1925
+   "year": 1925,
+   "genre": "literary"
   },
   {
    "id": "Q207332",
@@ -4588,7 +4959,8 @@
     "ru": "Эрих Мария Ремарк",
     "uk": "Еріх Марія Ремарк"
    },
-   "year": 1929
+   "year": 1929,
+   "genre": "literary"
   },
   {
    "id": "Q74287",
@@ -4602,7 +4974,8 @@
     "ru": "Джон Р. Р. Толкин",
     "uk": "Джон Р. Р. Толкін"
    },
-   "year": 1937
+   "year": 1937,
+   "genre": "children"
   },
   {
    "id": "ark:the-stranger",
@@ -4614,10 +4987,12 @@
     "en": "Albert Camus",
     "uk": "Альбер Камю"
    },
-   "year": 1942
+   "year": 1942,
+   "genre": "literary"
   },
   {
-   "id": "Q25338"
+   "id": "Q25338",
+   "genre": "children"
   },
   {
    "id": "ark:ficciones",
@@ -4629,7 +5004,8 @@
     "en": "Jorge Luis Borges",
     "uk": "Хорхе Луїс Борхес"
    },
-   "year": 1944
+   "year": 1944,
+   "genre": "fantasy"
   },
   {
    "id": "ark:pippi",
@@ -4641,7 +5017,8 @@
     "en": "Astrid Lindgren",
     "uk": "Астрід Ліндгрен"
    },
-   "year": 1945
+   "year": 1945,
+   "genre": "children"
   },
   {
    "id": "ark:anne-frank",
@@ -4653,10 +5030,12 @@
     "en": "Anne Frank",
     "uk": "Анна Франк"
    },
-   "year": 1947
+   "year": 1947,
+   "genre": "memoir"
   },
   {
-   "id": "Q208460"
+   "id": "Q208460",
+   "genre": "sci-fi"
   },
   {
    "id": "ark:old-man-sea",
@@ -4668,7 +5047,8 @@
     "en": "Ernest Hemingway",
     "uk": "Ернест Гемінгвей"
    },
-   "year": 1952
+   "year": 1952,
+   "genre": "literary"
   },
   {
    "id": "Q202009",
@@ -4682,7 +5062,8 @@
     "ru": "Рэй Брэдбери",
     "uk": "Рей Бредбері"
    },
-   "year": 1953
+   "year": 1953,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:pedro-paramo",
@@ -4694,7 +5075,8 @@
     "en": "Juan Rulfo",
     "uk": "Хуан Рульфо"
    },
-   "year": 1955
+   "year": 1955,
+   "genre": "fantasy"
   },
   {
    "id": "ark:palace-walk",
@@ -4706,7 +5088,8 @@
     "en": "Naguib Mahfouz",
     "uk": "Нагіб Махфуз"
    },
-   "year": 1956
+   "year": 1956,
+   "genre": "historical"
   },
   {
    "id": "ark:things-fall-apart",
@@ -4720,7 +5103,8 @@
     "ru": "Чинуа Ачебе",
     "uk": "Чинуа Ачебе"
    },
-   "year": 1958
+   "year": 1958,
+   "genre": "historical"
   },
   {
    "id": "Q212340",
@@ -4734,7 +5118,8 @@
     "ru": "Харпер Ли",
     "uk": "Гарпер Лі"
    },
-   "year": 1960
+   "year": 1960,
+   "genre": "literary"
   },
   {
    "id": "ark:solaris",
@@ -4746,7 +5131,8 @@
     "en": "Stanisław Lem",
     "uk": "Станіслав Лем"
    },
-   "year": 1961
+   "year": 1961,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:dune",
@@ -4758,7 +5144,8 @@
     "en": "Frank Herbert",
     "uk": "Френк Герберт"
    },
-   "year": 1965
+   "year": 1965,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:season-of-migration",
@@ -4770,10 +5157,12 @@
     "en": "Tayeb Salih",
     "uk": "Таєб Саліх"
    },
-   "year": 1966
+   "year": 1966,
+   "genre": "literary"
   },
   {
-   "id": "Q178869"
+   "id": "Q178869",
+   "genre": "fantasy"
   },
   {
    "id": "ark:marusia-churai",
@@ -4785,7 +5174,8 @@
     "en": "Lina Kostenko",
     "uk": "Ліна Костенко"
    },
-   "year": 1979
+   "year": 1979,
+   "genre": "poetry"
   },
   {
    "id": "Q172850",
@@ -4799,7 +5189,8 @@
     "ru": "Умберто Эко",
     "uk": "Умберто Еко"
    },
-   "year": 1980
+   "year": 1980,
+   "genre": "crime"
   },
   {
    "id": "ark:midnights-children",
@@ -4811,7 +5202,8 @@
     "en": "Salman Rushdie",
     "uk": "Салман Рушді"
    },
-   "year": 1981
+   "year": 1981,
+   "genre": "fantasy"
   },
   {
    "id": "ark:beloved",
@@ -4825,7 +5217,8 @@
     "ru": "Тони Моррисон",
     "uk": "Тоні Моррісон"
    },
-   "year": 1987
+   "year": 1987,
+   "genre": "fantasy"
   },
   {
    "id": "ark:norwegian-wood",
@@ -4839,7 +5232,8 @@
     "ru": "Харуки Мураками",
     "uk": "Харукі Муракамі"
    },
-   "year": 1987
+   "year": 1987,
+   "genre": "romance"
   },
   {
    "id": "Q43361",
@@ -4853,7 +5247,8 @@
     "ru": "Джоан Роулинг",
     "uk": "Джоан Ролінг"
    },
-   "year": 1997
+   "year": 1997,
+   "genre": "children"
   },
   {
    "id": "ark:god-of-small-things",
@@ -4865,7 +5260,8 @@
     "en": "Arundhati Roy",
     "uk": "Арундаті Рой"
    },
-   "year": 1997
+   "year": 1997,
+   "genre": "literary"
   },
   {
    "id": "ark:never-let-me-go",
@@ -4879,7 +5275,8 @@
     "ru": "Кадзуо Исигуро",
     "uk": "Кадзуо Ісіґуро"
    },
-   "year": 2005
+   "year": 2005,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:the-road",
@@ -4893,7 +5290,8 @@
     "ru": "Кормак Маккарти",
     "uk": "Кормак Маккарті"
    },
-   "year": 2006
+   "year": 2006,
+   "genre": "sci-fi"
   },
   {
    "id": "ark:half-yellow-sun",
@@ -4905,7 +5303,8 @@
     "en": "Chimamanda Ngozi Adichie",
     "uk": "Чімаманда Нґозі Адічі"
    },
-   "year": 2006
+   "year": 2006,
+   "genre": "historical"
   },
   {
    "id": "ark:sapiens",
@@ -4919,7 +5318,8 @@
     "ru": "Юваль Ной Харари",
     "uk": "Юваль Ной Харарі"
    },
-   "year": 2011
+   "year": 2011,
+   "genre": "nonfiction"
   }
  ]
 }

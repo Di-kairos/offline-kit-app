@@ -15,7 +15,7 @@
   произведения» (P361) — не кандидат; без автора — не кандидат;
 - классика: популярные композиторы Open Opus, все их популярные произведения (сначала «recommended»);
 - названия: en, ru, uk; нет перевода — en; нет en — mul. Классика: ru/uk — в lists_pick.json вручную.
-Окончательный состав (TOP_N на список) утверждается вручную в tools/lists_pick.json.
+Окончательный состав и жанр каждой позиции утверждаются вручную в tools/lists_pick.json; жанры и квота — catalog/lists/genres.json.
 """
 import argparse
 import glob
@@ -35,7 +35,6 @@ CANDIDATES = 400
 BATCH = 50
 PAUSE_SEC = 5
 DRAFT_N = 100
-TOP_N = 100   # D-013
 MAX_PER_CREATOR = 2
 MAX_PER_SERIES = 1
 LANGS = ("en", "ru", "uk")
@@ -46,6 +45,7 @@ SNAP_DIR = os.path.join(ROOT, "tools", "snapshots")
 DRAFT_DIR = os.path.join(ROOT, "tools", "drafts")
 PICK_FILE = os.path.join(ROOT, "tools", "lists_pick.json")
 OUT_DIR = os.path.join(ROOT, "catalog", "lists")
+GENRES_FILE = os.path.join(OUT_DIR, "genres.json")   # D-018/D-019: жанры раздела и квота на жанр, правится вручную
 
 PREFIXES = (
     "PREFIX wdt: <http://www.wikidata.org/prop/direct/>\n"
@@ -310,6 +310,21 @@ def write_json(path, data):
         f.write(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
 
+def check_genres(name, rows):
+    """Каждая позиция — ровно в одном известном жанре раздела; в жанре не больше квоты (D-018)."""
+    with open(GENRES_FILE, encoding="utf-8") as f:
+        section = json.load(f)[name]
+    known = {g["id"] for g in section["genres"]}
+    counts = {}
+    for r in rows:
+        if r["genre"] not in known:
+            sys.exit(f"{name}: {r['id']} — неизвестный жанр {r['genre']!r}")
+        counts[r["genre"]] = counts.get(r["genre"], 0) + 1
+    over = {g: n for g, n in counts.items() if n > section["quota"]}
+    if over:
+        sys.exit(f"{name}: жанры сверх квоты {section['quota']}: {over}")
+
+
 def build(name):
     rows = draft_classical() if name == "classical" else draft_wikidata(name)
     for r in rows:
@@ -338,9 +353,9 @@ def build(name):
                 r[key].setdefault("ru", r[key]["en"])
         if "year" in p:
             r["year"] = p["year"]
-        out.append({k: r[k] for k in ("id", "title", "creator", "year")})
-    if len(out) != TOP_N:
-        sys.exit(f"{name}: в lists_pick.json {len(out)} позиций, нужно {TOP_N}")
+        r["genre"] = p.get("genre")
+        out.append({k: r[k] for k in ("id", "title", "creator", "year", "genre")})
+    check_genres(name, out)
     write_json(os.path.join(OUT_DIR, f"{name}.json"), out)
     print(f"built {name}: {len(out)} rows")
 

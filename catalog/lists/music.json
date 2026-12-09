@@ -5,6 +5,7 @@
    "ru": "Песни аборигенов Арнемленда, Австралия",
    "uk": "Пісні аборигенів Арнемленду, Австралія"
   },
+  "genre": "traditional",
   "id": "ark:morning-star",
   "title": {
    "en": "Morning Star and Devil Bird",
@@ -19,6 +20,7 @@
    "ru": "Традиция навахо",
    "uk": "Традиція навахо"
   },
+  "genre": "traditional",
   "id": "ark:navajo-night-chant",
   "title": {
    "en": "Night Chant",
@@ -33,6 +35,7 @@
    "ru": "Японская флейта сякухати, Горо Ямагути",
    "uk": "Японська флейта сякухаті, Ґоро Ямаґуті"
   },
+  "genre": "traditional",
   "id": "ark:tsuru-no-sugomori",
   "title": {
    "en": "Tsuru no Sugomori (Cranes in Their Nest)",
@@ -47,6 +50,7 @@
    "ru": "Китайский цинь, Гуань Пинху",
    "uk": "Китайський цінь, Ґуань Пінху"
   },
+  "genre": "traditional",
   "id": "ark:liu-shui",
   "title": {
    "en": "Flowing Streams (Liu Shui)",
@@ -61,6 +65,7 @@
    "ru": "Яванский придворный гамелан",
    "uk": "Яванський придворний гамелан"
   },
+  "genre": "traditional",
   "id": "ark:puspawarna",
   "title": {
    "en": "Puspawarna (Kinds of Flowers)",
@@ -75,6 +80,7 @@
    "ru": "Грузинское многоголосие",
    "uk": "Грузинське багатоголосся"
   },
+  "genre": "traditional",
   "id": "ark:chakrulo",
   "title": {
    "en": "Chakrulo",
@@ -89,6 +95,7 @@
    "ru": "Азербайджанская традиция, Камиль Джалилов",
    "uk": "Азербайджанська традиція, Каміль Джалілов"
   },
+  "genre": "traditional",
   "id": "ark:mugham",
   "title": {
    "en": "Mugham",
@@ -103,6 +110,7 @@
    "ru": "Лоренсо Барселата и «Мариачи Мехико»",
    "uk": "Лоренсо Барселата і «Маріачі Мехіко»"
   },
+  "genre": "latin",
   "id": "ark:el-cascabel",
   "title": {
    "en": "El Cascabel",
@@ -117,6 +125,7 @@
    "ru": "Валя Балканска, Болгария",
    "uk": "Валя Балканська, Болгарія"
   },
+  "genre": "traditional",
   "id": "ark:izlel-delyo",
   "title": {
    "en": "Izlel e Delyo Haydutin",
@@ -131,6 +140,7 @@
    "ru": "Украинские кобзари",
    "uk": "Українські кобзарі"
   },
+  "genre": "traditional",
   "id": "ark:duma-marusia",
   "title": {
    "en": "Duma about Marusia Bohuslavka",
@@ -145,6 +155,7 @@
    "ru": "Mbuti people, Congo",
    "uk": "Народ мбуті, Конго"
   },
+  "genre": "traditional",
   "id": "ark:mbuti-initiation",
   "title": {
    "en": "Initiation song",
@@ -159,6 +170,7 @@
    "ru": "Māori, Te Rauparaha",
    "uk": "Маорі, Те Раупараха"
   },
+  "genre": "traditional",
   "id": "ark:ka-mate",
   "title": {
    "en": "Ka Mate (haka)",
@@ -173,6 +185,7 @@
    "ru": "Tuvan tradition",
    "uk": "Тувинська традиція"
   },
+  "genre": "traditional",
   "id": "ark:khoomei",
   "title": {
    "en": "Khoomei (throat singing)",
@@ -187,6 +200,7 @@
    "ru": "Korean tradition",
    "uk": "Корейська традиція"
   },
+  "genre": "traditional",
   "id": "ark:chunhyangga",
   "title": {
    "en": "Chunhyangga (pansori)",
@@ -201,6 +215,7 @@
    "ru": "English folk song",
    "uk": "Англійська народна пісня"
   },
+  "genre": "traditional",
   "id": "ark:greensleeves",
   "title": {
    "en": "Greensleeves",
@@ -215,6 +230,7 @@
    "ru": "Eduardo di Capua",
    "uk": "Едуардо ді Капуа"
   },
+  "genre": "pop",
   "id": "ark:o-sole-mio",
   "title": {
    "en": "'O sole mio",
@@ -229,6 +245,7 @@
    "ru": "Scott Joplin",
    "uk": "Скотт Джоплін"
   },
+  "genre": "jazz",
   "id": "ark:maple-leaf-rag",
   "title": {
    "en": "Maple Leaf Rag",
@@ -243,6 +260,7 @@
    "ru": "Даниэль Аломия Роблес, Перу",
    "uk": "Даніель Аломія Роблес, Перу"
   },
+  "genre": "stage-screen",
   "id": "ark:el-condor-pasa",
   "title": {
    "en": "El Cóndor Pasa",
@@ -257,6 +275,7 @@
    "ru": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
    "uk": "Степан Чарнецький, Українські січові стрільці"
   },
+  "genre": "singer-songwriter",
   "id": "ark:chervona-kalyna",
   "title": {
    "en": "Oi u luzi chervona kalyna",
@@ -271,6 +290,7 @@
    "ru": "Bessie Smith",
    "uk": "Бессі Сміт"
   },
+  "genre": "blues",
   "id": "ark:st-louis-blues",
   "title": {
    "en": "St. Louis Blues",
@@ -285,6 +305,7 @@
    "ru": "Блайнд Вилли Джонсон",
    "uk": "Блайнд Віллі Джонсон"
   },
+  "genre": "blues",
   "id": "ark:dark-was-the-night",
   "title": {
    "en": "Dark Was the Night, Cold Was the Ground",
@@ -299,6 +320,7 @@
    "ru": "Луи Армстронг",
    "uk": "Луї Армстронг"
   },
+  "genre": "jazz",
   "id": "ark:west-end-blues",
   "title": {
    "en": "West End Blues",
@@ -313,6 +335,7 @@
    "ru": "Pixinguinha",
    "uk": "Пішингінья"
   },
+  "genre": "latin",
   "id": "ark:carinhoso",
   "title": {
    "en": "Carinhoso",
@@ -327,6 +350,7 @@
    "ru": "Carlos Gardel",
    "uk": "Карлос Гардель"
   },
+  "genre": "latin",
   "id": "ark:por-una-cabeza",
   "title": {
    "en": "Por una cabeza",
@@ -341,6 +365,7 @@
    "ru": "Robert Johnson",
    "uk": "Роберт Джонсон"
   },
+  "genre": "blues",
   "id": "ark:cross-road-blues",
   "title": {
    "en": "Cross Road Blues",
@@ -355,6 +380,7 @@
    "ru": "Django Reinhardt, Stéphane Grappelli",
    "uk": "Джанго Рейнгардт, Стефан Граппеллі"
   },
+  "genre": "jazz",
   "id": "ark:minor-swing",
   "title": {
    "en": "Minor Swing",
@@ -369,6 +395,7 @@
    "ru": "Билли Холидей",
    "uk": "Біллі Голідей"
   },
+  "genre": "jazz",
   "id": "ark:strange-fruit",
   "title": {
    "en": "Strange Fruit",
@@ -383,6 +410,7 @@
    "ru": "Оркестр Дюка Эллингтона",
    "uk": "Оркестр Дюка Еллінгтона"
   },
+  "genre": "jazz",
   "id": "ark:take-the-a-train",
   "title": {
    "en": "Take the “A” Train",
@@ -397,6 +425,7 @@
    "ru": "Charlie Parker",
    "uk": "Чарлі Паркер"
   },
+  "genre": "jazz",
   "id": "ark:ko-ko",
   "title": {
    "en": "Ko-Ko",
@@ -411,6 +440,7 @@
    "ru": "Эдит Пиаф",
    "uk": "Едіт Піаф"
   },
+  "genre": "singer-songwriter",
   "id": "ark:la-vie-en-rose",
   "title": {
    "en": "La Vie en rose",
@@ -425,6 +455,7 @@
    "ru": "Mahalia Jackson",
    "uk": "Махалія Джексон"
   },
+  "genre": "soul-funk-rnb",
   "id": "ark:move-on-up",
   "title": {
    "en": "Move On Up a Little Higher",
@@ -439,6 +470,7 @@
    "ru": "Woody Guthrie",
    "uk": "Вуді Гатрі"
   },
+  "genre": "singer-songwriter",
   "id": "ark:this-land",
   "title": {
    "en": "This Land Is Your Land",
@@ -453,6 +485,7 @@
    "ru": "Амалия Родригеш",
    "uk": "Амалія Родріґеш"
   },
+  "genre": "traditional",
   "id": "ark:barco-negro",
   "title": {
    "en": "Barco Negro",
@@ -467,6 +500,7 @@
    "ru": "Рави Шанкар",
    "uk": "Раві Шанкар"
   },
+  "genre": "traditional",
   "id": "ark:three-ragas",
   "title": {
    "en": "Three Ragas",
@@ -481,6 +515,7 @@
    "ru": "Элвис Пресли",
    "uk": "Елвіс Преслі"
   },
+  "genre": "rock",
   "id": "ark:heartbreak-hotel",
   "title": {
    "en": "Heartbreak Hotel",
@@ -495,6 +530,7 @@
    "ru": "Harry Belafonte",
    "uk": "Гаррі Белафонте"
   },
+  "genre": "reggae-caribbean",
   "id": "ark:calypso",
   "title": {
    "en": "Calypso",
@@ -509,6 +545,7 @@
    "ru": "Ella Fitzgerald",
    "uk": "Елла Фіцджеральд"
   },
+  "genre": "jazz",
   "id": "ark:cole-porter-songbook",
   "title": {
    "en": "Ella Fitzgerald Sings the Cole Porter Song Book",
@@ -523,6 +560,7 @@
    "ru": "Чак Берри",
    "uk": "Чак Беррі"
   },
+  "genre": "rock",
   "id": "ark:johnny-b-goode",
   "title": {
    "en": "Johnny B. Goode",
@@ -537,6 +575,7 @@
    "ru": "Domenico Modugno",
    "uk": "Доменіко Модуньо"
   },
+  "genre": "pop",
   "id": "ark:volare",
   "title": {
    "en": "Nel blu, dipinto di blu (Volare)",
@@ -551,6 +590,7 @@
    "ru": "Майлз Дэвис",
    "uk": "Майлз Девіс"
   },
+  "genre": "jazz",
   "id": "Q283221",
   "title": {
    "en": "Kind of Blue",
@@ -565,6 +605,7 @@
    "ru": "Астор Пьяццолла",
    "uk": "Астор П'яццолла"
   },
+  "genre": "latin",
   "id": "ark:adios-nonino",
   "title": {
    "en": "Adiós Nonino",
@@ -579,6 +620,7 @@
    "ru": "Jacques Brel",
    "uk": "Жак Брель"
   },
+  "genre": "singer-songwriter",
   "id": "ark:ne-me-quitte-pas",
   "title": {
    "en": "Ne me quitte pas",
@@ -593,6 +635,7 @@
    "ru": "Ray Charles",
    "uk": "Рей Чарльз"
   },
+  "genre": "soul-funk-rnb",
   "id": "ark:whatd-i-say",
   "title": {
    "en": "What'd I Say",
@@ -607,6 +650,7 @@
    "ru": "Juan Madera, Wilson Choperena, Colombia",
    "uk": "Хуан Мадера, Вільсон Чоперена, Колумбія"
   },
+  "genre": "latin",
   "id": "ark:pollera-colora",
   "title": {
    "en": "La pollera colorá",
@@ -621,6 +665,7 @@
    "ru": "Kyu Sakamoto",
    "uk": "Кю Сакамото"
   },
+  "genre": "pop",
   "id": "ark:sukiyaki",
   "title": {
    "en": "Ue o Muite Arukō (Sukiyaki)",
@@ -635,6 +680,7 @@
    "ru": "James Brown",
    "uk": "Джеймс Браун"
   },
+  "genre": "soul-funk-rnb",
   "id": "ark:live-at-the-apollo",
   "title": {
    "en": "Live at the Apollo",
@@ -649,6 +695,7 @@
    "ru": "Умм Кульсум",
    "uk": "Умм Кульсум"
   },
+  "genre": "traditional",
   "id": "ark:enta-omri",
   "title": {
    "en": "Enta Omri (You Are My Life)",
@@ -663,6 +710,7 @@
    "ru": "Стэн Гетц, Жуан Жилберту",
    "uk": "Стен Ґетц, Жуан Жілберту"
   },
+  "genre": "jazz",
   "id": "ark:getz-gilberto",
   "title": {
    "en": "Getz/Gilberto",
@@ -677,6 +725,7 @@
    "ru": "Lata Mangeshkar",
    "uk": "Лата Мангешкар"
   },
+  "genre": "stage-screen",
   "id": "ark:lag-jaa-gale",
   "title": {
    "en": "Lag Jaa Gale",
@@ -691,6 +740,7 @@
    "ru": "Mikis Theodorakis",
    "uk": "Мікіс Теодоракіс"
   },
+  "genre": "stage-screen",
   "id": "ark:zorbas-dance",
   "title": {
    "en": "Zorba's Dance (Syrtaki)",
@@ -705,6 +755,7 @@
    "ru": "Джон Колтрейн",
    "uk": "Джон Колтрейн"
   },
+  "genre": "jazz",
   "id": "ark:a-love-supreme",
   "title": {
    "en": "A Love Supreme",
@@ -719,6 +770,7 @@
    "ru": "Боб Дилан",
    "uk": "Боб Ділан"
   },
+  "genre": "rock",
   "id": "Q217211",
   "title": {
    "en": "Highway 61 Revisited",
@@ -733,6 +785,7 @@
    "ru": "The Beach Boys",
    "uk": "The Beach Boys"
   },
+  "genre": "pop",
   "id": "ark:pet-sounds",
   "title": {
    "en": "Pet Sounds",
@@ -747,6 +800,7 @@
    "ru": "The Beatles",
    "uk": "The Beatles"
   },
+  "genre": "rock",
   "id": "Q169226",
   "title": {
    "en": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -761,6 +815,7 @@
    "ru": "The Jimi Hendrix Experience",
    "uk": "The Jimi Hendrix Experience"
   },
+  "genre": "rock",
   "id": "Q640397",
   "title": {
    "en": "Are You Experienced",
@@ -775,6 +830,7 @@
    "ru": "Арета Франклин",
    "uk": "Арета Франклін"
   },
+  "genre": "soul-funk-rnb",
   "id": "ark:respect",
   "title": {
    "en": "Respect",
@@ -789,6 +845,7 @@
    "ru": "Miriam Makeba",
    "uk": "Міріам Макеба"
   },
+  "genre": "african-popular",
   "id": "ark:pata-pata",
   "title": {
    "en": "Pata Pata",
@@ -803,6 +860,7 @@
    "ru": "Fairuz",
    "uk": "Файруз"
   },
+  "genre": "pop",
   "id": "ark:zahrat-al-madaen",
   "title": {
    "en": "Zahrat al-Mada'en (Flower of Cities)",
@@ -817,6 +875,7 @@
    "ru": "Johnny Cash",
    "uk": "Джонні Кеш"
   },
+  "genre": "country",
   "id": "ark:folsom-prison",
   "title": {
    "en": "At Folsom Prison",
@@ -831,6 +890,7 @@
    "ru": "The Rolling Stones",
    "uk": "The Rolling Stones"
   },
+  "genre": "rock",
   "id": "ark:let-it-bleed",
   "title": {
    "en": "Let It Bleed",
@@ -845,6 +905,7 @@
    "ru": "Mulatu Astatke",
    "uk": "Мулату Астатке"
   },
+  "genre": "jazz",
   "id": "ark:yekermo-sew",
   "title": {
    "en": "Yèkèrmo Sèw",
@@ -859,6 +920,7 @@
    "ru": "Simon & Garfunkel",
    "uk": "Simon & Garfunkel"
   },
+  "genre": "rock",
   "id": "ark:bridge-troubled-water",
   "title": {
    "en": "Bridge over Troubled Water",
@@ -873,6 +935,7 @@
    "ru": "Volodymyr Ivasyuk",
    "uk": "Володимир Івасюк"
   },
+  "genre": "pop",
   "id": "ark:chervona-ruta",
   "title": {
    "en": "Chervona Ruta",
@@ -887,6 +950,7 @@
    "ru": "Марвин Гэй",
    "uk": "Марвін Гей"
   },
+  "genre": "soul-funk-rnb",
   "id": "Q901648",
   "title": {
    "en": "What's Going On",
@@ -901,6 +965,7 @@
    "ru": "Мерседес Соса",
    "uk": "Мерседес Соса"
   },
+  "genre": "singer-songwriter",
   "id": "ark:gracias-a-la-vida",
   "title": {
    "en": "Gracias a la vida",
@@ -915,6 +980,7 @@
    "ru": "Led Zeppelin",
    "uk": "Led Zeppelin"
   },
+  "genre": "rock",
   "id": "Q201940",
   "title": {
    "en": "Led Zeppelin IV",
@@ -929,6 +995,7 @@
    "ru": "David Bowie",
    "uk": "Девід Бові"
   },
+  "genre": "rock",
   "id": "ark:ziggy-stardust",
   "title": {
    "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
@@ -943,6 +1010,7 @@
    "ru": "Pink Floyd",
    "uk": "Pink Floyd"
   },
+  "genre": "rock",
   "id": "Q150901",
   "title": {
    "en": "The Dark Side of the Moon",
@@ -957,6 +1025,7 @@
    "ru": "Пако де Лусия",
    "uk": "Пако де Лусія"
   },
+  "genre": "traditional",
   "id": "ark:entre-dos-aguas",
   "title": {
    "en": "Entre dos aguas",
@@ -971,6 +1040,7 @@
    "ru": "Elis Regina, Tom Jobim",
    "uk": "Еліс Режина, Том Жобін"
   },
+  "genre": "latin",
   "id": "ark:elis-tom",
   "title": {
    "en": "Elis & Tom",
@@ -985,6 +1055,7 @@
    "ru": "Celia Cruz & Johnny Pacheco",
    "uk": "Селія Крус і Джонні Пачеко"
   },
+  "genre": "latin",
   "id": "ark:quimbara",
   "title": {
    "en": "Quimbara",
@@ -999,6 +1070,7 @@
    "ru": "Queen",
    "uk": "Queen"
   },
+  "genre": "rock",
   "id": "Q193477",
   "title": {
    "en": "A Night at the Opera",
@@ -1013,6 +1085,7 @@
    "ru": "Фела Кути и Africa 70",
    "uk": "Фела Куті і Africa 70"
   },
+  "genre": "african-popular",
   "id": "ark:zombie",
   "title": {
    "en": "Zombie",
@@ -1027,6 +1100,7 @@
    "ru": "ABBA",
    "uk": "ABBA"
   },
+  "genre": "pop",
   "id": "ark:arrival-abba",
   "title": {
    "en": "Arrival",
@@ -1041,6 +1115,7 @@
    "ru": "Stevie Wonder",
    "uk": "Стіві Вандер"
   },
+  "genre": "soul-funk-rnb",
   "id": "ark:songs-key-of-life",
   "title": {
    "en": "Songs in the Key of Life",
@@ -1055,6 +1130,7 @@
    "ru": "Kraftwerk",
    "uk": "Kraftwerk"
   },
+  "genre": "electronic",
   "id": "ark:trans-europe-express",
   "title": {
    "en": "Trans-Europe Express",
@@ -1069,6 +1145,7 @@
    "ru": "Боб Марли и The Wailers",
    "uk": "Боб Марлі і The Wailers"
   },
+  "genre": "reggae-caribbean",
   "id": "ark:exodus",
   "title": {
    "en": "Exodus",
@@ -1083,6 +1160,7 @@
    "ru": "Fleetwood Mac",
    "uk": "Fleetwood Mac"
   },
+  "genre": "rock",
   "id": "ark:rumours",
   "title": {
    "en": "Rumours",
@@ -1097,6 +1175,7 @@
    "ru": "Teresa Teng",
    "uk": "Тереза Тенг"
   },
+  "genre": "pop",
   "id": "ark:moon-represents",
   "title": {
    "en": "The Moon Represents My Heart",
@@ -1111,6 +1190,7 @@
    "ru": "Brian Eno",
    "uk": "Браян Іно"
   },
+  "genre": "electronic",
   "id": "ark:music-for-airports",
   "title": {
    "en": "Music for Airports",
@@ -1125,6 +1205,7 @@
    "ru": "The Clash",
    "uk": "The Clash"
   },
+  "genre": "rock",
   "id": "ark:london-calling",
   "title": {
    "en": "London Calling",
@@ -1139,6 +1220,7 @@
    "ru": "Camarón de la Isla",
    "uk": "Камарон де ла Ісла"
   },
+  "genre": "traditional",
   "id": "ark:leyenda-del-tiempo",
   "title": {
    "en": "La leyenda del tiempo",
@@ -1153,6 +1235,7 @@
    "ru": "Grandmaster Flash and the Furious Five",
    "uk": "Grandmaster Flash and the Furious Five"
   },
+  "genre": "hip-hop",
   "id": "ark:the-message",
   "title": {
    "en": "The Message",
@@ -1167,6 +1250,7 @@
    "ru": "Майкл Джексон",
    "uk": "Майкл Джексон"
   },
+  "genre": "pop",
   "id": "Q44320",
   "title": {
    "en": "Thriller",
@@ -1181,6 +1265,7 @@
    "ru": "Prince and the Revolution",
    "uk": "Прінс і The Revolution"
   },
+  "genre": "stage-screen",
   "id": "ark:purple-rain",
   "title": {
    "en": "Purple Rain",
@@ -1195,6 +1280,7 @@
    "ru": "Franco & TPOK Jazz",
    "uk": "Франко і TPOK Jazz"
   },
+  "genre": "african-popular",
   "id": "ark:mario-franco",
   "title": {
    "en": "Mario",
@@ -1209,6 +1295,7 @@
    "ru": "U2",
    "uk": "U2"
   },
+  "genre": "rock",
   "id": "ark:joshua-tree",
   "title": {
    "en": "The Joshua Tree",
@@ -1223,6 +1310,7 @@
    "ru": "Toumani Diabaté",
    "uk": "Тумані Діабате"
   },
+  "genre": "traditional",
   "id": "ark:kaira",
   "title": {
    "en": "Kaira",
@@ -1237,6 +1325,7 @@
    "ru": "Нусрат Фатех Али Хан",
    "uk": "Нусрат Фатех Алі Хан"
   },
+  "genre": "traditional",
   "id": "ark:mustt-mustt",
   "title": {
    "en": "Mustt Mustt",
@@ -1251,6 +1340,7 @@
    "ru": "Nirvana",
    "uk": "Nirvana"
   },
+  "genre": "rock",
   "id": "Q17444",
   "title": {
    "en": "Nevermind",
@@ -1265,6 +1355,7 @@
    "ru": "Khaled",
    "uk": "Халед"
   },
+  "genre": "african-popular",
   "id": "ark:didi",
   "title": {
    "en": "Didi",
@@ -1279,6 +1370,7 @@
    "ru": "Cesária Évora",
    "uk": "Сезарія Евора"
   },
+  "genre": "traditional",
   "id": "ark:sodade",
   "title": {
    "en": "Sodade",
@@ -1293,6 +1385,7 @@
    "ru": "Али Фарка Туре и Рай Кудер",
    "uk": "Алі Фарка Туре і Рай Кудер"
   },
+  "genre": "blues",
   "id": "ark:talking-timbuktu",
   "title": {
    "en": "Talking Timbuktu",
@@ -1307,6 +1400,7 @@
    "ru": "Radiohead",
    "uk": "Radiohead"
   },
+  "genre": "rock",
   "id": "Q202996",
   "title": {
    "en": "OK Computer",
@@ -1321,6 +1415,7 @@
    "ru": "Buena Vista Social Club",
    "uk": "Buena Vista Social Club"
   },
+  "genre": "latin",
   "id": "ark:buena-vista",
   "title": {
    "en": "Buena Vista Social Club",
@@ -1335,6 +1430,7 @@
    "ru": "Lauryn Hill",
    "uk": "Лорін Гілл"
   },
+  "genre": "hip-hop",
   "id": "ark:miseducation",
   "title": {
    "en": "The Miseducation of Lauryn Hill",
@@ -1349,6 +1445,7 @@
    "ru": "Daft Punk",
    "uk": "Daft Punk"
   },
+  "genre": "electronic",
   "id": "ark:discovery",
   "title": {
    "en": "Discovery",
@@ -1363,6 +1460,7 @@
    "ru": "Адель",
    "uk": "Адель"
   },
+  "genre": "pop",
   "id": "Q155169",
   "title": {
    "en": "21",
@@ -1377,6 +1475,7 @@
    "ru": "Кендрик Ламар",
    "uk": "Кендрік Ламар"
   },
+  "genre": "hip-hop",
   "id": "ark:to-pimp-a-butterfly",
   "title": {
    "en": "To Pimp a Butterfly",
@@ -1391,6 +1490,7 @@
    "ru": "Бейонсе",
    "uk": "Бейонсе"
   },
+  "genre": "soul-funk-rnb",
   "id": "ark:lemonade",
   "title": {
    "en": "Lemonade",

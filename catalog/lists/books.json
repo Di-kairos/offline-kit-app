@@ -5,6 +5,7 @@
    "ru": "Древняя Месопотамия",
    "uk": "Стародавня Месопотамія"
   },
+  "genre": "epic",
   "id": "ark:gilgamesh",
   "title": {
    "en": "Epic of Gilgamesh",
@@ -19,6 +20,7 @@
    "ru": "Гомер",
    "uk": "Гомер"
   },
+  "genre": "epic",
   "id": "ark:odyssey",
   "title": {
    "en": "Odyssey",
@@ -33,6 +35,7 @@
    "ru": "Sappho",
    "uk": "Сапфо"
   },
+  "genre": "poetry",
   "id": "ark:sappho",
   "title": {
    "en": "Poems",
@@ -47,6 +50,7 @@
    "ru": "Эзоп",
    "uk": "Езоп"
   },
+  "genre": "satire",
   "id": "ark:aesop",
   "title": {
    "en": "Aesop's Fables",
@@ -61,6 +65,7 @@
    "ru": "Конфуций",
    "uk": "Конфуцій"
   },
+  "genre": "philosophy",
   "id": "ark:analects",
   "title": {
    "en": "The Analects",
@@ -75,6 +80,7 @@
    "ru": "Софокл",
    "uk": "Софокл"
   },
+  "genre": "drama",
   "id": "ark:oedipus",
   "title": {
    "en": "Oedipus Rex",
@@ -89,6 +95,7 @@
    "ru": "Лао-цзы",
    "uk": "Лао-цзи"
   },
+  "genre": "philosophy",
   "id": "ark:tao-te-ching",
   "title": {
    "en": "Tao Te Ching",
@@ -103,6 +110,7 @@
    "ru": "Платон",
    "uk": "Платон"
   },
+  "genre": "philosophy",
   "id": "ark:republic",
   "title": {
    "en": "The Republic",
@@ -117,6 +125,7 @@
    "ru": "Valmiki",
    "uk": "Вальмікі"
   },
+  "genre": "epic",
   "id": "ark:ramayana",
   "title": {
    "en": "Ramayana",
@@ -131,6 +140,7 @@
    "ru": "Вьяса (предание)",
    "uk": "В'яса (переказ)"
   },
+  "genre": "epic",
   "id": "ark:mahabharata",
   "title": {
    "en": "Mahabharata",
@@ -145,6 +155,7 @@
    "ru": "Вергилий",
    "uk": "Вергілій"
   },
+  "genre": "epic",
   "id": "Q60220",
   "title": {
    "en": "Aeneid",
@@ -159,6 +170,7 @@
    "ru": "Ovid",
    "uk": "Овідій"
   },
+  "genre": "epic",
   "id": "ark:metamorphoses",
   "title": {
    "en": "Metamorphoses",
@@ -173,6 +185,7 @@
    "ru": "Li Bai",
    "uk": "Лі Бо"
   },
+  "genre": "poetry",
   "id": "ark:li-bai",
   "title": {
    "en": "Poems",
@@ -187,6 +200,7 @@
    "ru": "Арабские народные сказки",
    "uk": "Арабські народні казки"
   },
+  "genre": "epic",
   "id": "ark:1001-nights",
   "title": {
    "en": "One Thousand and One Nights",
@@ -201,6 +215,7 @@
    "ru": "Anglo-Saxon epic",
    "uk": "Англосаксонський епос"
   },
+  "genre": "epic",
   "id": "ark:beowulf",
   "title": {
    "en": "Beowulf",
@@ -215,6 +230,7 @@
    "ru": "Мурасаки Сикибу",
    "uk": "Мурасакі Сікібу"
   },
+  "genre": "literary",
   "id": "ark:genji",
   "title": {
    "en": "The Tale of Genji",
@@ -229,6 +245,7 @@
    "ru": "Ferdowsi",
    "uk": "Фірдоусі"
   },
+  "genre": "epic",
   "id": "ark:shahnameh",
   "title": {
    "en": "Shahnameh",
@@ -243,6 +260,7 @@
    "ru": "Omar Khayyam",
    "uk": "Омар Хаям"
   },
+  "genre": "poetry",
   "id": "ark:rubaiyat",
   "title": {
    "en": "Rubaiyat",
@@ -257,6 +275,7 @@
    "ru": "Киевская Русь",
    "uk": "Київська Русь"
   },
+  "genre": "epic",
   "id": "Q47504",
   "title": {
    "en": "The Tale of Igor's Campaign",
@@ -271,6 +290,7 @@
    "ru": "Mande oral tradition, Mali",
    "uk": "Усна традиція манде, Малі"
   },
+  "genre": "epic",
   "id": "ark:sundiata",
   "title": {
    "en": "Epic of Sundiata",
@@ -285,6 +305,7 @@
    "ru": "Джалаладдин Руми",
    "uk": "Джалаледдін Румі"
   },
+  "genre": "poetry",
   "id": "ark:masnavi",
   "title": {
    "en": "Masnavi",
@@ -299,6 +320,7 @@
    "ru": "Данте Алигьери",
    "uk": "Данте Аліг'єрі"
   },
+  "genre": "poetry",
   "id": "ark:divine-comedy",
   "title": {
    "en": "The Divine Comedy",
@@ -313,6 +335,7 @@
    "ru": "Giovanni Boccaccio",
    "uk": "Джованні Боккаччо"
   },
+  "genre": "satire",
   "id": "ark:decameron",
   "title": {
    "en": "The Decameron",
@@ -327,6 +350,7 @@
    "ru": "Luo Guanzhong",
    "uk": "Ло Гуаньчжун"
   },
+  "genre": "historical",
   "id": "ark:romance-three-kingdoms",
   "title": {
    "en": "Romance of the Three Kingdoms",
@@ -341,6 +365,7 @@
    "ru": "Geoffrey Chaucer",
    "uk": "Джеффрі Чосер"
   },
+  "genre": "poetry",
   "id": "ark:canterbury-tales",
   "title": {
    "en": "The Canterbury Tales",
@@ -355,6 +380,7 @@
    "ru": "K'iche' Maya",
    "uk": "Майя кіче"
   },
+  "genre": "epic",
   "id": "ark:popol-vuh",
   "title": {
    "en": "Popol Vuh",
@@ -369,6 +395,7 @@
    "ru": "Michel de Montaigne",
    "uk": "Мішель де Монтень"
   },
+  "genre": "philosophy",
   "id": "ark:montaigne-essays",
   "title": {
    "en": "Essays",
@@ -383,6 +410,7 @@
    "ru": "У Чэнъэнь",
    "uk": "У Ченьень"
   },
+  "genre": "fantasy",
   "id": "ark:journey-west",
   "title": {
    "en": "Journey to the West",
@@ -397,6 +425,7 @@
    "ru": "Уильям Шекспир",
    "uk": "Вільям Шекспір"
   },
+  "genre": "drama",
   "id": "Q41567",
   "title": {
    "en": "Hamlet",
@@ -411,6 +440,7 @@
    "ru": "Мигель де Сервантес",
    "uk": "Мігель де Сервантес"
   },
+  "genre": "satire",
   "id": "Q480",
   "title": {
    "en": "Don Quixote",
@@ -425,6 +455,7 @@
    "ru": "John Milton",
    "uk": "Джон Мілтон"
   },
+  "genre": "poetry",
   "id": "ark:paradise-lost",
   "title": {
    "en": "Paradise Lost",
@@ -439,6 +470,7 @@
    "ru": "Matsuo Bashō",
    "uk": "Мацуо Басьо"
   },
+  "genre": "memoir",
   "id": "ark:narrow-road",
   "title": {
    "en": "The Narrow Road to the Deep North",
@@ -453,6 +485,7 @@
    "ru": "Даниэль Дефо",
    "uk": "Данієль Дефо"
   },
+  "genre": "adventure",
   "id": "ark:robinson-crusoe",
   "title": {
    "en": "Robinson Crusoe",
@@ -467,6 +500,7 @@
    "ru": "Джонатан Свифт",
    "uk": "Джонатан Свіфт"
   },
+  "genre": "satire",
   "id": "ark:gulliver",
   "title": {
    "en": "Gulliver's Travels",
@@ -481,6 +515,7 @@
    "ru": "Voltaire",
    "uk": "Вольтер"
   },
+  "genre": "satire",
   "id": "ark:candide",
   "title": {
    "en": "Candide",
@@ -495,6 +530,7 @@
    "ru": "Cao Xueqin",
    "uk": "Цао Сюецінь"
   },
+  "genre": "literary",
   "id": "ark:red-chamber",
   "title": {
    "en": "Dream of the Red Chamber",
@@ -509,6 +545,7 @@
    "ru": "Ivan Kotliarevsky",
    "uk": "Іван Котляревський"
   },
+  "genre": "poetry",
   "id": "ark:eneida",
   "title": {
    "en": "Eneida",
@@ -523,6 +560,7 @@
    "ru": "Иоганн Вольфганг Гёте",
    "uk": "Йоганн Вольфганг Гете"
   },
+  "genre": "drama",
   "id": "ark:faust",
   "title": {
    "en": "Faust",
@@ -537,6 +575,7 @@
    "ru": "Братья Гримм",
    "uk": "Брати Грімм"
   },
+  "genre": "epic",
   "id": "ark:grimm",
   "title": {
    "en": "Grimms' Fairy Tales",
@@ -551,6 +590,7 @@
    "ru": "Джейн Остин",
    "uk": "Джейн Остін"
   },
+  "genre": "romance",
   "id": "Q170583",
   "title": {
    "en": "Pride and Prejudice",
@@ -565,6 +605,7 @@
    "ru": "Mary Shelley",
    "uk": "Мері Шеллі"
   },
+  "genre": "sci-fi",
   "id": "ark:frankenstein",
   "title": {
    "en": "Frankenstein",
@@ -579,6 +620,7 @@
    "ru": "Александр Сергеевич Пушкин",
    "uk": "Пушкін Олександр Сергійович"
   },
+  "genre": "poetry",
   "id": "Q50948",
   "title": {
    "en": "Eugene Onegin",
@@ -593,6 +635,7 @@
    "ru": "Николай Гоголь",
    "uk": "Микола Гоголь"
   },
+  "genre": "fantasy",
   "id": "ark:dikanka",
   "title": {
    "en": "Evenings on a Farm Near Dikanka",
@@ -607,6 +650,7 @@
    "ru": "Ганс Христиан Андерсен",
    "uk": "Ганс Крістіан Андерсен"
   },
+  "genre": "children",
   "id": "ark:andersen",
   "title": {
    "en": "Andersen's Fairy Tales",
@@ -621,6 +665,7 @@
    "ru": "Elias Lönnrot",
    "uk": "Еліас Леннрот"
   },
+  "genre": "epic",
   "id": "ark:kalevala",
   "title": {
    "en": "Kalevala",
@@ -635,6 +680,7 @@
    "ru": "Тарас Шевченко",
    "uk": "Тарас Шевченко"
   },
+  "genre": "poetry",
   "id": "ark:kobzar",
   "title": {
    "en": "Kobzar",
@@ -649,6 +695,7 @@
    "ru": "Чарльз Диккенс",
    "uk": "Чарльз Діккенс"
   },
+  "genre": "satire",
   "id": "Q62879",
   "title": {
    "en": "A Christmas Carol",
@@ -663,6 +710,7 @@
    "ru": "Alexandre Dumas",
    "uk": "Александр Дюма"
   },
+  "genre": "adventure",
   "id": "ark:three-musketeers",
   "title": {
    "en": "The Three Musketeers",
@@ -677,6 +725,7 @@
    "ru": "Charlotte Brontë",
    "uk": "Шарлотта Бронте"
   },
+  "genre": "romance",
   "id": "ark:jane-eyre",
   "title": {
    "en": "Jane Eyre",
@@ -691,6 +740,7 @@
    "ru": "Herman Melville",
    "uk": "Герман Мелвілл"
   },
+  "genre": "literary",
   "id": "ark:moby-dick",
   "title": {
    "en": "Moby-Dick",
@@ -705,6 +755,7 @@
    "ru": "Gustave Flaubert",
    "uk": "Гюстав Флобер"
   },
+  "genre": "literary",
   "id": "ark:madame-bovary",
   "title": {
    "en": "Madame Bovary",
@@ -719,6 +770,7 @@
    "ru": "Charles Darwin",
    "uk": "Чарлз Дарвін"
   },
+  "genre": "nonfiction",
   "id": "ark:origin-of-species",
   "title": {
    "en": "On the Origin of Species",
@@ -733,6 +785,7 @@
    "ru": "Виктор Гюго",
    "uk": "Віктор Гюґо"
   },
+  "genre": "historical",
   "id": "Q180736",
   "title": {
    "en": "Les Misérables",
@@ -747,6 +800,7 @@
    "ru": "Льюис Кэрролл",
    "uk": "Льюїс Керрол"
   },
+  "genre": "children",
   "id": "Q92640",
   "title": {
    "en": "Alice's Adventures in Wonderland",
@@ -761,6 +815,7 @@
    "ru": "Фёдор Михайлович Достоевский",
    "uk": "Достоєвський Федір Михайлович"
   },
+  "genre": "literary",
   "id": "Q165318",
   "title": {
    "en": "Crime and Punishment",
@@ -775,6 +830,7 @@
    "ru": "Лев Николаевич Толстой",
    "uk": "Толстой Лев Миколайович"
   },
+  "genre": "historical",
   "id": "Q161531",
   "title": {
    "en": "War and Peace",
@@ -789,6 +845,7 @@
    "ru": "Жюль Верн",
    "uk": "Жуль Верн"
   },
+  "genre": "sci-fi",
   "id": "Q183565",
   "title": {
    "en": "Twenty Thousand Leagues Under the Sea",
@@ -803,6 +860,7 @@
    "ru": "Robert Louis Stevenson",
    "uk": "Роберт Луїс Стівенсон"
   },
+  "genre": "children",
   "id": "ark:treasure-island",
   "title": {
    "en": "Treasure Island",
@@ -817,6 +875,7 @@
    "ru": "Carlo Collodi",
    "uk": "Карло Коллоді"
   },
+  "genre": "children",
   "id": "ark:pinocchio",
   "title": {
    "en": "The Adventures of Pinocchio",
@@ -831,6 +890,7 @@
    "ru": "Ivan Franko",
    "uk": "Іван Франко"
   },
+  "genre": "historical",
   "id": "ark:zakhar-berkut",
   "title": {
    "en": "Zakhar Berkut",
@@ -845,6 +905,7 @@
    "ru": "Марк Твен",
    "uk": "Марк Твен"
   },
+  "genre": "children",
   "id": "Q215410",
   "title": {
    "en": "Adventures of Huckleberry Finn",
@@ -859,6 +920,7 @@
    "ru": "Rudyard Kipling",
    "uk": "Редьярд Кіплінг"
   },
+  "genre": "children",
   "id": "ark:jungle-book",
   "title": {
    "en": "The Jungle Book",
@@ -873,6 +935,7 @@
    "ru": "Антон Чехов",
    "uk": "Антон Чехов"
   },
+  "genre": "drama",
   "id": "ark:cherry-orchard",
   "title": {
    "en": "The Cherry Orchard",
@@ -887,6 +950,7 @@
    "ru": "Rabindranath Tagore",
    "uk": "Рабіндранат Тагор"
   },
+  "genre": "poetry",
   "id": "ark:gitanjali",
   "title": {
    "en": "Gitanjali",
@@ -901,6 +965,7 @@
    "ru": "Леся Украинка",
    "uk": "Леся Українка"
   },
+  "genre": "drama",
   "id": "ark:forest-song",
   "title": {
    "en": "The Forest Song",
@@ -915,6 +980,7 @@
    "ru": "Marcel Proust",
    "uk": "Марсель Пруст"
   },
+  "genre": "literary",
   "id": "ark:in-search-of-lost-time",
   "title": {
    "en": "In Search of Lost Time",
@@ -929,6 +995,7 @@
    "ru": "Franz Kafka",
    "uk": "Франц Кафка"
   },
+  "genre": "fantasy",
   "id": "ark:metamorphosis",
   "title": {
    "en": "The Metamorphosis",
@@ -943,6 +1010,7 @@
    "ru": "Lu Xun",
    "uk": "Лу Сінь"
   },
+  "genre": "satire",
   "id": "ark:ah-q",
   "title": {
    "en": "The True Story of Ah Q",
@@ -957,6 +1025,7 @@
    "ru": "James Joyce",
    "uk": "Джеймс Джойс"
   },
+  "genre": "literary",
   "id": "ark:ulysses",
   "title": {
    "en": "Ulysses",
@@ -971,6 +1040,7 @@
    "ru": "F. Scott Fitzgerald",
    "uk": "Френсіс Скотт Фіцджеральд"
   },
+  "genre": "literary",
   "id": "ark:great-gatsby",
   "title": {
    "en": "The Great Gatsby",
@@ -985,6 +1055,7 @@
    "ru": "Virginia Woolf",
    "uk": "Вірджинія Вулф"
   },
+  "genre": "literary",
   "id": "ark:mrs-dalloway",
   "title": {
    "en": "Mrs Dalloway",
@@ -999,6 +1070,7 @@
    "ru": "Эрих Мария Ремарк",
    "uk": "Еріх Марія Ремарк"
   },
+  "genre": "literary",
   "id": "Q207332",
   "title": {
    "en": "All Quiet on the Western Front",
@@ -1013,6 +1085,7 @@
    "ru": "Джон Р. Р. Толкин",
    "uk": "Джон Р. Р. Толкін"
   },
+  "genre": "children",
   "id": "Q74287",
   "title": {
    "en": "The Hobbit",
@@ -1027,6 +1100,7 @@
    "ru": "Albert Camus",
    "uk": "Альбер Камю"
   },
+  "genre": "literary",
   "id": "ark:the-stranger",
   "title": {
    "en": "The Stranger",
@@ -1041,6 +1115,7 @@
    "ru": "Антуан де Сент-Экзюпери",
    "uk": "Антуан де Сент-Екзюпері"
   },
+  "genre": "children",
   "id": "Q25338",
   "title": {
    "en": "The Little Prince",
@@ -1055,6 +1130,7 @@
    "ru": "Jorge Luis Borges",
    "uk": "Хорхе Луїс Борхес"
   },
+  "genre": "fantasy",
   "id": "ark:ficciones",
   "title": {
    "en": "Ficciones",
@@ -1069,6 +1145,7 @@
    "ru": "Astrid Lindgren",
    "uk": "Астрід Ліндгрен"
   },
+  "genre": "children",
   "id": "ark:pippi",
   "title": {
    "en": "Pippi Longstocking",
@@ -1083,6 +1160,7 @@
    "ru": "Anne Frank",
    "uk": "Анна Франк"
   },
+  "genre": "memoir",
   "id": "ark:anne-frank",
   "title": {
    "en": "The Diary of a Young Girl",
@@ -1097,6 +1175,7 @@
    "ru": "Джордж Оруэлл",
    "uk": "Джордж Орвелл"
   },
+  "genre": "sci-fi",
   "id": "Q208460",
   "title": {
    "en": "Nineteen Eighty-Four",
@@ -1111,6 +1190,7 @@
    "ru": "Ernest Hemingway",
    "uk": "Ернест Гемінгвей"
   },
+  "genre": "literary",
   "id": "ark:old-man-sea",
   "title": {
    "en": "The Old Man and the Sea",
@@ -1125,6 +1205,7 @@
    "ru": "Рэй Брэдбери",
    "uk": "Рей Бредбері"
   },
+  "genre": "sci-fi",
   "id": "Q202009",
   "title": {
    "en": "Fahrenheit 451",
@@ -1139,6 +1220,7 @@
    "ru": "Juan Rulfo",
    "uk": "Хуан Рульфо"
   },
+  "genre": "fantasy",
   "id": "ark:pedro-paramo",
   "title": {
    "en": "Pedro Páramo",
@@ -1153,6 +1235,7 @@
    "ru": "Naguib Mahfouz",
    "uk": "Нагіб Махфуз"
   },
+  "genre": "historical",
   "id": "ark:palace-walk",
   "title": {
    "en": "Palace Walk",
@@ -1167,6 +1250,7 @@
    "ru": "Чинуа Ачебе",
    "uk": "Чинуа Ачебе"
   },
+  "genre": "historical",
   "id": "ark:things-fall-apart",
   "title": {
    "en": "Things Fall Apart",
@@ -1181,6 +1265,7 @@
    "ru": "Харпер Ли",
    "uk": "Гарпер Лі"
   },
+  "genre": "literary",
   "id": "Q212340",
   "title": {
    "en": "To Kill a Mockingbird",
@@ -1195,6 +1280,7 @@
    "ru": "Stanisław Lem",
    "uk": "Станіслав Лем"
   },
+  "genre": "sci-fi",
   "id": "ark:solaris",
   "title": {
    "en": "Solaris",
@@ -1209,6 +1295,7 @@
    "ru": "Frank Herbert",
    "uk": "Френк Герберт"
   },
+  "genre": "sci-fi",
   "id": "ark:dune",
   "title": {
    "en": "Dune",
@@ -1223,6 +1310,7 @@
    "ru": "Tayeb Salih",
    "uk": "Таєб Саліх"
   },
+  "genre": "literary",
   "id": "ark:season-of-migration",
   "title": {
    "en": "Season of Migration to the North",
@@ -1237,6 +1325,7 @@
    "ru": "Габриель Гарсиа Маркес",
    "uk": "Ґабрієль Ґарсія Маркес"
   },
+  "genre": "fantasy",
   "id": "Q178869",
   "title": {
    "en": "One Hundred Years of Solitude",
@@ -1251,6 +1340,7 @@
    "ru": "Lina Kostenko",
    "uk": "Ліна Костенко"
   },
+  "genre": "poetry",
   "id": "ark:marusia-churai",
   "title": {
    "en": "Marusia Churai",
@@ -1265,6 +1355,7 @@
    "ru": "Умберто Эко",
    "uk": "Умберто Еко"
   },
+  "genre": "crime",
   "id": "Q172850",
   "title": {
    "en": "The Name of the Rose",
@@ -1279,6 +1370,7 @@
    "ru": "Salman Rushdie",
    "uk": "Салман Рушді"
   },
+  "genre": "fantasy",
   "id": "ark:midnights-children",
   "title": {
    "en": "Midnight's Children",
@@ -1293,6 +1385,7 @@
    "ru": "Тони Моррисон",
    "uk": "Тоні Моррісон"
   },
+  "genre": "fantasy",
   "id": "ark:beloved",
   "title": {
    "en": "Beloved",
@@ -1307,6 +1400,7 @@
    "ru": "Харуки Мураками",
    "uk": "Харукі Муракамі"
   },
+  "genre": "romance",
   "id": "ark:norwegian-wood",
   "title": {
    "en": "Norwegian Wood",
@@ -1321,6 +1415,7 @@
    "ru": "Джоан Роулинг",
    "uk": "Джоан Ролінг"
   },
+  "genre": "children",
   "id": "Q43361",
   "title": {
    "en": "Harry Potter and the Philosopher's Stone",
@@ -1335,6 +1430,7 @@
    "ru": "Arundhati Roy",
    "uk": "Арундаті Рой"
   },
+  "genre": "literary",
   "id": "ark:god-of-small-things",
   "title": {
    "en": "The God of Small Things",
@@ -1349,6 +1445,7 @@
    "ru": "Кадзуо Исигуро",
    "uk": "Кадзуо Ісіґуро"
   },
+  "genre": "sci-fi",
   "id": "ark:never-let-me-go",
   "title": {
    "en": "Never Let Me Go",
@@ -1363,6 +1460,7 @@
    "ru": "Кормак Маккарти",
    "uk": "Кормак Маккарті"
   },
+  "genre": "sci-fi",
   "id": "ark:the-road",
   "title": {
    "en": "The Road",
@@ -1377,6 +1475,7 @@
    "ru": "Chimamanda Ngozi Adichie",
    "uk": "Чімаманда Нґозі Адічі"
   },
+  "genre": "historical",
   "id": "ark:half-yellow-sun",
   "title": {
    "en": "Half of a Yellow Sun",
@@ -1391,6 +1490,7 @@
    "ru": "Юваль Ной Харари",
    "uk": "Юваль Ной Харарі"
   },
+  "genre": "nonfiction",
   "id": "ark:sapiens",
   "title": {
    "en": "Sapiens: A Brief History of Humankind",
