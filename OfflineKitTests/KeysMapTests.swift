@@ -615,3 +615,29 @@ private struct FailingStore: KeysStore {
     #expect(keys.saveDraft() == .failed)
     #expect(keys.draft?.text == "гараж" && keys.map?.entry("keys.car")?.location == "")
 }
+
+/// Codex: «Збережено» — отдельный индикатор; закрытие снимает его и отменяет таймер; таймер гасит только свой флаг.
+@MainActor @Test func savedIndicatorIsShownAfterSaveAndCancelledByLock() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    await keys.unlock()
+    keys.beginEditing("keys.car")
+    keys.setDraft("гараж")
+    #expect(keys.saveDraft() == .saved)
+    #expect(keys.saved.id == "keys.car")
+    keys.lock()
+    #expect(keys.saved.id == nil && keys.draft == nil)
+
+    let indicator = SavedIndicator()
+    indicator.show("a", for: .milliseconds(100))
+    try await Task.sleep(for: .milliseconds(400))
+    #expect(indicator.id == nil)   // таймер истёк
+    indicator.show("b", for: .milliseconds(100))
+    indicator.cancel()
+    indicator.show("c", for: .seconds(10))
+    try await Task.sleep(for: .milliseconds(300))
+    #expect(indicator.id == "c")   // отменённый таймер «b» не гасит новый показ
+    indicator.cancel()
+    #expect(indicator.id == nil)
+}

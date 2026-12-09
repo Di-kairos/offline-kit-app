@@ -43,6 +43,30 @@ extension KeysVault: KeysStore {}
 /// Что печатать: заполненные строки или пустой бланк (без мест — только вопросы).
 enum KeysPrintMode { case filled, blank }
 
+/// Индикатор «Збережено»: id строки на ~3 с. Таймер держит слабую ссылку только на этот индикатор — ни строки, ни
+/// черновика, ни карты; `cancel()` (при закрытии пам'ятки) снимает его сразу.
+@MainActor @Observable
+final class SavedIndicator {
+    private(set) var id: String?
+    @ObservationIgnored private var task: Task<Void, Never>?
+
+    func show(_ id: String, for duration: Duration = .seconds(3)) {
+        task?.cancel()
+        self.id = id
+        task = Task { [weak self] in
+            try? await Task.sleep(for: duration)
+            guard !Task.isCancelled else { return }
+            self?.id = nil
+        }
+    }
+
+    func cancel() {
+        task?.cancel()
+        task = nil
+        id = nil
+    }
+}
+
 /// Состояние раздела: карта в памяти только после проверки владельца и до первой причины закрыться.
 @MainActor @Observable
 final class KeysModel {
@@ -54,6 +78,7 @@ final class KeysModel {
     struct Draft: Equatable { let id: String; var text: String }
     private(set) var draft: Draft?
     enum SaveResult: Equatable { case saved, failed, tooLong }
+    let saved = SavedIndicator()
 
     /// Пам'ятку закрыли, потому что человек перешёл к другой программе (или скрыл эту) — показать причину и «Відкрити знову».
     private(set) var closedBySwitch = false
@@ -168,6 +193,7 @@ final class KeysModel {
         locks += 1
         map = nil
         draft = nil
+        saved.cancel()
         closedBySwitch = false
         window?.makeFirstResponder(nil)   // поле «де» не остаётся в редактировании
         cancelPrinting()
@@ -229,6 +255,7 @@ final class KeysModel {
         guard d.text.count <= KeysMap.maxLength else { return .tooLong }
         guard edit({ $0.update(d.id) { $0.location = d.text } }) else { return .failed }
         draft = nil
+        saved.show(d.id)
         return .saved
     }
 
@@ -460,7 +487,7 @@ struct KeysView: View {
 
     private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
         KeysRow(question: question, entry: map.entry(id) ?? KeyEntry(id: id), hidden: map.hidden.contains(id),
-                own: !KeysTemplate.ids.contains(id), open: expanded == id,
+                own: !KeysTemplate.ids.contains(id), open: expanded == id, saved: keys.saved.id == id,
                 draft: Binding(get: { keys.draft?.id == id ? keys.draft?.text ?? "" : "" }, set: { keys.setDraft($0) }),
                 inVault: field(id, \.inVault, false), split: field(id, \.split, false),
                 vaultChecked: check(id, .vault), drillChecked: check(id, .drill),
@@ -500,6 +527,8 @@ struct KeysRow: View {
     let hidden: Bool
     let own: Bool
     let open: Bool
+    /// Показать «Збережено» — флаг из `SavedIndicator` модели; таймера в строке нет.
+    let saved: Bool
     /// Черновик «де» живёт в модели сеанса, строка только показывает его.
     @Binding var draft: String
     @Binding var inVault: Bool
@@ -515,17 +544,16 @@ struct KeysRow: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @FocusState private var focused: Bool
     @AccessibilityFocusState private var rowFocused: Bool
-    /// Только флаг индикатора «Збережено»: таймер ничего другого не держит.
-    @State private var saved = false
     @State private var problem: KeysModel.SaveResult?
     /// «Для досвідчених» раскрыто, если хоть один флажок уже включён.
     @State private var more: Bool
 
-    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, draft: Binding<String>,
+    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, saved: Bool = false, draft: Binding<String>,
          inVault: Binding<Bool>, split: Binding<Bool>, vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>,
          onToggle: @escaping () -> Void, onSave: @escaping () -> KeysModel.SaveResult, onHide: @escaping () -> Void,
          onDelete: @escaping () -> Void) {
         self.question = question; self.entry = entry; self.hidden = hidden; self.own = own; self.open = open
+        self.saved = saved
         _draft = draft; _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
         self.onToggle = onToggle; self.onSave = onSave; self.onHide = onHide; self.onDelete = onDelete
         _more = State(initialValue: entry.inVault || entry.split)
@@ -574,6 +602,7 @@ struct KeysRow: View {
                     .transition(reduceMotion ? .identity : .opacity)
             }
         }
+        .animation(reduceMotion ? nil : .easeOut(duration: 0.2), value: saved)
     }
 
     private var editor: some View {
@@ -639,7 +668,7 @@ struct KeysRow: View {
         onToggle()
     }
 
-    /// Enter или «Зберегти»: «Збережено» на 3 с — только после успешной записи; ошибка — строка открыта, черновик цел,
+    /// Enter или «Зберегти»: «Збережено» (3 с, `SavedIndicator`) — только после успешной записи; ошибка — строка открыта, черновик цел,
     /// сообщение у поля. Фокус VoiceOver — обратно на строку.
     private func save() {
         let result = onSave()
@@ -647,11 +676,6 @@ struct KeysRow: View {
         problem = nil
         focused = false
         rowFocused = true
-        withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { saved = true }
         AccessibilityNotification.Announcement(String(localized: "Saved")).post()
-        Task {
-            try? await Task.sleep(for: .seconds(3))
-            withAnimation(reduceMotion ? nil : .easeIn(duration: 0.2)) { saved = false }
-        }
     }
 }
