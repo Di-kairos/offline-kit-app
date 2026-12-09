@@ -2461,6 +2461,21 @@
  },
  {
   "creator": {
+   "en": "Black Sabbath",
+   "ru": "Black Sabbath",
+   "uk": "Black Sabbath"
+  },
+  "genre": "metal",
+  "id": "Q271787",
+  "title": {
+   "en": "Paranoid",
+   "ru": "Paranoid",
+   "uk": "Paranoid"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
    "en": "Mercedes Sosa",
    "ru": "Мерседес Соса",
    "uk": "Мерседес Соса"
@@ -3436,6 +3451,21 @@
  },
  {
   "creator": {
+   "en": "Judas Priest",
+   "ru": "Judas Priest",
+   "uk": "Judas Priest"
+  },
+  "genre": "metal",
+  "id": "Q830952",
+  "title": {
+   "en": "Sad Wings of Destiny",
+   "ru": "Sad Wings of Destiny",
+   "uk": "Sad Wings of Destiny"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "Kraftwerk",
    "ru": "Kraftwerk",
    "uk": "Kraftwerk"
@@ -3736,6 +3766,21 @@
  },
  {
   "creator": {
+   "en": "Motörhead",
+   "ru": "Motörhead",
+   "uk": "Motörhead"
+  },
+  "genre": "metal",
+  "id": "Q481752",
+  "title": {
+   "en": "Ace of Spades",
+   "ru": "Ace of Spades",
+   "uk": "Ace of Spades"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
    "en": "Nazia Hassan",
    "ru": "Nazia Hassan",
    "uk": "Назія Хассан"
@@ -3841,6 +3886,36 @@
  },
  {
   "creator": {
+   "en": "Iron Maiden",
+   "ru": "Iron Maiden",
+   "uk": "Iron Maiden"
+  },
+  "genre": "metal",
+  "id": "Q223858",
+  "title": {
+   "en": "The Number of the Beast",
+   "ru": "The Number of the Beast",
+   "uk": "The Number of the Beast"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Venom",
+   "ru": "Venom",
+   "uk": "Venom"
+  },
+  "genre": "metal",
+  "id": "Q804229",
+  "title": {
+   "en": "Black Metal",
+   "ru": "Black Metal",
+   "uk": "Black Metal"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
    "en": "Michael Jackson",
    "ru": "Майкл Джексон",
    "uk": "Майкл Джексон"
@@ -3896,6 +3971,21 @@
    "en": "Texas Flood",
    "ru": "Texas Flood",
    "uk": "Texas Flood"
+  },
+  "year": 1983
+ },
+ {
+  "creator": {
+   "en": "Dio",
+   "ru": "Dio",
+   "uk": "Dio"
+  },
+  "genre": "metal",
+  "id": "Q579758",
+  "title": {
+   "en": "Holy Diver",
+   "ru": "Holy Diver",
+   "uk": "Holy Diver"
   },
   "year": 1983
  },
@@ -3971,6 +4061,21 @@
    "en": "No hay quinto malo",
    "ru": "No hay quinto malo",
    "uk": "No hay quinto malo"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Mercyful Fate",
+   "ru": "Mercyful Fate",
+   "uk": "Mercyful Fate"
+  },
+  "genre": "metal",
+  "id": "Q957691",
+  "title": {
+   "en": "Don’t Break the Oath",
+   "ru": "Don’t Break the Oath",
+   "uk": "Don’t Break the Oath"
   },
   "year": 1984
  },
@@ -4066,6 +4171,36 @@
  },
  {
   "creator": {
+   "en": "Celtic Frost",
+   "ru": "Celtic Frost",
+   "uk": "Celtic Frost"
+  },
+  "genre": "metal",
+  "id": "Q1753985",
+  "title": {
+   "en": "To Mega Therion",
+   "ru": "To Mega Therion",
+   "uk": "To Mega Therion"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "Loudness",
+   "ru": "Loudness",
+   "uk": "Loudness"
+  },
+  "genre": "metal",
+  "id": "Q2289566",
+  "title": {
+   "en": "Thunder in the East",
+   "ru": "Thunder in the East",
+   "uk": "Thunder in the East"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
    "en": "The Smiths",
    "ru": "The Smiths",
    "uk": "The Smiths"
@@ -4141,6 +4276,66 @@
  },
  {
   "creator": {
+   "en": "Metallica",
+   "ru": "Metallica",
+   "uk": "Metallica"
+  },
+  "genre": "metal",
+  "id": "Q187507",
+  "title": {
+   "en": "Master of Puppets",
+   "ru": "Master of Puppets",
+   "uk": "Master of Puppets"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Slayer",
+   "ru": "Slayer",
+   "uk": "Slayer"
+  },
+  "genre": "metal",
+  "id": "Q474960",
+  "title": {
+   "en": "Reign in Blood",
+   "ru": "Reign in Blood",
+   "uk": "Reign in Blood"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Kreator",
+   "ru": "Kreator",
+   "uk": "Kreator"
+  },
+  "genre": "metal",
+  "id": "Q957398",
+  "title": {
+   "en": "Pleasure to Kill",
+   "ru": "Pleasure to Kill",
+   "uk": "Pleasure to Kill"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Candlemass",
+   "ru": "Candlemass",
+   "uk": "Candlemass"
+  },
+  "genre": "metal",
+  "id": "Q935992",
+  "title": {
+   "en": "Epicus Doomicus Metallicus",
+   "ru": "Epicus Doomicus Metallicus",
+   "uk": "Epicus Doomicus Metallicus"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
    "en": "U2",
    "ru": "U2",
    "uk": "U2"
@@ -4196,6 +4391,51 @@
    "en": "Actually",
    "ru": "Actually",
    "uk": "Actually"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Napalm Death",
+   "ru": "Napalm Death",
+   "uk": "Napalm Death"
+  },
+  "genre": "metal",
+  "id": "Q1070440",
+  "title": {
+   "en": "Scum",
+   "ru": "Scum",
+   "uk": "Scum"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Death",
+   "ru": "Death",
+   "uk": "Death"
+  },
+  "genre": "metal",
+  "id": "Q513895",
+  "title": {
+   "en": "Scream Bloody Gore",
+   "ru": "Scream Bloody Gore",
+   "uk": "Scream Bloody Gore"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Warlock",
+   "ru": "Warlock",
+   "uk": "Warlock"
+  },
+  "genre": "metal",
+  "id": "Q2714141",
+  "title": {
+   "en": "Triumph and Agony",
+   "ru": "Triumph and Agony",
+   "uk": "Triumph and Agony"
   },
   "year": 1987
  },
@@ -4271,6 +4511,51 @@
    "en": "Songo",
    "ru": "Songo",
    "uk": "Songo"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Helloween",
+   "ru": "Helloween",
+   "uk": "Helloween"
+  },
+  "genre": "metal",
+  "id": "Q1122912",
+  "title": {
+   "en": "Keeper of the Seven Keys – Part II",
+   "ru": "Keeper of the Seven Keys – Part II",
+   "uk": "Keeper of the Seven Keys – Part II"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Bathory",
+   "ru": "Bathory",
+   "uk": "Bathory"
+  },
+  "genre": "metal",
+  "id": "Q804532",
+  "title": {
+   "en": "Blood Fire Death",
+   "ru": "Blood Fire Death",
+   "uk": "Blood Fire Death"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Voivod",
+   "ru": "Voivod",
+   "uk": "Voivod"
+  },
+  "genre": "metal",
+  "id": "Q765045",
+  "title": {
+   "en": "Dimension Hatröss",
+   "ru": "Dimension Hatröss",
+   "uk": "Dimension Hatröss"
   },
   "year": 1988
  },
@@ -4411,6 +4696,36 @@
  },
  {
   "creator": {
+   "en": "Morbid Angel",
+   "ru": "Morbid Angel",
+   "uk": "Morbid Angel"
+  },
+  "genre": "metal",
+  "id": "ark:morbid-angel-altars-of-madness",
+  "title": {
+   "en": "Altars of Madness",
+   "ru": "Altars of Madness",
+   "uk": "Altars of Madness"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
+   "en": "Godflesh",
+   "ru": "Godflesh",
+   "uk": "Godflesh"
+  },
+  "genre": "metal",
+  "id": "Q1032799",
+  "title": {
+   "en": "Streetcleaner",
+   "ru": "Streetcleaner",
+   "uk": "Streetcleaner"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
    "en": "Soda Stereo",
    "ru": "Soda Stereo",
    "uk": "Soda Stereo"
@@ -4436,6 +4751,36 @@
    "en": "Bachata Rosa",
    "ru": "Bachata Rosa",
    "uk": "Bachata Rosa"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
+   "en": "Megadeth",
+   "ru": "Megadeth",
+   "uk": "Megadeth"
+  },
+  "genre": "metal",
+  "id": "Q14669",
+  "title": {
+   "en": "Rust in Peace",
+   "ru": "Rust in Peace",
+   "uk": "Rust in Peace"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
+   "en": "Rata Blanca",
+   "ru": "Rata Blanca",
+   "uk": "Rata Blanca"
+  },
+  "genre": "metal",
+  "id": "Q4352823",
+  "title": {
+   "en": "Magos, espadas y rosas",
+   "ru": "Magos, espadas y rosas",
+   "uk": "Magos, espadas y rosas"
   },
   "year": 1990
  },
@@ -4621,6 +4966,66 @@
  },
  {
   "creator": {
+   "en": "Pantera",
+   "ru": "Pantera",
+   "uk": "Pantera"
+  },
+  "genre": "metal",
+  "id": "Q259657",
+  "title": {
+   "en": "Vulgar Display of Power",
+   "ru": "Vulgar Display of Power",
+   "uk": "Vulgar Display of Power"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
+   "en": "Rage Against the Machine",
+   "ru": "Rage Against the Machine",
+   "uk": "Rage Against the Machine"
+  },
+  "genre": "metal",
+  "id": "Q540943",
+  "title": {
+   "en": "Rage Against the Machine",
+   "ru": "Rage Against the Machine",
+   "uk": "Rage Against the Machine"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
+   "en": "Dream Theater",
+   "ru": "Dream Theater",
+   "uk": "Dream Theater"
+  },
+  "genre": "metal",
+  "id": "Q643906",
+  "title": {
+   "en": "Images and Words",
+   "ru": "Images and Words",
+   "uk": "Images and Words"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
+   "en": "Darkthrone",
+   "ru": "Darkthrone",
+   "uk": "Darkthrone"
+  },
+  "genre": "metal",
+  "id": "Q300336",
+  "title": {
+   "en": "A Blaze in the Northern Sky",
+   "ru": "A Blaze in the Northern Sky",
+   "uk": "A Blaze in the Northern Sky"
+  },
+  "year": 1992
+ },
+ {
+  "creator": {
    "en": "Cassandra Wilson",
    "ru": "Cassandra Wilson",
    "uk": "Кассандра Вілсон"
@@ -4691,6 +5096,21 @@
    "en": "Clásicos de la Provincia",
    "ru": "Clásicos de la Provincia",
    "uk": "Clásicos de la Provincia"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "diSEMBOWELMENT",
+   "ru": "diSEMBOWELMENT",
+   "uk": "diSEMBOWELMENT"
+  },
+  "genre": "metal",
+  "id": "Q14405866",
+  "title": {
+   "en": "Transcendence into the Peripheral",
+   "ru": "Transcendence into the Peripheral",
+   "uk": "Transcendence into the Peripheral"
   },
   "year": 1993
  },
@@ -4861,6 +5281,51 @@
  },
  {
   "creator": {
+   "en": "Mayhem",
+   "ru": "Mayhem",
+   "uk": "Mayhem"
+  },
+  "genre": "metal",
+  "id": "Q909773",
+  "title": {
+   "en": "De Mysteriis Dom Sathanas",
+   "ru": "De Mysteriis Dom Sathanas",
+   "uk": "De Mysteriis Dom Sathanas"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Korn",
+   "ru": "Korn",
+   "uk": "Korn"
+  },
+  "genre": "metal",
+  "id": "Q646645",
+  "title": {
+   "en": "Korn",
+   "ru": "Korn",
+   "uk": "Korn"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "At the Gates",
+   "ru": "At the Gates",
+   "uk": "At the Gates"
+  },
+  "genre": "metal",
+  "id": "Q1811946",
+  "title": {
+   "en": "Slaughter of the Soul",
+   "ru": "Slaughter of the Soul",
+   "uk": "Slaughter of the Soul"
+  },
+  "year": 1995
+ },
+ {
+  "creator": {
    "en": "Faye Wong",
    "ru": "Faye Wong",
    "uk": "Фей Вонг"
@@ -4946,6 +5411,36 @@
    "en": "Montevideo",
    "ru": "Montevideo",
    "uk": "Montevideo"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Sepultura",
+   "ru": "Sepultura",
+   "uk": "Sepultura"
+  },
+  "genre": "metal",
+  "id": "ark:sepultura-roots",
+  "title": {
+   "en": "Roots",
+   "ru": "Roots",
+   "uk": "Roots"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Neurosis",
+   "ru": "Neurosis",
+   "uk": "Neurosis"
+  },
+  "genre": "metal",
+  "id": "Q3284163",
+  "title": {
+   "en": "Through Silver in Blood",
+   "ru": "Through Silver in Blood",
+   "uk": "Through Silver in Blood"
   },
   "year": 1996
  },
@@ -5191,6 +5686,81 @@
  },
  {
   "creator": {
+   "en": "Tool",
+   "ru": "Tool",
+   "uk": "Tool"
+  },
+  "genre": "metal",
+  "id": "Q368280",
+  "title": {
+   "en": "Lateralus",
+   "ru": "Lateralus",
+   "uk": "Lateralus"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "System of a Down",
+   "ru": "System of a Down",
+   "uk": "System of a Down"
+  },
+  "genre": "metal",
+  "id": "Q218971",
+  "title": {
+   "en": "Toxicity",
+   "ru": "Toxicity",
+   "uk": "Toxicity"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Converge",
+   "ru": "Converge",
+   "uk": "Converge"
+  },
+  "genre": "metal",
+  "id": "Q3806997",
+  "title": {
+   "en": "Jane Doe",
+   "ru": "Jane Doe",
+   "uk": "Jane Doe"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Opeth",
+   "ru": "Opeth",
+   "uk": "Opeth"
+  },
+  "genre": "metal",
+  "id": "Q18616",
+  "title": {
+   "en": "Blackwater Park",
+   "ru": "Blackwater Park",
+   "uk": "Blackwater Park"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Rammstein",
+   "ru": "Rammstein",
+   "uk": "Rammstein"
+  },
+  "genre": "metal",
+  "id": "Q154601",
+  "title": {
+   "en": "Mutter",
+   "ru": "Mutter",
+   "uk": "Mutter"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
    "en": "Shemekia Copeland",
    "ru": "Shemekia Copeland",
    "uk": "Шемекія Коупленд"
@@ -5296,6 +5866,66 @@
  },
  {
   "creator": {
+   "en": "Nightwish",
+   "ru": "Nightwish",
+   "uk": "Nightwish"
+  },
+  "genre": "metal",
+  "id": "Q628963",
+  "title": {
+   "en": "Once",
+   "ru": "Once",
+   "uk": "Once"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Mastodon",
+   "ru": "Mastodon",
+   "uk": "Mastodon"
+  },
+  "genre": "metal",
+  "id": "Q647277",
+  "title": {
+   "en": "Leviathan",
+   "ru": "Leviathan",
+   "uk": "Leviathan"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Orphaned Land",
+   "ru": "Orphaned Land",
+   "uk": "Orphaned Land"
+  },
+  "genre": "metal",
+  "id": "ark:orphaned-land-mabool-the-story-of-the-three-sons",
+  "title": {
+   "en": "Mabool: The Story of the Three Sons of Seven",
+   "ru": "Mabool: The Story of the Three Sons of Seven",
+   "uk": "Mabool: The Story of the Three Sons of Seven"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Gojira",
+   "ru": "Gojira",
+   "uk": "Gojira"
+  },
+  "genre": "metal",
+  "id": "Q3088296",
+  "title": {
+   "en": "From Mars to Sirius",
+   "ru": "From Mars to Sirius",
+   "uk": "From Mars to Sirius"
+  },
+  "year": 2005
+ },
+ {
+  "creator": {
    "en": "Amy Winehouse",
    "ru": "Эми Уайнхаус",
    "uk": "Емі Вайнгауз"
@@ -5306,6 +5936,21 @@
    "en": "Back to Black",
    "ru": "Back to Black",
    "uk": "Back to Black"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Negură Bunget",
+   "ru": "Negură Bunget",
+   "uk": "Negură Bunget"
+  },
+  "genre": "metal",
+  "id": "Q3880192",
+  "title": {
+   "en": "OM",
+   "ru": "OM",
+   "uk": "OM"
   },
   "year": 2006
  },
@@ -5341,6 +5986,21 @@
  },
  {
   "creator": {
+   "en": "Wrust",
+   "ru": "Wrust",
+   "uk": "Wrust"
+  },
+  "genre": "metal",
+  "id": "ark:wrust-soulless-machine",
+  "title": {
+   "en": "Soulless Machine",
+   "ru": "Soulless Machine",
+   "uk": "Soulless Machine"
+  },
+  "year": 2007
+ },
+ {
+  "creator": {
    "en": "Lady Gaga",
    "ru": "Леди Гага",
    "uk": "Леді Гага"
@@ -5351,6 +6011,36 @@
    "en": "The Fame",
    "ru": "The Fame",
    "uk": "The Fame"
+  },
+  "year": 2008
+ },
+ {
+  "creator": {
+   "en": "Meshuggah",
+   "ru": "Meshuggah",
+   "uk": "Meshuggah"
+  },
+  "genre": "metal",
+  "id": "Q286217",
+  "title": {
+   "en": "obZen",
+   "ru": "obZen",
+   "uk": "obZen"
+  },
+  "year": 2008
+ },
+ {
+  "creator": {
+   "en": "Eluveitie",
+   "ru": "Eluveitie",
+   "uk": "Eluveitie"
+  },
+  "genre": "metal",
+  "id": "Q279627",
+  "title": {
+   "en": "Slania",
+   "ru": "Slania",
+   "uk": "Slania"
   },
   "year": 2008
  },
@@ -5396,6 +6086,36 @@
    "en": "21",
    "ru": "21",
    "uk": "21"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Chthonic",
+   "ru": "Chthonic",
+   "uk": "Chthonic"
+  },
+  "genre": "metal",
+  "id": "Q7677282",
+  "title": {
+   "en": "Takasago Army",
+   "ru": "Takasago Army",
+   "uk": "Takasago Army"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Burgerkill",
+   "ru": "Burgerkill",
+   "uk": "Burgerkill"
+  },
+  "genre": "metal",
+  "id": "Q7920181",
+  "title": {
+   "en": "Venomous",
+   "ru": "Venomous",
+   "uk": "Venomous"
   },
   "year": 2011
  },
@@ -5471,6 +6191,21 @@
    "en": "1989",
    "ru": "1989",
    "uk": "1989"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "Behemoth",
+   "ru": "Behemoth",
+   "uk": "Behemoth"
+  },
+  "genre": "metal",
+  "id": "Q15283953",
+  "title": {
+   "en": "The Satanist",
+   "ru": "The Satanist",
+   "uk": "The Satanist"
   },
   "year": 2014
  },
@@ -5576,6 +6311,21 @@
    "en": "Professin' the Blues",
    "ru": "Professin' the Blues",
    "uk": "Professin' the Blues"
+  },
+  "year": 2016
+ },
+ {
+  "creator": {
+   "en": "Jinjer",
+   "ru": "Jinjer",
+   "uk": "Jinjer"
+  },
+  "genre": "metal",
+  "id": "Q30974416",
+  "title": {
+   "en": "King of Everything",
+   "ru": "King of Everything",
+   "uk": "King of Everything"
   },
   "year": 2016
  }
