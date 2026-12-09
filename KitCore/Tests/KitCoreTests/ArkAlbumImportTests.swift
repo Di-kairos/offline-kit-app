@@ -32,20 +32,22 @@ struct ArkAlbumImportTests {
     @Test func sharedMatchCases() throws {
         let root = try #require(try JSONSerialization.jsonObject(with: contract("cases")) as? [String: Any])
         let cases = try #require(root["match"] as? [[String: Any]])
-        let plain = Imp.Index(try catalog())
-        let enta = Imp.Alias(artist: "Umm Kulthum", title: "Enta Omri")
-        let withAlias = Imp.Index(try catalog(aliases: ["ark:enta-omri": [enta]]))
+        let shipped = try catalog()
+        let index = Imp.Index(shipped)
         for c in cases {
             let name = c["name"] as? String ?? "?"
             let a = try #require(c["album"] as? [String: Any])
             let album = Imp.Album(artist: a["artist"] as! String, title: a["title"] as! String, year: a["year"] as? Int)
             let expect = try #require(c["expect"] as? [String: Any])
-            if expect["requiresAlias"] as? Bool == true {
-                #expect(plain.match([album]).found.isEmpty, "\(name): без alias не находится")
-            }
-            let out = (expect["requiresAlias"] as? Bool == true ? withAlias : plain).match([album])
+            let out = index.match([album])
             if let found = expect["found"] as? [String] {
-                #expect(out.found == found, "\(name)")
+                // Варианта нет в поставляемом каталоге, пока aliases не внесены (ark-hub S03, пункт 3).
+                withKnownIssue("aliases ещё не в каталоге: \(name)", isIntermittent: true) {
+                    #expect(out.found == found, "\(name)")
+                } when: {
+                    expect["requiresAlias"] as? Bool == true && out.missing == [album]
+                        && shipped.first { $0.id == found.first }?.aliases.isEmpty == true
+                }
             } else {
                 #expect(out.found.isEmpty && out.choices.isEmpty && out.missing == [album], "\(name)")
             }
@@ -73,8 +75,20 @@ struct ArkAlbumImportTests {
         #expect(index.match([condor]).found == ["ark:el-condor-pasa"])
     }
 
+    @Test func aliasesAreMatchedLikeNames() {
+        let item = Imp.CatalogItem(id: "x", creators: ["Umm Kulthum"], titles: ["Enta Omri (You Are My Life)"],
+                                   aliases: [Imp.Alias(artist: "Oum Kalthoum", title: "Enta Omri")], year: 1964, yearIsAlbum: true)
+        let index = Imp.Index([item])
+        #expect(index.match([Imp.Album(artist: "Umm Kulthum", title: "Enta Omri")]).found.isEmpty)
+        #expect(index.match([Imp.Album(artist: "oum kalthoum", title: "Enta Omri!")]).found == ["x"])
+        #expect(index.match([Imp.Album(artist: "Umm Kulthum", title: "Enta Omri (You Are My Life)")]).found == ["x"])
+    }
+
     @Test func cyrillicLettersKeepTheirMarks() {
         #expect(Imp.stripLatinMarks("café") == "cafe")
+        #expect(Imp.stripLatinMarks("a×\u{301}") == "a×\u{301}".precomposedStringWithCanonicalMapping)
+        #expect(Imp.stripLatinMarks("\u{251}\u{301}") == "\u{251}")
+        #expect(Imp.stripLatinMarks("\u{1D2B}\u{301}") == "\u{1D2B}\u{301}")   // кириллица из фонетических расширений   // ɑ — латиница вне Latin-1/Extended-A/B
         #expect(Imp.stripLatinMarks("чайковський їжак") == "чайковський їжак")
         let index = Imp.Index([Imp.CatalogItem(id: "x", creators: ["Чайковський"], titles: ["Лебедине озеро"], year: nil, yearIsAlbum: false)])
         #expect(index.match([Imp.Album(artist: "Чаиковськии", title: "Лебедине озеро")]).found.isEmpty)
@@ -108,8 +122,9 @@ struct ArkAlbumImportTests {
             try Imp.parse(doc(Array(repeating: one, count: Imp.maxAlbums + 1).joined(separator: ",")))
         }
         #expect(try Imp.parse(doc(Array(repeating: one, count: Imp.maxAlbums).joined(separator: ","))).albums.count == Imp.maxAlbums)
-        // Повтор ключа через экранирование — тот же ключ.
+        // Повтор ключа: буквальный и через JSON-экранирование.
         #expect(throws: Imp.ParseError.duplicateKey) { try Imp.parse(doc(#"{"artist":"a","artist":"b","title":"t"}"#)) }
+        #expect(throws: Imp.ParseError.duplicateKey) { try Imp.parse(doc(#"{"artist":"a","\u0061rtist":"b","title":"t"}"#)) }
         #expect(throws: Imp.ParseError.notAlbumList) {
             try Imp.parse(Data(#"{"format":"ark-album-list","version":true,"albums":[]}"#.utf8))
         }
@@ -117,5 +132,18 @@ struct ArkAlbumImportTests {
         let tricky = try Imp.parse(doc(#"{"artist":"{[\"x\"]}","title":"a,b","year":3000},{"title":"t"},{"artist":"\#(String(repeating: "x", count: 301))","title":"t"},7"#))
         #expect(tricky.albums == [Imp.Album(artist: #"{["x"]}"#, title: "a,b")])
         #expect(tricky.unreadable == 3)
+        // Пустые после обрезки поля — «не прочитано», а не «нет в ковчезі».
+        #expect(try Imp.parse(doc(#"{"artist":"  ","title":"t"}"#)).unreadable == 1)
+        // BOM, NUL (UTF-16 угадала бы Foundation), мусор после корня, большой вложенный массив.
+        let ok = doc(one)
+        #expect(throws: Imp.ParseError.notUTF8) { try Imp.parse(Data([0xEF, 0xBB, 0xBF]) + ok) }
+        #expect(throws: Imp.ParseError.notUTF8) { try Imp.parse(Data(String(decoding: ok, as: UTF8.self).utf16.flatMap { [UInt8($0 & 0xFF), UInt8($0 >> 8)] })) }
+        #expect(throws: Imp.ParseError.notJSON) { try Imp.parse(ok + Data(#"{"format":"x"}"#.utf8)) }
+        let big = "[" + Array(repeating: "1", count: Imp.maxAlbums + 1).joined(separator: ",") + "]"
+        // Огромное неизвестное поле — «не список», не «понад 20 000 альбомів».
+        #expect(throws: Imp.ParseError.notAlbumList) { try Imp.parse(doc(#"{"artist":"a","title":"t","x":\#(big)}"#)) }
+        #expect(throws: Imp.ParseError.notAlbumList) {
+            try Imp.parse(Data(#"{"format":"ark-album-list","version":1,"albums":[],"other":\#(big)}"#.utf8))
+        }
     }
 }

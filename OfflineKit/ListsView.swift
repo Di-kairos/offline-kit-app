@@ -14,6 +14,8 @@ struct MediaItem: Codable, Identifiable, Equatable {
     var file: String? = nil
     /// Жанр встроенной позиции (D-018): id из `lists/genres.json`; у своих — nil.
     var genre: String? = nil
+    /// Варианты «артист / альбом» для импорта из Rubis (ark-hub D-006); только у встроенных.
+    var aliases: [ArkAlbumImport.Alias]? = nil
 }
 
 /// Жанр встроенного раздела (D-018, D-019): id и название — `catalog/lists/genres.json`, порядок — как в файле.
@@ -331,6 +333,9 @@ struct ListsView: View {
     @State private var exporting = false
     @State private var file = ExportFile(data: Data(), type: .pdf)
     @State private var importing = false
+    @State private var rubisImporting = false
+    @State private var rubisReading = false
+    @State private var rubisPreview: RubisImport.Preview?
     @State private var note: String?
     /// Своя позиция, ждущая подтверждения удаления (её нет больше нигде, кроме этого Mac).
     @State private var deleting: MediaItem?
@@ -445,6 +450,14 @@ struct ListsView: View {
                     }
                 }
                 HStack {
+                    Text("Albums you have in Rubis: the Ark finds them, you check and mark them.")
+                        .foregroundStyle(Theme.textSecondary)
+                    Spacer()
+                    if rubisReading { ProgressView().controlSize(.small); Text("Reading the file…").foregroundStyle(Theme.textSecondary) }
+                    Button("Import from Rubis…") { rubisImporting = true }.disabled(rubisReading)
+                }
+                .fileImporter(isPresented: $rubisImporting, allowedContentTypes: [.json]) { importFromRubis($0) }
+                HStack {
                     Text("Your chapters, titles and checkmarks as a file: move them to another Mac or share them.")
                         .foregroundStyle(Theme.textSecondary)
                     Spacer()
@@ -467,6 +480,12 @@ struct ListsView: View {
             guard showHidden, let l = MediaList(rawValue: selection) else { return }
             let hidden = lines(hiddenRaw)
             expanded.formUnion(l.load().filter { hidden.contains($0.id) }.compactMap { $0.genre.map { selection + "/" + $0 } })
+        }
+        .sheet(item: $rubisPreview) { p in
+            RubisImportSheet(preview: p, have: lines(haveRaw)) { ids in
+                haveRaw = lines(haveRaw).union(ids).sorted().joined(separator: "\n")
+                show(String(localized: "Marked \(ids.count) albums."))
+            }
         }
         .sheet(item: $editing) { item in
             OwnItemSheet(item: item) { save($0, replacing: item.id) }
@@ -718,6 +737,21 @@ struct ListsView: View {
         hiddenRaw = r.hidden.sorted().joined(separator: "\n")
         show(r.skipped == 0 ? String(localized: "Added \(r.added) titles and \(r.checked) checkmarks.")
                             : String(localized: "Added \(r.added) titles and \(r.checked) checkmarks. Skipped \(r.skipped) that couldn't be read or didn't fit."))
+    }
+
+    /// Файл читается здесь, разбор и сопоставление — вне главного потока; запись — только из предпросмотра.
+    private func importFromRubis(_ result: Result<URL, Error>) {
+        guard case .success(let url) = result else { return }
+        rubisReading = true
+        note = nil
+        Task {
+            let r = await Task.detached { RubisImport.evaluate(url) }.value
+            rubisReading = false
+            switch r {
+            case .success(let p): rubisPreview = p
+            case .failure(let e): show(RubisImport.message(e))
+            }
+        }
     }
 
     /// Итог импорта/сохранения — строкой под кнопками и голосом VoiceOver.

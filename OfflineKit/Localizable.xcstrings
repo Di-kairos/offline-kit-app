@@ -223,6 +223,16 @@
         }
       }
     },
+    "A tick means “I have this album”." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Галочка означає «Цей альбом у мене є»."
+          }
+        }
+      }
+    },
     "AI model" : {
       "localizations" : {
         "uk" : {
@@ -389,6 +399,36 @@
         }
       }
     },
+    "Albums from Rubis" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбоми з Rubis"
+          }
+        }
+      }
+    },
+    "Albums you have in Rubis: the Ark finds them, you check and mark them." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбоми, що є у вас у Rubis: ковчег знайде їх, а ви перевірите й позначите."
+          }
+        }
+      }
+    },
+    "All found albums are already marked." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Усі знайдені альбоми вже позначено."
+          }
+        }
+      }
+    },
     "All kit archives are queued" : {
       "localizations" : {
         "uk" : {
@@ -539,6 +579,16 @@
         }
       }
     },
+    "Check which albums have a tick. Untick any you don't want marked. Changes are saved when you press Mark Selected." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевірте, біля яких альбомів стоять галочки. Зніміть галочку, якщо не хочете позначати альбом. Зміни збережуться, коли ви натиснете «Позначити вибрані»."
+          }
+        }
+      }
+    },
     "Check without the network" : {
       "localizations" : {
         "uk" : {
@@ -619,6 +669,16 @@
         }
       }
     },
+    "Choose yours. Not sure? Skip this album." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виберіть своє видання. Якщо не впевнені, пропустіть цей альбом."
+          }
+        }
+      }
+    },
     "Cinema from the Lumière brothers to our time." : {
       "localizations" : {
         "uk" : {
@@ -635,6 +695,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Класика"
+          }
+        }
+      }
+    },
+    "Classical works in the Ark are listed under the composer's name. Your recordings stay in Rubis." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Класичні твори в ковчезі шукаються за іменем композитора. Ваші записи залишаються в Rubis."
           }
         }
       }
@@ -665,6 +735,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Очистити відповідь?"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрити"
           }
         }
       }
@@ -789,12 +869,32 @@
         }
       }
     },
+    "Couldn't open the file. Choose it again." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося відкрити файл. Виберіть його ще раз."
+          }
+        }
+      }
+    },
     "Couldn't reach the Kiwix library. Check the connection and try again." : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Бібліотека Kiwix недоступна. Перевірте підключення і спробуйте знову."
+          }
+        }
+      }
+    },
+    "Couldn't read %lld entries in the file." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося прочитати записів у файлі: %lld."
           }
         }
       }
@@ -1275,6 +1375,16 @@
         }
       }
     },
+    "Found in the Ark list: %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знайдено у списку ковчега: %lld"
+          }
+        }
+      }
+    },
     "Free and open source." : {
       "localizations" : {
         "uk" : {
@@ -1377,6 +1487,32 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Імпорт колекції…"
+          }
+        }
+      }
+    },
+    "Import from Rubis…" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Імпортувати з Rubis…"
+          }
+        }
+      }
+    },
+    "In Rubis: %@ — %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У Rubis: %1$@ — %2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "In Rubis: %1$@ — %2$@"
           }
         }
       }
@@ -1638,6 +1774,26 @@
         }
       }
     },
+    "Mark Selected (%lld)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Позначити вибрані (%lld)"
+          }
+        }
+      }
+    },
+    "Marked %lld albums." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Позначено альбомів: %lld."
+          }
+        }
+      }
+    },
     "Memory" : {
       "localizations" : {
         "uk" : {
@@ -1728,6 +1884,16 @@
         }
       }
     },
+    "No matches found in the Ark list." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У списку ковчега збігів не знайдено."
+          }
+        }
+      }
+    },
     "No model fits the space you set aside. Give it more space on This Mac." : {
       "localizations" : {
         "uk" : {
@@ -1804,6 +1970,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "На диску бракує місця"
+          }
+        }
+      }
+    },
+    "Not found in the Ark list: %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не знайдено у списку ковчега: %lld"
           }
         }
       }
@@ -2148,6 +2324,16 @@
         }
       }
     },
+    "Reading the file…" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Читаю файл…"
+          }
+        }
+      }
+    },
     "Recovery drill" : {
       "localizations" : {
         "uk" : {
@@ -2260,6 +2446,16 @@
         }
       }
     },
+    "Several versions in the Ark: %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для цих альбомів є кілька варіантів: %lld"
+          }
+        }
+      }
+    },
     "Show Hidden (%lld)" : {
       "localizations" : {
         "uk" : {
@@ -2286,6 +2482,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Повернути до списку"
+          }
+        }
+      }
+    },
+    "Skip this album" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропустити цей альбом"
           }
         }
       }
@@ -2446,6 +2652,26 @@
         }
       }
     },
+    "The file has more than 20,000 albums — the Ark doesn't accept it." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У файлі понад 20 000 альбомів — ковчег його не приймає."
+          }
+        }
+      }
+    },
+    "The file is larger than 8 MB — the Ark doesn't accept it." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл більший за 8 МБ — ковчег його не приймає."
+          }
+        }
+      }
+    },
     "The file is too big for this disk's format (FAT32). Choose another disk." : {
       "localizations" : {
         "uk" : {
@@ -2568,6 +2794,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Це не файл колекції «Цифрового ковчега». Виберіть файл, збережений кнопкою «Експорт колекції…»."
+          }
+        }
+      }
+    },
+    "This isn't an album list from Rubis. In Rubis, choose File → Export Albums for Ark…" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Це не список альбомів з Rubis. У Rubis виберіть File → Export Albums for Ark…"
           }
         }
       }
@@ -2828,6 +3064,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Рік"
+          }
+        }
+      }
+    },
+    "You marked these earlier: %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ви вже позначили ці альбоми раніше: %lld"
           }
         }
       }

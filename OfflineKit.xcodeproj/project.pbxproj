@@ -22,6 +22,7 @@
 		788B4CE03C019F57C7039510 /* ListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF847F95E879F754705E0EA /* ListsView.swift */; };
 		910EFBD40F61BCE36A6C4A56 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D29E784251169B6E2B9E3E63 /* OverviewView.swift */; };
 		99A09F15DA1BB7BB2CDE6497 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B926B1EA926399D32219A828 /* Assets.xcassets */; };
+		9DDBAA9BFA770D77A9F7112D /* RubisImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC94F7012F2C97DA28D72325 /* RubisImport.swift */; };
 		A2281F6286CE4F30D7C50236 /* KitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4CBC357751865251A2E950D1 /* KitCore */; };
 		AD041D7ACDA573925F505A22 /* KeysView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F6CEE6010177EA85CA24A4 /* KeysView.swift */; };
 		B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */; };
@@ -30,6 +31,7 @@
 		C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */; };
 		CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E141BA3CC01E2BFA686191CD /* DownloadsView.swift */; };
 		CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F63C1659FA03D510D46CD1F /* AppModel.swift */; };
+		D1CD133F55ED935CE3FD05DB /* RubisImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669846EB45F8F27C820A9C5F /* RubisImportTests.swift */; };
 		DBE457F496BEE99C907E783E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */; };
 		E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 474F3B8DFFE7EDB912CADCE7 /* catalog.json */; };
 		ED3A71B7D172FCF83639C949 /* DownloadQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */; };
@@ -63,6 +65,7 @@
 		5F63C1659FA03D510D46CD1F /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueue.swift; sourceTree = "<group>"; };
 		635814BF8ED50AAEEA0B25D1 /* KeysMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeysMapTests.swift; sourceTree = "<group>"; };
+		669846EB45F8F27C820A9C5F /* RubisImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RubisImportTests.swift; sourceTree = "<group>"; };
 		672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineKitApp.swift; sourceTree = "<group>"; };
 		743F965171B00FAB1D4BB104 /* OfflineKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OfflineKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B0C2685AE6A17D5E8987ED1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
@@ -78,6 +81,7 @@
 		D29E784251169B6E2B9E3E63 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
 		D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMacView.swift; sourceTree = "<group>"; };
 		E141BA3CC01E2BFA686191CD /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
+		EC94F7012F2C97DA28D72325 /* RubisImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RubisImport.swift; sourceTree = "<group>"; };
 		EDADA8030B7675B9BD093E08 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		FED0D48A668FF0367CCD08A7 /* OfflineKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -116,6 +120,7 @@
 				C07D43761EFBEEECEA6E58CF /* PlanView.swift */,
 				3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */,
 				8B0C2685AE6A17D5E8987ED1 /* RootView.swift */,
+				EC94F7012F2C97DA28D72325 /* RubisImport.swift */,
 				EDADA8030B7675B9BD093E08 /* Theme.swift */,
 			);
 			path = OfflineKit;
@@ -130,6 +135,7 @@
 				635814BF8ED50AAEEA0B25D1 /* KeysMapTests.swift */,
 				5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */,
 				4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */,
+				669846EB45F8F27C820A9C5F /* RubisImportTests.swift */,
 			);
 			path = OfflineKitTests;
 			sourceTree = "<group>";
@@ -281,6 +287,7 @@
 				F9083D873672D39A556A1D07 /* KeysMapTests.swift in Sources */,
 				F8798C8323287C5EDD2FD7F6 /* ListsTests.swift in Sources */,
 				69E0F88B04FAF17A4C6C5DDF /* PlanMarkdownTests.swift in Sources */,
+				D1CD133F55ED935CE3FD05DB /* RubisImportTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -304,6 +311,7 @@
 				56256692B90016FF0C5F0ABE /* PlanMarkdown.swift in Sources */,
 				02006F6D9B126DC8AE02427E /* PlanView.swift in Sources */,
 				577E0A1489448C25CA47324D /* RootView.swift in Sources */,
+				9DDBAA9BFA770D77A9F7112D /* RubisImport.swift in Sources */,
 				4212DD57C34ADEF614917915 /* Theme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

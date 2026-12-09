@@ -20,7 +20,7 @@ public enum ArkAlbumImport {
 
     public struct Parsed: Equatable, Sendable {
         public var albums: [Album]
-        /// Элементы без строковых artist/title или длиннее предела: файл принят, они — нет.
+        /// Элементы без непустых строковых artist/title или длиннее предела: файл принят, они — нет.
         public var unreadable: Int
     }
 
@@ -31,7 +31,10 @@ public enum ArkAlbumImport {
     /// Разбор целиком; любой отказ уровня файла — ошибка, файл не принимается частично.
     public static func parse(_ data: Data) throws(ParseError) -> Parsed {
         guard data.count <= maxFileBytes else { throw .tooLarge }
-        guard String(data: data, encoding: .utf8) != nil else { throw .notUTF8 }
+        // NUL и BOM — отказ: иначе Foundation сама угадает UTF-16/32, и сканер повторов ключей
+        // проверил бы не те символы, что потом разберёт JSONSerialization.
+        guard String(data: data, encoding: .utf8) != nil, !data.contains(0), !data.starts(with: [0xEF, 0xBB, 0xBF])
+        else { throw .notUTF8 }
         try JSONShape.check(Array(data), maxDepth: maxDepth)
         guard let root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
             root["format"] as? String == "ark-album-list",
@@ -52,7 +55,7 @@ public enum ArkAlbumImport {
     }
 
     private static func field(_ v: Any?) -> String? {
-        guard let s = v as? String else { return nil }
+        guard let s = v as? String, !s.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return nil }
         let nfc = s.precomposedStringWithCanonicalMapping
         // `count` — графемные кластеры, как считает контракт.
         return nfc.count <= maxStringLength ? nfc : nil
@@ -84,6 +87,7 @@ public enum ArkAlbumImport {
     public struct Choice: Equatable, Sendable {
         public var album: Album
         public var ids: [String]
+        public init(album: Album, ids: [String]) { self.album = album; self.ids = ids }
     }
 
     public struct Outcome: Equatable, Sendable {
@@ -92,6 +96,9 @@ public enum ArkAlbumImport {
         /// Несколько кандидатов — галочки заранее не ставятся.
         public var choices: [Choice]
         public var missing: [Album]
+        public init(found: [String], choices: [Choice], missing: [Album]) {
+            self.found = found; self.choices = choices; self.missing = missing
+        }
     }
 
     /// Индекс строится один раз; сопоставление — чистая функция, можно вне главного потока.
@@ -152,9 +159,11 @@ public enum ArkAlbumImport {
             if u.properties.generalCategory == .nonspacingMark {
                 if latinBase { continue }
             } else {
-                // ponytail: латиница по диапазонам кодовых точек, без свойства Script (его нет в stdlib).
-                latinBase = (0x41...0x5A).contains(u.value) || (0x61...0x7A).contains(u.value)
-                    || (0xC0...0x24F).contains(u.value) || (0x1E00...0x1EFF).contains(u.value)
+                // ponytail: латиница — буквы из латинских блоков Unicode; свойства Script в stdlib нет.
+                latinBase = u.properties.isAlphabetic && [
+                    0x41...0x5A, 0x61...0x7A, 0xC0...0x2AF, 0x1E00...0x1EFF,
+                    0x2C60...0x2C7F, 0xA720...0xA7FF, 0xAB30...0xAB6F, 0xFF21...0xFF5A,
+                ].contains { $0.contains(u.value) }
             }
             out.append(u)
         }
@@ -166,41 +175,57 @@ public enum ArkAlbumImport {
     }
 }
 
-/// Проверка формы JSON до разбора: повторённые ключи объекта и вложенность. JSONSerialization молча
-/// берёт одно из повторённых значений — для файла снаружи это подмена, поэтому отказ.
+/// Проверка формы JSON до разбора: повторённые ключи объекта, вложенность, число элементов, мусор после
+/// корня. JSONSerialization молча берёт одно из повторённых значений — для файла снаружи это подмена.
+/// Элементы считаются здесь, чтобы 8 МБ из «1,1,1…» не разворачивались в миллионы объектов Foundation.
+/// ponytail: предел на каждый контейнер, а не только на `albums`; неизвестное поле больше 20 000 — отказ файла.
 enum JSONShape {
-    static func check(_ b: [UInt8], maxDepth: Int) throws(ArkAlbumImport.ParseError) {
-        // На каждый открытый контейнер: ключи (nil — массив).
-        var stack: [Set<String>?] = []
+    private struct Container { var keys: Set<String>?; var count = 0 }   // keys == nil — массив
+
+    static func check(_ b: [UInt8], maxDepth: Int, maxEntries: Int = ArkAlbumImport.maxAlbums) throws(ArkAlbumImport.ParseError) {
+        var stack: [Container] = []
         var last: UInt8 = 0   // последний значимый символ вне строк
+        var closed = false    // корень закрыт — дальше только пробелы
+        var rootKey: String?  // последний ключ корневого объекта
         var i = 0
         while i < b.count {
             let c = b[i]
+            if c == 0x20 || c == 0x0A || c == 0x0D || c == 0x09 { i += 1; continue }
+            guard !closed else { throw .notJSON }
+            // Начало элемента массива или пары объекта.
+            if let top = stack.last, last == UInt8(ascii: "[") || last == UInt8(ascii: "{") || last == UInt8(ascii: ","),
+               c != UInt8(ascii: "]"), c != UInt8(ascii: "}") {
+                stack[stack.count - 1].count += 1
+                // Массив поля `albums` корня — «понад 20 000 альбомів»; любой другой большой контейнер — не наш файл.
+                if top.count + 1 > maxEntries {
+                    throw stack.count == 2 && top.keys == nil && rootKey == "albums" ? .tooManyAlbums : .notAlbumList
+                }
+            }
             switch c {
             case UInt8(ascii: "{"), UInt8(ascii: "["):
-                stack.append(c == UInt8(ascii: "{") ? [] : nil)
+                stack.append(Container(keys: c == UInt8(ascii: "{") ? [] : nil))
                 guard stack.count <= maxDepth else { throw .tooDeep }
-                last = c
             case UInt8(ascii: "}"), UInt8(ascii: "]"):
                 guard !stack.isEmpty else { throw .notJSON }
-                stack.removeLast(); last = c
+                stack.removeLast()
+                closed = stack.isEmpty
             case UInt8(ascii: "\""):
                 var j = i + 1
                 while j < b.count, b[j] != UInt8(ascii: "\"") { j += b[j] == UInt8(ascii: "\\") ? 2 : 1 }
                 guard j < b.count else { throw .notJSON }
-                let isKey = (last == UInt8(ascii: "{") || last == UInt8(ascii: ",")) && (stack.last ?? nil) != nil
+                let isKey = (last == UInt8(ascii: "{") || last == UInt8(ascii: ",")) && stack.last?.keys != nil
                 if isKey {
-                    let token = Data(b[i...j])
-                    guard let name = (try? JSONSerialization.jsonObject(with: token, options: .fragmentsAllowed)) as? String
+                    guard let name = (try? JSONSerialization.jsonObject(with: Data(b[i...j]), options: .fragmentsAllowed)) as? String
                     else { throw .notJSON }
-                    guard stack[stack.count - 1]!.insert(name).inserted else { throw .duplicateKey }
+                    guard stack[stack.count - 1].keys!.insert(name).inserted else { throw .duplicateKey }
+                    if stack.count == 1 { rootKey = name }
                 }
-                last = UInt8(ascii: "\""); i = j
-            case UInt8(ascii: " "), UInt8(ascii: "\n"), UInt8(ascii: "\r"), UInt8(ascii: "\t"):
-                break
+                if stack.isEmpty { closed = true }
+                i = j
             default:
-                last = c
+                break
             }
+            last = c
             i += 1
         }
     }
