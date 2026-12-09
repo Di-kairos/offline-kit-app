@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 90dffd2
+head: f829c8a
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 35/35"
 last_session: 06
 last_reviewed: 2026-12-08
@@ -64,6 +64,7 @@ S07: первый полный жанр — «Рок» 50/50 (музыка 134 �
 S07: «Джаз і регтайм» 50/50 (музыка 173); HEAD `5c09cb9` feat: Ark jazz shelf filled to 50 albums.
 S07: «Традиційна музика світу» 50/50 (музыка 201); `33d23b8` feat: Ark traditional shelf filled to 50 albums.
 S07: «Поп і естрада» 50/50 (музыка 241); HEAD `280650e` feat: Ark pop shelf filled to 50 albums.
+S07: «Соул, фанк, R&B» 50/50 (музыка 284); HEAD `f829c8a` feat: Ark soul, funk and R&B shelf filled to 50 albums.
 S07: «Ключі» Pack 1 — модель карты в Keychain этого Mac (D-020); `a9a9a1b` feat: Keys map model in device-only Keychain (Pack 1).
 S07: «Ключі» Pack 1.1 — 5 пунктов ревью Codex; `b319343` fix: Keys Pack 1.1 after Codex review.
 S07: «Ключі» Pack 1.2 — повторное ревью Codex; `8dbd16e` fix: Keys Pack 1.2 after second Codex review.
