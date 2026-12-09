@@ -480,15 +480,13 @@
    "genre": "traditional"
   },
   {
-   "id": "ark:heartbreak-hotel",
+   "id": "Q610926",
    "title": {
-    "en": "Heartbreak Hotel",
-    "ru": "Heartbreak Hotel",
-    "uk": "Heartbreak Hotel"
+    "en": "Elvis Presley",
+    "uk": "Elvis Presley"
    },
    "creator": {
     "en": "Elvis Presley",
-    "ru": "Элвис Пресли",
     "uk": "Елвіс Преслі"
    },
    "year": 1956,
@@ -521,18 +519,29 @@
    "genre": "jazz"
   },
   {
-   "id": "ark:johnny-b-goode",
+   "id": "Q1035513",
    "title": {
-    "en": "Johnny B. Goode",
-    "ru": "Johnny B. Goode",
-    "uk": "Johnny B. Goode"
+    "en": "Here's Little Richard",
+    "uk": "Here's Little Richard"
    },
    "creator": {
-    "en": "Chuck Berry",
-    "ru": "Чак Берри",
-    "uk": "Чак Беррі"
+    "en": "Little Richard",
+    "uk": "Літл Річард"
    },
-   "year": 1958,
+   "year": 1957,
+   "genre": "rock"
+  },
+  {
+   "id": "Q845923",
+   "title": {
+    "en": "The “Chirping” Crickets",
+    "uk": "The “Chirping” Crickets"
+   },
+   "creator": {
+    "en": "The Crickets",
+    "uk": "The Crickets"
+   },
+   "year": 1957,
    "genre": "rock"
   },
   {
@@ -592,6 +601,19 @@
    },
    "year": 1959,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q1932980",
+   "title": {
+    "en": "Chuck Berry Is on Top",
+    "uk": "Chuck Berry Is on Top"
+   },
+   "creator": {
+    "en": "Chuck Berry",
+    "uk": "Чак Беррі"
+   },
+   "year": 1959,
+   "genre": "rock"
   },
   {
    "id": "ark:pollera-colora",
@@ -781,6 +803,32 @@
    "genre": "pop"
   },
   {
+   "id": "Q259667",
+   "title": {
+    "en": "The Velvet Underground & Nico",
+    "uk": "The Velvet Underground & Nico"
+   },
+   "creator": {
+    "en": "The Velvet Underground",
+    "uk": "The Velvet Underground"
+   },
+   "year": 1967,
+   "genre": "rock"
+  },
+  {
+   "id": "Q201949",
+   "title": {
+    "en": "The Doors",
+    "uk": "The Doors"
+   },
+   "creator": {
+    "en": "The Doors",
+    "uk": "The Doors"
+   },
+   "year": 1967,
+   "genre": "rock"
+  },
+  {
    "id": "ark:folsom-prison",
    "title": {
     "en": "At Folsom Prison",
@@ -792,6 +840,32 @@
    },
    "year": 1968,
    "genre": "country"
+  },
+  {
+   "id": "Q254078",
+   "title": {
+    "en": "The Kinks Are the Village Green Preservation Society",
+    "uk": "The Kinks Are the Village Green Preservation Society"
+   },
+   "creator": {
+    "en": "The Kinks",
+    "uk": "The Kinks"
+   },
+   "year": 1968,
+   "genre": "rock"
+  },
+  {
+   "id": "Q650681",
+   "title": {
+    "en": "Os Mutantes",
+    "uk": "Os Mutantes"
+   },
+   "creator": {
+    "en": "Os Mutantes",
+    "uk": "Os Mutantes"
+   },
+   "year": 1968,
+   "genre": "rock"
   },
   {
    "id": "ark:let-it-bleed",
@@ -820,6 +894,19 @@
    "genre": "jazz"
   },
   {
+   "id": "Q212799",
+   "title": {
+    "en": "In the Court of the Crimson King",
+    "uk": "In the Court of the Crimson King"
+   },
+   "creator": {
+    "en": "King Crimson",
+    "uk": "King Crimson"
+   },
+   "year": 1969,
+   "genre": "rock"
+  },
+  {
    "id": "ark:bridge-troubled-water",
    "title": {
     "en": "Bridge over Troubled Water",
@@ -844,6 +931,19 @@
    },
    "year": 1970,
    "genre": "pop"
+  },
+  {
+   "id": "Q869314",
+   "title": {
+    "en": "Cosmo's Factory",
+    "uk": "Cosmo's Factory"
+   },
+   "creator": {
+    "en": "Creedence Clearwater Revival",
+    "uk": "Creedence Clearwater Revival"
+   },
+   "year": 1970,
+   "genre": "rock"
   },
   {
    "id": "Q901648",
@@ -886,6 +986,45 @@
     "en": "Led Zeppelin",
     "ru": "Led Zeppelin",
     "uk": "Led Zeppelin"
+   },
+   "year": 1971,
+   "genre": "rock"
+  },
+  {
+   "id": "Q729387",
+   "title": {
+    "en": "Who's Next",
+    "uk": "Who's Next"
+   },
+   "creator": {
+    "en": "The Who",
+    "uk": "The Who"
+   },
+   "year": 1971,
+   "genre": "rock"
+  },
+  {
+   "id": "Q929039",
+   "title": {
+    "en": "Tago Mago",
+    "uk": "Tago Mago"
+   },
+   "creator": {
+    "en": "Can",
+    "uk": "Can"
+   },
+   "year": 1971,
+   "genre": "rock"
+  },
+  {
+   "id": "Q6381035",
+   "title": {
+    "en": "Kazemachi Roman",
+    "uk": "Kazemachi Roman"
+   },
+   "creator": {
+    "en": "Happy End",
+    "uk": "Happy End"
    },
    "year": 1971,
    "genre": "rock"
@@ -964,6 +1103,45 @@
    "genre": "rock"
   },
   {
+   "id": "Q752366",
+   "title": {
+    "en": "Born to Run",
+    "uk": "Born to Run"
+   },
+   "creator": {
+    "en": "Bruce Springsteen",
+    "uk": "Брюс Спрінгстін"
+   },
+   "year": 1975,
+   "genre": "rock"
+  },
+  {
+   "id": "Q774927",
+   "title": {
+    "en": "Horses",
+    "uk": "Horses"
+   },
+   "creator": {
+    "en": "Patti Smith",
+    "uk": "Патті Сміт"
+   },
+   "year": 1975,
+   "genre": "rock"
+  },
+  {
+   "id": "ark:witch-lazy-bones",
+   "title": {
+    "en": "Lazy Bones!!",
+    "uk": "Lazy Bones!!"
+   },
+   "creator": {
+    "en": "WITCH",
+    "uk": "WITCH"
+   },
+   "year": 1975,
+   "genre": "rock"
+  },
+  {
    "id": "ark:zombie",
    "title": {
     "en": "Zombie",
@@ -1005,6 +1183,19 @@
    },
    "year": 1976,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q176284",
+   "title": {
+    "en": "Ramones",
+    "uk": "Ramones"
+   },
+   "creator": {
+    "en": "Ramones",
+    "uk": "Ramones"
+   },
+   "year": 1976,
+   "genre": "rock"
   },
   {
    "id": "ark:trans-europe-express",
@@ -1063,6 +1254,19 @@
    "genre": "pop"
   },
   {
+   "id": "Q457275",
+   "title": {
+    "en": "Never Mind the Bollocks, Here's the Sex Pistols",
+    "uk": "Never Mind the Bollocks, Here's the Sex Pistols"
+   },
+   "creator": {
+    "en": "Sex Pistols",
+    "uk": "Sex Pistols"
+   },
+   "year": 1977,
+   "genre": "rock"
+  },
+  {
    "id": "ark:music-for-airports",
    "title": {
     "en": "Music for Airports",
@@ -1074,6 +1278,19 @@
    },
    "year": 1978,
    "genre": "electronic"
+  },
+  {
+   "id": "Q1072373",
+   "title": {
+    "en": "Parallel Lines",
+    "uk": "Parallel Lines"
+   },
+   "creator": {
+    "en": "Blondie",
+    "uk": "Blondie"
+   },
+   "year": 1978,
+   "genre": "rock"
   },
   {
    "id": "ark:london-calling",
@@ -1102,6 +1319,45 @@
    "genre": "traditional"
   },
   {
+   "id": "Q735573",
+   "title": {
+    "en": "Unknown Pleasures",
+    "uk": "Unknown Pleasures"
+   },
+   "creator": {
+    "en": "Joy Division",
+    "uk": "Joy Division"
+   },
+   "year": 1979,
+   "genre": "rock"
+  },
+  {
+   "id": "Q155715",
+   "title": {
+    "en": "Back in Black",
+    "uk": "Back in Black"
+   },
+   "creator": {
+    "en": "AC/DC",
+    "uk": "AC/DC"
+   },
+   "year": 1980,
+   "genre": "rock"
+  },
+  {
+   "id": "Q843416",
+   "title": {
+    "en": "Remain in Light",
+    "uk": "Remain in Light"
+   },
+   "creator": {
+    "en": "Talking Heads",
+    "uk": "Talking Heads"
+   },
+   "year": 1980,
+   "genre": "rock"
+  },
+  {
    "id": "ark:the-message",
    "title": {
     "en": "The Message",
@@ -1119,6 +1375,19 @@
   {
    "id": "Q44320",
    "genre": "pop"
+  },
+  {
+   "id": "Q7077293",
+   "title": {
+    "en": "Odbrana i poslednji dani",
+    "uk": "Odbrana i poslednji dani"
+   },
+   "creator": {
+    "en": "Idoli",
+    "uk": "Idoli"
+   },
+   "year": 1982,
+   "genre": "rock"
   },
   {
    "id": "ark:purple-rain",
@@ -1147,6 +1416,19 @@
    "genre": "african-popular"
   },
   {
+   "id": "Q853308",
+   "title": {
+    "en": "The Queen Is Dead",
+    "uk": "The Queen Is Dead"
+   },
+   "creator": {
+    "en": "The Smiths",
+    "uk": "The Smiths"
+   },
+   "year": 1986,
+   "genre": "rock"
+  },
+  {
    "id": "ark:joshua-tree",
    "title": {
     "en": "The Joshua Tree",
@@ -1173,6 +1455,58 @@
    "genre": "traditional"
   },
   {
+   "id": "Q2725250",
+   "title": {
+    "en": "Gruppa krovi",
+    "uk": "Группа крови"
+   },
+   "creator": {
+    "en": "Kino",
+    "uk": "Кіно"
+   },
+   "year": 1988,
+   "genre": "rock"
+  },
+  {
+   "id": "Q909006",
+   "title": {
+    "en": "Doolittle",
+    "uk": "Doolittle"
+   },
+   "creator": {
+    "en": "Pixies",
+    "uk": "Pixies"
+   },
+   "year": 1989,
+   "genre": "rock"
+  },
+  {
+   "id": "Q939505",
+   "title": {
+    "en": "Disintegration",
+    "uk": "Disintegration"
+   },
+   "creator": {
+    "en": "The Cure",
+    "uk": "The Cure"
+   },
+   "year": 1989,
+   "genre": "rock"
+  },
+  {
+   "id": "Q7354248",
+   "title": {
+    "en": "Rock 'n' Roll on the New Long March",
+    "uk": "Rock 'n' Roll on the New Long March"
+   },
+   "creator": {
+    "en": "Cui Jian",
+    "uk": "Цуй Цзянь"
+   },
+   "year": 1989,
+   "genre": "rock"
+  },
+  {
    "id": "ark:mustt-mustt",
    "title": {
     "en": "Mustt Mustt",
@@ -1188,6 +1522,19 @@
    "genre": "traditional"
   },
   {
+   "id": "ark:soda-stereo-cancion-animal",
+   "title": {
+    "en": "Canción Animal",
+    "uk": "Canción Animal"
+   },
+   "creator": {
+    "en": "Soda Stereo",
+    "uk": "Soda Stereo"
+   },
+   "year": 1990,
+   "genre": "rock"
+  },
+  {
    "id": "Q17444",
    "title": {
     "en": "Nevermind",
@@ -1198,6 +1545,19 @@
     "en": "Nirvana",
     "ru": "Nirvana",
     "uk": "Nirvana"
+   },
+   "year": 1991,
+   "genre": "rock"
+  },
+  {
+   "id": "Q174163",
+   "title": {
+    "en": "Loveless",
+    "uk": "Loveless"
+   },
+   "creator": {
+    "en": "My Bloody Valentine",
+    "uk": "My Bloody Valentine"
    },
    "year": 1991,
    "genre": "rock"
@@ -1244,6 +1604,19 @@
    "genre": "blues"
   },
   {
+   "id": "ark:cafe-tacvba-re",
+   "title": {
+    "en": "Re",
+    "uk": "Re"
+   },
+   "creator": {
+    "en": "Café Tacvba",
+    "uk": "Café Tacvba"
+   },
+   "year": 1994,
+   "genre": "rock"
+  },
+  {
    "id": "Q202996",
    "title": {
     "en": "OK Computer",
@@ -1274,6 +1647,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q727157",
+   "title": {
+    "en": "Dig Me Out",
+    "uk": "Dig Me Out"
+   },
+   "creator": {
+    "en": "Sleater-Kinney",
+    "uk": "Sleater-Kinney"
+   },
+   "year": 1997,
+   "genre": "rock"
+  },
+  {
    "id": "ark:miseducation",
    "title": {
     "en": "The Miseducation of Lauryn Hill",
@@ -1302,6 +1688,45 @@
    "genre": "electronic"
   },
   {
+   "id": "ark:okean-elzy-model",
+   "title": {
+    "en": "Model",
+    "uk": "Модель"
+   },
+   "creator": {
+    "en": "Okean Elzy",
+    "uk": "Океан Ельзи"
+   },
+   "year": 2001,
+   "genre": "rock"
+  },
+  {
+   "id": "Q580496",
+   "title": {
+    "en": "Elephant",
+    "uk": "Elephant"
+   },
+   "creator": {
+    "en": "The White Stripes",
+    "uk": "The White Stripes"
+   },
+   "year": 2003,
+   "genre": "rock"
+  },
+  {
+   "id": "Q526196",
+   "title": {
+    "en": "Funeral",
+    "uk": "Funeral"
+   },
+   "creator": {
+    "en": "Arcade Fire",
+    "uk": "Arcade Fire"
+   },
+   "year": 2004,
+   "genre": "rock"
+  },
+  {
    "id": "Q155169",
    "title": {
     "en": "21",
@@ -1315,6 +1740,19 @@
    },
    "year": 2011,
    "genre": "pop"
+  },
+  {
+   "id": "Q734093",
+   "title": {
+    "en": "Let England Shake",
+    "uk": "Let England Shake"
+   },
+   "creator": {
+    "en": "PJ Harvey",
+    "uk": "Пі Джей Гарві"
+   },
+   "year": 2011,
+   "genre": "rock"
   },
   {
    "id": "ark:to-pimp-a-butterfly",
