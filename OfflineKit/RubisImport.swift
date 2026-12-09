@@ -82,9 +82,9 @@ enum RubisImport {
     static func message(_ f: Failure) -> String {
         guard case .invalid(let e) = f else { return String(localized: "Couldn't open the file. Choose it again.") }
         return switch e {
-        case .tooLarge: String(localized: "The file is larger than 8 MB — the Ark doesn't accept it.")
+        case .tooLarge: String(localized: "This file is too large (over 8 MB) — it doesn't look like an album list. Choose the file saved from Rubis.")
         case .tooManyAlbums: String(localized: "The file has more than 20,000 albums — the Ark doesn't accept it.")
-        default: String(localized: "This isn't an album list from Rubis. In Rubis, choose File → Export Albums for Ark…")
+        default: String(localized: "This isn't a list from Rubis. Open Rubis, click File → Export Albums for Ark… in the menu bar at the top of the screen, save the file and choose it here.")
         }
     }
 }
@@ -122,21 +122,17 @@ struct RubisImportSheet: View {
                          ? "No matches found in the Ark list." : "All found albums are already marked.")
                         .foregroundStyle(Theme.textPrimary)
                 } else {
-                    Text("Check which albums have a tick. Untick any you don't want marked. Changes are saved when you press Mark Selected.")
+                    Text("This only adds “I have it” checkmarks — your recordings stay in Rubis. Nothing changes until you press Mark Selected, and you can uncheck any album later in the list.")
                         .foregroundStyle(Theme.textPrimary)
                 }
-                if !fresh.isEmpty {
-                    group("Found in the Ark list: \(fresh.count)") {
-                        Text("A tick means “I have this album”.").foregroundStyle(Theme.textSecondary)
-                        ForEach(fresh, id: \.self) { toggle($0) }
-                    }
-                }
                 if !choices.isEmpty {
-                    group("Several versions in the Ark: \(choices.count)") {
-                        Text("Choose yours. Not sure? Skip this album.").foregroundStyle(Theme.textSecondary)
+                    group("Choose the matching album: \(choices.count)") {
+                        Text("The Ark list has several similar titles. Pick yours, or leave “Skip this album” if you're not sure.")
+                            .foregroundStyle(Theme.textSecondary)
                         ForEach(Array(choices.enumerated()), id: \.offset) { n, c in
+                            Divider().overlay(Theme.strokeHairline)
                             VStack(alignment: .leading, spacing: 6) {
-                                let rubis = Text("In Rubis: \(c.album.artist) — \(c.album.title)")
+                                let rubis = Text("In your Rubis: \(c.album.artist) — \(c.album.title)")
                                 rubis.foregroundStyle(Theme.textSecondary)
                                 Picker(selection: Binding(get: { chosen[n] ?? "" }, set: { chosen[n] = $0.isEmpty ? nil : $0 })) {
                                     ForEach(c.ids, id: \.self) { label($0).tag($0) }
@@ -148,15 +144,27 @@ struct RubisImportSheet: View {
                         }
                     }
                 }
+                if !fresh.isEmpty {
+                    group("Matched in the Ark list: \(fresh.count)") {
+                        Text("Already checked as “I have this album”. Uncheck any you don't want marked.").foregroundStyle(Theme.textSecondary)
+                        ForEach(fresh, id: \.self) { toggle($0) }
+                    }
+                }
                 if !already.isEmpty {
-                    group("You marked these earlier: \(already.count)") {
-                        ForEach(already, id: \.self) { id in
-                            Label { label(id) } icon: { Image(systemName: "checkmark").foregroundStyle(Theme.textSecondary) }
+                    DisclosureGroup {
+                        VStack(alignment: .leading, spacing: 6) {
+                            ForEach(already, id: \.self) { id in
+                                Label { label(id) } icon: { Image(systemName: "checkmark").foregroundStyle(Theme.textSecondary) }
+                            }
                         }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    } label: {
+                        Text("Already marked earlier: \(already.count)").font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
+                            .accessibilityAddTraits(.isHeader)
                     }
                 }
                 if !missing.isEmpty {
-                    Text("Classical works in the Ark are listed under the composer's name. Your recordings stay in Rubis.")
+                    Text("The Ark holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical.")
                         .foregroundStyle(Theme.textSecondary)
                     DisclosureGroup {
                         LazyVStack(alignment: .leading, spacing: 4) {
@@ -166,12 +174,12 @@ struct RubisImportSheet: View {
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
                     } label: {
-                        Text("Not found in the Ark list: \(missing.count)").font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
+                        Text("Not part of the Ark list: \(missing.count)").font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
                             .accessibilityAddTraits(.isHeader)
                     }
                 }
                 if preview.unreadable > 0 {
-                    Text("Couldn't read \(preview.unreadable) entries in the file.").foregroundStyle(Theme.textSecondary)
+                    Text("Skipped \(preview.unreadable) entries the Ark couldn't read — the rest of the file was checked.").foregroundStyle(Theme.textSecondary)
                 }
             }
             .padding(24)

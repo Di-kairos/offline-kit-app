@@ -450,11 +450,11 @@ struct ListsView: View {
                     }
                 }
                 HStack {
-                    Text("Albums you have in Rubis: the Ark finds them, you check and mark them.")
+                    Text("Have albums in the Rubis app? Save the list in Rubis (File → Export Albums for Ark…), then choose that file here.")
                         .foregroundStyle(Theme.textSecondary)
                     Spacer()
-                    if rubisReading { ProgressView().controlSize(.small); Text("Reading the file…").foregroundStyle(Theme.textSecondary) }
-                    Button("Import from Rubis…") { rubisImporting = true }.disabled(rubisReading)
+                    if rubisReading { ProgressView().controlSize(.small); Text("Checking the file…").foregroundStyle(Theme.textSecondary) }
+                    Button("Choose Rubis File…") { rubisImporting = true }.disabled(rubisReading)
                 }
                 .fileImporter(isPresented: $rubisImporting, allowedContentTypes: [.json]) { importFromRubis($0) }
                 HStack {
@@ -484,7 +484,9 @@ struct ListsView: View {
         .sheet(item: $rubisPreview) { p in
             RubisImportSheet(preview: p, have: lines(haveRaw)) { ids in
                 haveRaw = lines(haveRaw).union(ids).sorted().joined(separator: "\n")
-                show(String(localized: "Marked \(ids.count) albums."))
+                // Галочки — в музыке и классике: туда и переводим, если открыт другой раздел.
+                if ![MediaList.music.rawValue, MediaList.classical.rawValue].contains(selection) { selection = MediaList.music.rawValue }
+                show(String(localized: "Done: marked \(ids.count) albums in World Music and Classical. Scroll up to see them — any checkmark can be removed."))
             }
         }
         .sheet(item: $editing) { item in

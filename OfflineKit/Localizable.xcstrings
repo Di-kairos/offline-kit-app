@@ -223,16 +223,6 @@
         }
       }
     },
-    "A tick means “I have this album”." : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Галочка означає «Цей альбом у мене є»."
-          }
-        }
-      }
-    },
     "AI model" : {
       "localizations" : {
         "uk" : {
@@ -409,16 +399,6 @@
         }
       }
     },
-    "Albums you have in Rubis: the Ark finds them, you check and mark them." : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Альбоми, що є у вас у Rubis: ковчег знайде їх, а ви перевірите й позначите."
-          }
-        }
-      }
-    },
     "All found albums are already marked." : {
       "localizations" : {
         "uk" : {
@@ -435,6 +415,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Усі архіви набору вже в черзі"
+          }
+        }
+      }
+    },
+    "Already checked as “I have this album”. Uncheck any you don't want marked." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Галочки вже стоять («Цей альбом у мене є»). Зніміть зайві, якщо потрібно."
+          }
+        }
+      }
+    },
+    "Already marked earlier: %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уже позначено раніше: %lld"
           }
         }
       }
@@ -579,16 +579,6 @@
         }
       }
     },
-    "Check which albums have a tick. Untick any you don't want marked. Changes are saved when you press Mark Selected." : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Перевірте, біля яких альбомів стоять галочки. Зніміть галочку, якщо не хочете позначати альбом. Зміни збережуться, коли ви натиснете «Позначити вибрані»."
-          }
-        }
-      }
-    },
     "Check without the network" : {
       "localizations" : {
         "uk" : {
@@ -649,6 +639,16 @@
         }
       }
     },
+    "Choose Rubis File…" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вибрати файл із Rubis…"
+          }
+        }
+      }
+    },
     "Choose a disk for the kit on This Mac first." : {
       "localizations" : {
         "uk" : {
@@ -669,12 +669,12 @@
         }
       }
     },
-    "Choose yours. Not sure? Skip this album." : {
+    "Choose the matching album: %lld" : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Виберіть своє видання. Якщо не впевнені, пропустіть цей альбом."
+            "value" : "Уточніть, який це альбом: %lld"
           }
         }
       }
@@ -695,16 +695,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Класика"
-          }
-        }
-      }
-    },
-    "Classical works in the Ark are listed under the composer's name. Your recordings stay in Rubis." : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Класичні твори в ковчезі шукаються за іменем композитора. Ваші записи залишаються в Rubis."
           }
         }
       }
@@ -885,16 +875,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Бібліотека Kiwix недоступна. Перевірте підключення і спробуйте знову."
-          }
-        }
-      }
-    },
-    "Couldn't read %lld entries in the file." : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не вдалося прочитати записів у файлі: %lld."
           }
         }
       }
@@ -1169,6 +1149,16 @@
         }
       }
     },
+    "Done: marked %lld albums in World Music and Classical. Scroll up to see them — any checkmark can be removed." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово: позначено альбомів — %lld (у «Музиці світу» та «Класиці»). Прокрутіть угору, щоб переглянути; будь-яку галочку можна зняти."
+          }
+        }
+      }
+    },
     "Download %@ (%@, %@)." : {
       "localizations" : {
         "en" : {
@@ -1375,16 +1365,6 @@
         }
       }
     },
-    "Found in the Ark list: %lld" : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Знайдено у списку ковчега: %lld"
-          }
-        }
-      }
-    },
     "Free and open source." : {
       "localizations" : {
         "uk" : {
@@ -1417,6 +1397,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Є %1$lld з %2$lld"
+          }
+        }
+      }
+    },
+    "Have albums in the Rubis app? Save the list in Rubis (File → Export Albums for Ark…), then choose that file here." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Маєте альбоми в програмі Rubis? Збережіть список у Rubis (File → Export Albums for Ark…), а потім виберіть цей файл тут."
           }
         }
       }
@@ -1491,38 +1481,28 @@
         }
       }
     },
-    "Import from Rubis…" : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Імпортувати з Rubis…"
-          }
-        }
-      }
-    },
-    "In Rubis: %@ — %@" : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У Rubis: %1$@ — %2$@"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "In Rubis: %1$@ — %2$@"
-          }
-        }
-      }
-    },
     "In a protected vault file on a disk" : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Лежить у захищеному файлі-сейфі на диску"
+          }
+        }
+      }
+    },
+    "In your Rubis: %@ — %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У вашому Rubis: %1$@ — %2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "In your Rubis: %1$@ — %2$@"
           }
         }
       }
@@ -1784,12 +1764,12 @@
         }
       }
     },
-    "Marked %lld albums." : {
+    "Matched in the Ark list: %lld" : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Позначено альбомів: %lld."
+            "value" : "Збіглися зі списком ковчега: %lld"
           }
         }
       }
@@ -1974,12 +1954,12 @@
         }
       }
     },
-    "Not found in the Ark list: %lld" : {
+    "Not part of the Ark list: %lld" : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не знайдено у списку ковчега: %lld"
+            "value" : "Цих альбомів немає у списку ковчега: %lld"
           }
         }
       }
@@ -2324,16 +2304,6 @@
         }
       }
     },
-    "Reading the file…" : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Читаю файл…"
-          }
-        }
-      }
-    },
     "Recovery drill" : {
       "localizations" : {
         "uk" : {
@@ -2446,16 +2416,6 @@
         }
       }
     },
-    "Several versions in the Ark: %lld" : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Для цих альбомів є кілька варіантів: %lld"
-          }
-        }
-      }
-    },
     "Show Hidden (%lld)" : {
       "localizations" : {
         "uk" : {
@@ -2492,6 +2452,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пропустити цей альбом"
+          }
+        }
+      }
+    },
+    "Skipped %lld entries the Ark couldn't read — the rest of the file was checked." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропущено рядків із незрозумілими даними: %lld — решту файлу перевірено."
           }
         }
       }
@@ -2582,6 +2552,26 @@
         }
       }
     },
+    "The Ark holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У ковчезі лише вибрані твори, тож більшості ваших альбомів тут і не має бути — це нормально. Класику записано за іменем композитора, а не виконавця: її можна позначити вручну в розділі «Класика»."
+          }
+        }
+      }
+    },
+    "The Ark list has several similar titles. Pick yours, or leave “Skip this album” if you're not sure." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У списку ковчега є кілька схожих назв. Виберіть потрібну — або залиште «Пропустити цей альбом», якщо не впевнені."
+          }
+        }
+      }
+    },
     "The archives grew since the catalog: they need %@, and %@ is free in the space you set aside. Give the kit more space on This Mac." : {
       "localizations" : {
         "uk" : {
@@ -2658,16 +2648,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "У файлі понад 20 000 альбомів — ковчег його не приймає."
-          }
-        }
-      }
-    },
-    "The file is larger than 8 MB — the Ark doesn't accept it." : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Файл більший за 8 МБ — ковчег його не приймає."
           }
         }
       }
@@ -2788,6 +2768,16 @@
         }
       }
     },
+    "This file is too large (over 8 MB) — it doesn't look like an album list. Choose the file saved from Rubis." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цей файл завеликий (понад 8 МБ) — схоже, це не список альбомів. Виберіть файл, збережений у Rubis."
+          }
+        }
+      }
+    },
     "This file isn't a Digital Ark collection. Choose a file saved with Export Collection…" : {
       "localizations" : {
         "uk" : {
@@ -2798,12 +2788,22 @@
         }
       }
     },
-    "This isn't an album list from Rubis. In Rubis, choose File → Export Albums for Ark…" : {
+    "This isn't a list from Rubis. Open Rubis, click File → Export Albums for Ark… in the menu bar at the top of the screen, save the file and choose it here." : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Це не список альбомів з Rubis. У Rubis виберіть File → Export Albums for Ark…"
+            "value" : "Це не список із Rubis. Відкрийте Rubis, у верхньому рядку екрана натисніть File → Export Albums for Ark…, збережіть файл і виберіть його тут."
+          }
+        }
+      }
+    },
+    "This only adds “I have it” checkmarks — your recordings stay in Rubis. Nothing changes until you press Mark Selected, and you can uncheck any album later in the list." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тут ставляться лише галочки «у мене є» — самі записи залишаються в Rubis. Нічого не зміниться, доки ви не натиснете «Позначити вибрані», а будь-яку галочку завжди можна зняти пізніше у списку."
           }
         }
       }
@@ -3064,16 +3064,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Рік"
-          }
-        }
-      }
-    },
-    "You marked these earlier: %lld" : {
-      "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ви вже позначили ці альбоми раніше: %lld"
           }
         }
       }
