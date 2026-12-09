@@ -50,6 +50,11 @@ final class KeysModel {
     private(set) var map: KeysMap?
     private(set) var failure: String?
     private(set) var unlocking = false
+    /// Черновик «де» раскрытой строки — часть открытого сеанса: `lock()` стирает его сразу.
+    struct Draft: Equatable { let id: String; var text: String }
+    private(set) var draft: Draft?
+    enum SaveResult: Equatable { case saved, failed, tooLong }
+
     /// Пам'ятку закрыли, потому что человек перешёл к другой программе (или скрыл эту) — показать причину и «Відкрити знову».
     private(set) var closedBySwitch = false
     let vault: any KeysStore
@@ -162,6 +167,7 @@ final class KeysModel {
     func lock() {
         locks += 1
         map = nil
+        draft = nil
         closedBySwitch = false
         window?.makeFirstResponder(nil)   // поле «де» не остаётся в редактировании
         cancelPrinting()
@@ -208,6 +214,22 @@ final class KeysModel {
         printing = nil
         printSheet = nil
         printCompletion = nil
+    }
+
+    /// Раскрыть строку для правки: черновик — текущее «де»; nil — ни одна строка не раскрыта.
+    func beginEditing(_ id: String?) {
+        draft = id.flatMap { id in map?.entry(id).map { Draft(id: id, text: $0.location) } }
+    }
+
+    func setDraft(_ text: String) { draft?.text = text }
+
+    /// «Зберегти»: длину проверяем до записи — длинный текст не обрезаем молча; не записалось — черновик цел.
+    func saveDraft() -> SaveResult {
+        guard let d = draft else { return .failed }
+        guard d.text.count <= KeysMap.maxLength else { return .tooLong }
+        guard edit({ $0.update(d.id) { $0.location = d.text } }) else { return .failed }
+        draft = nil
+        return .saved
     }
 
     /// Правка открытой карты: сначала Keychain, потом экран — на экране только то, что сохранено.
@@ -326,6 +348,7 @@ struct KeysView: View {
         }
         .navigationTitle("Keys")
         .onDisappear { keys.lock() }
+        .onChange(of: expanded) { _, id in keys.beginEditing(id) }
         .onChange(of: keys.map == nil) { _, closed in
             guard closed else { return }
             // Закрыли — ни черновиков, ни открытых диалогов, ни поля в редактировании.
@@ -438,13 +461,14 @@ struct KeysView: View {
     private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
         KeysRow(question: question, entry: map.entry(id) ?? KeyEntry(id: id), hidden: map.hidden.contains(id),
                 own: !KeysTemplate.ids.contains(id), open: expanded == id,
+                draft: Binding(get: { keys.draft?.id == id ? keys.draft?.text ?? "" : "" }, set: { keys.setDraft($0) }),
                 inVault: field(id, \.inVault, false), split: field(id, \.split, false),
                 vaultChecked: check(id, .vault), drillChecked: check(id, .drill),
                 onToggle: { expanded = expanded == id ? nil : id },
-                onSave: { text in
-                    guard keys.edit({ $0.update(id) { $0.location = text } }) else { return false }
-                    expanded = nil
-                    return true
+                onSave: {
+                    let result = keys.saveDraft()
+                    if result == .saved { expanded = nil }
+                    return result
                 },
                 onHide: {
                     let hidden = map.hidden.contains(id)
@@ -476,32 +500,34 @@ struct KeysRow: View {
     let hidden: Bool
     let own: Bool
     let open: Bool
+    /// Черновик «де» живёт в модели сеанса, строка только показывает его.
+    @Binding var draft: String
     @Binding var inVault: Bool
     @Binding var split: Bool
     @Binding var vaultChecked: Bool
     @Binding var drillChecked: Bool
     let onToggle: () -> Void
-    /// Записать «де»; false — не записалось: строка остаётся открытой, черновик цел.
-    let onSave: (String) -> Bool
+    /// Записать черновик; не `.saved` — строка остаётся открытой, черновик цел.
+    let onSave: () -> KeysModel.SaveResult
     let onHide: () -> Void
     let onDelete: () -> Void
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @FocusState private var focused: Bool
     @AccessibilityFocusState private var rowFocused: Bool
-    @State private var draft: String
+    /// Только флаг индикатора «Збережено»: таймер ничего другого не держит.
     @State private var saved = false
-    @State private var saveFailed = false
+    @State private var problem: KeysModel.SaveResult?
     /// «Для досвідчених» раскрыто, если хоть один флажок уже включён.
     @State private var more: Bool
 
-    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, inVault: Binding<Bool>, split: Binding<Bool>,
-         vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>, onToggle: @escaping () -> Void,
-         onSave: @escaping (String) -> Bool, onHide: @escaping () -> Void, onDelete: @escaping () -> Void) {
+    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, draft: Binding<String>,
+         inVault: Binding<Bool>, split: Binding<Bool>, vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>,
+         onToggle: @escaping () -> Void, onSave: @escaping () -> KeysModel.SaveResult, onHide: @escaping () -> Void,
+         onDelete: @escaping () -> Void) {
         self.question = question; self.entry = entry; self.hidden = hidden; self.own = own; self.open = open
-        _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
+        _draft = draft; _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
         self.onToggle = onToggle; self.onSave = onSave; self.onHide = onHide; self.onDelete = onDelete
-        _draft = State(initialValue: entry.location)
         _more = State(initialValue: entry.inVault || entry.split)
     }
 
@@ -559,13 +585,15 @@ struct KeysRow: View {
                     .textFieldStyle(.roundedBorder)
                     .focused($focused)
                     .onSubmit(save)
-                    .onChange(of: draft) { saveFailed = false }
+                    .onChange(of: draft) { problem = nil }
                 Button("Save", action: save)
                     .keyboardShortcut(.defaultAction)
                     .buttonStyle(.borderedProminent).tint(Theme.accent)
             }
-            if saveFailed {
-                Label("Couldn't save. Try again.", systemImage: "exclamationmark.triangle")
+            if let problem {
+                Label(problem == .tooLong ? String(localized: "Too long: up to \(KeysMap.maxLength) characters")
+                                          : String(localized: "Couldn't save. Try again."),
+                      systemImage: "exclamationmark.triangle")
                     .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
             }
             Button { more.toggle() } label: {
@@ -594,7 +622,7 @@ struct KeysRow: View {
             }
         }
         .padding(.leading, 26).padding(.bottom, 6)
-        .onAppear { draft = entry.location; focused = true }
+        .onAppear { focused = true }
     }
 
     /// Ссылка на GUIDE Paranoid Tools: выглядит как ссылка, с пометкой про язык и браузер.
@@ -607,15 +635,16 @@ struct KeysRow: View {
     }
 
     private func toggle() {
-        if !open { draft = entry.location; saveFailed = false }
+        if !open { problem = nil }
         onToggle()
     }
 
     /// Enter или «Зберегти»: «Збережено» на 3 с — только после успешной записи; ошибка — строка открыта, черновик цел,
     /// сообщение у поля. Фокус VoiceOver — обратно на строку.
     private func save() {
-        guard onSave(draft) else { saveFailed = true; return }
-        saveFailed = false
+        let result = onSave()
+        guard result == .saved else { problem = result; return }
+        problem = nil
         focused = false
         rowFocused = true
         withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { saved = true }

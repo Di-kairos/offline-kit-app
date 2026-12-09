@@ -490,9 +490,9 @@ func keysRowSnapshots() throws {
     func q(_ id: String) -> String { KeysTemplate.items.first { $0.id == id }!.question }
     func row(_ id: String, location: String = "", vault: Bool = false, open: Bool = false) -> KeysRow {
         var e = KeyEntry(id: id); e.location = location; e.inVault = vault
-        return KeysRow(question: q(id), entry: e, hidden: false, own: false, open: open,
+        return KeysRow(question: q(id), entry: e, hidden: false, own: false, open: open, draft: .constant(location),
                        inVault: .constant(vault), split: .constant(false), vaultChecked: .constant(false),
-                       drillChecked: .constant(false), onToggle: {}, onSave: { _ in true }, onHide: {}, onDelete: {})
+                       drillChecked: .constant(false), onToggle: {}, onSave: { .saved }, onHide: {}, onDelete: {})
     }
     func shot(_ name: String, _ content: some View) throws {
         let host = NSHostingView(rootView: content.frame(width: 640, alignment: .leading).padding(24).background(Theme.bgBase).tint(Theme.accent))
@@ -571,4 +571,47 @@ private struct FailingStore: KeysStore {
 
 @Test func groupsGoFromFamilyToDevices() {
     #expect(KeysGroup.allCases == [.family, .documents, .money, .health, .accounts, .devices])
+}
+
+/// Codex high: черновик — часть открытого сеанса; закрытие стирает его синхронно.
+@MainActor @Test func lockWipesDraft() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    await keys.unlock()
+    keys.beginEditing("keys.car")
+    keys.setDraft("гараж, полиця зліва")
+    #expect(keys.draft?.text == "гараж, полиця зліва")
+    keys.lock()
+    #expect(keys.draft == nil)
+    keys.setDraft("після закриття")   // закрытая пам'ятка черновик не заводит
+    #expect(keys.draft == nil)
+}
+
+/// Codex high: «де» длиннее предела не обрезается молча и не даёт «Збережено»; черновик целиком на месте.
+@MainActor @Test func tooLongLocationIsRejectedBeforeSaving() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    await keys.unlock()
+    let long = String(repeating: "т", count: KeysMap.maxLength + 1)
+    keys.beginEditing("keys.car")
+    keys.setDraft(long)
+    #expect(keys.saveDraft() == .tooLong)
+    #expect(keys.draft?.text == long)
+    let stored = try vault.load()
+    #expect(keys.map?.entry("keys.car")?.location == "" && stored == KeysMap())
+    keys.setDraft(String(long.dropLast()))
+    #expect(keys.saveDraft() == .saved)
+    #expect(keys.draft == nil && keys.map?.entry("keys.car")?.location.count == KeysMap.maxLength)
+}
+
+/// Запись не удалась — `.failed`, черновик цел, на экране прежнее.
+@MainActor @Test func failedDraftSaveKeepsDraft() async throws {
+    let keys = KeysModel(vault: FailingStore(), authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    await keys.unlock()
+    keys.beginEditing("keys.car")
+    keys.setDraft("гараж")
+    #expect(keys.saveDraft() == .failed)
+    #expect(keys.draft?.text == "гараж" && keys.map?.entry("keys.car")?.location == "")
 }

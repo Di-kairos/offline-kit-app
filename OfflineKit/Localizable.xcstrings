@@ -2602,6 +2602,16 @@
         }
       }
     },
+    "Too long: up to %lld characters" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Занадто довго: до %lld символів"
+          }
+        }
+      }
+    },
     "Traditions, songs and recordings from every continent." : {
       "localizations" : {
         "uk" : {
