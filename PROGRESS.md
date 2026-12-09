@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 481173e
+head: 7194c20
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 48/48"
 last_session: 06
 last_reviewed: 2026-12-08
@@ -68,6 +68,7 @@ S07: «Соул, фанк, R&B» 50/50 (музыка 284); HEAD `f829c8a` feat: 
 S07: «Латиноамериканська музика» 50/50 (музыка 326); HEAD `ba0cd58` feat: Ark Latin American shelf filled to 50 albums.
 S07: D-021 — иконка «Ковчег» в AppIcon; HEAD `bcd17bf` feat: Ark app icon rendered into AppIcon asset (D-021).
 S07: «Блюз» 50/50 (музыка 372); HEAD `d3e375a` feat: Ark blues shelf filled to 50 albums.
+S07: «Метал» 50/50 (музыка 422); HEAD `7194c20` feat: Ark metal shelf filled to 50 albums.
 S07: «Ключі» Pack 1 — модель карты в Keychain этого Mac (D-020); `a9a9a1b` feat: Keys map model in device-only Keychain (Pack 1).
 S07: «Ключі» Pack 1.1 — 5 пунктов ревью Codex; `b319343` fix: Keys Pack 1.1 after Codex review.
 S07: «Ключі» Pack 1.2 — повторное ревью Codex; `8dbd16e` fix: Keys Pack 1.2 after second Codex review.
