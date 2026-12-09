@@ -282,3 +282,34 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     #expect(try vault.load() == keys.map)
     #expect(keys.map?.entry("keys.car")?.vaultChecked == true)
 }
+
+// MARK: - Печать
+
+@MainActor @Test func printSheetHasDocumentLineAndSkipsHiddenEntries() throws {
+    var map = KeysMap()
+    map.update("keys.car") { $0.location = "бардачок"; $0.inVault = true; $0.have = true }
+    map.update("keys.banks") { $0.location = "ПРИХОВАНЕ-місце" }
+    map.setHidden("keys.banks", true)
+    let added = map.addOwn(question: "Де ключ від дачі?", group: .family)
+    _ = try #require(added)
+    let text = KeysPrint.text(map, date: Date(timeIntervalSince1970: 1_800_000_000)).string
+    #expect(text.contains(String(localized: "A map of where the keys are kept. Keep it like a document.")))
+    #expect(text.contains("бардачок") && text.contains("Де ключ від дачі?"))
+    #expect(text.contains(String(localized: "In an encrypted vault")))
+    #expect(!text.contains("ПРИХОВАНЕ-місце"))
+    #expect(!text.contains(KeysTemplate.items.first { $0.id == "keys.banks" }!.question))
+}
+
+/// Печать — только системный диалог: задание в очередь принтера, пути сохранения у операции нет — файл может появиться,
+/// только если человек сам выберет «Зберегти як PDF» и место. (Папку «Завантаження» песочница читать не даёт — её
+/// содержимое тест не сравнивает.)
+@MainActor @Test func printGoesThroughSystemDialogWithoutFile() throws {
+    var map = KeysMap()
+    map.update("keys.car") { $0.location = "бардачок" }
+    let op = KeysPrint.operation(map, date: .now)
+    #expect(op.showsPrintPanel)
+    #expect(op.printInfo.jobDisposition == .spool)
+    #expect(op.printInfo.dictionary()[NSPrintInfo.AttributeKey.jobSavingURL] == nil)
+    let pdf = op.view?.dataWithPDF(inside: op.view?.bounds ?? .zero) ?? Data()   // лист собирается в памяти
+    #expect(!pdf.isEmpty)
+}

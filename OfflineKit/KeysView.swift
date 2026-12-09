@@ -99,6 +99,72 @@ final class KeysModel {
     }
 }
 
+/// Печать карты (Codex №6): сразу системный диалог — принтер или «Зберегти як PDF», место выбирает человек.
+/// Приложение само файл не пишет: ни промежуточного PDF, ни «Завантажень». Общий PDF ковчега карту не содержит.
+enum KeysPrint {
+    /// Текст листа: строка «зберігайте як документ», дата, группы; скрытые позиции не печатаются.
+    @MainActor static func text(_ map: KeysMap, date: Date) -> NSAttributedString {
+        let out = NSMutableAttributedString()
+        func add(_ s: String, _ font: NSFont, color: NSColor = .black, after: CGFloat = 4) {
+            let p = NSMutableParagraphStyle(); p.paragraphSpacing = after
+            out.append(NSAttributedString(string: s + "\n", attributes: [.font: font, .foregroundColor: color, .paragraphStyle: p]))
+        }
+        let serif = NSFont(descriptor: NSFont.systemFont(ofSize: 22, weight: .semibold).fontDescriptor.withDesign(.serif) ?? NSFont.systemFont(ofSize: 22).fontDescriptor, size: 22) ?? .systemFont(ofSize: 22)
+        add(String(localized: "Keys"), serif, after: 2)
+        add(String(localized: "A map of where the keys are kept. Keep it like a document."), .systemFont(ofSize: 11, weight: .medium), after: 2)
+        add(date.formatted(date: .long, time: .omitted), .systemFont(ofSize: 10), color: .darkGray, after: 14)
+        for group in KeysGroup.allCases {
+            let template = KeysTemplate.items.filter { $0.group == group }.map { ($0.id, $0.question) }
+            let own = map.entries.filter { $0.group == group && $0.question != nil }.map { ($0.id, $0.question ?? "") }
+            let rows = (template + own).filter { !map.hidden.contains($0.0) }
+            guard !rows.isEmpty else { continue }
+            add(String(localized: group.printTitle).uppercased(), .systemFont(ofSize: 9, weight: .semibold), color: .darkGray, after: 6)
+            for (id, question) in rows {
+                let e = map.entry(id) ?? KeyEntry(id: id)
+                add((e.have ? "☑ " : "☐ ") + question, .systemFont(ofSize: 11, weight: .medium), after: 1)
+                var details = [e.location.isEmpty ? "—" : e.location]
+                if e.inVault { details.append(String(localized: "In an encrypted vault")) }
+                if e.split { details.append(String(localized: "Split into shares")) }
+                add("    " + details.joined(separator: " · "), .systemFont(ofSize: 11), color: .darkGray, after: 8)
+            }
+        }
+        return out
+    }
+
+    /// Операция печати: только диалог системы, задание — в очередь принтера (или PDF туда, куда укажет человек).
+    @MainActor static func operation(_ map: KeysMap, date: Date) -> NSPrintOperation {
+        let info = NSPrintInfo()
+        info.jobDisposition = .spool
+        info.horizontalPagination = .fit
+        info.verticalPagination = .automatic
+        info.topMargin = 48; info.bottomMargin = 48; info.leftMargin = 54; info.rightMargin = 54
+        let width = info.paperSize.width - info.leftMargin - info.rightMargin
+        let view = NSTextView(frame: NSRect(x: 0, y: 0, width: width, height: 100))
+        view.textStorage?.setAttributedString(text(map, date: date))
+        view.backgroundColor = .white
+        view.sizeToFit()
+        let op = NSPrintOperation(view: view, printInfo: info)
+        op.showsPrintPanel = true
+        op.showsProgressPanel = true
+        op.jobTitle = String(localized: "Keys")
+        return op
+    }
+}
+
+extension KeysGroup {
+    /// Заголовок группы на листе (тот же текст, что на экране).
+    var printTitle: String.LocalizationValue {
+        switch self {
+        case .family: "For Family"
+        case .accounts: "Accounts"
+        case .devices: "Devices"
+        case .money: "Money"
+        case .documents: "Documents"
+        case .health: "Health"
+        }
+    }
+}
+
 struct KeysView: View {
     @State private var keys = KeysModel()
     /// Раскрытая строка — одна за раз.
@@ -107,6 +173,7 @@ struct KeysView: View {
     @State private var deleting: String?
     @State private var adding: KeysGroup?
     @State private var newQuestion = ""
+    @State private var printing = false
 
     var body: some View {
         Page(title: "Keys", subtitle: "Where the things you can't lose are kept") {
@@ -130,6 +197,16 @@ struct KeysView: View {
             }
         } message: {
             Text("Copies you've already printed stay as they are. To keep the entry but not see it, use Hide.")
+        }
+        .alert("Print the map?", isPresented: $printing) {
+            Button("Print…") {
+                guard let map = keys.map else { return }
+                let op = KeysPrint.operation(map, date: .now)
+                if let window = NSApp.keyWindow { op.runModal(for: window, delegate: nil, didRun: nil, contextInfo: nil) } else { op.run() }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("A shared or office printer may keep a copy of the job. If you choose Save as PDF, don't put the file in iCloud Drive, and remember that Spotlight indexes PDFs in most folders. Keep the paper like a document.")
         }
         .alert("New entry", isPresented: Binding(get: { adding != nil }, set: { if !$0 { adding = nil } })) {
             TextField("Where is …?", text: $newQuestion)
@@ -155,6 +232,8 @@ struct KeysView: View {
     @ViewBuilder private func content(_ map: KeysMap) -> some View {
         HStack {
             Button { keys.lock() } label: { Label("Hide Map", systemImage: "lock") }
+            Button { printing = true } label: { Label("Print Map…", systemImage: "printer") }
+                .help("Print on paper or save as PDF where you choose")
             Spacer()
             if !map.hidden.isEmpty || showHidden {
                 Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(map.hidden.count))")) { showHidden.toggle() }

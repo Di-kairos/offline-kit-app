@@ -193,12 +193,32 @@
         }
       }
     },
+    "A map of where the keys are kept. Keep it like a document.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карта, де лежать ключі. Зберігайте як документ."
+          }
+        }
+      }
+    },
     "A route builds in Organic Maps on the phone": {
       "localizations": {
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Маршрут будується в Organic Maps на телефоні"
+          }
+        }
+      }
+    },
+    "A shared or office printer may keep a copy of the job. If you choose Save as PDF, don't put the file in iCloud Drive, and remember that Spotlight indexes PDFs in most folders. Keep the paper like a document.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спільний чи офісний принтер може зберегти копію завдання. Якщо оберете «Зберегти як PDF», не кладіть файл в iCloud Drive і пам’ятайте, що Spotlight індексує PDF у більшості тек. Зберігайте папір як документ."
           }
         }
       }
@@ -1923,6 +1943,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Тренуйтеся на окремому навчальному наборі. Справжні частки для перевірки не збирайте."
+          }
+        }
+      }
+    },
+    "Print Map…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Друкувати карту…"
+          }
+        }
+      }
+    },
+    "Print on paper or save as PDF where you choose": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Надрукувати на папері або зберегти як PDF туди, куди ви оберете"
+          }
+        }
+      }
+    },
+    "Print the map?": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Друкувати карту?"
+          }
+        }
+      }
+    },
+    "Print…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Друкувати…"
           }
         }
       }
