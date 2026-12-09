@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: a9a9a1b
+head: 280650e
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 32/32"
 last_session: 06
 last_reviewed: 2026-12-08
@@ -63,6 +63,7 @@ S07: Pack 5B.2 — жанры в разделах ковчега свёрнут�
 S07: первый полный жанр — «Рок» 50/50 (музыка 134 позиции); HEAD `252bc0b` feat: Ark rock shelf filled to 50 albums.
 S07: «Джаз і регтайм» 50/50 (музыка 173); HEAD `5c09cb9` feat: Ark jazz shelf filled to 50 albums.
 S07: «Традиційна музика світу» 50/50 (музыка 201); `33d23b8` feat: Ark traditional shelf filled to 50 albums.
+S07: «Поп і естрада» 50/50 (музыка 241); HEAD `280650e` feat: Ark pop shelf filled to 50 albums.
 S07: «Ключі» Pack 1 — модель карты в Keychain этого Mac (D-020); HEAD `a9a9a1b` feat: Keys map model in device-only Keychain (Pack 1).
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
