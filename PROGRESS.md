@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: a6800d7
+head: 252bc0b
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 27"
 last_session: 06
 last_reviewed: 2026-12-08
@@ -60,6 +60,7 @@ D-016: меню — «Огляд», группы «Офлайн-набір» и 
 D-013 закрыт: ковчег 4×100.
 S07: D-019 — жанры ковчега утверждены (59, ~4 600 позиций); HEAD `8595e89` feat: Ark genres catalog and genre for every list item (D-019).
 S07: Pack 5B.2 — жанры в разделах ковчега свёрнутыми группами; HEAD `a6800d7` feat: Ark sections grouped into collapsible genres (Pack 5B.2).
+S07: первый полный жанр — «Рок» 50/50 (музыка 134 позиции); HEAD `252bc0b` feat: Ark rock shelf filled to 50 albums.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
