@@ -400,3 +400,19 @@ Apple Journal, DailyArt; ADA 2025–2026), сведено мной.
   в скобках («Mbuti people (rec. Colin Turnbull)»); год архивного издания — по записи (Brandwein 1922, Vamvakaris 1932,
   Navajo 1933, Mohammad Omar 1974); треки Voyager заменены альбомами той же традиции;
 - Antigravity снова доступен (2026-12-09, пинг OK); его QID не принимать без сверки: 5 из 13 оказались чужими сущностями.
+
+## D-020 — «Ключі», Pack 1: модель и Keychain (2026-12-09)
+
+**Решение (Claude, по ark-hub D-003, D-004):** карта «Ключів» — отдельная модель `KeysMap` (`OfflineKit/KeysMap.swift`),
+вне `ArkSection` и `lists.*`, без вложений; UI, Touch ID и печать — следующие пакеты.
+
+- хранение — одна запись data protection keychain (`kSecUseDataProtectionKeychain`), `kSecAttrAccessibleWhenUnlockedThisDeviceOnly`,
+  `kSecAttrSynchronizable = false` (Codex №1). Нужен entitlement `keychain-access-groups` = `$(AppIdentifierPrefix)com.dikairos.offlinekit`:
+  без него -34018. Файловый keychain не берём — там `ThisDeviceOnly` не действует и Migration Assistant переносит запись;
+- строка — только «де», флажки «у зашифрованому сейфі» / «розділено на частки», «є» и две отметки проверки; отметки
+  сбрасываются при изменении «де» или флажков (`didSet`), отметка сейфа без флажка сейфа не держится, частей — так же;
+- «Сховати» оставляет запись (`hidden`), «Видалити запис» убирает: своя исчезает, шаблонная снова пустая;
+- шаблон — 23 позиции по таблице D-004 (в ark-hub исправлено, d9eb840); вопросы «Де …?» uk + en сформулированы
+  Claude поверх утверждённых позиций, финальные тексты — Di-kairos;
+- критерий приёмки Codex №3 — тест `keysMapNeverLeaksIntoArkCollectionCSVOrPDF`: метки карты не попадают в
+  collection.json, CSV, PDF и UserDefaults.

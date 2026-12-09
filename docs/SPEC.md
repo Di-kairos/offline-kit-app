@@ -168,7 +168,7 @@ gpt-oss-120b — другой файл, в каталог идёт с `tested: n
    Удаляем только свои `.part` и `.part.json`: свои — те, у которых `taskID` в `.part.json` совпал с задачей в очереди.
 7. **Сбои.** Нет места, диск отключён, нет сети — понятное сообщение и пауза; после возврата диска или сети — докачка.
 8. **Доступ к папке.** Security-scoped bookmark приложения; права: `app-sandbox`, `network.client`,
-   `files.user-selected.read-write`, `files.bookmarks.app-scope`. Запоминаем UUID тома. Пару
+   `files.user-selected.read-write`, `files.bookmarks.app-scope`; для «Ключів» — `keychain-access-groups` (D-020). Запоминаем UUID тома. Пару
    `start/stopAccessingSecurityScopedResource` держит один объект `FolderAccess` на всё время задачи. Закладка не
    разрешилась (диск отключён или другой) или UUID не тот → «подключи диск или выбери папку заново»; устаревшая —
    освежается, пока доступ открыт.

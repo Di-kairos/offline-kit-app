@@ -33,6 +33,8 @@
 		E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 474F3B8DFFE7EDB912CADCE7 /* catalog.json */; };
 		ED3A71B7D172FCF83639C949 /* DownloadQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */; };
 		F8798C8323287C5EDD2FD7F6 /* ListsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */; };
+		F8F113C36615792D833F8571 /* KeysMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 989024CFF2BBDAA26573C483 /* KeysMap.swift */; };
+		F9083D873672D39A556A1D07 /* KeysMapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 635814BF8ED50AAEEA0B25D1 /* KeysMapTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -59,9 +61,11 @@
 		5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsTests.swift; sourceTree = "<group>"; };
 		5F63C1659FA03D510D46CD1F /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueue.swift; sourceTree = "<group>"; };
+		635814BF8ED50AAEEA0B25D1 /* KeysMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeysMapTests.swift; sourceTree = "<group>"; };
 		672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineKitApp.swift; sourceTree = "<group>"; };
 		743F965171B00FAB1D4BB104 /* OfflineKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OfflineKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B0C2685AE6A17D5E8987ED1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		989024CFF2BBDAA26573C483 /* KeysMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeysMap.swift; sourceTree = "<group>"; };
 		9AB554D12E454043CCDF05D7 /* ManifestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManifestView.swift; sourceTree = "<group>"; };
 		9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
 		A042EC837954DD2FAF7FDB91 /* CheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckView.swift; sourceTree = "<group>"; };
@@ -98,6 +102,7 @@
 				A042EC837954DD2FAF7FDB91 /* CheckView.swift */,
 				610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */,
 				E141BA3CC01E2BFA686191CD /* DownloadsView.swift */,
+				989024CFF2BBDAA26573C483 /* KeysMap.swift */,
 				AAF847F95E879F754705E0EA /* ListsView.swift */,
 				1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */,
 				9AB554D12E454043CCDF05D7 /* ManifestView.swift */,
@@ -119,6 +124,7 @@
 				9F666AA1E58AF2F3F9D294E2 /* AppModelTests.swift */,
 				4DB5C692A1D7F0D4DD470CA5 /* ArkFilesTests.swift */,
 				4CBAF8DC7499BD0E3369A3BE /* DownloadQueueTests.swift */,
+				635814BF8ED50AAEEA0B25D1 /* KeysMapTests.swift */,
 				5AFA0B0A21050FAD6DFE4F39 /* ListsTests.swift */,
 				4F08915236BE742B1BA0B487 /* PlanMarkdownTests.swift */,
 			);
@@ -269,6 +275,7 @@
 				5A86D5F92E34048FFD20A52B /* AppModelTests.swift in Sources */,
 				6A5C56F95F94C30CC991587C /* ArkFilesTests.swift in Sources */,
 				ED3A71B7D172FCF83639C949 /* DownloadQueueTests.swift in Sources */,
+				F9083D873672D39A556A1D07 /* KeysMapTests.swift in Sources */,
 				F8798C8323287C5EDD2FD7F6 /* ListsTests.swift in Sources */,
 				69E0F88B04FAF17A4C6C5DDF /* PlanMarkdownTests.swift in Sources */,
 			);
@@ -284,6 +291,7 @@
 				1FC35F9B1372CFA5DA9E854B /* CheckView.swift in Sources */,
 				C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */,
 				CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */,
+				F8F113C36615792D833F8571 /* KeysMap.swift in Sources */,
 				788B4CE03C019F57C7039510 /* ListsView.swift in Sources */,
 				692C495C2D3D8E8C3263D7F8 /* ManifestView.swift in Sources */,
 				14C6DD2862A414DACA82B7E9 /* MyMacView.swift in Sources */,
