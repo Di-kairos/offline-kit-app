@@ -1,12 +1,12 @@
 ---
 project: offline-kit-app
-ecosystem: standalone
+ecosystem: ark (hub ../ark-hub)
 repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 33d23b8
-tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 27"
+head: a9a9a1b
+tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 32/32"
 last_session: 06
 last_reviewed: 2026-12-08
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі» в Offline Kit ждёт утверждения шаблона Di-kairos"
+  - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) готов; дальше Pack 2 — UI, Touch ID, печать"
   - "Pack 5B (D-018): ковчег по жанрам — сначала найти полные списки жанров (музыка, литература, фильмы; примеры Di-kairos — не финал), музыка по 50 альбомов, книги и фильмы по 100"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
@@ -62,7 +62,8 @@ S07: D-019 — жанры ковчега утверждены (59, ~4 600 поз
 S07: Pack 5B.2 — жанры в разделах ковчега свёрнутыми группами; HEAD `a6800d7` feat: Ark sections grouped into collapsible genres (Pack 5B.2).
 S07: первый полный жанр — «Рок» 50/50 (музыка 134 позиции); HEAD `252bc0b` feat: Ark rock shelf filled to 50 albums.
 S07: «Джаз і регтайм» 50/50 (музыка 173); HEAD `5c09cb9` feat: Ark jazz shelf filled to 50 albums.
-S07: «Традиційна музика світу» 50/50 (музыка 201); HEAD `33d23b8` feat: Ark traditional shelf filled to 50 albums.
+S07: «Традиційна музика світу» 50/50 (музыка 201); `33d23b8` feat: Ark traditional shelf filled to 50 albums.
+S07: «Ключі» Pack 1 — модель карты в Keychain этого Mac (D-020); HEAD `a9a9a1b` feat: Keys map model in device-only Keychain (Pack 1).
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
