@@ -2,21 +2,6 @@
  "_comment": "«Цифровой ковчег» (D-007): культура всех эпох и континентов для тех, кто останется без интернета. По 100 (D-013), от древнего к новому, одно произведение на автора. Порядок = порядок на экране. Утверждает Di-kairos. id: QID Wikidata, openopus:<id> или ark:<slug> (вне Wikidata). Ручные title/creator/year перекрывают данные источника.",
  "music": [
   {
-   "id": "ark:el-cascabel",
-   "title": {
-    "en": "El Cascabel",
-    "ru": "El Cascabel",
-    "uk": "El Cascabel"
-   },
-   "creator": {
-    "en": "Lorenzo Barcelata and the Mariachi México",
-    "ru": "Лоренсо Барселата и «Мариачи Мехико»",
-    "uk": "Лоренсо Барселата і «Маріачі Мехіко»"
-   },
-   "year": null,
-   "genre": "latin"
-  },
-  {
    "id": "ark:el-condor-pasa",
    "title": {
     "en": "El Cóndor Pasa",
@@ -112,14 +97,14 @@
    "genre": "blues"
   },
   {
-   "id": "ark:carinhoso",
+   "id": "ark:pixinguinha-100-anos",
    "title": {
-    "en": "Carinhoso",
-    "uk": "Carinhoso"
+    "en": "100 Anos",
+    "uk": "100 Anos"
    },
    "creator": {
     "en": "Pixinguinha",
-    "uk": "Пішингінья"
+    "uk": "Пішинґінья"
    },
    "year": 1928,
    "genre": "latin"
@@ -164,10 +149,10 @@
    "genre": "traditional"
   },
   {
-   "id": "ark:por-una-cabeza",
+   "id": "ark:gardel-zorzal-criollo",
    "title": {
-    "en": "Por una cabeza",
-    "uk": "Por una cabeza"
+    "en": "El Zorzal Criollo",
+    "uk": "El Zorzal Criollo"
    },
    "creator": {
     "en": "Carlos Gardel",
@@ -227,6 +212,19 @@
    },
    "year": 1940,
    "genre": "jazz"
+  },
+  {
+   "id": "ark:carmen-miranda-south-american-way",
+   "title": {
+    "en": "The South American Way",
+    "uk": "The South American Way"
+   },
+   "creator": {
+    "en": "Carmen Miranda with Bando da Lua",
+    "uk": "Кармен Міранда і Bando da Lua"
+   },
+   "year": 1940,
+   "genre": "latin"
   },
   {
    "id": "Q15855778",
@@ -294,6 +292,19 @@
    },
    "year": 1947,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "ark:original-sound-of-cumbia",
+   "title": {
+    "en": "The Original Sound of Cumbia: The History of Colombian Cumbia & Porro 1948–79",
+    "uk": "The Original Sound of Cumbia: The History of Colombian Cumbia & Porro 1948–79"
+   },
+   "creator": {
+    "en": "Various artists (comp. Quantic)",
+    "uk": "Різні виконавці (упор. Quantic)"
+   },
+   "year": 1948,
+   "genre": "latin"
   },
   {
    "id": "ark:djangology",
@@ -413,6 +424,19 @@
    "genre": "pop"
   },
   {
+   "id": "ark:gonzaga-historia-nordeste",
+   "title": {
+    "en": "A História do Nordeste na Voz de Luiz Gonzaga",
+    "uk": "A História do Nordeste na Voz de Luiz Gonzaga"
+   },
+   "creator": {
+    "en": "Luiz Gonzaga",
+    "uk": "Луїс Гонзага"
+   },
+   "year": 1955,
+   "genre": "latin"
+  },
+  {
    "id": "Q610926",
    "title": {
     "en": "Elvis Presley",
@@ -491,6 +515,19 @@
    "genre": "traditional"
   },
   {
+   "id": "ark:perez-prado-havana-3am",
+   "title": {
+    "en": "Havana, 3 A.M.",
+    "uk": "Havana, 3 A.M."
+   },
+   "creator": {
+    "en": "Pérez Prado and His Orchestra",
+    "uk": "Перес Прадо і його оркестр"
+   },
+   "year": 1956,
+   "genre": "latin"
+  },
+  {
    "id": "Q1035513",
    "title": {
     "en": "Here's Little Richard",
@@ -556,6 +593,19 @@
    "genre": "pop"
   },
   {
+   "id": "ark:arsenio-sabroso-caliente",
+   "title": {
+    "en": "Sabroso y caliente",
+    "uk": "Sabroso y caliente"
+   },
+   "creator": {
+    "en": "Arsenio Rodríguez",
+    "uk": "Арсеніо Родрігес"
+   },
+   "year": 1957,
+   "genre": "latin"
+  },
+  {
    "id": "Q225173",
    "title": {
     "en": "The Atomic Mr. Basie",
@@ -608,23 +658,34 @@
    "genre": "pop"
   },
   {
-   "id": "Q283221",
-   "genre": "jazz"
-  },
-  {
-   "id": "ark:adios-nonino",
+   "id": "ark:beny-more-asi-es",
    "title": {
-    "en": "Adiós Nonino",
-    "ru": "Adiós Nonino",
-    "uk": "Adiós Nonino"
+    "en": "Así es... Beny",
+    "uk": "Así es... Beny"
    },
    "creator": {
-    "en": "Astor Piazzolla",
-    "ru": "Астор Пьяццолла",
-    "uk": "Астор П'яццолла"
+    "en": "Beny Moré",
+    "uk": "Бені Море"
    },
-   "year": 1959,
+   "year": 1958,
    "genre": "latin"
+  },
+  {
+   "id": "Q532031",
+   "title": {
+    "en": "Dance Mania",
+    "uk": "Dance Mania"
+   },
+   "creator": {
+    "en": "Tito Puente",
+    "uk": "Тіто Пуенте"
+   },
+   "year": 1958,
+   "genre": "latin"
+  },
+  {
+   "id": "Q283221",
+   "genre": "jazz"
   },
   {
    "id": "ark:ne-me-quitte-pas",
@@ -744,19 +805,6 @@
    "genre": "soul-funk-rnb"
   },
   {
-   "id": "ark:pollera-colora",
-   "title": {
-    "en": "La pollera colorá",
-    "uk": "La pollera colorá"
-   },
-   "creator": {
-    "en": "Juan Madera, Wilson Choperena, Colombia",
-    "uk": "Хуан Мадера, Вільсон Чоперена, Колумбія"
-   },
-   "year": 1960,
-   "genre": "latin"
-  },
-  {
    "id": "Q841734",
    "title": {
     "en": "We Insist!",
@@ -820,6 +868,19 @@
    },
    "year": 1961,
    "genre": "traditional"
+  },
+  {
+   "id": "ark:chavela-vargas-1961",
+   "title": {
+    "en": "Chavela Vargas",
+    "uk": "Chavela Vargas"
+   },
+   "creator": {
+    "en": "Chavela Vargas",
+    "uk": "Чавела Варгас"
+   },
+   "year": 1961,
+   "genre": "latin"
   },
   {
    "id": "ark:amalia-busto",
@@ -939,6 +1000,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:troilo-for-export",
+   "title": {
+    "en": "Troilo for Export",
+    "uk": "Troilo for Export"
+   },
+   "creator": {
+    "en": "Aníbal Troilo y su Orquesta Típica",
+    "uk": "Анібал Троіло"
+   },
+   "year": 1963,
+   "genre": "latin"
+  },
+  {
    "id": "ark:getz-gilberto",
    "title": {
     "en": "Getz/Gilberto",
@@ -1017,6 +1091,19 @@
    },
    "year": 1964,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "ark:gorme-los-panchos-amor",
+   "title": {
+    "en": "Amor",
+    "uk": "Amor"
+   },
+   "creator": {
+    "en": "Eydie Gormé & Trío Los Panchos",
+    "uk": "Ейді Горме і Trío Los Panchos"
+   },
+   "year": 1964,
+   "genre": "latin"
   },
   {
    "id": "ark:a-love-supreme",
@@ -1129,6 +1216,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:panama-latin-sounds",
+   "title": {
+    "en": "Panama! Latin, Calypso and Funk on the Isthmus 1965–75",
+    "uk": "Panama! Latin, Calypso and Funk on the Isthmus 1965–75"
+   },
+   "creator": {
+    "en": "Various artists, Panama",
+    "uk": "Різні виконавці, Панама"
+   },
+   "year": 1965,
+   "genre": "latin"
+  },
+  {
    "id": "ark:komeda-astigmatic",
    "title": {
     "en": "Astigmatic",
@@ -1179,6 +1279,19 @@
    },
    "year": 1966,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q13582701",
+   "title": {
+    "en": "Os Afro-sambas",
+    "uk": "Os Afro-sambas"
+   },
+   "creator": {
+    "en": "Baden Powell & Vinícius de Moraes",
+    "uk": "Баден Пауелл і Вінісіус ді Морайс"
+   },
+   "year": 1966,
+   "genre": "latin"
   },
   {
    "id": "Q169226",
@@ -1278,6 +1391,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:chabuca-dialogando",
+   "title": {
+    "en": "Dialogando",
+    "uk": "Dialogando"
+   },
+   "creator": {
+    "en": "Chabuca Granda & Óscar Avilés",
+    "uk": "Чабука Гранда й Оскар Авілес"
+   },
+   "year": 1967,
+   "genre": "latin"
+  },
+  {
    "id": "ark:folsom-prison",
    "title": {
     "en": "At Folsom Prison",
@@ -1341,6 +1467,32 @@
    },
    "year": 1968,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "ark:tropicalia-panis",
+   "title": {
+    "en": "Tropicália ou Panis et Circencis",
+    "uk": "Tropicália ou Panis et Circencis"
+   },
+   "creator": {
+    "en": "Various artists (Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes, Tom Zé)",
+    "uk": "Різні виконавці (Каетану Велозу, Жилберту Жил, Гал Кошта, Os Mutantes, Том Зе)"
+   },
+   "year": 1968,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:los-destellos-1968",
+   "title": {
+    "en": "Los Destellos",
+    "uk": "Los Destellos"
+   },
+   "creator": {
+    "en": "Los Destellos",
+    "uk": "Los Destellos"
+   },
+   "year": 1968,
+   "genre": "latin"
   },
   {
    "id": "ark:let-it-bleed",
@@ -1752,6 +1904,32 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q1128363",
+   "title": {
+    "en": "Construção",
+    "uk": "Construção"
+   },
+   "creator": {
+    "en": "Chico Buarque",
+    "uk": "Шику Буарки"
+   },
+   "year": 1971,
+   "genre": "latin"
+  },
+  {
+   "id": "Q10279103",
+   "title": {
+    "en": "Fa-Tal: Gal a Todo Vapor",
+    "uk": "Fa-Tal: Gal a Todo Vapor"
+   },
+   "creator": {
+    "en": "Gal Costa",
+    "uk": "Гал Кошта"
+   },
+   "year": 1971,
+   "genre": "latin"
+  },
+  {
    "id": "ark:ziggy-stardust",
    "title": {
     "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
@@ -1856,6 +2034,45 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:clube-da-esquina",
+   "title": {
+    "en": "Clube da Esquina",
+    "uk": "Clube da Esquina"
+   },
+   "creator": {
+    "en": "Milton Nascimento & Lô Borges",
+    "uk": "Мілтон Насіменту і Ло Борджес"
+   },
+   "year": 1972,
+   "genre": "latin"
+  },
+  {
+   "id": "Q189403",
+   "title": {
+    "en": "Acabou Chorare",
+    "uk": "Acabou Chorare"
+   },
+   "creator": {
+    "en": "Novos Baianos",
+    "uk": "Novos Baianos"
+   },
+   "year": 1972,
+   "genre": "latin"
+  },
+  {
+   "id": "Q18419750",
+   "title": {
+    "en": "Live at the Cheetah, Vol. 1",
+    "uk": "Live at the Cheetah, Vol. 1"
+   },
+   "creator": {
+    "en": "Fania All-Stars",
+    "uk": "Fania All-Stars"
+   },
+   "year": 1972,
+   "genre": "latin"
+  },
+  {
    "id": "Q3090545",
    "title": {
     "en": "Fuente y caudal",
@@ -1897,32 +2114,6 @@
   {
    "id": "Q150901",
    "genre": "rock"
-  },
-  {
-   "id": "ark:elis-tom",
-   "title": {
-    "en": "Elis & Tom",
-    "uk": "Elis & Tom"
-   },
-   "creator": {
-    "en": "Elis Regina, Tom Jobim",
-    "uk": "Еліс Режина, Том Жобін"
-   },
-   "year": 1974,
-   "genre": "latin"
-  },
-  {
-   "id": "ark:quimbara",
-   "title": {
-    "en": "Quimbara",
-    "uk": "Quimbara"
-   },
-   "creator": {
-    "en": "Celia Cruz & Johnny Pacheco",
-    "uk": "Селія Крус і Джонні Пачеко"
-   },
-   "year": 1974,
-   "genre": "latin"
   },
   {
    "id": "Q1518441",
@@ -2001,6 +2192,97 @@
    },
    "year": 1974,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q2517108",
+   "title": {
+    "en": "Elis & Tom",
+    "uk": "Elis & Tom"
+   },
+   "creator": {
+    "en": "Elis Regina & Tom Jobim",
+    "uk": "Еліс Режина і Том Жобім"
+   },
+   "year": 1974,
+   "genre": "latin"
+  },
+  {
+   "id": "Q2943956",
+   "title": {
+    "en": "Celia & Johnny",
+    "uk": "Celia & Johnny"
+   },
+   "creator": {
+    "en": "Celia Cruz & Johnny Pacheco",
+    "uk": "Селія Крус і Джонні Пачеко"
+   },
+   "year": 1974,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:cartola-1974",
+   "title": {
+    "en": "Cartola",
+    "uk": "Cartola"
+   },
+   "creator": {
+    "en": "Cartola",
+    "uk": "Картола"
+   },
+   "year": 1974,
+   "genre": "latin"
+  },
+  {
+   "id": "Q13581255",
+   "title": {
+    "en": "A Tábua de Esmeralda",
+    "uk": "A Tábua de Esmeralda"
+   },
+   "creator": {
+    "en": "Jorge Ben",
+    "uk": "Жорже Бен"
+   },
+   "year": 1974,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:palmieri-sun-of-latin-music",
+   "title": {
+    "en": "The Sun of Latin Music",
+    "uk": "The Sun of Latin Music"
+   },
+   "creator": {
+    "en": "Eddie Palmieri",
+    "uk": "Едді Пальмієрі"
+   },
+   "year": 1974,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:tigres-contrabando",
+   "title": {
+    "en": "Contrabando y traición",
+    "uk": "Contrabando y traición"
+   },
+   "creator": {
+    "en": "Los Tigres del Norte",
+    "uk": "Los Tigres del Norte"
+   },
+   "year": 1974,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:simon-diaz-tonadas",
+   "title": {
+    "en": "Tonadas",
+    "uk": "Tonadas"
+   },
+   "creator": {
+    "en": "Simón Díaz",
+    "uk": "Сімон Діас"
+   },
+   "year": 1974,
+   "genre": "latin"
   },
   {
    "id": "Q193477",
@@ -2107,6 +2389,19 @@
    },
    "year": 1975,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q6465900",
+   "title": {
+    "en": "La Voz",
+    "uk": "La Voz"
+   },
+   "creator": {
+    "en": "Héctor Lavoe",
+    "uk": "Ектор Лаво"
+   },
+   "year": 1975,
+   "genre": "latin"
   },
   {
    "id": "ark:zombie",
@@ -2375,6 +2670,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:siembra",
+   "title": {
+    "en": "Siembra",
+    "uk": "Siembra"
+   },
+   "creator": {
+    "en": "Willie Colón & Rubén Blades",
+    "uk": "Віллі Колон і Рубен Блейдс"
+   },
+   "year": 1978,
+   "genre": "latin"
+  },
+  {
    "id": "ark:london-calling",
    "title": {
     "en": "London Calling",
@@ -2464,6 +2772,19 @@
    },
    "year": 1981,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "ark:kjarkas-canto-a-la-mujer",
+   "title": {
+    "en": "Canto a la mujer de mi pueblo",
+    "uk": "Canto a la mujer de mi pueblo"
+   },
+   "creator": {
+    "en": "Los Kjarkas",
+    "uk": "Los Kjarkas"
+   },
+   "year": 1981,
+   "genre": "latin"
   },
   {
    "id": "ark:the-message",
@@ -2574,6 +2895,32 @@
    },
    "year": 1984,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q17066215",
+   "title": {
+    "en": "Recuerdos II",
+    "uk": "Recuerdos II"
+   },
+   "creator": {
+    "en": "Juan Gabriel",
+    "uk": "Хуан Габріель"
+   },
+   "year": 1984,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:grupo-niche-quinto-malo",
+   "title": {
+    "en": "No hay quinto malo",
+    "uk": "No hay quinto malo"
+   },
+   "creator": {
+    "en": "Grupo Niche",
+    "uk": "Grupo Niche"
+   },
+   "year": 1984,
+   "genre": "latin"
   },
   {
    "id": "ark:mario-franco",
@@ -2693,6 +3040,32 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q7683076",
+   "title": {
+    "en": "Tango: Zero Hour",
+    "uk": "Tango: Zero Hour"
+   },
+   "creator": {
+    "en": "Astor Piazzolla y su Quinteto Tango Nuevo",
+    "uk": "Астор П'яццолла і його Quinteto Tango Nuevo"
+   },
+   "year": 1986,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:joe-arroyo-musa-original",
+   "title": {
+    "en": "Musa original",
+    "uk": "Musa original"
+   },
+   "creator": {
+    "en": "Joe Arroyo y La Verdad",
+    "uk": "Джо Арройо і La Verdad"
+   },
+   "year": 1986,
+   "genre": "latin"
+  },
+  {
    "id": "ark:joshua-tree",
    "title": {
     "en": "The Joshua Tree",
@@ -2795,6 +3168,19 @@
    },
    "year": 1988,
    "genre": "pop"
+  },
+  {
+   "id": "ark:los-van-van-songo",
+   "title": {
+    "en": "Songo",
+    "uk": "Songo"
+   },
+   "creator": {
+    "en": "Los Van Van",
+    "uk": "Los Van Van"
+   },
+   "year": 1988,
+   "genre": "latin"
   },
   {
    "id": "Q909006",
@@ -2927,6 +3313,19 @@
    "genre": "rock"
   },
   {
+   "id": "ark:bachata-rosa",
+   "title": {
+    "en": "Bachata Rosa",
+    "uk": "Bachata Rosa"
+   },
+   "creator": {
+    "en": "Juan Luis Guerra 4.40",
+    "uk": "Хуан Луїс Герра 4.40"
+   },
+   "year": 1990,
+   "genre": "latin"
+  },
+  {
    "id": "Q17444",
    "title": {
     "en": "Nevermind",
@@ -2992,6 +3391,19 @@
    },
    "year": 1991,
    "genre": "pop"
+  },
+  {
+   "id": "ark:luis-miguel-romance",
+   "title": {
+    "en": "Romance",
+    "uk": "Romance"
+   },
+   "creator": {
+    "en": "Luis Miguel",
+    "uk": "Луїс Мігель"
+   },
+   "year": 1991,
+   "genre": "latin"
   },
   {
    "id": "ark:didi",
@@ -3085,6 +3497,32 @@
    "genre": "pop"
   },
   {
+   "id": "ark:toto-candela-viva",
+   "title": {
+    "en": "La Candela Viva",
+    "uk": "La Candela Viva"
+   },
+   "creator": {
+    "en": "Totó la Momposina y sus Tambores",
+    "uk": "Тото ла Момпосіна"
+   },
+   "year": 1993,
+   "genre": "latin"
+  },
+  {
+   "id": "Q5137236",
+   "title": {
+    "en": "Clásicos de la Provincia",
+    "uk": "Clásicos de la Provincia"
+   },
+   "creator": {
+    "en": "Carlos Vives",
+    "uk": "Карлос Вівес"
+   },
+   "year": 1993,
+   "genre": "latin"
+  },
+  {
    "id": "ark:talking-timbuktu",
    "title": {
     "en": "Talking Timbuktu",
@@ -3165,6 +3603,45 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "Q3284449",
+   "title": {
+    "en": "Verde, Anil, Amarelo, Cor-de-Rosa e Carvão",
+    "uk": "Verde, Anil, Amarelo, Cor-de-Rosa e Carvão"
+   },
+   "creator": {
+    "en": "Marisa Monte",
+    "uk": "Маріза Монті"
+   },
+   "year": 1994,
+   "genre": "latin"
+  },
+  {
+   "id": "Q5207342",
+   "title": {
+    "en": "Da Lama ao Caos",
+    "uk": "Da Lama ao Caos"
+   },
+   "creator": {
+    "en": "Chico Science & Nação Zumbi",
+    "uk": "Chico Science & Nação Zumbi"
+   },
+   "year": 1994,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:selena-amor-prohibido",
+   "title": {
+    "en": "Amor Prohibido",
+    "uk": "Amor Prohibido"
+   },
+   "creator": {
+    "en": "Selena",
+    "uk": "Селена"
+   },
+   "year": 1994,
+   "genre": "latin"
+  },
+  {
    "id": "ark:faye-wong-restless",
    "title": {
     "en": "Restless (Fuzao)",
@@ -3230,6 +3707,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:ruben-rada-montevideo",
+   "title": {
+    "en": "Montevideo",
+    "uk": "Montevideo"
+   },
+   "creator": {
+    "en": "Rubén Rada",
+    "uk": "Рубен Рада"
+   },
+   "year": 1996,
+   "genre": "latin"
+  },
+  {
    "id": "Q202996",
    "title": {
     "en": "OK Computer",
@@ -3243,21 +3733,6 @@
    },
    "year": 1997,
    "genre": "rock"
-  },
-  {
-   "id": "ark:buena-vista",
-   "title": {
-    "en": "Buena Vista Social Club",
-    "ru": "Buena Vista Social Club",
-    "uk": "Buena Vista Social Club"
-   },
-   "creator": {
-    "en": "Buena Vista Social Club",
-    "ru": "Buena Vista Social Club",
-    "uk": "Buena Vista Social Club"
-   },
-   "year": 1997,
-   "genre": "latin"
   },
   {
    "id": "Q727157",
@@ -3310,6 +3785,32 @@
    },
    "year": 1997,
    "genre": "soul-funk-rnb"
+  },
+  {
+   "id": "Q1597639",
+   "title": {
+    "en": "Buena Vista Social Club",
+    "uk": "Buena Vista Social Club"
+   },
+   "creator": {
+    "en": "Buena Vista Social Club",
+    "uk": "Buena Vista Social Club"
+   },
+   "year": 1997,
+   "genre": "latin"
+  },
+  {
+   "id": "ark:susana-baca-1997",
+   "title": {
+    "en": "Susana Baca",
+    "uk": "Susana Baca"
+   },
+   "creator": {
+    "en": "Susana Baca",
+    "uk": "Сусана Бака"
+   },
+   "year": 1997,
+   "genre": "latin"
   },
   {
    "id": "ark:miseducation",
@@ -3496,6 +3997,19 @@
    "genre": "pop"
   },
   {
+   "id": "Q1647674",
+   "title": {
+    "en": "Barrio Fino",
+    "uk": "Barrio Fino"
+   },
+   "creator": {
+    "en": "Daddy Yankee",
+    "uk": "Дедді Янкі"
+   },
+   "year": 2004,
+   "genre": "latin"
+  },
+  {
    "id": "Q156670",
    "title": {
     "en": "Back to Black",
@@ -3522,6 +4036,19 @@
    "genre": "traditional"
   },
   {
+   "id": "Q8040734",
+   "title": {
+    "en": "Wátina",
+    "uk": "Wátina"
+   },
+   "creator": {
+    "en": "Andy Palacio & The Garifuna Collective",
+    "uk": "Енді Паласіо і The Garifuna Collective"
+   },
+   "year": 2007,
+   "genre": "latin"
+  },
+  {
    "id": "Q131182",
    "title": {
     "en": "The Fame",
@@ -3533,6 +4060,19 @@
    },
    "year": 2008,
    "genre": "pop"
+  },
+  {
+   "id": "ark:chico-trujillo-chico-de-oro",
+   "title": {
+    "en": "Chico de Oro",
+    "uk": "Chico de Oro"
+   },
+   "creator": {
+    "en": "Chico Trujillo",
+    "uk": "Chico Trujillo"
+   },
+   "year": 2009,
+   "genre": "latin"
   },
   {
    "id": "Q734093",
