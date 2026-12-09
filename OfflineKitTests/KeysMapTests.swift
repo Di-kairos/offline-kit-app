@@ -3,6 +3,7 @@ import Foundation
 import Testing
 import PDFKit
 import Security
+import SwiftUI
 import KitCore
 @testable import OfflineKit
 
@@ -47,7 +48,6 @@ private func eraseAndCheck(_ vault: KeysVault) {
     #expect(checks() == (true, true))
 
     map.update(id) { $0.location = "інше"; $0.location = "папір у сейфі вдома" }   // итог тот же — отметки остаются
-    map.update(id) { $0.have = true }                                             // «є» — не проверка
     #expect(checks() == (true, true))
 
     for flip in [{ (e: inout KeyEntry) in e.location = "Vault на диску Ark" },
@@ -57,7 +57,7 @@ private func eraseAndCheck(_ vault: KeysVault) {
         map.update(id, flip)
         #expect(checks() == (false, false))
     }
-    #expect(map.entry(id)?.have == true)
+    #expect(map.entry(id)?.have == true)   // «є» = заполненное «де»
 
     map.update(id) { $0.inVault = false; $0.split = false }
     confirmBoth()   // без флажка подтверждать нечего
@@ -81,6 +81,17 @@ private func eraseAndCheck(_ vault: KeysVault) {
     let json = #"{"entries":[{"id":"keys.qes","location":"\#(long)","inVault":true,"split":true,"have":false,"vaultChecked":true,"drillChecked":true}],"hidden":[]}"#
     let e = try #require(try JSONDecoder().decode(KeysMap.self, from: Data(json.utf8)).entry("keys.qes"))
     #expect(e.location.count == KeysMap.maxLength && !e.vaultChecked && !e.drillChecked)
+}
+
+/// Pack 2.3: «є» вычисляется из «де»; старое поле `have` из Keychain читается без ошибки и не пишется обратно.
+@Test func haveFollowsLocationAndOldHaveFieldIsIgnored() throws {
+    let json = #"{"entries":[{"id":"keys.car","location":"","inVault":false,"split":false,"have":true,"vaultChecked":false,"drillChecked":false},{"id":"keys.qes","location":"тека","inVault":false,"split":false,"have":false,"vaultChecked":false,"drillChecked":false}],"hidden":[]}"#
+    let map = try JSONDecoder().decode(KeysMap.self, from: Data(json.utf8))
+    #expect(map.entry("keys.car")?.have == false && map.entry("keys.qes")?.have == true)
+    #expect(!String(decoding: try JSONEncoder().encode(map), as: UTF8.self).contains("\"have\""))
+    var m = KeysMap()
+    m.update("keys.car") { $0.location = "   " }
+    #expect(m.entry("keys.car")?.have == false)   // одни пробелы — не место
 }
 
 @Test func decodingDropsChecksWithoutTheirFlag() throws {
@@ -164,7 +175,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     // Карта: текст, свой вопрос, флажки, «є», подтверждённые проверки, скрытая позиция.
     let place = "SENTINEL-синя-тека-7f3", question = "SENTINEL-де-ключ-від-дачі-7f3"
     var map = KeysMap()
-    map.update("keys.apple-recovery") { $0.location = place; $0.inVault = true; $0.split = true; $0.have = true }
+    map.update("keys.apple-recovery") { $0.location = place; $0.inVault = true; $0.split = true }
     map.confirm("keys.apple-recovery", .vault)
     map.confirm("keys.apple-recovery", .drill)
     let added = map.addOwn(question: question, group: .family)
@@ -432,7 +443,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
 
 @MainActor @Test func printSheetHasDocumentLineAndSkipsHiddenEntries() throws {
     var map = KeysMap()
-    map.update("keys.car") { $0.location = "бардачок"; $0.inVault = true; $0.have = true }
+    map.update("keys.car") { $0.location = "бардачок"; $0.inVault = true }
     map.update("keys.banks") { $0.location = "ПРИХОВАНЕ-місце" }
     map.setHidden("keys.banks", true)
     let added = map.addOwn(question: "Де ключ від дачі?", group: .family)
@@ -441,6 +452,8 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     #expect(text.contains(String(localized: "A map of where the keys are kept. Keep it like a document.")))
     #expect(text.contains("бардачок") && text.contains("Де ключ від дачі?"))
     #expect(text.contains(String(localized: "In an encrypted vault")))
+    #expect(text.contains("☑ " + KeysTemplate.items.first { $0.id == "keys.car" }!.question))   // заполнено — ☑
+    #expect(text.contains("☐ " + KeysTemplate.items.first { $0.id == "keys.qes" }!.question))   // пусто — ☐
     #expect(!text.contains("ПРИХОВАНЕ-місце"))
     #expect(!text.contains(KeysTemplate.items.first { $0.id == "keys.banks" }!.question))
 }
@@ -457,4 +470,44 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     #expect(op.printInfo.dictionary()[NSPrintInfo.AttributeKey.jobSavingURL] == nil)
     let pdf = op.view?.dataWithPDF(inside: op.view?.bounds ?? .zero) ?? Data()   // лист собирается в памяти
     #expect(!pdf.isEmpty)
+}
+
+// MARK: - Снимки строки для ревью (только по KEYS_SNAPSHOTS=1, иначе тест пропускается)
+
+@MainActor @Test(.enabled(if: ProcessInfo.processInfo.environment["KEYS_SNAPSHOTS"] != nil))
+func keysRowSnapshots() throws {
+    let dir = URL(fileURLWithPath: NSTemporaryDirectory()).appendingPathComponent("keys-snapshots", isDirectory: true)
+    try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+    func q(_ id: String) -> String { KeysTemplate.items.first { $0.id == id }!.question }
+    func row(_ id: String, location: String = "", vault: Bool = false, open: Bool = false) -> KeysRow {
+        var e = KeyEntry(id: id); e.location = location; e.inVault = vault
+        return KeysRow(question: q(id), entry: e, hidden: false, open: open, location: .constant(location),
+                       inVault: .constant(vault), split: .constant(false), vaultChecked: .constant(false),
+                       drillChecked: .constant(false), onToggle: {}, onHide: {}, onDelete: {})
+    }
+    func shot(_ name: String, _ content: some View) throws {
+        let host = NSHostingView(rootView: content.frame(width: 640, alignment: .leading).padding(24).background(Theme.bgBase).tint(Theme.accent))
+        let window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 688, height: 400), styleMask: [.borderless],
+                              backing: .buffered, defer: false)
+        window.contentView = host
+        host.layoutSubtreeIfNeeded()
+        window.setContentSize(host.fittingSize)
+        host.layoutSubtreeIfNeeded()
+        let rep = try #require(host.bitmapImageRepForCachingDisplay(in: host.bounds))
+        host.cacheDisplay(in: host.bounds, to: rep)
+        try #require(rep.representation(using: .png, properties: [:])).write(to: dir.appendingPathComponent(name))
+    }
+    try shot("1-collapsed.png", PageSection(verbatimLabel: Text(KeysGroup.accounts.title)) {
+        row("keys.apple-recovery", location: "папір у сейфі вдома")
+        row("keys.apple-legacy")
+        row("keys.main-email", location: "інструкція у довіреної особи, верхня шухляда")
+    })
+    try shot("2-open.png", PageSection(verbatimLabel: Text(KeysGroup.devices.title)) {
+        row("keys.filevault", location: "папір у сейфі вдома", open: true)
+        row("keys.data-backup")
+    })
+    try shot("3-open-more.png", PageSection(verbatimLabel: Text(KeysGroup.devices.title)) {
+        row("keys.filevault", location: "Vault на диску Ark", vault: true, open: true)
+    })
+    print("KEYS_SNAPSHOTS:", dir.path)
 }

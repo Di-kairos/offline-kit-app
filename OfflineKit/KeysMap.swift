@@ -102,8 +102,8 @@ struct KeyEntry: Codable, Equatable, Identifiable {
     var location = ""
     var inVault = false
     var split = false
-    /// Галочка «є».
-    var have = false
+    /// «Є» — не отдельная галочка, а заполненное «де» (Pack 2.3). Старое поле `have` в Keychain при чтении пропускается.
+    var have: Bool { !location.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
     /// «Сейф відкривається без мережі» — только при `inVault`. Ставится лишь `KeysMap.confirm`.
     fileprivate(set) var vaultChecked = false
     /// «Відновлення перевірено на навчальних частках» — только при `split`. Ставится лишь `KeysMap.confirm`.

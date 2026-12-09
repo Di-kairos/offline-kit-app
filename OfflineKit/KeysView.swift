@@ -369,67 +369,19 @@ struct KeysView: View {
         return (template + own).filter { showHidden || !map.hidden.contains($0.id) }
     }
 
-    @ViewBuilder private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
-        let e = map.entry(id) ?? KeyEntry(id: id)
-        let open = expanded == id
-        VStack(alignment: .leading, spacing: 8) {
-            Button { expanded = open ? nil : id } label: {
-                HStack(alignment: .firstTextBaseline, spacing: 10) {
-                    Image(systemName: e.have ? "checkmark.circle.fill" : "circle")
-                        .foregroundStyle(e.have ? Theme.accent : Theme.textTertiary).accessibilityHidden(true)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(verbatim: question).foregroundStyle(map.hidden.contains(id) ? Theme.textTertiary : Theme.textPrimary)
-                        if !e.location.isEmpty { Text(verbatim: e.location).foregroundStyle(Theme.textSecondary) }
-                    }
-                    Spacer()
-                    Image(systemName: open ? "chevron.up" : "chevron.down").foregroundStyle(Theme.textTertiary).accessibilityHidden(true)
-                }
-                .padding(.vertical, 4)
-                .contentShape(Rectangle())
-            }
-            .buttonStyle(.plain)
-            .accessibilityValue(e.have ? Text("In place") : Text(verbatim: ""))
-            .accessibilityAddTraits(open ? [.isSelected] : [])
-            if open { editor(id, e, hidden: map.hidden.contains(id)) }
-        }
-    }
-
-    @ViewBuilder private func editor(_ id: String, _ e: KeyEntry, hidden: Bool) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            TextField("Where", text: field(id, \.location, ""))
-                .textFieldStyle(.roundedBorder)
-                .accessibilityLabel("Where")
-            if e.location.isEmpty {
-                Note("For example: “paper in the safe at home”, “Vault on the Ark disk”, “instructions with a trusted person”.")
-            }
-            Text("Only say where it's kept, for example “in the blue folder at home”. Don't enter passwords, codes, recovery phrases, document numbers or contact details.")
-                .font(Theme.Font.caption).foregroundStyle(Theme.textMuted).fixedSize(horizontal: false, vertical: true)
-            Toggle("In an encrypted vault", isOn: field(id, \.inVault, false)).toggleStyle(.checkbox)
-            Toggle("Split into shares", isOn: field(id, \.split, false)).toggleStyle(.checkbox)
-            Toggle("In place", isOn: field(id, \.have, false)).toggleStyle(.checkbox)
-            if e.inVault {
-                Toggle("The vault opens without the network", isOn: check(id, .vault)).toggleStyle(.checkbox)
-                Link("How to make an encrypted vault", destination: Links.paranoidVault).font(Theme.Font.caption)
-            }
-            if e.split {
-                Toggle("Recovery tested on training shares", isOn: check(id, .drill)).toggleStyle(.checkbox)
-                Note("Practise on a separate training set. Never gather the real shares for a check.")
-                Link("Recovery drill", destination: Links.paranoidDrill).font(Theme.Font.caption)
-            }
-            if e.inVault || e.split {
-                Text("A check is reset when you change where it's kept or the checkboxes above.")
-                    .font(Theme.Font.caption).foregroundStyle(Theme.textMuted)
-            }
-            HStack(spacing: 12) {
-                Button(hidden ? String(localized: "Unhide") : String(localized: "Hide")) {
+    private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
+        KeysRow(question: question, entry: map.entry(id) ?? KeyEntry(id: id), hidden: map.hidden.contains(id),
+                open: expanded == id,
+                location: field(id, \.location, ""), inVault: field(id, \.inVault, false), split: field(id, \.split, false),
+                vaultChecked: check(id, .vault), drillChecked: check(id, .drill),
+                onToggle: { expanded = expanded == id ? nil : id },
+                onHide: {
+                    let hidden = map.hidden.contains(id)
                     keys.edit { $0.setHidden(id, !hidden) }
-                    if !hidden && !showHidden { expanded = nil }
-                }
-                Button("Delete Entry…", role: .destructive) { deleting = id }
-            }
-            Note("Hide keeps the entry. Deleting doesn't recall copies you've already printed.")
-        }
-        .padding(.leading, 26).padding(.bottom, 6)
+                    if !hidden && !showHidden && expanded == id { expanded = nil }
+                },
+                onDelete: { deleting = id })
+            .id(id)
     }
 
     /// Поле строки: значение читается из открытой карты; закрыта — пустое (`empty`), старое значение не захватывается.
@@ -441,5 +393,142 @@ struct KeysView: View {
     private func check(_ id: String, _ kind: KeysMap.Check) -> Binding<Bool> {
         Binding(get: { keys.map?.entry(id).map { kind == .vault ? $0.vaultChecked : $0.drillChecked } ?? false },
                 set: { on in keys.edit { $0.confirm(id, kind, on) } })
+    }
+}
+
+/// Строка карты (Pack 2.3): свёрнутая — вопрос и ответ «де» справа; раскрытая — поле, «Готово», «Додатково» с флажками,
+/// проверки; «Сховати» и «Видалити запис…» — в меню «⋯». Кружок слева — признак заполненного «де», не кнопка.
+struct KeysRow: View {
+    let question: String
+    let entry: KeyEntry
+    let hidden: Bool
+    let open: Bool
+    @Binding var location: String
+    @Binding var inVault: Bool
+    @Binding var split: Bool
+    @Binding var vaultChecked: Bool
+    @Binding var drillChecked: Bool
+    let onToggle: () -> Void
+    let onHide: () -> Void
+    let onDelete: () -> Void
+
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @FocusState private var focused: Bool
+    @State private var saved = false
+    /// «Додатково» раскрыто, если хоть один флажок уже включён.
+    @State private var more: Bool
+
+    init(question: String, entry: KeyEntry, hidden: Bool, open: Bool, location: Binding<String>, inVault: Binding<Bool>,
+         split: Binding<Bool>, vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>, onToggle: @escaping () -> Void,
+         onHide: @escaping () -> Void, onDelete: @escaping () -> Void) {
+        self.question = question; self.entry = entry; self.hidden = hidden; self.open = open
+        _location = location; _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
+        self.onToggle = onToggle; self.onHide = onHide; self.onDelete = onDelete
+        _more = State(initialValue: entry.inVault || entry.split)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                Button(action: onToggle) {
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Image(systemName: entry.have ? "checkmark.circle.fill" : "circle")
+                            .foregroundStyle(entry.have ? Theme.accent : Theme.textTertiary).accessibilityHidden(true)
+                        Text(verbatim: question).foregroundStyle(hidden ? Theme.textTertiary : Theme.textPrimary)
+                            .fixedSize(horizontal: false, vertical: true)   // длинный вопрос переносится, ответ не сжимается в «…»
+                        Spacer(minLength: 12)
+                        if !open {
+                            Group {
+                                if entry.have { Text(verbatim: entry.location).foregroundStyle(Theme.textSecondary) }
+                                else { Text("not specified").foregroundStyle(Theme.textTertiary) }
+                            }
+                            .lineLimit(1).truncationMode(.tail)
+                            .frame(minWidth: 120, maxWidth: 220, alignment: .trailing)
+                        }
+                    }
+                    .padding(.vertical, 4)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityValue(entry.have ? Text(verbatim: entry.location) : Text("not specified"))
+                .accessibilityHint(open ? Text("Collapse") : Text("Edit"))
+                Menu {
+                    Button(hidden ? String(localized: "Unhide") : String(localized: "Hide"), action: onHide)
+                    Button("Delete Entry…", role: .destructive, action: onDelete)
+                } label: { Image(systemName: "ellipsis") }
+                    .menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize()
+                    .accessibilityLabel("More actions")
+            }
+            if open { editor }
+            if saved {
+                Label("Saved", systemImage: "checkmark").font(Theme.Font.caption).foregroundStyle(Theme.accent)
+                    .padding(.leading, 26)
+                    .transition(reduceMotion ? .identity : .opacity)
+            }
+        }
+    }
+
+    private var editor: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack {
+                TextField("Where", text: $location)
+                    .textFieldStyle(.roundedBorder)
+                    .focused($focused)
+                    .onSubmit(done)
+                    .accessibilityLabel("Where")
+                Button("Done", action: done).keyboardShortcut(.defaultAction)
+            }
+            if location.isEmpty {
+                Note("For example: “paper in the safe at home”, “Vault on the Ark disk”, “instructions with a trusted person”.")
+            }
+            Text("Only say where it's kept, for example “in the blue folder at home”. Don't enter passwords, codes, recovery phrases, document numbers or contact details.")
+                .font(Theme.Font.caption).foregroundStyle(Theme.textMuted).fixedSize(horizontal: false, vertical: true)
+            Button { more.toggle() } label: {
+                Label("More", systemImage: more ? "chevron.down" : "chevron.right").labelStyle(.titleAndIcon)
+            }
+            .buttonStyle(.plain).foregroundStyle(Theme.accent)
+            .accessibilityAddTraits(more ? [.isSelected] : [])
+            if more {
+                flag("In an encrypted vault", $inVault,
+                     caption: "Kept in an encrypted vault on a disk — a check that the vault opens without the network will appear")
+                flag("Split into shares", $split,
+                     caption: "The secret is split into parts between several people — a recovery check on training shares will appear")
+            }
+            if entry.inVault {
+                Toggle("The vault opens without the network", isOn: $vaultChecked).toggleStyle(.checkbox)
+                Link("How to make an encrypted vault", destination: Links.paranoidVault).font(Theme.Font.caption)
+            }
+            if entry.split {
+                Toggle("Recovery tested on training shares", isOn: $drillChecked).toggleStyle(.checkbox)
+                Note("Practise on a separate training set. Never gather the real shares for a check.")
+                Link("Recovery drill", destination: Links.paranoidDrill).font(Theme.Font.caption)
+            }
+            if entry.inVault || entry.split {
+                Text("A check is reset when you change where it's kept or the checkboxes above.")
+                    .font(Theme.Font.caption).foregroundStyle(Theme.textMuted)
+            }
+        }
+        .padding(.leading, 26).padding(.bottom, 6)
+        .onAppear { focused = true }
+    }
+
+    private func flag(_ title: LocalizedStringKey, _ isOn: Binding<Bool>, caption: LocalizedStringKey) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Toggle(title, isOn: isOn).toggleStyle(.checkbox)
+            Text(caption).font(Theme.Font.caption).foregroundStyle(Theme.textMuted).padding(.leading, 20)
+                .lineLimit(1).truncationMode(.tail).help(Text(caption))
+        }
+    }
+
+    /// Enter или «Готово»: свернуть и на ~1,5 с показать «Збережено» (правка уже в Keychain). Reduce Motion — без анимации.
+    private func done() {
+        focused = false
+        onToggle()
+        withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { saved = true }
+        AccessibilityNotification.Announcement(String(localized: "Saved")).post()
+        Task {
+            try? await Task.sleep(for: .seconds(1.5))
+            withAnimation(reduceMotion ? nil : .easeIn(duration: 0.2)) { saved = false }
+        }
     }
 }
