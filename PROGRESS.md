@@ -7,21 +7,21 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: 4a84a2f
 tests: "swift test KitCore 104/104; xcodebuild test OfflineKit 57/57"
-last_session: 06
-last_reviewed: 2026-12-08
+last_session: 07
+last_reviewed: 2026-12-09
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_07_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_08_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
-  - "Pack 5B (D-018): ковчег по жанрам — сначала найти полные списки жанров (музыка, литература, фильмы; примеры Di-kairos — не финал), музыка по 50 альбомов, книги и фильмы по 100"
+  - "Pack 5B (D-019): музыка 8/15 жанров по 50 (422); дальше электроника, хип-хоп, авторская, африканская, театр и кино, регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
@@ -69,6 +69,7 @@ S07: «Латиноамериканська музика» 50/50 (музыка 3
 S07: D-021 — иконка «Ковчег» в AppIcon; HEAD `bcd17bf` feat: Ark app icon rendered into AppIcon asset (D-021).
 S07: «Блюз» 50/50 (музыка 372); HEAD `d3e375a` feat: Ark blues shelf filled to 50 albums.
 S07: «Метал» 50/50 (музыка 422); HEAD `7194c20` feat: Ark metal shelf filled to 50 albums.
+S07 (2026-12-09): закрыта, отчёт — `progress-report-session07.md`.
 S07: «Ключі» Pack 1 — модель карты в Keychain этого Mac (D-020); `a9a9a1b` feat: Keys map model in device-only Keychain (Pack 1).
 S07: «Ключі» Pack 1.1 — 5 пунктов ревью Codex; `b319343` fix: Keys Pack 1.1 after Codex review.
 S07: «Ключі» Pack 1.2 — повторное ревью Codex; `8dbd16e` fix: Keys Pack 1.2 after second Codex review.
