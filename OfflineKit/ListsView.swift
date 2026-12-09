@@ -12,6 +12,33 @@ struct MediaItem: Codable, Identifiable, Equatable {
     var year: Int?
     /// Свой файл (D-011): путь относительно `Digital Ark/` в папке набора; nil — только название.
     var file: String? = nil
+    /// Жанр встроенной позиции (D-018): id из `lists/genres.json`; у своих — nil.
+    var genre: String? = nil
+}
+
+/// Жанр встроенного раздела (D-018, D-019): id и название — `catalog/lists/genres.json`, порядок — как в файле.
+struct ArkGenre: Decodable, Identifiable, Equatable {
+    var id: String
+    var title: Localized
+}
+
+/// Группа строк раздела: жанр или «добавлено вами» (`genre == nil`).
+struct GenreGroup: Identifiable {
+    var genre: ArkGenre?
+    var items: [MediaItem]
+    var id: String { genre?.id ?? "own" }
+
+    /// Позиции по жанрам в порядке жанров, внутри — в порядке раздела; пустые жанры пропускаются.
+    /// Свои (`own:`, даже с полем genre из чужого файла) и встроенные без известного жанра — последней группой.
+    static func grouped(_ items: [MediaItem], genres: [ArkGenre]) -> [GenreGroup] {
+        var byGenre: [String: [MediaItem]] = [:], rest: [MediaItem] = []
+        let known = Set(genres.map(\.id))
+        for i in items {
+            if let g = i.genre, known.contains(g), !i.id.hasPrefix("own:") { byGenre[g, default: []].append(i) } else { rest.append(i) }
+        }
+        let groups = genres.map { GenreGroup(genre: $0, items: byGenre[$0.id] ?? []) } + [GenreGroup(genre: nil, items: rest)]
+        return groups.filter { !$0.items.isEmpty }
+    }
 }
 
 enum MediaList: String, CaseIterable, Identifiable {
@@ -47,10 +74,19 @@ enum MediaList: String, CaseIterable, Identifiable {
     }
 
     /// Порядок строк — как в файле: его утверждает Di-kairos (tools/lists_pick.json).
-    func load(bundle: Bundle = .main) -> [MediaItem] {
-        guard let url = bundle.url(forResource: rawValue, withExtension: "json", subdirectory: "lists"),
-              let data = try? Data(contentsOf: url) else { return [] }
-        return (try? JSONDecoder().decode([MediaItem].self, from: data)) ?? []
+    func load() -> [MediaItem] { Self.items[self] ?? [] }
+
+    func genres() -> [ArkGenre] { Self.genreTable[rawValue]?.genres ?? [] }
+
+    // Бандл неизменен: читаем один раз, а не на каждый body (до 1600 строк в разделе, D-019).
+    private static let items: [MediaList: [MediaItem]] = Dictionary(uniqueKeysWithValues: allCases.map { l in
+        (l, bundled(l.rawValue).flatMap { try? JSONDecoder().decode([MediaItem].self, from: $0) } ?? [])
+    })
+    private struct GenreSection: Decodable { var genres: [ArkGenre] }
+    private static let genreTable: [String: GenreSection] =
+        bundled("genres").flatMap { try? JSONDecoder().decode([String: GenreSection].self, from: $0) } ?? [:]
+    private static func bundled(_ name: String) -> Data? {
+        Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "lists").flatMap { try? Data(contentsOf: $0) }
     }
 }
 
@@ -266,6 +302,8 @@ struct ListsView: View {
     @State private var chapterName = ""
     @State private var deletingChapter: ArkChapter?
     @State private var copying = false
+    /// Раскрытые жанры: «<раздел>/<жанр>». По умолчанию всё свёрнуто (D-018).
+    @State private var expanded: Set<String> = []
 
     var body: some View {
         let own = OwnItems.decode(ownData)
@@ -330,17 +368,17 @@ struct ListsView: View {
                             .foregroundStyle(Theme.textMuted).fixedSize()
                     }
                 }
-                LazyVStack(alignment: .leading, spacing: 0) {
-                    ForEach(Array(items.enumerated()), id: \.element.id) { n, item in
-                        if n > 0 { Rectangle().fill(Theme.strokeHairline).frame(height: 1).padding(.leading, 40) }
-                        row(item, number: n + 1, have: have, hidden: hidden)
+                if case .list(let l) = section, !items.isEmpty {
+                    VStack(alignment: .leading, spacing: 0) {
+                        ForEach(GenreGroup.grouped(items, genres: l.genres())) { g in
+                            genreGroup(g, key: section.key + "/" + g.id, have: have, hidden: hidden)
+                            Rectangle().fill(Theme.strokeHairline).frame(height: 1)
+                        }
                     }
-                    if items.isEmpty {
-                        Text("Nothing here yet. Add a title or your own files.")
-                            .foregroundStyle(Theme.textSecondary).padding(16)
-                    }
+                    .overlay(alignment: .top) { Rectangle().fill(Theme.strokeHairline).frame(height: 1) }
+                } else {
+                    rows(items, have: have, hidden: hidden)
                 }
-                .overlay(alignment: .top) { Rectangle().fill(Theme.strokeHairline).frame(height: 1) }
                 HStack(spacing: 10) {
                     Button("Add Your Own…") { editing = OwnItems.make(id: "", title: "", creator: "", year: nil) }
                         .disabled(own.values.reduce(0) { $0 + $1.count } >= ArkCollection.maxOwnItems)
@@ -389,6 +427,11 @@ struct ListsView: View {
         .background(Theme.bgBase)
         .navigationTitle("Digital Ark")
         .onChange(of: selection) { showHidden = false }
+        .onChange(of: showHidden) {   // «Показати приховані» раскрывает жанры со скрытыми — иначе их не найти
+            guard showHidden, let l = MediaList(rawValue: selection) else { return }
+            let hidden = lines(hiddenRaw)
+            expanded.formUnion(l.load().filter { hidden.contains($0.id) }.compactMap { $0.genre.map { selection + "/" + $0 } })
+        }
         .sheet(item: $editing) { item in
             OwnItemSheet(item: item) { save($0, replacing: item.id) }
         }
@@ -432,6 +475,45 @@ struct ListsView: View {
             Text("Its titles are stored only on this Mac and will be deleted with it.")
         }
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { importCollection($0) }
+    }
+
+    /// Жанр — свёрнутая группа: название и «есть X из Y»; внутри — строки с номерами от 1.
+    private func genreGroup(_ g: GenreGroup, key: String, have: Set<String>, hidden: Set<String>) -> some View {
+        let shown = g.items.filter { !hidden.contains($0.id) }
+        let done = shown.filter { have.contains($0.id) }.count
+        let isOpen = Binding(get: { expanded.contains(key) },
+                             set: { if $0 { expanded.insert(key) } else { expanded.remove(key) } })
+        return DisclosureGroup(isExpanded: isOpen) {
+            rows(g.items, have: have, hidden: hidden)
+        } label: {
+            HStack(alignment: .firstTextBaseline) {
+                Group {
+                    if let genre = g.genre { Text(genre.title.current) } else { Text("Added by you") }
+                }
+                .font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
+                Spacer()
+                Text(verbatim: "\(done) / \(shown.count)").font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
+                    .accessibilityLabel(Text("Have \(done) of \(shown.count)"))
+            }
+            .padding(.vertical, 10)
+            .contentShape(Rectangle())
+            .onTapGesture { isOpen.wrappedValue.toggle() }
+        }
+        .tint(Theme.accent)
+    }
+
+    private func rows(_ items: [MediaItem], have: Set<String>, hidden: Set<String>) -> some View {
+        LazyVStack(alignment: .leading, spacing: 0) {
+            ForEach(Array(items.enumerated()), id: \.element.id) { n, item in
+                if n > 0 { Rectangle().fill(Theme.strokeHairline).frame(height: 1).padding(.leading, 40) }
+                row(item, number: n + 1, have: have, hidden: hidden)
+            }
+            if items.isEmpty {
+                Text("Nothing here yet. Add a title or your own files.")
+                    .foregroundStyle(Theme.textSecondary).padding(16)
+            }
+        }
+        .overlay(alignment: .top) { Rectangle().fill(Theme.strokeHairline).frame(height: 1) }
     }
 
     /// Строка: номер, галочка «есть», название и автор; свои — со значком, скрытые — бледнее.

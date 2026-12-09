@@ -5,11 +5,29 @@ import KitCore
 @testable import OfflineKit
 
 @Test(arguments: MediaList.allCases)
-func bundledListHas100UniqueRowsWithCreators(_ list: MediaList) {
+func bundledListHasUniqueRowsWithCreatorsWithinGenreQuota(_ list: MediaList) throws {
     let items = list.load()
-    #expect(items.count == 100)   // D-013
+    #expect(!items.isEmpty)
+    let url = try #require(Bundle.main.url(forResource: "genres", withExtension: "json", subdirectory: "lists"))
+    let quota = try #require((try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: [String: Any]])?[list.rawValue]?["quota"] as? Int)
+    #expect(Dictionary(grouping: items, by: { $0.genre ?? "" }).values.allSatisfy { $0.count <= quota })   // D-019
     #expect(Set(items.map(\.id)).count == items.count)
     #expect(items.allSatisfy { $0.creator != nil && !$0.title.en.isEmpty && !$0.title.ru.isEmpty && !$0.title.uk.isEmpty })
+    let genres = Set(list.genres().map(\.id))
+    #expect(!genres.isEmpty)
+    #expect(items.allSatisfy { genres.contains($0.genre ?? "") })   // D-019: каждая позиция — в известном жанре
+}
+
+@Test func genreGroupsFollowGenreOrderSkipEmptyAndPutOwnLast() {
+    func item(_ id: String, _ genre: String?) -> MediaItem {
+        MediaItem(id: id, title: Localized(en: id, ru: id, uk: id), genre: genre)
+    }
+    let t = Localized(en: "", ru: "", uk: "")
+    let genres = [ArkGenre(id: "rock", title: t), ArkGenre(id: "metal", title: t), ArkGenre(id: "jazz", title: t)]
+    let groups = GenreGroup.grouped([item("a", "jazz"), item("own:x", nil), item("b", "rock"), item("c", "jazz"),
+                                     item("d", "gone"), item("own:y", "rock")], genres: genres)
+    #expect(groups.map(\.id) == ["rock", "jazz", "own"])
+    #expect(groups.map { $0.items.map(\.id) } == [["b"], ["a", "c"], ["own:x", "d", "own:y"]])   // своё — не в жанре каталога
 }
 
 @Test func ownItemsMergeByYearAndUndatedGoLast() {
