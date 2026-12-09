@@ -418,3 +418,7 @@ Apple Journal, DailyArt; ADA 2025–2026), сведено мной.
   Claude поверх утверждённых позиций, финальные тексты — Di-kairos;
 - критерий приёмки Codex №3 — тест `keysMapNeverLeaksIntoArkCollectionCSVOrPDF`: метки карты не попадают в
   collection.json, CSV, PDF и UserDefaults.
+- Pack 1.1 (ревью Codex по a9a9a1b, 5 пунктов): все выходы ковчега собирает одна `ArkState` (опись/экспорт, CSV, PDF),
+  Save Kit Summary — `PlanMarkdown.summary`; тест сравнивает их до и после заполнения карты на изолированном домене
+  настроек. Отметки проверки ставит только `confirm` и только при своём флажке; `update` сбрасывает обе по итогу правки;
+  `KeysVault.erase` бросает на любой статус кроме success / not found.

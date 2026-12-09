@@ -5,6 +5,12 @@ import UniformTypeIdentifiers
 import KitCore
 
 enum PlanMarkdown {
+    /// «Save Kit Summary»: текст из текущего плана; плана или тома нет — nil.
+    @MainActor static func summary(_ model: AppModel, date: Date) -> String? {
+        guard case .success(let plan)? = model.plan, let v = model.archiveVolume else { return nil }
+        return render(plan, hardware: model.hardware, archiveVolume: v, date: date)
+    }
+
     static func render(_ plan: Plan, hardware: HardwareProfile, archiveVolume: VolumeInfo, date: Date) -> String {
         var lines: [String] = []
         lines.append("# " + String(localized: "Offline kit summary"))

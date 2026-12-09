@@ -255,6 +255,30 @@ struct ArkCollection: Codable, Equatable {
     }
 }
 
+/// Состояние ковчега из `lists.*` и всё, что из него выходит наружу: опись (collection.json и экспорт), CSV, PDF.
+/// Одна подготовка для экрана и тестов; карта «Ключів» (D-020) сюда не входит.
+struct ArkState {
+    var own: [String: [MediaItem]], chapters: [ArkChapter], have: Set<String>, hidden: Set<String>
+
+    init(defaults: UserDefaults = .standard) {
+        func lines(_ key: String) -> Set<String> { Set((defaults.string(forKey: key) ?? "").split(separator: "\n").map(String.init)) }
+        own = OwnItems.decode(defaults.data(forKey: "lists.own") ?? Data())
+        chapters = ArkChapter.decode(defaults.data(forKey: "lists.chapters") ?? Data())
+        have = lines("lists.have")
+        hidden = lines("lists.hidden")
+    }
+
+    /// Опись = коллекция v2: и `Digital Ark/collection.json`, и «Экспорт коллекции».
+    var manifest: Data {
+        ArkCollection(own: own, have: have.sorted(), chapters: chapters, hidden: hidden.sorted()).encoded()
+    }
+    var sections: [(ArkSection, [MediaItem])] {
+        (MediaList.allCases.map(ArkSection.list) + chapters.map(ArkSection.chapter)).map { ($0, $0.items(own: own, hidden: hidden)) }
+    }
+    var csv: Data { ArkCSV.render(sections, have: have) }
+    @MainActor func pdf(date: Date) -> Data { ArkPDF.render(sections, have: have, date: date) }
+}
+
 /// Таблица ковчега (D-010) для Google Sheets, Numbers, Excel: без аккаунтов и соединений — файл CSV (RFC 4180).
 enum ArkCSV {
     static func render(_ sections: [(ArkSection, [MediaItem])], have: Set<String>) -> Data {
@@ -398,12 +422,12 @@ struct ListsView: View {
                     Text("The whole Ark on paper or as a table.").foregroundStyle(Theme.textSecondary)
                     Spacer()
                     Button("Save as Table…") {
-                        file = ExportFile(data: ArkCSV.render(exportSections(own, chapters, hidden), have: have), type: .commaSeparatedText)
+                        file = ExportFile(data: ArkState().csv, type: .commaSeparatedText)
                         exporting = true
                     }
                     .help("A CSV file for Google Sheets, Numbers or Excel")
                     Button("Save Ark as PDF…") {
-                        file = ExportFile(data: ArkPDF.render(exportSections(own, chapters, hidden), have: have, date: .now), type: .pdf)
+                        file = ExportFile(data: ArkState().pdf(date: .now), type: .pdf)
                         exporting = true
                     }
                 }
@@ -413,8 +437,7 @@ struct ListsView: View {
                     Spacer()
                     Button("Import Collection…") { importing = true }
                     Button("Export Collection…") {
-                        file = ExportFile(data: ArkCollection(own: own, have: have.sorted(), chapters: chapters,
-                                                              hidden: hidden.sorted()).encoded(), type: .json)
+                        file = ExportFile(data: ArkState().manifest, type: .json)
                         exporting = true
                     }
                 }
@@ -645,7 +668,7 @@ struct ListsView: View {
             var all = OwnItems.decode(ownData)
             all[key, default: []] += added
             ownData = OwnItems.encode(all)
-            let wrote = ArkFiles.writeManifest(manifestData(), in: folder.url)
+            let wrote = ArkFiles.writeManifest(ArkState().manifest, in: folder.url)
             folder.close()
             copying = false
             switch failure {
@@ -669,17 +692,6 @@ struct ListsView: View {
             return
         }
         if select { NSWorkspace.shared.activateFileViewerSelecting([url]) } else { NSWorkspace.shared.open(url) }
-    }
-
-    /// Опись = коллекция v2 из текущего состояния.
-    private func manifestData() -> Data {
-        ArkCollection(own: OwnItems.decode(ownData), have: lines(haveRaw).sorted(), chapters: ArkChapter.decode(chaptersData),
-                      hidden: lines(hiddenRaw).sorted()).encoded()
-    }
-
-    private func exportSections(_ own: [String: [MediaItem]], _ chapters: [ArkChapter], _ hidden: Set<String>)
-        -> [(ArkSection, [MediaItem])] {
-        allSections(chapters).map { ($0, $0.items(own: own, hidden: hidden)) }
     }
 
     private func importCollection(_ result: Result<URL, Error>) {

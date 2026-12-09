@@ -37,8 +37,7 @@ struct CheckView: View {
     private var hasModel: Bool { model.planHasModel }
 
     private var markdown: String? {
-        guard case .success(let plan)? = model.plan, let v = model.archiveVolume else { return nil }
-        return PlanMarkdown.render(plan, hardware: model.hardware, archiveVolume: v, date: .now)
+        PlanMarkdown.summary(model, date: .now)
     }
 
     private func prepareExport() {

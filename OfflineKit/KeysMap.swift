@@ -99,42 +99,78 @@ struct KeyEntry: Codable, Equatable, Identifiable {
     var question: String? = nil
     var group: KeysGroup? = nil
     /// Ответ «де»: короткий текст, разбор не делаем.
-    var location = "" { didSet { if location != oldValue { resetChecks() } } }
-    var inVault = false { didSet { if inVault != oldValue { resetChecks() } } }
-    var split = false { didSet { if split != oldValue { resetChecks() } } }
+    var location = ""
+    var inVault = false
+    var split = false
     /// Галочка «є».
     var have = false
-    /// «Сейф відкривається без мережі» — имеет смысл при `inVault`.
-    var vaultChecked = false
-    /// «Відновлення перевірено на навчальних частках» — имеет смысл при `split`.
-    var drillChecked = false
+    /// «Сейф відкривається без мережі» — только при `inVault`. Ставится лишь `KeysMap.confirm`.
+    fileprivate(set) var vaultChecked = false
+    /// «Відновлення перевірено на навчальних частках» — только при `split`. Ставится лишь `KeysMap.confirm`.
+    fileprivate(set) var drillChecked = false
 
-    /// Проверка относится к тому, что было на момент проверки: место или флажки поменялись — проверять заново.
-    private mutating func resetChecks() { vaultChecked = false; drillChecked = false }
+    /// Нормальная форма: длина в пределе, отметки без своего флажка не держатся.
+    fileprivate func normalized() -> KeyEntry {
+        var e = self
+        e.location = String(e.location.prefix(KeysMap.maxLength))
+        if let q = e.question { e.question = String(q.prefix(KeysMap.maxLength)) }
+        if !e.inVault { e.vaultChecked = false }
+        if !e.split { e.drillChecked = false }
+        return e
+    }
 }
 
 struct KeysMap: Codable, Equatable {
-    /// Заполненные шаблонные и свои позиции; незаполненная шаблонная здесь отсутствует.
-    var entries: [KeyEntry] = []
+    /// Заполненные шаблонные и свои позиции; незаполненная шаблонная здесь отсутствует. Меняются только методами ниже.
+    private(set) var entries: [KeyEntry] = []
     /// Скрытые позиции: запись остаётся, «Видалити запис» — отдельно.
-    var hidden: Set<String> = []
+    private(set) var hidden: Set<String> = []
 
     static let maxLength = 300, maxOwn = 200
+
+    enum Check { case vault, drill }
+
+    init() {}
+
+    /// Из Keychain — тоже через нормальную форму: отметка без флажка отбрасывается.
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        entries = try c.decode([KeyEntry].self, forKey: .entries).map { $0.normalized() }
+        hidden = try c.decode(Set<String>.self, forKey: .hidden)
+    }
+    private enum CodingKeys: String, CodingKey { case entries, hidden }
 
     /// Позиция по id: сохранённая или пустая шаблонная; nil — такой нет.
     func entry(_ id: String) -> KeyEntry? {
         entries.first { $0.id == id } ?? (KeysTemplate.ids.contains(id) ? KeyEntry(id: id) : nil)
     }
 
-    /// Правка позиции; шаблонная создаётся при первой правке. Длинный текст обрезается.
+    /// Правка позиции; шаблонная создаётся при первой правке. Изменились «де» или флажки (по итогу правки, а не по
+    /// промежуточным присваиваниям) — обе отметки проверки сбрасываются: проверка относилась к прежнему состоянию.
     mutating func update(_ id: String, _ change: (inout KeyEntry) -> Void) {
-        guard var e = entry(id) else { return }
+        guard let old = entry(id) else { return }
+        var e = old
         change(&e)
-        e.location = String(e.location.prefix(Self.maxLength))
-        if let q = e.question { e.question = String(q.prefix(Self.maxLength)) }
-        if !e.inVault { e.vaultChecked = false }   // проверка сейфа — только у позиции «у зашифрованому сейфі»
-        if !e.split { e.drillChecked = false }
-        if let i = entries.firstIndex(where: { $0.id == id }) { entries[i] = e } else { entries.append(e) }
+        e.id = old.id
+        e = e.normalized()
+        if e.location != old.location || e.inVault != old.inVault || e.split != old.split {
+            e.vaultChecked = false; e.drillChecked = false
+        }
+        store(e)
+    }
+
+    /// Подтвердить или снять проверку; подтвердить можно только при своём флажке.
+    mutating func confirm(_ id: String, _ check: Check, _ on: Bool = true) {
+        guard var e = entry(id) else { return }
+        switch check {
+        case .vault: guard e.inVault || !on else { return }; e.vaultChecked = on
+        case .drill: guard e.split || !on else { return }; e.drillChecked = on
+        }
+        store(e)
+    }
+
+    private mutating func store(_ e: KeyEntry) {
+        if let i = entries.firstIndex(where: { $0.id == e.id }) { entries[i] = e } else { entries.append(e) }
     }
 
     /// Своя позиция; nil — пустой вопрос или предел.
@@ -161,23 +197,25 @@ struct KeysMap: Codable, Equatable {
 
 /// Keychain этого Mac: data protection keychain, WhenUnlockedThisDeviceOnly, без синхронизации (Codex №1).
 /// На новый Mac и в резервные копии с переносом карта не переезжает — для этого бумага.
-enum KeysVault {
+/// Приложение — `KeysVault.app`; тесты — тот же код со своей записью, настоящую карту не трогают.
+struct KeysVault {
     static let service = "com.dikairos.offlinekit.keys"
-    static let account = "map"
+    static let app = KeysVault(account: "map")
+    let account: String
 
     struct Failure: Error, Equatable { var status: OSStatus }
 
-    private static func base(_ account: String) -> [String: Any] {
+    private var base: [String: Any] {
         [kSecClass as String: kSecClassGenericPassword,
-         kSecAttrService as String: service,
+         kSecAttrService as String: Self.service,
          kSecAttrAccount as String: account,
          kSecUseDataProtectionKeychain as String: true,
          kSecAttrSynchronizable as String: false]
     }
 
     /// Карта из Keychain; записи нет — пустая карта. Нечитаемые данные — ошибка, не тихая подмена пустой.
-    static func load(account: String = account) throws(Failure) -> KeysMap {
-        var q = base(account)
+    func load() throws(Failure) -> KeysMap {
+        var q = base
         q[kSecReturnData as String] = true
         q[kSecMatchLimit as String] = kSecMatchLimitOne
         var out: CFTypeRef?
@@ -187,18 +225,20 @@ enum KeysVault {
         do { return try JSONDecoder().decode(KeysMap.self, from: data) } catch { throw Failure(status: errSecDecode) }
     }
 
-    static func save(_ map: KeysMap, account: String = account) throws(Failure) {
+    func save(_ map: KeysMap) throws(Failure) {
         guard let data = try? JSONEncoder().encode(map) else { throw Failure(status: errSecParam) }
         let attrs: [String: Any] = [kSecValueData as String: data,
                                     kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly]
-        var status = SecItemUpdate(base(account) as CFDictionary, attrs as CFDictionary)
+        var status = SecItemUpdate(base as CFDictionary, attrs as CFDictionary)
         if status == errSecItemNotFound {
-            status = SecItemAdd(base(account).merging(attrs) { $1 } as CFDictionary, nil)
+            status = SecItemAdd(base.merging(attrs) { $1 } as CFDictionary, nil)
         }
         guard status == errSecSuccess else { throw Failure(status: status) }
     }
 
-    static func erase(account: String = account) {
-        SecItemDelete(base(account) as CFDictionary)
+    /// Стереть запись; её и так нет — тоже успех. Любой другой ответ Keychain — ошибка.
+    func erase() throws(Failure) {
+        let status = SecItemDelete(base as CFDictionary)
+        guard status == errSecSuccess || status == errSecItemNotFound else { throw Failure(status: status) }
     }
 }
