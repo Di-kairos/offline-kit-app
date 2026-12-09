@@ -33,6 +33,16 @@ extension Links {
     @objc func printOperationDidRun(_ op: NSPrintOperation, success: Bool, contextInfo: UnsafeMutableRawPointer?) { done() }
 }
 
+/// Где лежит пам'ятка: Keychain этого Mac (`KeysVault`); в тестах — подмена, например с ошибкой записи.
+protocol KeysStore {
+    func load() throws(KeysVault.Failure) -> KeysMap
+    func save(_ map: KeysMap) throws(KeysVault.Failure)
+}
+extension KeysVault: KeysStore {}
+
+/// Что печатать: заполненные строки или пустой бланк (без мест — только вопросы).
+enum KeysPrintMode { case filled, blank }
+
 /// Состояние раздела: карта в памяти только после проверки владельца и до первой причины закрыться.
 @MainActor @Observable
 final class KeysModel {
@@ -40,7 +50,9 @@ final class KeysModel {
     private(set) var map: KeysMap?
     private(set) var failure: String?
     private(set) var unlocking = false
-    let vault: KeysVault
+    /// Пам'ятку закрыли, потому что человек перешёл к другой программе (или скрыл эту) — показать причину и «Відкрити знову».
+    private(set) var closedBySwitch = false
+    let vault: any KeysStore
     /// Окно-владелец карты: в нём показ, печать, заслонка ⌘M и завершение редактирования при закрытии.
     @ObservationIgnored weak var window: NSWindow?
     @ObservationIgnored private let authenticate: @MainActor (String) async -> Bool
@@ -73,7 +85,7 @@ final class KeysModel {
     /// - Parameters:
     ///   - sources: откуда слушать причины закрыться; в тестах — свой локальный центр, не системный.
     ///   - canShow: проверка «можно показать»; в тестах подменяется (тестовый хост не обязан быть активным).
-    init(vault: KeysVault = .app, authenticate: @escaping @MainActor (String) async -> Bool = KeysModel.deviceOwner,
+    init(vault: any KeysStore = KeysVault.app, authenticate: @escaping @MainActor (String) async -> Bool = KeysModel.deviceOwner,
          canShow: @escaping @MainActor (NSWindow?) -> Bool = KeysModel.appCanShow,
          sources: [(NotificationCenter, Notification.Name)] = KeysModel.lockNotifications) {
         self.vault = vault
@@ -102,7 +114,11 @@ final class KeysModel {
         }
         // Окно Touch ID / пароля — системное: пока идёт проверка владельца, приложение теряет активность законно.
         if name == NSApplication.didResignActiveNotification && unlocking { return }
+        let wasOpen = map != nil
         lock()
+        if wasOpen && (name == NSApplication.didResignActiveNotification || name == NSApplication.willHideNotification) {
+            closedBySwitch = true
+        }
         // ⌘M: синхронно накрыть окно-владельца непрозрачным видом AppKit — снимок для Dock берёт уже заслонку,
         // не дожидаясь перерисовки SwiftUI. Снимается после разворота.
         if name == NSWindow.willMiniaturizeNotification, let window, window === self.window, cover == nil,
@@ -127,7 +143,7 @@ final class KeysModel {
         unlocking = true
         defer { unlocking = false }
         let attempt = locks
-        guard await authenticate(String(localized: "show the map of where your keys are kept")), attempt == locks else { return }
+        guard await authenticate(String(localized: "open the note of where your documents and keys are kept")), attempt == locks else { return }
         // Окно Touch ID уходит не мгновенно: ждём возврата активности до 1 с; не вернулась, окно скрыто или попытку
         // перебило закрытие — карту не открываем.
         // ponytail: опрос раз в 50 мс; если окажется мало — ждать didBecomeActive.
@@ -136,23 +152,25 @@ final class KeysModel {
         do {
             map = try vault.load()
             failure = nil
+            closedBySwitch = false
         } catch {
             // Нечитаемую карту не подменяем пустой и не перезаписываем: раздел остаётся закрытым.
-            failure = String(localized: "Couldn't read the map from the Keychain. Nothing was changed.")
+            failure = String(localized: "Couldn't read the note on this computer. Nothing was changed.")
         }
     }
 
     func lock() {
         locks += 1
         map = nil
+        closedBySwitch = false
         window?.makeFirstResponder(nil)   // поле «де» не остаётся в редактировании
         cancelPrinting()
     }
 
     /// Операция печати открытой карты, привязанная к этому сеансу; карта закрыта — nil.
-    func printOperation(date: Date) -> NSPrintOperation? {
+    func printOperation(date: Date, mode: KeysPrintMode = .filled) -> NSPrintOperation? {
         guard let map else { return nil }
-        let op = KeysPrint.operation(map, date: date)
+        let op = KeysPrint.operation(map, date: date, mode: mode)
         printing = op
         printView = op.view as? NSTextView
         return op
@@ -160,10 +178,10 @@ final class KeysModel {
 
     /// Системный диалог печати — листом на окне-владельце. Не печатаем без окна и поверх чужого листа: панель в очереди
     /// за другим листом не снять при закрытии.
-    func print() async {
+    func print(_ mode: KeysPrintMode = .filled) async {
         // Лист подтверждения («Друкувати карту?») уходит с окна не мгновенно — ждём до 1 с.
         for _ in 0..<20 where window?.attachedSheet != nil { try? await Task.sleep(for: .milliseconds(50)) }
-        guard printing == nil, let window, window.attachedSheet == nil, let op = printOperation(date: .now) else { return }
+        guard printing == nil, let window, window.attachedSheet == nil, let op = printOperation(date: .now, mode: mode) else { return }
         let completion = PrintCompletion { [weak self, weak op] in
             guard let self, let op, self.printing === op else { return }
             self.clearPrinting()   // напечатали, отменили или ошибка — лист и ссылки не держим
@@ -193,16 +211,20 @@ final class KeysModel {
     }
 
     /// Правка открытой карты: сначала Keychain, потом экран — на экране только то, что сохранено.
-    func edit(_ change: (inout KeysMap) -> Void) {
-        guard var next = map else { return }
+    /// false — не записалось (или пам'ятка закрыта): на экране прежнее, вызывающий оставляет черновик.
+    @discardableResult
+    func edit(_ change: (inout KeysMap) -> Void) -> Bool {
+        guard var next = map else { return false }
         change(&next)
-        guard next != map else { return }
+        guard next != map else { return true }
         do {
             try vault.save(next)
             map = next
             failure = nil
+            return true
         } catch {
-            failure = String(localized: "Couldn't save the change to the Keychain. Try again.")
+            failure = String(localized: "Couldn't save on this computer. Try again.")
+            return false
         }
     }
 }
@@ -211,7 +233,8 @@ final class KeysModel {
 /// Приложение само файл не пишет: ни промежуточного PDF, ни «Завантажень». Общий PDF ковчега карту не содержит.
 enum KeysPrint {
     /// Текст листа: строка «зберігайте як документ», дата, группы; скрытые позиции не печатаются.
-    @MainActor static func text(_ map: KeysMap, date: Date) -> NSAttributedString {
+    /// `.filled` — только заполненные строки; `.blank` — все вопросы с пустой линией, без мест и флажков.
+    @MainActor static func text(_ map: KeysMap, date: Date, mode: KeysPrintMode = .filled) -> NSAttributedString {
         let out = NSMutableAttributedString()
         func add(_ s: String, _ font: NSFont, color: NSColor = .black, after: CGFloat = 4) {
             let p = NSMutableParagraphStyle(); p.paragraphSpacing = after
@@ -219,28 +242,34 @@ enum KeysPrint {
         }
         let serif = NSFont(descriptor: NSFont.systemFont(ofSize: 22, weight: .semibold).fontDescriptor.withDesign(.serif) ?? NSFont.systemFont(ofSize: 22).fontDescriptor, size: 22) ?? .systemFont(ofSize: 22)
         add(String(localized: "Keys"), serif, after: 2)
-        add(String(localized: "A map of where the keys are kept. Keep it like a document."), .systemFont(ofSize: 11, weight: .medium), after: 2)
+        add(String(localized: "A note of where the keys are kept. Keep it like a document."), .systemFont(ofSize: 11, weight: .medium), after: 2)
         add(date.formatted(date: .long, time: .omitted), .systemFont(ofSize: 10), color: .darkGray, after: 14)
         for group in KeysGroup.allCases {
             let template = KeysTemplate.items.filter { $0.group == group }.map { ($0.id, $0.question) }
             let own = map.entries.filter { $0.group == group && $0.question != nil }.map { ($0.id, $0.question ?? "") }
-            let rows = (template + own).filter { !map.hidden.contains($0.0) }
+            let rows = (template + own).filter { !map.hidden.contains($0.0) && (mode == .blank || map.entry($0.0)?.have == true) }
             guard !rows.isEmpty else { continue }
             add(String(localized: group.printTitle).uppercased(), .systemFont(ofSize: 9, weight: .semibold), color: .darkGray, after: 6)
             for (id, question) in rows {
-                let e = map.entry(id) ?? KeyEntry(id: id)
+                let e = mode == .blank ? KeyEntry(id: id) : (map.entry(id) ?? KeyEntry(id: id))
                 add((e.have ? "☑ " : "☐ ") + question, .systemFont(ofSize: 11, weight: .medium), after: 1)
-                var details = [e.location.isEmpty ? "—" : e.location]
-                if e.inVault { details.append(String(localized: "In an encrypted vault")) }
-                if e.split { details.append(String(localized: "Split into shares")) }
+                var details = [e.location.isEmpty ? "______________________________" : e.location]
+                if e.inVault { details.append(String(localized: "In a protected vault file on a disk")) }
+                if e.split { details.append(String(localized: "Split into parts between several people")) }
                 add("    " + details.joined(separator: " · "), .systemFont(ofSize: 11), color: .darkGray, after: 8)
             }
         }
         return out
     }
 
+    /// Сколько строк попадёт в «Роздрукувати заповнені»: заполненные и не скрытые.
+    static func filledCount(_ map: KeysMap) -> Int {
+        let ids = KeysTemplate.items.map(\.id) + map.entries.filter { $0.question != nil }.map(\.id)
+        return ids.filter { !map.hidden.contains($0) && map.entry($0)?.have == true }.count
+    }
+
     /// Операция печати: только диалог системы, задание — в очередь принтера (или PDF туда, куда укажет человек).
-    @MainActor static func operation(_ map: KeysMap, date: Date) -> NSPrintOperation {
+    @MainActor static func operation(_ map: KeysMap, date: Date, mode: KeysPrintMode = .filled) -> NSPrintOperation {
         let info = NSPrintInfo()
         info.jobDisposition = .spool
         info.horizontalPagination = .fit
@@ -248,7 +277,7 @@ enum KeysPrint {
         info.topMargin = 48; info.bottomMargin = 48; info.leftMargin = 54; info.rightMargin = 54
         let width = info.paperSize.width - info.leftMargin - info.rightMargin
         let view = NSTextView(frame: NSRect(x: 0, y: 0, width: width, height: 100))
-        view.textStorage?.setAttributedString(text(map, date: date))
+        view.textStorage?.setAttributedString(text(map, date: date, mode: mode))
         view.backgroundColor = .white
         view.sizeToFit()
         let op = NSPrintOperation(view: view, printInfo: info)
@@ -281,16 +310,16 @@ struct KeysView: View {
     @State private var deleting: String?
     @State private var adding: KeysGroup?
     @State private var newQuestion = ""
-    @State private var printing = false
+    @State private var printing: KeysPrintMode?
+    @State private var whoCanOpen = false
 
     var body: some View {
         Page(title: "Keys", subtitle: "Where the things you can't lose are kept") {
-            PageSection("About the map") {
-                Note("A map of what you can't lose and can't replace after a leak — without the secrets themselves. For your family: what exists and where it is.")
-                Note("The app doesn't sync the map. It won't move to a new Mac — paper is for that.")
-                Note("The map opens after Touch ID or your Mac password and closes when you leave this section or lock the Mac. Anyone who knows this Mac account's password can see it.")
+            PageSection("What is this") {
+                Note("A note for your family: where your documents, cards and important records are — without the passwords and codes themselves.")
             }
-            if let failure = keys.failure {
+            // Ошибка записи строки показывается у поля; здесь — чтение и флажки.
+            if let failure = keys.failure, expanded == nil {
                 Label(failure, systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textPrimary)
             }
             if let map = keys.map { content(map) } else { locked }
@@ -300,23 +329,26 @@ struct KeysView: View {
         .onChange(of: keys.map == nil) { _, closed in
             guard closed else { return }
             // Закрыли — ни черновиков, ни открытых диалогов, ни поля в редактировании.
-            expanded = nil; adding = nil; deleting = nil; printing = false; newQuestion = ""; showHidden = false
+            expanded = nil; adding = nil; deleting = nil; printing = nil; newQuestion = ""; showHidden = false
         }
-        .confirmationDialog("Delete this entry?", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
-            Button("Delete Entry", role: .destructive) {
+        .confirmationDialog(deleteTitle, isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
+            Button(deleting.map(KeysTemplate.ids.contains) == true ? String(localized: "Clear Answer") : String(localized: "Delete Entry"),
+                   role: .destructive) {
                 if let id = deleting { keys.edit { $0.delete(id) }; if expanded == id { expanded = nil } }
                 deleting = nil
             }
         } message: {
             Text("Copies you've already printed stay as they are. To keep the entry but not see it, use Hide.")
         }
-        .alert("Print the map?", isPresented: $printing) {
+        .alert(printing == .blank ? "Print a blank form?" : "Print the filled entries?",
+               isPresented: Binding(get: { printing != nil }, set: { if !$0 { printing = nil } })) {
             Button("Print…") {
-                Task { await keys.print() }
+                let mode = printing ?? .filled
+                Task { await keys.print(mode) }
             }
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("A shared or office printer may keep a copy of the job. If you choose Save as PDF, don't put the file in iCloud Drive, and remember that Spotlight indexes PDFs in most folders. Keep the paper like a document.")
+            Text("Print on your home printer — someone else's or an office printer may keep a copy. Put the sheet with your important documents.\n\nIf you save a PDF, don't put it in iCloud Drive.")
         }
         .alert("New entry", isPresented: Binding(get: { adding != nil }, set: { if !$0 { adding = nil } })) {
             TextField("Where is …?", text: $newQuestion)
@@ -330,36 +362,70 @@ struct KeysView: View {
         }
     }
 
+    /// Шаблонная строка — «Очистити відповідь?», своя — «Видалити запис?».
+    private var deleteTitle: Text {
+        deleting.map(KeysTemplate.ids.contains) == true ? Text("Clear the answer?") : Text("Delete this entry?")
+    }
+
     private var locked: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 12) {
+            if keys.closedBySwitch {
+                Label("The note was closed because you switched to another app", systemImage: "lock")
+                    .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
+            }
             Button {
-                // Снимок окна для восстановления после перезапуска не должен содержать карту.
+                // Снимок окна для восстановления после перезапуска не должен содержать пам'ятку.
                 NSApp.windows.forEach { $0.disableSnapshotRestoration() }
-                keys.window = NSApp.keyWindow   // окно, где нажали «Показати карту», — владелец карты
+                keys.window = NSApp.keyWindow   // окно, где открыли, — владелец пам'ятки
                 Task { await keys.unlock() }
-            } label: { Label("Show Map", systemImage: "touchid") }
-                .buttonStyle(OutlineButtonStyle())
-                .disabled(keys.unlocking)
-                .help("Touch ID or your Mac password")
+            } label: {
+                Label(keys.closedBySwitch ? "Open Again" : "Open the Note", systemImage: "touchid")
+            }
+            .buttonStyle(OutlineButtonStyle())
+            .disabled(keys.unlocking)
+            Note("Fingerprint (Touch ID) or this computer's password")
+            Button { whoCanOpen.toggle() } label: {
+                Label("Who can open it?", systemImage: whoCanOpen ? "chevron.down" : "chevron.right")
+            }
+            .buttonStyle(.plain).foregroundStyle(Theme.accent)
+            .accessibilityValue(whoCanOpen ? Text("expanded") : Text("collapsed"))
+            if whoCanOpen {
+                VStack(alignment: .leading, spacing: 6) {
+                    Note("The note stays only on this Mac: the app doesn't sync it, and it won't move to a new Mac — paper is for that.")
+                    Note("It closes when you leave this section, switch to another app or lock the Mac. Anyone who knows this Mac account's password can open it.")
+                }
+                .padding(.leading, 20)
+            }
         }
     }
 
     @ViewBuilder private func content(_ map: KeysMap) -> some View {
+        let filled = KeysPrint.filledCount(map)
         HStack {
-            Button { keys.lock() } label: { Label("Hide Map", systemImage: "lock") }
-            Button { printing = true } label: { Label("Print Map…", systemImage: "printer") }
-                .help("Print on paper or save as PDF where you choose")
+            Button { keys.lock() } label: { Label("Close the Note", systemImage: "lock") }
             Spacer()
             if !map.hidden.isEmpty || showHidden {
                 Button(showHidden ? String(localized: "Done") : String(localized: "Show Hidden (\(map.hidden.count))")) { showHidden.toggle() }
             }
         }
+        printButtons(filled)
+        Note("Fill in only what you have. You can skip the rest.")
         ForEach(KeysGroup.allCases, id: \.self) { group in
             PageSection(verbatimLabel: Text(group.title)) {
                 ForEach(rows(group, map), id: \.id) { r in row(r.id, r.question, map) }
                 Button { newQuestion = ""; adding = group } label: { Label("Add Entry…", systemImage: "plus") }
                     .buttonStyle(.plain).foregroundStyle(Theme.accent).padding(.top, 2)
             }
+        }
+        printButtons(filled)
+    }
+
+    /// Печать: по умолчанию заполненные; отдельно — пустой бланк. Сверху и внизу списка.
+    private func printButtons(_ filled: Int) -> some View {
+        HStack(spacing: 12) {
+            Button { printing = .filled } label: { Label("Print Filled (\(filled))", systemImage: "printer") }
+                .disabled(filled == 0)
+            Button("Blank Form") { printing = .blank }
         }
     }
 
@@ -371,10 +437,15 @@ struct KeysView: View {
 
     private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
         KeysRow(question: question, entry: map.entry(id) ?? KeyEntry(id: id), hidden: map.hidden.contains(id),
-                open: expanded == id,
-                location: field(id, \.location, ""), inVault: field(id, \.inVault, false), split: field(id, \.split, false),
+                own: !KeysTemplate.ids.contains(id), open: expanded == id,
+                inVault: field(id, \.inVault, false), split: field(id, \.split, false),
                 vaultChecked: check(id, .vault), drillChecked: check(id, .drill),
                 onToggle: { expanded = expanded == id ? nil : id },
+                onSave: { text in
+                    guard keys.edit({ $0.update(id) { $0.location = text } }) else { return false }
+                    expanded = nil
+                    return true
+                },
                 onHide: {
                     let hidden = map.hidden.contains(id)
                     keys.edit { $0.setHidden(id, !hidden) }
@@ -384,7 +455,7 @@ struct KeysView: View {
             .id(id)
     }
 
-    /// Поле строки: значение читается из открытой карты; закрыта — пустое (`empty`), старое значение не захватывается.
+    /// Флажок строки: значение читается из открытой пам'ятки; закрыта — пустое (`empty`), старое не захватывается.
     private func field<T>(_ id: String, _ path: WritableKeyPath<KeyEntry, T>, _ empty: T) -> Binding<T> {
         Binding(get: { keys.map?.entry(id)?[keyPath: path] ?? empty },
                 set: { value in keys.edit { $0.update(id) { $0[keyPath: path] = value } } })
@@ -396,72 +467,83 @@ struct KeysView: View {
     }
 }
 
-/// Строка карты (Pack 2.3): свёрнутая — вопрос и ответ «де» справа; раскрытая — поле, «Готово», «Додатково» с флажками,
-/// проверки; «Сховати» и «Видалити запис…» — в меню «⋯». Кружок слева — признак заполненного «де», не кнопка.
+/// Строка пам'ятки (Pack 2.4): вопрос, под ним ответ целиком или «Вписати місце»; вся строка — кнопка. Раскрытая —
+/// предупреждение, поле с черновиком, «Зберегти» (запись только по нажатию или Enter); «Для досвідчених» — флажки и
+/// проверки; меню «⋯» — «Змінити», «Сховати», «Очистити відповідь…» / «Видалити запис…».
 struct KeysRow: View {
     let question: String
     let entry: KeyEntry
     let hidden: Bool
+    let own: Bool
     let open: Bool
-    @Binding var location: String
     @Binding var inVault: Bool
     @Binding var split: Bool
     @Binding var vaultChecked: Bool
     @Binding var drillChecked: Bool
     let onToggle: () -> Void
+    /// Записать «де»; false — не записалось: строка остаётся открытой, черновик цел.
+    let onSave: (String) -> Bool
     let onHide: () -> Void
     let onDelete: () -> Void
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @FocusState private var focused: Bool
+    @AccessibilityFocusState private var rowFocused: Bool
+    @State private var draft: String
     @State private var saved = false
-    /// «Додатково» раскрыто, если хоть один флажок уже включён.
+    @State private var saveFailed = false
+    /// «Для досвідчених» раскрыто, если хоть один флажок уже включён.
     @State private var more: Bool
 
-    init(question: String, entry: KeyEntry, hidden: Bool, open: Bool, location: Binding<String>, inVault: Binding<Bool>,
-         split: Binding<Bool>, vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>, onToggle: @escaping () -> Void,
-         onHide: @escaping () -> Void, onDelete: @escaping () -> Void) {
-        self.question = question; self.entry = entry; self.hidden = hidden; self.open = open
-        _location = location; _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
-        self.onToggle = onToggle; self.onHide = onHide; self.onDelete = onDelete
+    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, inVault: Binding<Bool>, split: Binding<Bool>,
+         vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>, onToggle: @escaping () -> Void,
+         onSave: @escaping (String) -> Bool, onHide: @escaping () -> Void, onDelete: @escaping () -> Void) {
+        self.question = question; self.entry = entry; self.hidden = hidden; self.own = own; self.open = open
+        _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
+        self.onToggle = onToggle; self.onSave = onSave; self.onHide = onHide; self.onDelete = onDelete
+        _draft = State(initialValue: entry.location)
         _more = State(initialValue: entry.inVault || entry.split)
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .firstTextBaseline, spacing: 10) {
-                Button(action: onToggle) {
+                Button(action: toggle) {
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
                         Image(systemName: entry.have ? "checkmark.circle.fill" : "circle")
                             .foregroundStyle(entry.have ? Theme.accent : Theme.textTertiary).accessibilityHidden(true)
-                        Text(verbatim: question).foregroundStyle(hidden ? Theme.textTertiary : Theme.textPrimary)
-                            .fixedSize(horizontal: false, vertical: true)   // длинный вопрос переносится, ответ не сжимается в «…»
-                        Spacer(minLength: 12)
-                        if !open {
-                            Group {
-                                if entry.have { Text(verbatim: entry.location).foregroundStyle(Theme.textSecondary) }
-                                else { Text("not specified").foregroundStyle(Theme.textTertiary) }
+                        VStack(alignment: .leading, spacing: 3) {
+                            Text(verbatim: question).foregroundStyle(hidden ? Theme.textTertiary : Theme.textPrimary)
+                                .fixedSize(horizontal: false, vertical: true)
+                            if !open {
+                                if entry.have {
+                                    Text(verbatim: entry.location).foregroundStyle(Theme.textSecondary)
+                                        .fixedSize(horizontal: false, vertical: true)
+                                } else {
+                                    Label("Write down where", systemImage: "pencil").foregroundStyle(Theme.accent)
+                                }
                             }
-                            .lineLimit(1).truncationMode(.tail)
-                            .frame(minWidth: 120, maxWidth: 220, alignment: .trailing)
                         }
+                        Spacer(minLength: 0)
                     }
                     .padding(.vertical, 4)
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityValue(entry.have ? Text(verbatim: entry.location) : Text("not specified"))
-                .accessibilityHint(open ? Text("Collapse") : Text("Edit"))
+                .accessibilityFocused($rowFocused)
+                .accessibilityValue(Text(open ? "expanded" : "collapsed") + Text(verbatim: ", ")
+                                    + (entry.have ? Text(verbatim: entry.location) : Text("not specified")))
                 Menu {
+                    Button("Change", action: { if !open { toggle() } })
                     Button(hidden ? String(localized: "Unhide") : String(localized: "Hide"), action: onHide)
-                    Button("Delete Entry…", role: .destructive, action: onDelete)
+                    Button(own ? String(localized: "Delete Entry…") : String(localized: "Clear Answer…"), role: .destructive, action: onDelete)
                 } label: { Image(systemName: "ellipsis") }
                     .menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize()
-                    .accessibilityLabel("More actions")
+                    .accessibilityLabel(Text("Actions: \(question)"))
             }
             if open { editor }
             if saved {
-                Label("Saved", systemImage: "checkmark").font(Theme.Font.caption).foregroundStyle(Theme.accent)
+                Label("Saved", systemImage: "checkmark").font(Theme.Font.body).foregroundStyle(Theme.accent)
                     .padding(.leading, 26)
                     .transition(reduceMotion ? .identity : .opacity)
             }
@@ -469,65 +551,77 @@ struct KeysRow: View {
     }
 
     private var editor: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Write only where it is. Don't enter passwords or codes here.")
+                .font(Theme.Font.headline).foregroundStyle(Theme.textPrimary).fixedSize(horizontal: false, vertical: true)
             HStack {
-                TextField("Where", text: $location)
+                TextField(text: $draft, prompt: Text("For example: in the blue folder in the wardrobe")) { Text(verbatim: question) }
                     .textFieldStyle(.roundedBorder)
                     .focused($focused)
-                    .onSubmit(done)
-                    .accessibilityLabel("Where")
-                Button("Done", action: done).keyboardShortcut(.defaultAction)
+                    .onSubmit(save)
+                    .onChange(of: draft) { saveFailed = false }
+                Button("Save", action: save)
+                    .keyboardShortcut(.defaultAction)
+                    .buttonStyle(.borderedProminent).tint(Theme.accent)
             }
-            if location.isEmpty {
-                Note("For example: “paper in the safe at home”, “Vault on the Ark disk”, “instructions with a trusted person”.")
+            if saveFailed {
+                Label("Couldn't save. Try again.", systemImage: "exclamationmark.triangle")
+                    .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
             }
-            Text("Only say where it's kept, for example “in the blue folder at home”. Don't enter passwords, codes, recovery phrases, document numbers or contact details.")
-                .font(Theme.Font.caption).foregroundStyle(Theme.textMuted).fixedSize(horizontal: false, vertical: true)
             Button { more.toggle() } label: {
-                Label("More", systemImage: more ? "chevron.down" : "chevron.right").labelStyle(.titleAndIcon)
+                Label("For experienced users (optional)", systemImage: more ? "chevron.down" : "chevron.right")
             }
-            .buttonStyle(.plain).foregroundStyle(Theme.accent)
-            .accessibilityAddTraits(more ? [.isSelected] : [])
+            .buttonStyle(.plain).foregroundStyle(Theme.textSecondary)
+            .accessibilityValue(more ? Text("expanded") : Text("collapsed"))
             if more {
-                flag("In an encrypted vault", $inVault,
-                     caption: "Kept in an encrypted vault on a disk — a check that the vault opens without the network will appear")
-                flag("Split into shares", $split,
-                     caption: "The secret is split into parts between several people — a recovery check on training shares will appear")
-            }
-            if entry.inVault {
-                Toggle("The vault opens without the network", isOn: $vaultChecked).toggleStyle(.checkbox)
-                Link("How to make an encrypted vault", destination: Links.paranoidVault).font(Theme.Font.caption)
-            }
-            if entry.split {
-                Toggle("Recovery tested on training shares", isOn: $drillChecked).toggleStyle(.checkbox)
-                Note("Practise on a separate training set. Never gather the real shares for a check.")
-                Link("Recovery drill", destination: Links.paranoidDrill).font(Theme.Font.caption)
-            }
-            if entry.inVault || entry.split {
-                Text("A check is reset when you change where it's kept or the checkboxes above.")
-                    .font(Theme.Font.caption).foregroundStyle(Theme.textMuted)
+                VStack(alignment: .leading, spacing: 8) {
+                    Note("If you don't know what this is, just skip it.")
+                    Toggle("In a protected vault file on a disk", isOn: $inVault).toggleStyle(.checkbox)
+                    Toggle("Split into parts between several people", isOn: $split).toggleStyle(.checkbox)
+                    if entry.inVault {
+                        Toggle("Checked: the vault file opens without the internet", isOn: $vaultChecked).toggleStyle(.checkbox)
+                        guide("How to make a vault file", Links.paranoidVault)
+                    }
+                    if entry.split {
+                        Toggle("Checked on a training example (without the real parts)", isOn: $drillChecked).toggleStyle(.checkbox)
+                        guide("Recovery drill", Links.paranoidDrill)
+                    }
+                    if entry.inVault || entry.split {
+                        Note("A check is reset when you change where it's kept or the checkboxes above.")
+                    }
+                }
+                .padding(.leading, 20)
             }
         }
         .padding(.leading, 26).padding(.bottom, 6)
-        .onAppear { focused = true }
+        .onAppear { draft = entry.location; focused = true }
     }
 
-    private func flag(_ title: LocalizedStringKey, _ isOn: Binding<Bool>, caption: LocalizedStringKey) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Toggle(title, isOn: isOn).toggleStyle(.checkbox)
-            Text(caption).font(Theme.Font.caption).foregroundStyle(Theme.textMuted).padding(.leading, 20)
-                .lineLimit(1).truncationMode(.tail).help(Text(caption))
+    /// Ссылка на GUIDE Paranoid Tools: выглядит как ссылка, с пометкой про язык и браузер.
+    private func guide(_ title: LocalizedStringKey, _ url: URL) -> some View {
+        HStack(spacing: 4) {
+            Link(destination: url) { Text(title).underline() }.foregroundStyle(Theme.accent)
+            Text("(in English, opens in the browser)").foregroundStyle(Theme.textSecondary)
         }
+        .font(Theme.Font.body)
     }
 
-    /// Enter или «Готово»: свернуть и на ~1,5 с показать «Збережено» (правка уже в Keychain). Reduce Motion — без анимации.
-    private func done() {
-        focused = false
+    private func toggle() {
+        if !open { draft = entry.location; saveFailed = false }
         onToggle()
+    }
+
+    /// Enter или «Зберегти»: «Збережено» на 3 с — только после успешной записи; ошибка — строка открыта, черновик цел,
+    /// сообщение у поля. Фокус VoiceOver — обратно на строку.
+    private func save() {
+        guard onSave(draft) else { saveFailed = true; return }
+        saveFailed = false
+        focused = false
+        rowFocused = true
         withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { saved = true }
         AccessibilityNotification.Announcement(String(localized: "Saved")).post()
         Task {
-            try? await Task.sleep(for: .seconds(1.5))
+            try? await Task.sleep(for: .seconds(3))
             withAnimation(reduceMotion ? nil : .easeIn(duration: 0.2)) { saved = false }
         }
     }

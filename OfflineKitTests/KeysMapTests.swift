@@ -447,13 +447,22 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     map.update("keys.banks") { $0.location = "ПРИХОВАНЕ-місце" }
     map.setHidden("keys.banks", true)
     let added = map.addOwn(question: "Де ключ від дачі?", group: .family)
-    _ = try #require(added)
+    let own = try #require(added)
+    map.update(own) { $0.location = "сарай" }
     let text = KeysPrint.text(map, date: Date(timeIntervalSince1970: 1_800_000_000)).string
-    #expect(text.contains(String(localized: "A map of where the keys are kept. Keep it like a document.")))
+    #expect(text.contains(String(localized: "A note of where the keys are kept. Keep it like a document.")))
     #expect(text.contains("бардачок") && text.contains("Де ключ від дачі?"))
-    #expect(text.contains(String(localized: "In an encrypted vault")))
+    #expect(text.contains(String(localized: "In a protected vault file on a disk")))
     #expect(text.contains("☑ " + KeysTemplate.items.first { $0.id == "keys.car" }!.question))   // заполнено — ☑
-    #expect(text.contains("☐ " + KeysTemplate.items.first { $0.id == "keys.qes" }!.question))   // пусто — ☐
+    #expect(!text.contains(KeysTemplate.items.first { $0.id == "keys.qes" }!.question))         // «заповнені» — без пустых
+    #expect(KeysPrint.filledCount(map) == 2)   // car + своя дача; скрытая banks не считается
+
+    // Пустой бланк: все не скрытые вопросы с ☐ и линией, без мест и флажков.
+    let blank = KeysPrint.text(map, date: .now, mode: .blank).string
+    #expect(blank.contains("☐ " + KeysTemplate.items.first { $0.id == "keys.qes" }!.question))
+    #expect(blank.contains("☐ " + KeysTemplate.items.first { $0.id == "keys.car" }!.question))
+    #expect(!blank.contains("бардачок") && !blank.contains("☑") && !blank.contains(String(localized: "In a protected vault file on a disk")))
+    #expect(!blank.contains(KeysTemplate.items.first { $0.id == "keys.banks" }!.question))
     #expect(!text.contains("ПРИХОВАНЕ-місце"))
     #expect(!text.contains(KeysTemplate.items.first { $0.id == "keys.banks" }!.question))
 }
@@ -481,9 +490,9 @@ func keysRowSnapshots() throws {
     func q(_ id: String) -> String { KeysTemplate.items.first { $0.id == id }!.question }
     func row(_ id: String, location: String = "", vault: Bool = false, open: Bool = false) -> KeysRow {
         var e = KeyEntry(id: id); e.location = location; e.inVault = vault
-        return KeysRow(question: q(id), entry: e, hidden: false, open: open, location: .constant(location),
+        return KeysRow(question: q(id), entry: e, hidden: false, own: false, open: open,
                        inVault: .constant(vault), split: .constant(false), vaultChecked: .constant(false),
-                       drillChecked: .constant(false), onToggle: {}, onHide: {}, onDelete: {})
+                       drillChecked: .constant(false), onToggle: {}, onSave: { _ in true }, onHide: {}, onDelete: {})
     }
     func shot(_ name: String, _ content: some View) throws {
         let host = NSHostingView(rootView: content.frame(width: 640, alignment: .leading).padding(24).background(Theme.bgBase).tint(Theme.accent))
@@ -497,17 +506,69 @@ func keysRowSnapshots() throws {
         host.cacheDisplay(in: host.bounds, to: rep)
         try #require(rep.representation(using: .png, properties: [:])).write(to: dir.appendingPathComponent(name))
     }
-    try shot("1-collapsed.png", PageSection(verbatimLabel: Text(KeysGroup.accounts.title)) {
-        row("keys.apple-recovery", location: "папір у сейфі вдома")
-        row("keys.apple-legacy")
-        row("keys.main-email", location: "інструкція у довіреної особи, верхня шухляда")
+    try shot("0-first-screen.png", KeysView().frame(height: 560))
+    try shot("1-collapsed.png", PageSection(verbatimLabel: Text(KeysGroup.documents.title)) {
+        row("keys.id-documents", location: "у синій папці в шафі, верхня полиця, разом зі свідоцтвами")
+        row("keys.certificates")
+        row("keys.property", location: "у нотаріуса на Хрещатику")
     })
     try shot("2-open.png", PageSection(verbatimLabel: Text(KeysGroup.devices.title)) {
         row("keys.filevault", location: "папір у сейфі вдома", open: true)
         row("keys.data-backup")
     })
     try shot("3-open-more.png", PageSection(verbatimLabel: Text(KeysGroup.devices.title)) {
-        row("keys.filevault", location: "Vault на диску Ark", vault: true, open: true)
+        row("keys.filevault", location: "флешка в сейфі вдома", vault: true, open: true)
     })
     print("KEYS_SNAPSHOTS:", dir.path)
+}
+
+// MARK: - Pack 2.4
+
+/// Хранилище, которое читает, но не может записать (как Keychain с ошибкой).
+private struct FailingStore: KeysStore {
+    var map = KeysMap()
+    func load() throws(KeysVault.Failure) -> KeysMap { map }
+    func save(_ map: KeysMap) throws(KeysVault.Failure) { throw KeysVault.Failure(status: errSecIO) }
+}
+
+/// Codex high: «Збережено» — только после успешной записи. Ошибка — карта на экране прежняя, edit сообщает false,
+/// текст ошибки про «цей комп'ютер».
+@MainActor @Test func failedSaveKeepsMapAndReportsFailure() async throws {
+    var stored = KeysMap()
+    stored.update("keys.car") { $0.location = "бардачок" }
+    let keys = KeysModel(vault: FailingStore(map: stored), authenticate: { _ in true }, canShow: { _ in true },
+                         sources: localSources().1)
+    await keys.unlock()
+    #expect(keys.map == stored)
+    let ok = keys.edit { $0.update("keys.car") { $0.location = "гараж" } }
+    #expect(!ok)
+    #expect(keys.map?.entry("keys.car")?.location == "бардачок")
+    #expect(keys.failure == String(localized: "Couldn't save on this computer. Try again."))
+    #expect(keys.edit { _ in })   // без изменений — запись не нужна, успех
+}
+
+@MainActor @Test func switchingAppsClosesNoteWithReasonAndReopenClearsIt() async throws {
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let (center, sources) = localSources()
+    let keys = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: sources)
+    center.post(name: NSApplication.didResignActiveNotification, object: nil)
+    #expect(!keys.closedBySwitch)   // закрытую пам'ятку переключение не «закрывает»
+    await keys.unlock()
+    center.post(name: NSApplication.didResignActiveNotification, object: nil)
+    #expect(keys.map == nil && keys.closedBySwitch)
+    await keys.unlock()
+    #expect(keys.map != nil && !keys.closedBySwitch)
+    center.post(name: NSApplication.willHideNotification, object: nil)
+    #expect(keys.closedBySwitch)
+    await keys.unlock()
+    center.post(name: NSWorkspace.willSleepNotification, object: nil)
+    #expect(keys.map == nil && !keys.closedBySwitch)   // сон — не переключение
+    await keys.unlock()
+    keys.lock()                                         // «Закрити пам'ятку» сама
+    #expect(!keys.closedBySwitch)
+}
+
+@Test func groupsGoFromFamilyToDevices() {
+    #expect(KeysGroup.allCases == [.family, .documents, .money, .health, .accounts, .devices])
 }
