@@ -14,6 +14,7 @@ import KitCore
     let md = PlanMarkdown.render(plan, hardware: m.hardware, archiveVolume: try #require(m.archiveVolume), date: .now)
     guard case .model(let model, _, _, _) = plan.model else { Issue.record("no model"); return }
     #expect(md.contains(model.hfURL.absoluteString))
+    #expect(md.contains("Context Length") && md.contains("32768"))   // 24 ГБ, gemma 8bit: остаток ~5 ГБ → 32K
     #expect(!md.contains(plan.archives[0].entry.title.current))
     for a in plan.archives where a.status == .included { #expect(md.contains(a.entry.title.current)) }
 }

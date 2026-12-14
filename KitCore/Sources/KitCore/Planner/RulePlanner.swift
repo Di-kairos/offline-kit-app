@@ -7,6 +7,20 @@ public struct RulePlanner: Planning {
     /// ASSUMPTION: порог «16 ГБ» — десятичный (16·10^9): ручной ввод «16 ГБ» и реальные 16 ГиБ его проходят.
     static let minMemory: Bytes = 16 * Bytes.gigabyte
 
+    /// Длина контекста для LM Studio: по памяти, что остаётся после файла модели. Правило из
+    /// github.com/51bodila/all-uncensored-ai (MIT, uai/fit.py `num_ctx_for`): модели доступно 75% памяти,
+    /// 1,5 ГБ — буферы; остаток < 1 ГБ → 8K, < 3 → 16K, < 6 → 32K, иначе 64K.
+    /// ponytail: оценка без архитектуры модели (KV-кэш по заголовку — если 64K окажется тесно на проверке).
+    public static func contextTokens(memoryBytes: Bytes, modelBytes: Bytes) -> Int {
+        let left = memoryBytes * 3 / 4 - modelBytes - 1_500_000_000
+        switch left {
+        case ..<(1 * Bytes.gigabyte): return 8_192
+        case ..<(3 * Bytes.gigabyte): return 16_384
+        case ..<(6 * Bytes.gigabyte): return 32_768
+        default: return 65_536
+        }
+    }
+
     public func plan(_ i: PlanInput) -> Result<Plan, PlanError> {
         let aVol = i.archiveVolume.uuid, mVol = i.modelVolume.uuid
         let shared = aVol == mVol

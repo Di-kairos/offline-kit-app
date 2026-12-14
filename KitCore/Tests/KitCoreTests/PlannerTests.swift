@@ -166,3 +166,11 @@ func modelByMemory(mem: Int64, expected: String?) {
     shuffled.catalog.models.reverse(); shuffled.catalog.kiwix.reverse()
     #expect(RulePlanner().plan(i) == RulePlanner().plan(shuffled))
 }
+
+// Длина контекста в LM Studio — по памяти, что осталась после файла модели (правило all-uncensored-ai, uai/fit.py).
+@Test(arguments: [(16, 6_773_394_640, 32_768), (24, 12_700_000_000, 32_768), (32, 15_600_000_000, 65_536),
+                  (16, 9_000_000_000, 16_384), (16, 10_000_000_000, 8_192), (16, 11_000_000_000, 8_192),
+                  (128, 63_400_000_000, 65_536)])
+func contextTokensFromLeftoverMemory(gb: Int64, modelBytes: Int64, expected: Int) {
+    #expect(RulePlanner.contextTokens(memoryBytes: gb * Bytes.gigabyte, modelBytes: modelBytes) == expected)
+}

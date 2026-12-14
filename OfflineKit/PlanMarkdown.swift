@@ -34,6 +34,8 @@ enum PlanMarkdown {
             lines.append("1. " + String(localized: "Install LM Studio: \(Links.lmStudio.absoluteString)"))
             lines.append("2. " + String(localized: "Paste this link into LM Studio's search: \(m.hfURL.absoluteString)"))
             lines.append("3. " + String(localized: "Download the model, load it and ask a question with Wi‑Fi turned off."))
+            let ctx = String(RulePlanner.contextTokens(memoryBytes: hardware.memoryBytes, modelBytes: m.sizeBytes))
+            lines.append("4. " + String(localized: "When loading the model, set Context Length to \(ctx) tokens."))
         case .none:
             lines.append(String(localized: "No tested recommendation for this Mac."))
         }

@@ -2958,6 +2958,16 @@
         }
       }
     },
+    "When loading the model, set Context Length to %@ tokens." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Під час запуску моделі поставте Context Length — %@ токенів."
+          }
+        }
+      }
+    },
     "Where is …?" : {
       "localizations" : {
         "uk" : {

@@ -229,7 +229,8 @@ private struct InstallSteps: View {
                     }
                 }
                 step(3, "Download \(m.name) (\(m.variant), \(formatBytes(m.sizeBytes))).") { EmptyView() }
-                step(4, "Load the model and ask it a question with Wi‑Fi turned off.") { EmptyView() }
+                step(4, "When loading the model, set Context Length to \(ctx(m)) tokens.") { EmptyView() }
+                step(5, "Load the model and ask it a question with Wi‑Fi turned off.") { EmptyView() }
                 if !model.isManual {
                 Text("To keep models on an external disk, change the models folder in LM Studio's settings, then turn on “Keep models on the chosen disk” in My Kit.")
                     .font(.callout).foregroundStyle(.secondary)
@@ -239,6 +240,10 @@ private struct InstallSteps: View {
         }
         .padding(24)
         .frame(width: 480)
+    }
+
+    private func ctx(_ m: ModelEntry) -> String {
+        String(RulePlanner.contextTokens(memoryBytes: model.hardware.memoryBytes, modelBytes: m.sizeBytes))
     }
 
     private func step(_ n: Int, _ text: LocalizedStringKey, @ViewBuilder trailing: () -> some View) -> some View {
