@@ -512,3 +512,18 @@ Apple Journal, DailyArt; ADA 2025–2026), сведено мной.
   на 32 px нет золотой нити, на 16 px ещё и двери, груз — один крупный силуэт (ревью Codex);
 - ASSUMPTION: контур плитки — обычное скругление 185, не squircle из шаблона Apple; слои Icon Composer под
   Liquid Glass (macOS 26) — когда понадобится, AppIcon из каталога ассетов работает и там.
+
+## D-022 — Идеи из all-uncensored-ai (2026-12-14)
+
+**Решение (Di-kairos: «бери всё, что можем использовать»):** из github.com/51bodila/all-uncensored-ai (MIT, утилита
+подбора локальных моделей под Ollama) взяты правила, не код и не модели:
+
+- `tools/models_check.py` — порог `minMemoryBytes` проверяется против файла: 75 % памяти ≥ файл + 1,5 ГБ (`1543f73`);
+- план и Kit Summary называют Context Length для LM Studio по остатку памяти: 8K / 16K / 32K / 64K
+  (`RulePlanner.contextTokens`, `c28ca31`);
+- SPEC §10: на iPhone файл модели ≤ 45 % памяти (`3bfd6ee`).
+
+Не взяты: сами модели (abliterated / heretic / uncensored — запрещены, SPEC §4, `models_check.py` FORBIDDEN), тесты
+отказов, Ollama Modelfile, бот. Отложено: еженедельная проверка каталога в GitHub Actions — после Pack 6; точный
+KV-кэш по заголовку GGUF — если 64K окажется тесно на ручной проверке.
+ASSUMPTION: LM Studio по умолчанию ставит контекст меньше рекомендованного — не проверено на текущей версии.

@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 7fa309e
-tests: "swift test KitCore 112/112; xcodebuild test OfflineKit 59/59"
+head: 3bfd6ee
+tests: "swift test KitCore 113/113; xcodebuild test OfflineKit 59/59"
 last_session: 08
 last_reviewed: 2026-12-14
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -78,6 +78,7 @@ S07: «Ключі» Pack 1.3 — отдельная служба Keychain для
 S07: «Ключі» Pack 2A `0da233e` feat: Keys section UI behind Touch ID; `c196af7` feat: print the Keys map via the system dialog (Pack 2B). `351976e` fix: Keys Pack 2.1 after Codex review. `71b1e59` fix: Keys Pack 2.2 after second Codex review. `3c616b0` feat: clearer Keys rows (Pack 2.3). `2b0d19a` feat: Keys note for non-technical users (Pack 2.4). `5739213` fix: Keys draft lives in the session; reject over-long locations. `a705ba3` feat: Keys questions in plain words (Pack 2.4, item 9). HEAD `4a84a2f` fix: Keys "Saved" timer holds only its own indicator.
 S08: «Електроніка» 50/50 (музыка 469); HEAD `a42a20d` feat: Ark electronic shelf filled to 50 albums. Antigravity недоступен по региону (FAILED_PRECONDITION) — факты сверены через Wikidata и веб. `xcodebuild test`: 9 тестов «Ключів» падают с -25308 (errSecInteractionNotAllowed) и на чистом `4a84a2f` — Keychain недоступен при прогоне, не код.
 S08: «Хіп-хоп» 50/50 (музыка 516); HEAD `5a0d23b` feat: Ark hip-hop shelf filled to 50 albums. Antigravity снова доступен.
+D-022: идеи из all-uncensored-ai — проверка порогов памяти `1543f73`, Context Length в плане `c28ca31`, правило iPhone в SPEC §10; HEAD `3bfd6ee` docs(spec): iPhone model rule. Тесты: KitCore 113/113, OfflineKit 59/59.
 S08 (2026-12-14): закрыта, отчёт — `progress-report-session08.md`; падение «Ключів» -25308 — заблокированный Mac, на разблокированном 59/59.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
