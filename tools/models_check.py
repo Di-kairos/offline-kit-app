@@ -31,6 +31,20 @@ GUIDE = {
 # Строки гайда, которые в каталоге намеренно отличаются (SPEC §4): не проблема, а заметка.
 INTENTIONAL = {96_000_000_000}
 FORBIDDEN = ("heretic", "uncensored", "abliterat")
+# Порог памяти против файла (правило из github.com/51bodila/all-uncensored-ai, MIT: uai/detect.py, uai/fit.py):
+# модели на Apple Silicon доступно ~75% общей памяти, сверх файла нужно ~1,5 ГБ на буферы и контекст 8K.
+UNIFIED_SHARE = 0.75
+OVERHEAD_BYTES = 1_500_000_000
+
+
+def memory_problem(m):
+    """Текст проблемы, если файл с запасом не помещается в долю памяти порога; иначе None."""
+    need = m["sizeBytes"] + OVERHEAD_BYTES
+    budget = m["minMemoryBytes"] * UNIFIED_SHARE
+    if need > budget:
+        return (f"{m['id']}: на пороге {m['minMemoryBytes'] / 1e9:g} ГБ модели доступно {budget / 1e9:.1f} ГБ, "
+                f"а файлу с запасом нужно {need / 1e9:.1f} ГБ — поднять minMemoryBytes")
+    return None
 
 
 def fetch_json(url):
@@ -82,6 +96,8 @@ def total_size(owner_repo, data):
 
 def check_model(m, problems, infos):
     row = {"id": m["id"], "http": "-", "gated": "-", "license": "-", "size": "-", "sha": "-", "guide": "-"}
+    if (p := memory_problem(m)):
+        problems.append(p)
     repo = repo_of(m["hfURL"])
     if repo is None:
         problems.append(f"{m['id']}: hfURL не разбирается как huggingface.co/<owner>/<repo>: {m['hfURL']}")

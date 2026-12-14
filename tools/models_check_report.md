@@ -1,6 +1,6 @@
 # Сверка models: каталог ↔ Hugging Face ↔ гайд
 
-Дата проверки (UTC): 2026-12-03 18:07. Скрипт: `tools/models_check.py`. User-Agent: `offline-kit-app-models-check/0.1`.
+Дата проверки (UTC): 2026-12-14 18:20. Скрипт: `tools/models_check.py`. User-Agent: `offline-kit-app-models-check/0.1`.
 
 | id | HTTP | gated ок | лицензия ок | размер API vs каталог | sha | соответствие гайду |
 |---|---|---|---|---|---|---|
