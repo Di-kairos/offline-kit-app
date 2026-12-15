@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: fb12bc5
-tests: "swift test KitCore 116/116; xcodebuild test OfflineKit 65/65"
+head: 33f5ae2
+tests: "swift test KitCore 116/116; xcodebuild test OfflineKit 66/66"
 last_session: 08
 last_reviewed: 2026-12-15
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. ОСТАЛОСЬ: (1) «Завантаження»/«Огляд» не показывают .unavailable — архив с неудавшейся повторной проверкой выглядит проверенным; (2) отказ save() → после перезапуска старый результат; (3) тот же путь на другом томе снимает несовпадение — хранить UUID тома в QueueItem; (4) open()+хеш на MainActor — вынести в фон, O_NONBLOCK+fstat; minor: инструкция перезагрузки (удалить файл + запись + добавить из «Мій набір»), Job token/attempt с нуля при том же TaskID, редирект вне списка зеркал на экране, тесты причин noDiskChosen/noFolderAccess/noFileAccess. Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
+  - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. (1) СДЕЛАНО ark-hub S05 33f5ae2 — единый статус QueueItem.checkedOK на «Завантаженнях»/«Огляді». ОСТАЛОСЬ: (2) отказ save() → после перезапуска старый результат; (3) тот же путь на другом томе снимает несовпадение — хранить UUID тома в QueueItem; (4) open()+хеш на MainActor — вынести в фон, O_NONBLOCK+fstat; minor: инструкция перезагрузки (удалить файл + запись + добавить из «Мій набір»), Job token/attempt с нуля при том же TaskID, редирект вне списка зеркал на экране, тесты причин noDiskChosen/noFolderAccess/noFileAccess. Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
   - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт готов — 496b8e9 (KitCore) + 2739756 (UI «Імпортувати з Rubis…», предпросмотр); ревью Codex 3 круга (потолок): Block/Major закрыты, последние Minor внесены без 4-го круга; юзабилити-walkthrough — Codex + Antigravity (тексты и порядок f53f5de). Осталось: ручная проверка Di-kairos (экспорт из Rubis → импорт → сколько нашлось); тексты импорта (en+uk, f53f5de) утверждены Di-kairos 2026-12-09; aliases в каталоге — 7fa309e (20 позиций, вручную в lists_pick.json; новым полкам — добавлять там же, если тег альбома не совпадает с title/creator)"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
   - "Pack 5B (D-019): музыка 11/15 жанров по 50 (561); дальше африканская, театр и кино, регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
@@ -82,6 +82,7 @@ S08: «Хіп-хоп» 50/50 (музыка 516); HEAD `5a0d23b` feat: Ark hip-ho
 D-022: идеи из all-uncensored-ai — проверка порогов памяти `1543f73`, Context Length в плане `c28ca31`, правило iPhone в SPEC §10; HEAD `3bfd6ee` docs(spec): iPhone model rule. Тесты: KitCore 113/113, OfflineKit 59/59.
 S08 (2026-12-14): закрыта, отчёт — `progress-report-session08.md`; падение «Ключів» -25308 — заблокированный Mac, на разблокированном 59/59.
 ark-hub S04 (2026-12-15): «Огляд» с тремя комнатами ковчега — Знання (архіви на диску), Цифровий ковчег, Ключі («під замком», без данных); шевроны и контур под курсором у строк. HEAD `236c01c` feat: Overview shows the three rooms of the Ark. Codex Approve ×2, юзабилити Antigravity; OfflineKit 59/59.
+ark-hub S05 (2026-12-15): HEAD `33f5ae2` fix: Downloads and Overview never show a failed re-check as checked (Codex major 1 Pack 1); OfflineKit 66/66.
 S09: «Авторська пісня і фолк-відродження» 50/50 (музыка 561); HEAD `705f169` feat: Ark singer-songwriter shelf filled to 50 albums. Bob Dylan остался в роке (одно произведение на автора) — вместо него Phil Ochs. Тесты: KitCore 113/113, OfflineKit 59/59.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
