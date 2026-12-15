@@ -227,6 +227,15 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     }
 }
 
+@MainActor @Test func failedRecheckIsNotShownOrCountedAsChecked() async throws {
+    let (q, item, qf, dir) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    #expect(q.items.first?.checkedOK == true)
+    try FileManager.default.removeItem(at: dir.appendingPathComponent("check.zim"))
+    await q.recheck(item)                                   // проверить не удалось
+    let after = try #require(await reloaded(qf).items.first)
+    #expect(after.lastCheckUnavailable && !after.checkedOK && !after.failedCheck)
+}
+
 @MainActor @Test func couldNotCheckIsNeverSuccess() async throws {
     // диск не подключён
     let (q1, i1, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, folders: FakeFolders(error: .differentVolume))

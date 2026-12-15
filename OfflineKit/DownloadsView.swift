@@ -157,6 +157,11 @@ private struct DownloadRow: View {
             if item.failedCheck {
                 Label("The file didn't pass the check. Delete the file and download it again.", systemImage: "exclamationmark.triangle.fill")
                     .font(Theme.Font.body.weight(.semibold))
+            } else if case .unavailable(let reason)? = item.checked?.outcome {
+                // тот же текст, что на «Перевір сам»: один статус на всех экранах
+                Label { Text("Couldn't check (\(item.checked!.date, format: .dateTime.day().month(.wide).year())): \(reason.text)") }
+                    icon: { Image(systemName: "questionmark.square") }
+                    .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
             } else if item.finished != nil {
                 Label("Downloaded and checked", systemImage: "checkmark.circle").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
             } else {

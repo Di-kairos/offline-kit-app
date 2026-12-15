@@ -50,6 +50,10 @@ enum UnavailableReason: String, Codable, Equatable {
 extension QueueItem {
     /// Файл есть, но сумма не совпала (и с тех пор не совпала заново): не засчитывать, не открывать, не продолжать.
     var failedCheck: Bool { finished != nil && verified == false }
+    /// Последняя попытка проверки не удалась: «не удалось проверить» никогда не выглядит как успех (контракт честности v1).
+    var lastCheckUnavailable: Bool { if case .unavailable? = checked?.outcome { true } else { false } }
+    /// Готовый файл, который можно показывать проверенным и засчитывать: последний итог — совпадение.
+    var checkedOK: Bool { finished != nil && !failedCheck && !lastCheckUnavailable }
 }
 
 @MainActor @Observable
