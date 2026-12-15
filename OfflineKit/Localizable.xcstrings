@@ -1493,16 +1493,16 @@
     },
     "In your Rubis: %@ — %@" : {
       "localizations" : {
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У вашому Rubis: %1$@ — %2$@"
-          }
-        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "In your Rubis: %1$@ — %2$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У вашому Rubis: %1$@ — %2$@"
           }
         }
       }
@@ -3128,6 +3128,16 @@
         }
       }
     },
+    "archives: %lld of %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "архіви: %1$lld з %2$lld"
+          }
+        }
+      }
+    },
     "collapsed" : {
       "localizations" : {
         "uk" : {
@@ -3230,12 +3240,32 @@
         }
       }
     },
+    "opens with a fingerprint or the Mac password" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "відкривається відбитком пальця або паролем Mac"
+          }
+        }
+      }
+    },
     "too big for this disk's format" : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "завеликий для формату диска"
+          }
+        }
+      }
+    },
+    "under lock" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "під замком"
           }
         }
       }

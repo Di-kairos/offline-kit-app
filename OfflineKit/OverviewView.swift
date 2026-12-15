@@ -45,19 +45,20 @@ struct OverviewView: View {
                 Button(next == nil ? "Open Digital Ark" : "Continue") { selection = next ?? .ark }
                     .buttonStyle(OutlineButtonStyle())
                     .keyboardShortcut(.defaultAction)
-                VStack(alignment: .leading, spacing: 8) {
-                    SectionLabel("Ark")
-                    Button { selection = .ark } label: {
-                        HStack(spacing: 8) {
-                            Text("Digital Ark").font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
-                            DottedLeader()
-                            Text("you have \(haveCount)").font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
-                        }
-                        .padding(.vertical, 8)
-                        .contentShape(Rectangle())
-                    }
-                    .buttonStyle(.plain)
-                    Text("Music, films and books worth keeping").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
+                // Три комнаты ковчега (ark-hub D-002): знания, культура, ключи. Ключи — без данных: они только за Touch ID.
+                VStack(alignment: .leading, spacing: 0) {
+                    SectionLabel("Ark").padding(.bottom, 4)
+                    // Знання — не повтор шагов, а состояние комнаты: сколько архивов уже на диске.
+                    roomRow("Knowledge", detail: Text("AI model and knowledge archives for your disk"),
+                            status: next == nil ? Text("done") : archivesOnDisk.map { Text("archives: \($0.done) of \($0.total)") } ?? Text(verbatim: "—"),
+                            done: next == nil) { selection = next ?? .kit }
+                    roomRow("Digital Ark", detail: Text("Music, films and books worth keeping"),
+                            status: Text("you have \(haveCount)"), done: false) { selection = .ark }
+                    // Заранее говорим, чем открывается: чтобы запрос пароля Mac не стал неожиданностью.
+                    roomRow("Keys", detail: Text("Where the things you can't lose are kept") + Text(verbatim: " · ")
+                                + Text("opens with a fingerprint or the Mac password"),
+                            status: Text(Image(systemName: "lock")) + Text(verbatim: " ") + Text("under lock"),
+                            spoken: Text("under lock"), done: false) { selection = .keys }
                 }
             }
             .padding(32)
@@ -85,10 +86,36 @@ struct OverviewView: View {
                 }
             }
             .padding(.vertical, 10)
-            .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(RowButtonStyle())
         .accessibilityValue(step.done ? Text("Done") : Text("Not done"))
+    }
+
+    /// Строка комнаты: название и пояснение · лидер · состояние; без номера — комнаты не шаги.
+    private func roomRow(_ title: LocalizedStringKey, detail: Text, status: Text, spoken: Text? = nil, done: Bool,
+                         action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 3) {
+                HStack(spacing: 8) {
+                    Text(title).font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
+                    DottedLeader()
+                    status.font(Theme.Font.numeric).foregroundStyle(done ? Theme.accent : Theme.textMuted)
+                }
+                detail.font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
+            }
+            .padding(.vertical, 10)
+        }
+        .buttonStyle(RowButtonStyle())
+        .accessibilityLabel(Text(title))
+        .accessibilityValue(spoken ?? status)   // без значка замка: VoiceOver не читает его дважды
+        .accessibilityHint(detail)
+    }
+
+    /// Архивы плана на диске / всего; nil — считать нечего (план не готов, набор для другого Mac, архивов нет).
+    private var archivesOnDisk: (done: Int, total: Int)? {
+        let wanted = Set(model.archivesToDownload.map(\.id))
+        guard !model.isManual, !wanted.isEmpty else { return nil }
+        return (onDisk.intersection(wanted).count, wanted.count)
     }
 
     private var haveCount: Int { haveRaw.split(separator: "\n").count }
@@ -146,5 +173,28 @@ struct OverviewView: View {
         let check = Step(section: .check, detail: ready ? Text("The kit is ready") : Text("Turn off Wi‑Fi and check the kit"),
                          status: ready ? done : todo, done: ready)
         return [mac, kit, downloads, check]
+    }
+}
+
+/// Строка «Огляду» — кнопка: шеврон справа и дымка под курсором, чтобы было видно, что она нажимается.
+private struct RowButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View { Row(configuration: configuration) }
+
+    private struct Row: View {
+        let configuration: Configuration
+        @State private var hover = false
+        var body: some View {
+            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                configuration.label
+                Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+                    .foregroundStyle(Theme.textMuted).accessibilityHidden(true)
+            }
+            // Контур шире строки, чтобы текст не сдвигался; контур, а не заливка, — контраст текста не падает.
+            .background(RoundedRectangle(cornerRadius: 6)
+                .strokeBorder(hover || configuration.isPressed ? Theme.strokeStrong : .clear)
+                .padding(.horizontal, -8).padding(.vertical, 2))
+            .contentShape(Rectangle())
+            .onHover { hover = $0 }
+        }
     }
 }
