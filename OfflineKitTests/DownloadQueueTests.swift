@@ -236,6 +236,27 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     #expect(after.lastCheckUnavailable && !after.checkedOK && !after.failedCheck)
 }
 
+@MainActor @Test func checkIsMarkedInterruptedOnDiskBeforeHashing() async throws {
+    let (q, item, qf, _) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA)
+    await q.recheck(item)
+    await q.recheck(q.items[0]) { url in
+        // итог ещё не записан: если он не сохранится, после перезапуска — «прервано», а не прежний результат
+        let onDisk = try JSONDecoder().decode([QueueItem].self, from: Data(contentsOf: qf))
+        #expect(onDisk.first?.checked?.outcome == .unavailable(.interrupted))
+        return try await Downloader.sha256(of: url)
+    }
+    #expect(await reloaded(qf).items.first?.checked?.outcome == .mismatch)
+}
+
+@MainActor @Test func checkDoesNotRunWhenTheQueueCannotBeSaved() async throws {
+    let (q, item, qf, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    try FileManager.default.removeItem(at: qf)
+    try FileManager.default.createDirectory(at: qf, withIntermediateDirectories: true)   // запись файла очереди упадёт
+    nonisolated(unsafe) var hashed = false
+    await q.recheck(item) { _ in hashed = true; return abcSHA }
+    #expect(!hashed && q.items.first?.checked == nil && q.problem != nil)
+}
+
 @MainActor @Test func couldNotCheckIsNeverSuccess() async throws {
     // диск не подключён
     let (q1, i1, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, folders: FakeFolders(error: .differentVolume))

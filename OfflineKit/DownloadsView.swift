@@ -154,7 +154,9 @@ private struct DownloadRow: View {
         case .queued:
             Text("Waiting").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
         case .done, nil:
-            if item.failedCheck {
+            if model.downloads.rechecking.contains(item.id) {
+                Text("Checking the file…").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
+            } else if item.failedCheck {
                 Label("The file didn't pass the check. Delete the file and download it again.", systemImage: "exclamationmark.triangle.fill")
                     .font(Theme.Font.body.weight(.semibold))
             } else if case .unavailable(let reason)? = item.checked?.outcome {

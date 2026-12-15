@@ -32,7 +32,7 @@ struct ArchiveCheck: Codable, Equatable {
 
 /// Почему проверить не удалось. Хранится кодом, текст — на языке интерфейса в момент показа.
 enum UnavailableReason: String, Codable, Equatable {
-    case noDiskChosen, diskNotConnected, noFolderAccess, outsideFolder, fileMissing, noFileAccess, unreadable
+    case noDiskChosen, diskNotConnected, noFolderAccess, outsideFolder, fileMissing, noFileAccess, unreadable, interrupted
 
     var text: String {
         switch self {
@@ -43,6 +43,7 @@ enum UnavailableReason: String, Codable, Equatable {
         case .fileMissing: String(localized: "the file isn't on the disk")
         case .noFileAccess: String(localized: "no access to the file")
         case .unreadable: String(localized: "couldn't read the file")
+        case .interrupted: String(localized: "the check was interrupted")
         }
     }
 }
@@ -198,7 +199,17 @@ final class DownloadQueue {
 
     /// «Перевірити ще раз»: пересчитать SHA-256 готового файла и сверить с суммой из `.meta4` Kiwix.
     func recheck(_ item: QueueItem, hash: @escaping @Sendable (URL) async throws -> String = Downloader.sha256(of:)) async {
-        guard let url = item.finished, !rechecking.contains(item.id) else { return }
+        guard let url = item.finished, !rechecking.contains(item.id),
+              let i0 = items.firstIndex(where: { $0.id == item.id }) else { return }
+        // Сначала на диск «прервано»: если итог потом не сохранится (или приложение закроют), после перезапуска
+        // будет «не удалось проверить», а не прежний успех. Не записалось — не проверяем.
+        let before = items[i0].checked
+        items[i0].checked = ArchiveCheck(date: .now, outcome: .unavailable(.interrupted))
+        guard save() else {
+            items[i0].checked = before
+            problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.")
+            return
+        }
         rechecking.insert(item.id)
         defer { rechecking.remove(item.id) }
         let outcome: ArchiveCheck.Outcome

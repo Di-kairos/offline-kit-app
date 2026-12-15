@@ -3608,6 +3608,16 @@
         }
       }
     },
+    "the check was interrupted" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "перевірку перервано"
+          }
+        }
+      }
+    },
     "doesn't fit" : {
       "localizations" : {
         "uk" : {
