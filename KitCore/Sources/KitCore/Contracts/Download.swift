@@ -5,7 +5,8 @@ public typealias TaskID = UUID
 
 public enum DownloadPhase: Sendable, Equatable {
     case queued
-    case downloading(written: Bytes, total: Bytes, bytesPerSecond: Double)
+    /// `host` — сервер, который реально отдаёт файл (после перенаправлений; без пути и параметров). nil — ответа ещё нет.
+    case downloading(written: Bytes, total: Bytes, bytesPerSecond: Double, host: String? = nil)
     case paused(PauseReason)
     case verifying(read: Bytes, total: Bytes)
     case done(URL)

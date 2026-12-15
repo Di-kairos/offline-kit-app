@@ -29,6 +29,7 @@
 		BE82BAF42AD6E5243212874B /* OfflineKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672194731EFE36E4FB3C43E2 /* OfflineKitApp.swift */; };
 		C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */; };
 		C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */; };
+		C7C8665EE470B45F439C569E /* CheckYourselfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52B0712569258B5D82C714E /* CheckYourselfView.swift */; };
 		CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E141BA3CC01E2BFA686191CD /* DownloadsView.swift */; };
 		CB6BF3D4321C812E655552A4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F63C1659FA03D510D46CD1F /* AppModel.swift */; };
 		D1CD133F55ED935CE3FD05DB /* RubisImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669846EB45F8F27C820A9C5F /* RubisImportTests.swift */; };
@@ -83,6 +84,7 @@
 		E141BA3CC01E2BFA686191CD /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
 		EC94F7012F2C97DA28D72325 /* RubisImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RubisImport.swift; sourceTree = "<group>"; };
 		EDADA8030B7675B9BD093E08 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F52B0712569258B5D82C714E /* CheckYourselfView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckYourselfView.swift; sourceTree = "<group>"; };
 		FED0D48A668FF0367CCD08A7 /* OfflineKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -106,6 +108,7 @@
 				5607B8CFA5CFDEC5A2F7C50B /* ArkPDF.swift */,
 				B926B1EA926399D32219A828 /* Assets.xcassets */,
 				A042EC837954DD2FAF7FDB91 /* CheckView.swift */,
+				F52B0712569258B5D82C714E /* CheckYourselfView.swift */,
 				610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */,
 				E141BA3CC01E2BFA686191CD /* DownloadsView.swift */,
 				989024CFF2BBDAA26573C483 /* KeysMap.swift */,
@@ -299,6 +302,7 @@
 				4F9BD963A6F3477B60A18475 /* ArkFiles.swift in Sources */,
 				C77F1DEB102A1562E25B8916 /* ArkPDF.swift in Sources */,
 				1FC35F9B1372CFA5DA9E854B /* CheckView.swift in Sources */,
+				C7C8665EE470B45F439C569E /* CheckYourselfView.swift in Sources */,
 				C5984C1C920A681BA830BAED /* DownloadQueue.swift in Sources */,
 				CA903404F7CF0C80244253CC /* DownloadsView.swift in Sources */,
 				F8F113C36615792D833F8571 /* KeysMap.swift in Sources */,

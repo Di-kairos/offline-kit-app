@@ -15,6 +15,41 @@ struct QueueItem: Codable, Identifiable, Equatable {
     var finished: URL?
     /// Пауза поставлена пользователем: после перезапуска задача не стартует сама (nil в старых файлах = нет).
     var pausedByUser: Bool?
+    /// Последняя попытка проверки SHA-256 готового файла (при загрузке или «Перевірити ще раз»). nil в старых файлах.
+    var checked: ArchiveCheck?
+    /// Последний ОКОНЧАТЕЛЬНЫЙ итог: false — сумма не совпала, и снимает это только новое совпадение
+    /// (неудавшаяся проверка его не трогает). nil — не было несовпадения.
+    var verified: Bool?
+}
+
+/// Попытка проверки суммы с датой («Перевір сам», контракт честности v1). Сохраняется в очереди. nil у готового
+/// файла — проверен загрузчиком при скачивании (до этой версии дата не записывалась).
+struct ArchiveCheck: Codable, Equatable {
+    enum Outcome: Codable, Equatable { case matched, mismatch, unavailable(UnavailableReason) }
+    var date: Date
+    var outcome: Outcome
+}
+
+/// Почему проверить не удалось. Хранится кодом, текст — на языке интерфейса в момент показа.
+enum UnavailableReason: String, Codable, Equatable {
+    case noDiskChosen, diskNotConnected, noFolderAccess, outsideFolder, fileMissing, noFileAccess, unreadable
+
+    var text: String {
+        switch self {
+        case .noDiskChosen: String(localized: "no disk is chosen on This Mac")
+        case .diskNotConnected: String(localized: "the disk with the archives isn't connected")
+        case .noFolderAccess: String(localized: "no access to the folder chosen on This Mac")
+        case .outsideFolder: String(localized: "the archive is outside the folder chosen on This Mac")
+        case .fileMissing: String(localized: "the file isn't on the disk")
+        case .noFileAccess: String(localized: "no access to the file")
+        case .unreadable: String(localized: "couldn't read the file")
+        }
+    }
+}
+
+extension QueueItem {
+    /// Файл есть, но сумма не совпала (и с тех пор не совпала заново): не засчитывать, не открывать, не продолжать.
+    var failedCheck: Bool { finished != nil && verified == false }
 }
 
 @MainActor @Observable
@@ -24,6 +59,8 @@ final class DownloadQueue {
     /// Проблема всей очереди: нет папки, диск отключён, нет сети при закреплении.
     private(set) var problem: String?
     private(set) var isAdding = false
+    /// Идёт пересчёт суммы этих архивов.
+    private(set) var rechecking: Set<TaskID> = []
 
     private let downloader: any DownloadManaging
     private let resolver: KiwixResolving
@@ -155,6 +192,48 @@ final class DownloadQueue {
         save()
     }
 
+    /// «Перевірити ще раз»: пересчитать SHA-256 готового файла и сверить с суммой из `.meta4` Kiwix.
+    func recheck(_ item: QueueItem, hash: @escaping @Sendable (URL) async throws -> String = Downloader.sha256(of:)) async {
+        guard let url = item.finished, !rechecking.contains(item.id) else { return }
+        rechecking.insert(item.id)
+        defer { rechecking.remove(item.id) }
+        let outcome: ArchiveCheck.Outcome
+        do {
+            let folder = try folders.open()
+            outcome = await Self.check(url, expected: item.release.sha256, in: folder.url, hash: hash)
+            folder.close()
+        } catch {
+            let reason: UnavailableReason = switch error {
+            case .noBookmark: .noDiskChosen
+            case .differentVolume, .unresolvable: .diskNotConnected
+            case .accessDenied: .noFolderAccess
+            }
+            outcome = .unavailable(reason)
+        }
+        guard let i = items.firstIndex(where: { $0.id == item.id }) else { return }
+        items[i].checked = ArchiveCheck(date: .now, outcome: outcome)
+        switch outcome {
+        case .matched: items[i].verified = nil
+        case .mismatch: items[i].verified = false
+        case .unavailable: break   // несовпадение не снимается тем, что проверить не удалось
+        }
+        if !save() { problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.") }
+    }
+
+    /// Доступ есть только к выбранной сейчас папке: архив из прежней папки проверить нельзя — так и говорим.
+    /// ponytail: другой том, смонтированный под тем же путём, не отличаем — совпадение суммы и там доказывает содержимое.
+    private static func check(_ url: URL, expected: String, in folder: URL,
+                              hash: @Sendable (URL) async throws -> String) async -> ArchiveCheck.Outcome {
+        let path = url.standardizedFileURL.path
+        guard path.hasPrefix(folder.standardizedFileURL.path + "/") else { return .unavailable(.outsideFolder) }
+        // errno, а не fileExists: та возвращает false и тогда, когда существование не определить
+        let fd = open(path, O_RDONLY | O_NOFOLLOW)
+        if fd < 0 { return .unavailable(errno == ENOENT ? .fileMissing : errno == EACCES || errno == EPERM ? .noFileAccess : .unreadable) }
+        close(fd)
+        guard let hex = try? await hash(url) else { return .unavailable(.unreadable) }
+        return hex == expected ? .matched : .mismatch
+    }
+
     private func latest(_ e: KiwixEntry) async throws -> OPDSEntry {
         let all = try await resolver.releases(name: e.name)
         guard let hit = latestRelease(all, name: e.name, flavour: e.flavour.rawValue) else {
@@ -198,7 +277,9 @@ final class DownloadQueue {
         }
         if case .done(let url) = phase, let i = items.firstIndex(where: { $0.id == id }) {
             items[i].finished = url
-            save()
+            items[i].checked = ArchiveCheck(date: .now, outcome: .matched)   // загрузчик публикует только совпавший файл
+            items[i].verified = nil
+            if !save() { problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.") }
         }
     }
 

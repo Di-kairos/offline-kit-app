@@ -68,7 +68,7 @@ struct OverviewView: View {
         .navigationTitle("Overview")
         // Перепроверка при смене готовых файлов и при подключении/отключении/смене диска; при каждом входе на экран — тоже.
         // ponytail: две папки на одном томе различаются только при повторном входе на «Огляд».
-        .task(id: model.downloads.items.compactMap(\.finished?.path) + [model.chosenVolume?.uuid ?? "-"]) { onDisk = filesOnDisk() }
+        .task(id: model.downloads.items.compactMap { $0.failedCheck ? nil : $0.finished?.path } + [model.chosenVolume?.uuid ?? "-"]) { onDisk = filesOnDisk() }
     }
 
     /// Строка трек-листа: номер · название и пояснение · лидер · состояние.
@@ -127,7 +127,7 @@ struct OverviewView: View {
         defer { folder.close() }
         let root = folder.url.standardizedFileURL.path + "/"
         return Set(model.downloads.items.compactMap { item in
-            guard let url = item.finished?.standardizedFileURL, url.path.hasPrefix(root),
+            guard !item.failedCheck, let url = item.finished?.standardizedFileURL, url.path.hasPrefix(root),
                   let attrs = try? FileManager.default.attributesOfItem(atPath: url.path),
                   attrs[.type] as? FileAttributeType == .typeRegular,
                   (attrs[.size] as? NSNumber)?.int64Value == item.release.sizeBytes else { return nil }

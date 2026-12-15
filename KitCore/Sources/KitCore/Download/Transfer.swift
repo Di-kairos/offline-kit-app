@@ -26,6 +26,8 @@ final class Transfer: NSObject, URLSessionDataDelegate, @unchecked Sendable {
     private let progress: @Sendable (Int64) -> Void
     /// Пишет `Last-Modified` в `.part.json`; не 0 (errno) — тело не принимаем.
     private let onLastModified: @Sendable (String) -> Int32
+    /// Конечный хост ответа (после перенаправлений) — для «Перевір сам»: видно, откуда реально идёт файл.
+    private let onHost: @Sendable (String) -> Void
     private struct Control { var task: URLSessionTask?; var cancelled = false }
     private let control = OSAllocatedUnfairLock(initialState: Control())
 
@@ -36,9 +38,11 @@ final class Transfer: NSObject, URLSessionDataDelegate, @unchecked Sendable {
 
     init(part: URL, size: Int64, ifRange: String?, recordLastModified: Bool, hop: @escaping DownloadHopPolicy,
          writer: @escaping PartWriter, syncFD: @escaping @Sendable (Int32) -> Int32,
-         progress: @escaping @Sendable (Int64) -> Void, onLastModified: @escaping @Sendable (String) -> Int32) {
+         progress: @escaping @Sendable (Int64) -> Void, onLastModified: @escaping @Sendable (String) -> Int32,
+         onHost: @escaping @Sendable (String) -> Void = { _ in }) {
         self.part = part; self.size = size; self.ifRange = ifRange; self.recordLastModified = recordLastModified
         self.hop = hop; self.writer = writer; self.syncFD = syncFD; self.progress = progress; self.onLastModified = onLastModified
+        self.onHost = onHost
     }
 
     func cancel() {
@@ -108,6 +112,7 @@ final class Transfer: NSObject, URLSessionDataDelegate, @unchecked Sendable {
         default:
             return stop(.failed("http \(h.statusCode)"))
         }
+        if let host = h.url?.host { onHost(host) }   // только принятый 200/206: этот сервер и отдаёт тело
         completionHandler(.allow)
     }
 

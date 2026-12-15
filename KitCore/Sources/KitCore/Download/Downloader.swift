@@ -39,6 +39,10 @@ public actor Downloader: DownloadManaging {
         var transfer: Transfer?, task: Task<Void, Never>?
         let stopVerify = OSAllocatedUnfairLock(initialState: false)
         var lastT = Date(), lastW: Int64 = 0
+        /// Хост текущего зеркала после перенаправлений (из ответа); nil до первого ответа.
+        var host: String?
+        /// Номер попытки (Transfer): запоздалый колбэк прошлого зеркала не перезапишет хост текущего.
+        var attempt = 0
         /// Конфликт имён / чужие файлы / не тот выпуск: ничего из файлов на диске не удаляем, даже при cancel.
         var keepFiles = false
         var cancelRequested = false, folderReleased = false
@@ -206,8 +210,14 @@ public actor Downloader: DownloadManaging {
         if let a = activity { ProcessInfo.processInfo.endActivity(a); activity = nil }
     }
 
-    private func onProgress(_ id: TaskID, _ token: Int, _ written: Int64) {
-        guard let job = jobs[id], job.token == token, job.state == .running, case .downloading = job.phase else { return }
+    private func onHost(_ id: TaskID, _ token: Int, _ attempt: Int, _ host: String) {
+        guard let job = jobs[id], job.token == token, job.attempt == attempt, job.state == .running else { return }
+        job.host = host
+        if case .downloading(let w, let t, let bps, _) = job.phase { emit(job, .downloading(written: w, total: t, bytesPerSecond: bps, host: host)) }
+    }
+
+    private func onProgress(_ id: TaskID, _ token: Int, _ attempt: Int, _ written: Int64) {
+        guard let job = jobs[id], job.token == token, job.attempt == attempt, job.state == .running, case .downloading = job.phase else { return }
         emit(job, downloading(job, written))
     }
 
@@ -215,7 +225,7 @@ public actor Downloader: DownloadManaging {
         let now = Date(), dt = now.timeIntervalSince(job.lastT)
         let bps = dt > 0 && written >= job.lastW ? Double(written - job.lastW) / dt : 0
         job.lastT = now; job.lastW = written
-        return .downloading(written: written, total: job.release.sizeBytes, bytesPerSecond: bps)
+        return .downloading(written: written, total: job.release.sizeBytes, bytesPerSecond: bps, host: job.host)
     }
 
     private func onVerify(_ id: TaskID, _ token: Int, _ read: Int64) {
@@ -277,15 +287,17 @@ public actor Downloader: DownloadManaging {
         var i = 0, fails = 0, zeroRetried = false, lastError = ""
         let mirrors = r.mirrors
         while true {
-            let rel = job.release, jsonURL = json, id = job.id, writeJSON = hooks.writeJSON
+            let rel = job.release, jsonURL = json, id = job.id, writeJSON = hooks.writeJSON, attempt = job.attempt + 1
             let t = Transfer(part: part, size: r.sizeBytes, ifRange: rel.lastModified, recordLastModified: rel.lastModified == nil,
                              hop: hopPolicy, writer: hooks.writer, syncFD: hooks.syncFD,
-                             progress: { w in Task { await self.onProgress(id, token, w) } },
+                             progress: { w in Task { await self.onProgress(id, token, attempt, w) } },
                              onLastModified: { lm in
                                  var p = rel; p.lastModified = lm
                                  return writeJSON(p, jsonURL)
-                             })
-            job.transfer = t
+                             },
+                             onHost: { h in Task { await self.onHost(id, token, attempt, h) } })
+            job.attempt += 1; job.host = nil; job.transfer = t
+            if case .downloading(let w, let t, let bps, _?) = job.phase { emit(job, .downloading(written: w, total: t, bytesPerSecond: bps)) }   // старый хост больше не верен
             let res = await t.run(mirrors[i % mirrors.count], configuration: configuration)
             guard alive() else { return }
             job.transfer = nil
@@ -415,6 +427,19 @@ public actor Downloader: DownloadManaging {
     /// Убрать свои `.part`/`.part.json` задачи, которой нет в загрузчике (снята с паузы удалением после перезапуска).
     /// Владение проверяется по `.part.json`, как при отмене.
     public static func discard(_ r: PinnedRelease, in dir: URL) { removeOwn(r, in: dir) }
+
+    /// Пересчитать SHA-256 готового файла («Перевір сам»). Шестнадцатеричная строка в нижнем регистре.
+    /// Бросает, если файла нет, это не обычный файл, чтение не удалось или файл подменили во время чтения.
+    public static func sha256(of url: URL) async throws -> String {
+        let h = try await sha256Hex(of: url, cancelled: OSAllocatedUnfairLock(initialState: false)) { _ in }
+        guard let h else { throw CancellationError() }
+        // под этим именем всё ещё тот файл, что читали (подмена во время чтения — не «совпало»)
+        // ponytail: правку того же inode без смены размера не ловим; нужна — сверять mtime/ctime.
+        guard let st = FS.lstatInfo(url), FS.isReg(st), st.st_dev == h.dev, st.st_ino == h.ino, Int64(st.st_size) == h.size else {
+            throw CocoaError(.fileReadUnknown)
+        }
+        return h.hex
+    }
 
     struct Hashed: Sendable { var hex: String; var dev: dev_t; var ino: ino_t; var size: Int64 }
 

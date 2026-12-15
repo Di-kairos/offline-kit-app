@@ -149,3 +149,108 @@ private final class SwitchableFolders: FolderAccessStoring, @unchecked Sendable 
     #expect(await d.enqueued == [first.items[0].id])
     #expect(second.problem == nil)
 }
+
+// MARK: «Перевір сам» — пересчёт суммы готового архива (контракт честности v1)
+
+/// Папка-заглушка в произвольном каталоге (у `FakeAccess` — /tmp).
+private final class DirAccess: FolderAccess, @unchecked Sendable {
+    let url: URL, volumeUUID = "ext"
+    init(_ url: URL) { self.url = url }
+    func close() {}
+}
+private struct DirFolders: FolderAccessStoring {
+    let dir: URL
+    func save(_ url: URL) throws(FolderAccessError) {}
+    func open() throws(FolderAccessError) -> FolderAccess { DirAccess(dir) }
+}
+
+/// Очередь с одним готовым архивом `data` в папке `dir`, сумма в выпуске — `sha`. Возвращает и файл очереди.
+@MainActor private func finishedQueue(data: Data?, sha: String, folders: (any FolderAccessStoring)? = nil,
+                                      fileIn other: URL? = nil) async throws -> (DownloadQueue, QueueItem, URL, URL) {
+    let dir = FileManager.default.temporaryDirectory.appendingPathComponent("kit-\(UUID().uuidString)")
+    try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+    let file = (other ?? dir).appendingPathComponent("check.zim")
+    if let data { try data.write(to: file) }
+    let release = PinnedRelease(taskID: UUID(), fileName: file.lastPathComponent, sizeBytes: 3, sha256: sha,
+                                mirrors: [URL(string: "https://download.kiwix.org/x.zim")!])
+    let item = QueueItem(entryID: "e", title: Localized(en: "Test", ru: "Тест", uk: "Тест"), release: release, finished: file)
+    let qf = tempQueueFile()
+    try JSONEncoder().encode([item]).write(to: qf)
+    let q = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: folders ?? DirFolders(dir: dir), file: qf)
+    await q.start()
+    return (q, try #require(q.items.first), qf, dir)
+}
+
+@MainActor private func reloaded(_ qf: URL) async -> DownloadQueue {
+    let q = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: FakeFolders(), file: qf)
+    await q.start()
+    return q
+}
+
+private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"   // SHA-256("abc")
+
+@MainActor @Test func recheckRecordsMatchWithDateAndSurvivesRelaunch() async throws {
+    let (q, item, qf, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    #expect(item.checked == nil)   // старый файл очереди без поля читается
+    await q.recheck(item)
+    let c = try #require(q.items.first?.checked)
+    #expect(c.outcome == .matched && abs(c.date.timeIntervalSinceNow) < 60 && q.rechecking.isEmpty)
+    #expect(await reloaded(qf).items.first?.checked == c)
+}
+
+@MainActor @Test func mismatchIsRecordedAndMarksTheArchiveFailed() async throws {
+    let (q, item, qf, _) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA)
+    await q.recheck(item)
+    #expect(q.items.first?.checked?.outcome == .mismatch)
+    #expect(await reloaded(qf).items.first?.failedCheck == true)
+}
+
+@MainActor @Test func failedCheckIsClearedOnlyByANewMatch() async throws {
+    let (q, item, qf, dir) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA)
+    let file = dir.appendingPathComponent("check.zim")
+    await q.recheck(item)                                   // не совпало
+    await q.recheck(item, hash: { _ in throw CocoaError(.fileReadUnknown) })   // проверить не удалось
+    #expect(q.items.first?.checked?.outcome == .unavailable(.unreadable))
+    #expect(await reloaded(qf).items.first?.failedCheck == true)   // несовпадение не снято
+    try Data("abc".utf8).write(to: file)
+    await q.recheck(item)                                   // новый файл совпал
+    #expect(q.items.first?.failedCheck == false)
+}
+
+@MainActor @Test func successThenFailureThenRelaunchDoesNotBringBackTheCheckmark() async throws {
+    let (q, item, qf, dir) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    await q.recheck(item)
+    try FileManager.default.removeItem(at: dir.appendingPathComponent("check.zim"))
+    await q.recheck(item)
+    guard case .unavailable? = await reloaded(qf).items.first?.checked?.outcome else {
+        Issue.record("последняя неудачная проверка должна пережить перезапуск"); return
+    }
+}
+
+@MainActor @Test func couldNotCheckIsNeverSuccess() async throws {
+    // диск не подключён
+    let (q1, i1, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, folders: FakeFolders(error: .differentVolume))
+    await q1.recheck(i1)
+    // архив вне выбранной сейчас папки (папку сменили)
+    let elsewhere = FileManager.default.temporaryDirectory.appendingPathComponent("old-\(UUID().uuidString)")
+    try FileManager.default.createDirectory(at: elsewhere, withIntermediateDirectories: true)
+    let (q2, i2, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, fileIn: elsewhere)
+    await q2.recheck(i2)
+    // чтение упало (в т. ч. файл подменили во время чтения)
+    let (q3, i3, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    await q3.recheck(i3, hash: { _ in throw CocoaError(.fileReadUnknown) })
+    // файла нет
+    let (q4, i4, _, _) = try await finishedQueue(data: nil, sha: abcSHA)
+    await q4.recheck(i4)
+    let got = [q1, q2, q3, q4].map { $0.items.first?.checked?.outcome }
+    #expect(got == [.unavailable(.diskNotConnected), .unavailable(.outsideFolder), .unavailable(.unreadable), .unavailable(.fileMissing)])
+}
+
+@MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
+    let shown = Set(CheckYourselfView.connections.flatMap(\.hosts))
+    #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))
+    #expect(NetworkPolicy.userLinkHosts.isSubset(of: Set(CheckYourselfView.linkHosts)))
+    // фиксированные ссылки приложения, включая «Ключі» (github.com)
+    let fixed = [Links.lmStudio, Links.organicMaps, Links.kiwixIOS, Links.paranoidVault, Links.paranoidDrill]
+    #expect(Set(fixed.compactMap(\.host)).isSubset(of: Set(CheckYourselfView.linkHosts)))
+}

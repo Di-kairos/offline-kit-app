@@ -137,10 +137,13 @@ private struct DownloadRow: View {
     @ViewBuilder
     private func status(_ phase: DownloadPhase?) -> some View {
         switch phase {
-        case .downloading(let written, let total, let speed):
+        case .downloading(let written, let total, let speed, let host):
             ProgressView(value: Double(written), total: Double(max(total, 1))).tint(Theme.accent)
             Text("\(formatBytes(written)) of \(formatBytes(total)) · \(formatBytes(Int64(speed)))/s · \(eta(total - written, speed))")
                 .font(Theme.Font.numeric).foregroundStyle(Theme.textSecondary)
+            if let host {
+                Text("From the server \(host)").font(Theme.Font.numeric).foregroundStyle(Theme.textSecondary).textSelection(.enabled)
+            }
         case .verifying(let read, let total):
             ProgressView(value: Double(read), total: Double(max(total, 1))).tint(Theme.accent)
             Text("Checking the file…").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
@@ -151,7 +154,10 @@ private struct DownloadRow: View {
         case .queued:
             Text("Waiting").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
         case .done, nil:
-            if item.finished != nil {
+            if item.failedCheck {
+                Label("The file didn't pass the check. Delete the file and download it again.", systemImage: "exclamationmark.triangle.fill")
+                    .font(Theme.Font.body.weight(.semibold))
+            } else if item.finished != nil {
                 Label("Downloaded and checked", systemImage: "checkmark.circle").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
             } else {
                 Text("Waiting").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
@@ -163,7 +169,8 @@ private struct DownloadRow: View {
     private func controls(_ phase: DownloadPhase?) -> some View {
         let queue = model.downloads
         if let url = item.finished {
-            Button("Open in Kiwix") { NSWorkspace.shared.open(url) }.buttonStyle(.link)
+            // не совпавший файл не открываем и не «продолжаем»: задача завершена, нужен новый файл
+            if !item.failedCheck { Button("Open in Kiwix") { NSWorkspace.shared.open(url) }.buttonStyle(.link) }
         } else {
             switch phase {
             case .downloading, .queued, .verifying:

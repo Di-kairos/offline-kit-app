@@ -105,6 +105,29 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         #expect(rig.folder.closeCount == 1)
     }
 
+    @Test func downloadingPhaseNamesTheServingHost() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        rig.server.setHandler { [s = rig.server] r in s.file(r, delay: 0.02) }
+        let d = downloader()
+        let s = await d.phases()
+        _ = try await d.enqueue(rig.release, into: rig.folder)
+        var host: String?
+        for await (_, p) in s {
+            if case .downloading(_, _, _, let h?) = p { host = h; break }
+            if isTerminal(p) { break }
+        }
+        #expect(host == "127.0.0.1")
+    }
+
+    @Test func sha256OfFinishedFileMatchesAndMissingFileThrows() async throws {
+        let rig = try await Rig.make(size: 20 << 20)   // больше порции 8 МБ — проверяем склейку порций
+        defer { rig.server.stop() }
+        #expect(try await rig.run(downloader()) == .done(rig.zim))
+        #expect(try await Downloader.sha256(of: rig.zim) == rig.release.sha256)
+        await #expect(throws: (any Error).self) { try await Downloader.sha256(of: rig.folder.file("absent.zim")) }
+    }
+
     @Test func resumesAfterDroppedConnection() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
@@ -344,6 +367,26 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         #expect(try await rig.run(downloader()) == .done(rig.zim))
     }
 
+    @Test func hostIsTheServerAfterRedirect() async throws {
+        let rig = try await Rig.make(mirrors: ["/redir"])
+        defer { rig.server.stop() }
+        let target = rig.server.url("/file", host: "localhost").absoluteString
+        rig.server.setHandler { [s = rig.server] r in
+            r.path == "/redir" ? TestPlan(status: 302, headers: ["Location": target]) : s.file(r, delay: 0.02)
+        }
+        let policy: DownloadHopPolicy = { $0?.scheme == "http" && ["127.0.0.1", "localhost"].contains($0?.host ?? "") }
+        var h = DownloaderHooks(); h.maxFileSize = { _ in nil }
+        let d = Downloader(hopPolicy: policy, configuration: .ephemeral, hooks: h)
+        let s = await d.phases()
+        _ = try await d.enqueue(rig.release, into: rig.folder)
+        var hosts: Set<String> = []
+        for await (_, p) in s {
+            if case .downloading(_, _, _, let h?) = p { hosts.insert(h) }
+            if isTerminal(p) { break }
+        }
+        #expect(hosts == ["localhost"])   // хост перенаправления, а не исходного зеркала
+    }
+
     @Test func redirectLoopStopsAtLimit() async throws {
         let rig = try await Rig.make(mirrors: ["/loop"])
         defer { rig.server.stop() }
@@ -388,7 +431,7 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         let d = downloader()
         let s = await d.phases()
         let id = try await d.enqueue(rig.release, into: rig.folder)
-        for await (_, p) in s { if case .downloading(let w, _, _) = p, w > 0 { break } }
+        for await (_, p) in s { if case .downloading(let w, _, _, _) = p, w > 0 { break } }
         await d.pause(id)
         #expect(await terminal(s) == .paused(.user))
         #expect(await !d.isHoldingActivity)
@@ -412,7 +455,7 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         let d = downloader()
         let s = await d.phases()
         let id = try await d.enqueue(rig.release, into: rig.folder)
-        for await (_, p) in s { if case .downloading(let w, _, _) = p, w > 0 { break } }
+        for await (_, p) in s { if case .downloading(let w, _, _, _) = p, w > 0 { break } }
         await d.cancel(id)
         for _ in 0..<200 where FileManager.default.fileExists(atPath: rig.part.path) { try await Task.sleep(for: .milliseconds(10)) }
         #expect(!FileManager.default.fileExists(atPath: rig.part.path))
@@ -694,7 +737,7 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
         _ = try await d.enqueue(rig.release, into: rig.folder)
         var sawZero = false
         for await (_, p) in s {
-            if case .downloading(let w, _, _) = p, w == 0 { sawZero = true }
+            if case .downloading(let w, _, _, _) = p, w == 0 { sawZero = true }
             if isTerminal(p) { break }
         }
         #expect(sawZero)

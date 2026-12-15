@@ -2,7 +2,7 @@
 import SwiftUI
 
 enum AppSection: String, CaseIterable, Identifiable {
-    case overview, myMac, kit, downloads, check, ark, keys, manifesto
+    case overview, myMac, kit, downloads, check, ark, keys, manifesto, checkYourself
     var id: Self { self }
 
     var title: LocalizedStringKey {
@@ -15,6 +15,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .ark: "Digital Ark"
         case .keys: "Keys"
         case .manifesto: "Manifesto"
+        case .checkYourself: "Check It Yourself"
         }
     }
 
@@ -29,6 +30,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .ark: "Culture worth keeping, and your own chapters"
         case .keys: "Where the things you can't lose are kept"
         case .manifesto: "Why the kit stays on your disk"
+        case .checkYourself: "How to check our promises without trusting us"
         }
     }
 
@@ -42,6 +44,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .ark: "books.vertical"
         case .keys: "key"
         case .manifesto: "text.quote"
+        case .checkYourself: "checkmark.shield"
         }
     }
 }
@@ -63,6 +66,7 @@ struct RootView: View {
                     row(.keys)
                     SectionLabel("About the App").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
                     row(.manifesto)
+                    row(.checkYourself)
                 }
                 .padding(.top, 8)
             }
@@ -80,6 +84,7 @@ struct RootView: View {
                 case .ark: ListsView()
                 case .keys: KeysView()
                 case .manifesto: ManifestView()
+                case .checkYourself: CheckYourselfView()
                 }
             }
             // ASSUMPTION: подзаголовок не дублируем в тулбаре; заголовок оставлен — .toolbar(removing: .title) только с macOS 15

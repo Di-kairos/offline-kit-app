@@ -153,6 +153,46 @@
         }
       }
     },
+    "1 · Are the archives genuine" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 · Чи справжні архіви"
+          }
+        }
+      }
+    },
+    "2 · Where the app goes online" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 · Куди застосунок ходить в інтернет"
+          }
+        }
+      }
+    },
+    "3 · What we don't promise" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 · Чого ми не обіцяємо"
+          }
+        }
+      }
+    },
+    "4 · Who signed the app" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4 · Хто підписав застосунок"
+          }
+        }
+      }
+    },
     "A CSV file for Google Sheets, Numbers or Excel" : {
       "localizations" : {
         "uk" : {
@@ -549,6 +589,16 @@
         }
       }
     },
+    "Catalog of models and archives" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каталог моделей і архівів"
+          }
+        }
+      }
+    },
     "Change" : {
       "localizations" : {
         "uk" : {
@@ -579,6 +629,26 @@
         }
       }
     },
+    "Check Again" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевірити ще раз"
+          }
+        }
+      }
+    },
+    "Check It Yourself" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевір сам"
+          }
+        }
+      }
+    },
     "Check without the network" : {
       "localizations" : {
         "uk" : {
@@ -589,12 +659,32 @@
         }
       }
     },
+    "Checked %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевірено %@"
+          }
+        }
+      }
+    },
     "Checked on a training example (without the real parts)" : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перевірено на навчальному прикладі (без справжніх частин)"
+          }
+        }
+      }
+    },
+    "Checked when downloaded" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевірено під час завантаження"
           }
         }
       }
@@ -615,6 +705,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перевіряємо файл…"
+          }
+        }
+      }
+    },
+    "Checking…" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевіряємо…"
           }
         }
       }
@@ -779,6 +879,16 @@
         }
       }
     },
+    "Copied" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопійовано"
+          }
+        }
+      }
+    },
     "Copied %lld files to the Digital Ark folder." : {
       "localizations" : {
         "uk" : {
@@ -795,6 +905,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Уже надруковані копії залишаться як є. Щоб зберегти запис, але не бачити його, натисніть «Сховати»."
+          }
+        }
+      }
+    },
+    "Copy Check Command" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопіювати команду перевірки"
+          }
+        }
+      }
+    },
+    "Copy Checksum" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопіювати суму"
           }
         }
       }
@@ -835,6 +965,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Копіювання…"
+          }
+        }
+      }
+    },
+    "Couldn't check (%@): %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося перевірити (%1$@): %2$@"
           }
         }
       }
@@ -1069,6 +1209,16 @@
         }
       }
     },
+    "Didn't match (%@). Delete the file and download it again." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не збіглося (%@). Видаліть файл і завантажте знову."
+          }
+        }
+      }
+    },
     "Digital Ark" : {
       "localizations" : {
         "uk" : {
@@ -1135,6 +1285,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Не вміщується у відведене місце."
+          }
+        }
+      }
+    },
+    "Don't take our word for it. Here's how to check every promise we make." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вірте нам на слово. Тут написано, як перевірити кожну нашу обіцянку."
           }
         }
       }
@@ -1385,6 +1545,16 @@
         }
       }
     },
+    "From the server %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "З сервера %@"
+          }
+        }
+      }
+    },
     "Have %lld of %lld" : {
       "localizations" : {
         "en" : {
@@ -1441,6 +1611,26 @@
         }
       }
     },
+    "How to check our promises without trusting us" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Як перевірити наші обіцянки, не довіряючи нам"
+          }
+        }
+      }
+    },
+    "How to check without the app: in Terminal, run" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Як перевірити без застосунку: у Терміналі виконайте"
+          }
+        }
+      }
+    },
     "How to install the AI model" : {
       "localizations" : {
         "uk" : {
@@ -1457,6 +1647,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Як зробити файл-сейф"
+          }
+        }
+      }
+    },
+    "If the app isn't in Applications, change the path after A=. If the copy is genuine, Terminal prints the signature line, the version and the build number. “No such file” means the app wasn't found, not that it's fake; any other error means the check failed." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Якщо застосунок не в «Програмах», змініть шлях після A=. Якщо копія справжня, Термінал покаже рядок про підпис, версію і номер збірки. «No such file» означає, що застосунок не знайдено, а не що він підроблений; будь-яка інша помилка означає, що перевірка не пройшла."
           }
         }
       }
@@ -1617,6 +1817,26 @@
         }
       }
     },
+    "Kiwix catalog" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каталог Kiwix"
+          }
+        }
+      }
+    },
+    "Kiwix checksum (SHA-256)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Контрольна сума Kiwix (SHA-256)"
+          }
+        }
+      }
+    },
     "Kiwix for iPhone — read the same archives" : {
       "localizations" : {
         "uk" : {
@@ -1679,6 +1899,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Легша"
+          }
+        }
+      }
+    },
+    "Links open in your browser only when you click them:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посилання відкриваються в браузері, тільки коли ви натискаєте:"
           }
         }
       }
@@ -1794,6 +2024,16 @@
         }
       }
     },
+    "More" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Докладніше"
+          }
+        }
+      }
+    },
     "Music, films and books worth keeping" : {
       "localizations" : {
         "uk" : {
@@ -1864,6 +2104,16 @@
         }
       }
     },
+    "No archives yet. After a download, the check will appear here." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Архівів ще немає. Після завантаження тут з’явиться перевірка."
+          }
+        }
+      }
+    },
     "No matches found in the Ark list." : {
       "localizations" : {
         "uk" : {
@@ -1890,6 +2140,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Для цього Mac немає перевіреної рекомендації."
+          }
+        }
+      }
+    },
+    "Not checked yet" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ще не перевірено"
           }
         }
       }
@@ -2034,6 +2294,16 @@
         }
       }
     },
+    "On its own, at launch." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сам, під час запуску."
+          }
+        }
+      }
+    },
     "On your disk, not in someone else's cloud." : {
       "localizations" : {
         "uk" : {
@@ -2050,6 +2320,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Файли завантажуються по черзі, кожен перевіряється за SHA-256. Поки триває завантаження, Mac не засне сам; якщо закрити кришку, завантаження стане на паузу і продовжиться після пробудження."
+          }
+        }
+      }
+    },
+    "Only after you click Download Archives. Unfinished downloads continue on their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тільки після натискання «Завантажити архіви». Незавершені завантаження продовжуються самі під час запуску, коли повертається мережа і коли знову підключено диск. Сервер, з якого реально йде файл, видно в «Завантаженнях»."
+          }
+        }
+      }
+    },
+    "Only in three cases. Nothing about your Mac, your Ark or your keys is sent. Each server sees your IP address, as any website does." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тільки в трьох випадках. Дані про ваш Mac, ковчег і ключі нікуди не надсилаються. Кожен сервер бачить вашу IP-адресу, як і будь-який сайт."
           }
         }
       }
@@ -2552,6 +2842,26 @@
         }
       }
     },
+    "The AI model makes mistakes and makes things up. Check anything important." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модель ШІ помиляється і вигадує. Важливе перевіряйте."
+          }
+        }
+      }
+    },
+    "The App Store version isn't out yet." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версія з App Store ще не вийшла."
+          }
+        }
+      }
+    },
     "The Ark holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical." : {
       "localizations" : {
         "uk" : {
@@ -2562,12 +2872,52 @@
         }
       }
     },
+    "The Ark is a list of what's worth having. The app doesn't download music, films or books." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ковчег — це список того, що варто мати. Музику, фільми й книжки застосунок не завантажує."
+          }
+        }
+      }
+    },
     "The Ark list has several similar titles. Pick yours, or leave “Skip this album” if you're not sure." : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "У списку ковчега є кілька схожих назв. Виберіть потрібну — або залиште «Пропустити цей альбом», якщо не впевнені."
+          }
+        }
+      }
+    },
+    "The Keys map lives only on this Mac and doesn't sync. Anyone who knows this Mac's login password can see it." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карта «Ключі» є лише на цьому Mac і не синхронізується. Хто знає пароль входу в Mac, той її побачить."
+          }
+        }
+      }
+    },
+    "The app is distributed through the Mac App Store. Apple re-signs it before publishing, so the checksum of our build won't match your copy. You can check Apple's signature, the app's identifier and the version. The code is open (MIT) and you can build it yourself, but we don't promise an exact match with the App Store version." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Застосунок поширюється через Mac App Store. Apple переписує підпис перед публікацією, тому контрольна сума нашої збірки не підійде до вашої копії. Перевірити можна підпис Apple, ідентифікатор застосунку і версію. Код відкритий (MIT), його можна зібрати самому, але повного збігу з версією з App Store ми не обіцяємо."
+          }
+        }
+      }
+    },
+    "The app keeps no log of connections. These connections have no switch in the app: to stay offline, disconnect the Mac from the network (Wi‑Fi and cable). Everything already on your disk opens as usual." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Журналу з’єднань застосунок не веде. Вимикача для цих з’єднань у застосунку немає: щоб лишитися офлайн, від’єднайте Mac від мережі (Wi‑Fi і кабель). Усе, що вже на диску, відкривається як звичайно."
           }
         }
       }
@@ -2632,6 +2982,16 @@
         }
       }
     },
+    "The file didn't pass the check. Delete the file and download it again." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл не пройшов перевірку. Видаліть файл і завантажте знову."
+          }
+        }
+      }
+    },
     "The file didn't pass the check. Remove it and download again." : {
       "localizations" : {
         "uk" : {
@@ -2678,6 +3038,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Набір готовий"
+          }
+        }
+      }
+    },
+    "The last completed check didn't match. Delete the file and download it again." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остання завершена перевірка не збіглася. Видаліть файл і завантажте знову."
           }
         }
       }
@@ -2918,6 +3288,46 @@
         }
       }
     },
+    "We compare every archive with the SHA-256 checksum published by Kiwix. If they match, your file is the same as the one on the Kiwix server, down to the last byte." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кожен архів ми звіряємо з контрольною сумою SHA-256, яку публікує Kiwix. Якщо суми збіглися, ваш файл такий самий, як на сервері Kiwix, до останнього байта."
+          }
+        }
+      }
+    },
+    "We don't check what the archives say. Their authors are responsible for the content." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ми не перевіряємо, що написано в архівах. За зміст відповідають їхні автори."
+          }
+        }
+      }
+    },
+    "We don't make backups. If the disk breaks, download the archives again and restore the Ark from your export." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ми не робимо резервних копій. Якщо диск зламається, архіви доведеться завантажити знову, а ковчег відновити з вашого експорту."
+          }
+        }
+      }
+    },
+    "We don't promise that an archive you need will still be on the Kiwix servers tomorrow." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ми не обіцяємо, що завтра потрібний архів ще буде на серверах Kiwix."
+          }
+        }
+      }
+    },
     "We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your ark becomes your legacy." : {
       "localizations" : {
         "uk" : {
@@ -2948,6 +3358,16 @@
         }
       }
     },
+    "What this doesn't prove: if the Kiwix server itself were replaced, the checksum would be replaced along with the archive." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чого це не доводить: якщо підмінять сам сервер Kiwix, разом з архівом підмінять і суму."
+          }
+        }
+      }
+    },
     "What's in the kit, as a text file: model, archives, links." : {
       "localizations" : {
         "uk" : {
@@ -2964,6 +3384,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Під час запуску моделі поставте Context Length — %@ токенів."
+          }
+        }
+      }
+    },
+    "When you add an archive; the archive's name is sent." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коли ви додаєте архів. Надсилається його назва."
           }
         }
       }
@@ -3128,6 +3558,26 @@
         }
       }
     },
+    "and compare the result with the .sha256 file next to the archive on download.kiwix.org." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "і порівняйте результат із файлом .sha256 поруч з архівом на download.kiwix.org."
+          }
+        }
+      }
+    },
+    "and mirrors from the Kiwix list (HTTPS only)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "і дзеркала зі списку Kiwix (лише HTTPS)"
+          }
+        }
+      }
+    },
     "archives: %lld of %lld" : {
       "localizations" : {
         "uk" : {
@@ -3144,6 +3594,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "згорнуто"
+          }
+        }
+      }
+    },
+    "couldn't read the file" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "не вдалося прочитати файл"
           }
         }
       }
@@ -3208,6 +3668,36 @@
         }
       }
     },
+    "no access to the file" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "немає доступу до файлу"
+          }
+        }
+      }
+    },
+    "no access to the folder chosen on This Mac" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "немає доступу до папки, вибраної в «Мій Mac»"
+          }
+        }
+      }
+    },
+    "no disk is chosen on This Mac" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "у «Мій Mac» не вибрано диск"
+          }
+        }
+      }
+    },
     "not specified" : {
       "comment" : "A label for a location that is not specified.",
       "isCommentAutoGenerated" : true,
@@ -3246,6 +3736,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "відкривається відбитком пальця або паролем Mac"
+          }
+        }
+      }
+    },
+    "the archive is outside the folder chosen on This Mac" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "архів лежить поза папкою, вибраною в «Мій Mac»"
+          }
+        }
+      }
+    },
+    "the disk with the archives isn't connected" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "диск з архівами не підключено"
+          }
+        }
+      }
+    },
+    "the file isn't on the disk" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "файл не знайдено на диску"
           }
         }
       }

@@ -25,9 +25,48 @@ Everything is free: no ads, no accounts, no in-app purchases.
 
 ## Privacy
 
-Your Mac's hardware details never leave it. No analytics, no telemetry, no accounts. The app connects only to the
-catalog (GitHub Pages), the Kiwix catalog (`opds.library.kiwix.org`) and the archive servers (`download.kiwix.org`
-and mirrors). Those servers see your IP address and what you download.
+Your Mac's hardware details never leave it. No analytics, no telemetry, no accounts, no connection log. The app
+connects only to:
+
+- the catalog of models and archives (`di-kairos.github.io`) — on its own, at launch;
+- the Kiwix catalog (`opds.library.kiwix.org`) — when you add an archive; the archive's name is sent;
+- the archive servers (`download.kiwix.org`, `lb.download.kiwix.org` and mirrors from the Kiwix `.meta4` list, HTTPS
+  only, up to 5 redirects, each checked) — only after you click Download Archives; unfinished downloads continue on
+  their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads.
+
+Links open in your browser only when you click them: `apps.apple.com`, `browse.library.kiwix.org`, `github.com`,
+`huggingface.co`, `kiwix.org`, `library.kiwix.org`, `lmstudio.ai`, `organicmaps.app`. Every server sees your IP address
+and what you request. These connections have no switch in the app: to stay offline, disconnect the Mac from the network (Wi‑Fi and cable). The same list is
+in the app under **Check It Yourself**.
+
+## Check it yourself
+
+Every archive is compared with the SHA-256 checksum Kiwix publishes in its `.meta4`. The app shows the checksum and
+the date of the last check, and can check again. Without the app: `shasum -a 256 <file>` and compare with the
+`.sha256` file next to the archive on `download.kiwix.org`. What this doesn't prove: if the Kiwix server itself were
+replaced, the checksum would be replaced along with the archive.
+
+The app is distributed through the Mac App Store; Apple re-signs it, so the checksum of our build won't match your
+copy. You can check Apple's signature, the identifier and the version:
+
+```sh
+A=/Applications/OfflineKit.app; codesign --verify --strict -R='anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists and identifier "com.dikairos.offlinekit"' "$A" && echo "signature: Mac App Store, com.dikairos.offlinekit" && plutil -extract CFBundleShortVersionString raw "$A/Contents/Info.plist" && plutil -extract CFBundleVersion raw "$A/Contents/Info.plist"
+```
+
+If the app isn't in Applications, change the path after `A=`. A genuine copy prints the signature line, the version and
+the build number. "No such file" means the app wasn't found, not that it's fake; any other error means the check
+failed. We don't
+promise an exact match between your own build and the App Store version.
+
+## What we don't promise
+
+- We don't check what the archives say. Their authors are responsible for the content.
+- The AI model makes mistakes and makes things up. Check anything important.
+- We don't make backups. If the disk breaks, download the archives again and restore the Ark from your export.
+- The Keys map lives only on this Mac, in the Keychain, and doesn't sync. Anyone who knows this Mac's login password
+  can see it.
+- We don't promise that an archive you need will still be on the Kiwix servers tomorrow.
+- The Ark is a list of what's worth having. The app doesn't download music, films or books.
 
 ## Build from source
 
