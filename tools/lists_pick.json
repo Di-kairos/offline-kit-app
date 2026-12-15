@@ -667,6 +667,32 @@
    "genre": "latin"
   },
   {
+   "id": "ark:scots-drinking-songs",
+   "title": {
+    "en": "Scots Drinking Songs",
+    "uk": "Scots Drinking Songs"
+   },
+   "creator": {
+    "en": "Ewan MacColl",
+    "uk": "Юен Макколл"
+   },
+   "year": 1956,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "ark:odetta-sings-ballads-and-blues",
+   "title": {
+    "en": "Odetta Sings Ballads and Blues",
+    "uk": "Odetta Sings Ballads and Blues"
+   },
+   "creator": {
+    "en": "Odetta",
+    "uk": "Одетта"
+   },
+   "year": 1956,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "Q1035513",
    "title": {
     "en": "Here's Little Richard",
@@ -1100,6 +1126,19 @@
    "genre": "blues"
   },
   {
+   "id": "Q845927",
+   "title": {
+    "en": "Joan Baez",
+    "uk": "Joan Baez"
+   },
+   "creator": {
+    "en": "Joan Baez",
+    "uk": "Джоан Баез"
+   },
+   "year": 1960,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:evans-village-vanguard",
    "title": {
     "en": "Sunday at the Village Vanguard",
@@ -1176,6 +1215,19 @@
    },
    "year": 1961,
    "genre": "blues"
+  },
+  {
+   "id": "Q28494001",
+   "title": {
+    "en": "Anne Sylvestre chante…",
+    "uk": "Anne Sylvestre chante…"
+   },
+   "creator": {
+    "en": "Anne Sylvestre",
+    "uk": "Анн Сільвестр"
+   },
+   "year": 1961,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:amalia-busto",
@@ -1453,6 +1505,19 @@
    "genre": "latin"
   },
   {
+   "id": "Q2884046",
+   "title": {
+    "en": "Barbara chante Barbara",
+    "uk": "Barbara chante Barbara"
+   },
+   "creator": {
+    "en": "Barbara",
+    "uk": "Барбара"
+   },
+   "year": 1964,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:a-love-supreme",
    "title": {
     "en": "A Love Supreme",
@@ -1608,6 +1673,32 @@
    "genre": "blues"
   },
   {
+   "id": "Q793730",
+   "title": {
+    "en": "Bert Jansch",
+    "uk": "Bert Jansch"
+   },
+   "creator": {
+    "en": "Bert Jansch",
+    "uk": "Берт Янш"
+   },
+   "year": 1965,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q3147032",
+   "title": {
+    "en": "I Ain't Marching Anymore",
+    "uk": "I Ain't Marching Anymore"
+   },
+   "creator": {
+    "en": "Phil Ochs",
+    "uk": "Філ Оукс"
+   },
+   "year": 1965,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:komeda-astigmatic",
    "title": {
     "en": "Astigmatic",
@@ -1714,6 +1805,19 @@
   {
    "id": "Q169226",
    "genre": "rock"
+  },
+  {
+   "id": "Q5971376",
+   "title": {
+    "en": "Las últimas composiciones",
+    "uk": "Las últimas composiciones"
+   },
+   "creator": {
+    "en": "Violeta Parra",
+    "uk": "Віолета Парра"
+   },
+   "year": 1966,
+   "genre": "singer-songwriter"
   },
   {
    "id": "Q640397",
@@ -1846,6 +1950,19 @@
    },
    "year": 1967,
    "genre": "electronic"
+  },
+  {
+   "id": "Q923550",
+   "title": {
+    "en": "Songs of Leonard Cohen",
+    "uk": "Songs of Leonard Cohen"
+   },
+   "creator": {
+    "en": "Leonard Cohen",
+    "uk": "Леонард Коен"
+   },
+   "year": 1967,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:folsom-prison",
@@ -2142,6 +2259,45 @@
    },
    "year": 1969,
    "genre": "blues"
+  },
+  {
+   "id": "Q913069",
+   "title": {
+    "en": "Liege & Lief",
+    "uk": "Liege & Lief"
+   },
+   "creator": {
+    "en": "Fairport Convention",
+    "uk": "Fairport Convention"
+   },
+   "year": 1969,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q3490560",
+   "title": {
+    "en": "Bratříčku, zavírej vrátka",
+    "uk": "Bratříčku, zavírej vrátka"
+   },
+   "creator": {
+    "en": "Karel Kryl",
+    "uk": "Карел Крил"
+   },
+   "year": 1969,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q7227810",
+   "title": {
+    "en": "Pongo en tus manos abiertas",
+    "uk": "Pongo en tus manos abiertas"
+   },
+   "creator": {
+    "en": "Víctor Jara",
+    "uk": "Віктор Хара"
+   },
+   "year": 1969,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:bridge-troubled-water",
@@ -2481,6 +2637,71 @@
    "genre": "blues"
   },
   {
+   "id": "Q411032",
+   "title": {
+    "en": "Tapestry",
+    "uk": "Tapestry"
+   },
+   "creator": {
+    "en": "Carole King",
+    "uk": "Керол Кінг"
+   },
+   "year": 1971,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q3343322",
+   "title": {
+    "en": "Non al denaro non all'amore né al cielo",
+    "uk": "Non al denaro non all'amore né al cielo"
+   },
+   "creator": {
+    "en": "Fabrizio De André",
+    "uk": "Фабріціо Де Андре"
+   },
+   "year": 1971,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q6008926",
+   "title": {
+    "en": "Mediterráneo",
+    "uk": "Mediterráneo"
+   },
+   "creator": {
+    "en": "Joan Manuel Serrat",
+    "uk": "Жоан Мануель Серрат"
+   },
+   "year": 1971,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q804554",
+   "title": {
+    "en": "Blue",
+    "uk": "Blue"
+   },
+   "creator": {
+    "en": "Joni Mitchell",
+    "uk": "Джоні Мітчелл"
+   },
+   "year": 1971,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q9694832",
+   "title": {
+    "en": "Cantigas do Maio",
+    "uk": "Cantigas do Maio"
+   },
+   "creator": {
+    "en": "José Afonso",
+    "uk": "Жозе Афонсу"
+   },
+   "year": 1971,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:ziggy-stardust",
    "title": {
     "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
@@ -2622,6 +2843,51 @@
    },
    "year": 1972,
    "genre": "latin"
+  },
+  {
+   "id": "Q3838061",
+   "title": {
+    "en": "Radici",
+    "uk": "Radici"
+   },
+   "creator": {
+    "en": "Francesco Guccini",
+    "uk": "Франческо Ґуччіні"
+   },
+   "year": 1972,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q574910",
+   "title": {
+    "en": "Pink Moon",
+    "uk": "Pink Moon"
+   },
+   "creator": {
+    "en": "Nick Drake",
+    "uk": "Нік Дрейк"
+   },
+   "year": 1972,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q11387923",
+   "title": {
+    "en": "Genki desu",
+    "uk": "Ґенкі десу"
+   },
+   "creator": {
+    "en": "Takuro Yoshida",
+    "uk": "Такуро Йосіда"
+   },
+   "year": 1972,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "吉田拓郎",
+     "title": "元気です。"
+    }
+   ]
   },
   {
    "id": "Q3090545",
@@ -3007,6 +3273,19 @@
    "genre": "blues"
   },
   {
+   "id": "Q5815941",
+   "title": {
+    "en": "Días y flores",
+    "uk": "Días y flores"
+   },
+   "creator": {
+    "en": "Silvio Rodríguez",
+    "uk": "Сільвіо Родрігес"
+   },
+   "year": 1975,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:zombie",
    "title": {
     "en": "Zombie",
@@ -3137,6 +3416,38 @@
    },
    "year": 1976,
    "genre": "electronic"
+  },
+  {
+   "id": "Q9608733",
+   "title": {
+    "en": "Alucinação",
+    "uk": "Alucinação"
+   },
+   "creator": {
+    "en": "Belchior",
+    "uk": "Белшіор"
+   },
+   "year": 1976,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "ark:promises-of-the-storm",
+   "title": {
+    "en": "Promises of the Storm",
+    "uk": "Обіцянки бурі"
+   },
+   "creator": {
+    "en": "Marcel Khalife",
+    "uk": "Марсель Халіфе"
+   },
+   "year": 1976,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "مارسيل خليفة",
+     "title": "وعود من العاصفة"
+    }
+   ]
   },
   {
    "id": "ark:trans-europe-express",
@@ -3271,6 +3582,19 @@
    },
    "year": 1977,
    "genre": "electronic"
+  },
+  {
+   "id": "Q5215404",
+   "title": {
+    "en": "Dancer with Bruised Knees",
+    "uk": "Dancer with Bruised Knees"
+   },
+   "creator": {
+    "en": "Kate & Anna McGarrigle",
+    "uk": "Кейт і Анна Макґарріґл"
+   },
+   "year": 1977,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:music-for-airports",
@@ -3544,6 +3868,19 @@
    },
    "year": 1981,
    "genre": "electronic"
+  },
+  {
+   "id": "Q7424150",
+   "title": {
+    "en": "Sarjana Muda",
+    "uk": "Sarjana Muda"
+   },
+   "creator": {
+    "en": "Iwan Fals",
+    "uk": "Іван Фалс"
+   },
+   "year": 1981,
+   "genre": "singer-songwriter"
   },
   {
    "id": "ark:the-message",
@@ -4322,6 +4659,19 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q129804",
+   "title": {
+    "en": "Tracy Chapman",
+    "uk": "Tracy Chapman"
+   },
+   "creator": {
+    "en": "Tracy Chapman",
+    "uk": "Трейсі Чепмен"
+   },
+   "year": 1988,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "Q909006",
    "title": {
     "en": "Doolittle",
@@ -4530,6 +4880,19 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q11749030",
+   "title": {
+    "en": "Krzyk",
+    "uk": "Krzyk"
+   },
+   "creator": {
+    "en": "Jacek Kaczmarski",
+    "uk": "Яцек Качмарський"
+   },
+   "year": 1989,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:soda-stereo-cancion-animal",
    "title": {
     "en": "Canción Animal",
@@ -4593,6 +4956,51 @@
    },
    "year": 1990,
    "genre": "electronic"
+  },
+  {
+   "id": "Q60747595",
+   "title": {
+    "en": "Charcoal Lane",
+    "uk": "Charcoal Lane"
+   },
+   "creator": {
+    "en": "Archie Roach",
+    "uk": "Арчі Роуч"
+   },
+   "year": 1990,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q5420269",
+   "title": {
+    "en": "Exile",
+    "uk": "Exile"
+   },
+   "creator": {
+    "en": "Geoffrey Oryema",
+    "uk": "Джеффрі Орʼєма"
+   },
+   "year": 1990,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q12135390",
+   "title": {
+    "en": "Oi ne kvitny, vesno",
+    "uk": "Ой не квітни, весно"
+   },
+   "creator": {
+    "en": "Mariia Burmaka",
+    "uk": "Марія Бурмака"
+   },
+   "year": 1990,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "Марія Бурмака",
+     "title": "Ой не квітни, весно"
+    }
+   ]
   },
   {
    "id": "Q17444",
@@ -5536,6 +5944,32 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q7318513",
+   "title": {
+    "en": "Revival",
+    "uk": "Revival"
+   },
+   "creator": {
+    "en": "Gillian Welch",
+    "uk": "Ґілліан Велч"
+   },
+   "year": 1996,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q7691004",
+   "title": {
+    "en": "Te Vaka",
+    "uk": "Te Vaka"
+   },
+   "creator": {
+    "en": "Te Vaka",
+    "uk": "Te Vaka"
+   },
+   "year": 1996,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "Q202996",
    "title": {
     "en": "OK Computer",
@@ -5895,6 +6329,25 @@
    "genre": "hip-hop"
   },
   {
+   "id": "ark:treba-vstaty-i-vyity",
+   "title": {
+    "en": "Treba vstaty i vyity",
+    "uk": "Треба встати і вийти"
+   },
+   "creator": {
+    "en": "Viktor Morozov & Chetvertyi Kut",
+    "uk": "Віктор Морозов і Четвертий кут"
+   },
+   "year": 2000,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "Віктор Морозов",
+     "title": "Треба встати і вийти"
+    }
+   ]
+  },
+  {
    "id": "ark:discovery",
    "title": {
     "en": "Discovery",
@@ -6040,6 +6493,19 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q7293725",
+   "title": {
+    "en": "Raoui",
+    "uk": "Raoui"
+   },
+   "creator": {
+    "en": "Souad Massi",
+    "uk": "Суад Массі"
+   },
+   "year": 2001,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:shemekia-talking-to-strangers",
    "title": {
     "en": "Talking to Strangers",
@@ -6103,6 +6569,38 @@
    },
    "year": 2003,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q2922716",
+   "title": {
+    "en": "Bowmboï",
+    "uk": "Bowmboï"
+   },
+   "creator": {
+    "en": "Rokia Traoré",
+    "uk": "Рокіа Траоре"
+   },
+   "year": 2003,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q12151282",
+   "title": {
+    "en": "Svitlo i spovid, Part 1",
+    "uk": "Світло і сповідь, ч. 1"
+   },
+   "creator": {
+    "en": "Plach Yeremiyi (Taras Chubai)",
+    "uk": "Плач Єремії (Тарас Чубай)"
+   },
+   "year": 2003,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "Плач Єремії",
+     "title": "Світло і сповідь"
+    }
+   ]
   },
   {
    "id": "Q526196",
@@ -6248,6 +6746,19 @@
    "genre": "electronic"
   },
   {
+   "id": "Q1658831",
+   "title": {
+    "en": "Illinois",
+    "uk": "Illinois"
+   },
+   "creator": {
+    "en": "Sufjan Stevens",
+    "uk": "Суфʼян Стівенс"
+   },
+   "year": 2005,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "Q156670",
    "title": {
     "en": "Back to Black",
@@ -6285,6 +6796,19 @@
    },
    "year": 2006,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q632915",
+   "title": {
+    "en": "Ys",
+    "uk": "Ys"
+   },
+   "creator": {
+    "en": "Joanna Newsom",
+    "uk": "Джоанна Ньюсом"
+   },
+   "year": 2006,
+   "genre": "singer-songwriter"
   },
   {
    "id": "Q27998987",
@@ -6536,6 +7060,19 @@
    "genre": "pop"
   },
   {
+   "id": "Q20053216",
+   "title": {
+    "en": "Cavalo",
+    "uk": "Cavalo"
+   },
+   "creator": {
+    "en": "Rodrigo Amarante",
+    "uk": "Родріґу Амаранті"
+   },
+   "year": 2013,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "Q17544553",
    "title": {
     "en": "1989",
@@ -6707,6 +7244,29 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q28707305",
+   "title": {
+    "en": "Shliakh (The Road)",
+    "uk": "Шлях"
+   },
+   "creator": {
+    "en": "DakhaBrakha",
+    "uk": "ДахаБраха"
+   },
+   "year": 2016,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "ДахаБраха",
+     "title": "Шлях"
+    },
+    {
+     "artist": "DakhaBrakha",
+     "title": "The Road"
+    }
+   ]
+  },
+  {
    "id": "Q30639234",
    "title": {
     "en": "Black Origami",
@@ -6731,6 +7291,25 @@
    },
    "year": 2018,
    "genre": "electronic"
+  },
+  {
+   "id": "Q57900294",
+   "title": {
+    "en": "Liubyi druh",
+    "uk": "Любий друг"
+   },
+   "creator": {
+    "en": "Khrystyna Soloviy",
+    "uk": "Христина Соловій"
+   },
+   "year": 2018,
+   "genre": "singer-songwriter",
+   "aliases": [
+    {
+     "artist": "Христина Соловій",
+     "title": "Любий друг"
+    }
+   ]
   },
   {
    "id": "Q61978178",
@@ -6785,6 +7364,19 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q110152209",
+   "title": {
+    "en": "Vulture Prince",
+    "uk": "Vulture Prince"
+   },
+   "creator": {
+    "en": "Arooj Aftab",
+    "uk": "Арудж Афтаб"
+   },
+   "year": 2021,
+   "genre": "singer-songwriter"
+  },
+  {
    "id": "ark:meeting-with-the-king",
    "title": {
     "en": "Meeting with the King",
@@ -6809,6 +7401,45 @@
    },
    "year": 2022,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q115871166",
+   "title": {
+    "en": "De todas las flores",
+    "uk": "De todas las flores"
+   },
+   "creator": {
+    "en": "Natalia Lafourcade",
+    "uk": "Наталія Лафуркаде"
+   },
+   "year": 2022,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q120534831",
+   "title": {
+    "en": "False Lankum",
+    "uk": "False Lankum"
+   },
+   "creator": {
+    "en": "Lankum",
+    "uk": "Lankum"
+   },
+   "year": 2023,
+   "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q124749464",
+   "title": {
+    "en": "Bright Future",
+    "uk": "Bright Future"
+   },
+   "creator": {
+    "en": "Adrianne Lenker",
+    "uk": "Едріенн Ленкер"
+   },
+   "year": 2024,
+   "genre": "singer-songwriter"
   }
  ],
  "classical": [
