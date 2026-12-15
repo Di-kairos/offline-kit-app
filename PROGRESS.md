@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 705f169
-tests: "swift test KitCore 113/113; xcodebuild test OfflineKit 59/59"
+head: fb12bc5
+tests: "swift test KitCore 116/116; xcodebuild test OfflineKit 65/65"
 last_session: 08
 last_reviewed: 2026-12-15
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,6 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. ОСТАЛОСЬ: (1) «Завантаження»/«Огляд» не показывают .unavailable — архив с неудавшейся повторной проверкой выглядит проверенным; (2) отказ save() → после перезапуска старый результат; (3) тот же путь на другом томе снимает несовпадение — хранить UUID тома в QueueItem; (4) open()+хеш на MainActor — вынести в фон, O_NONBLOCK+fstat; minor: инструкция перезагрузки (удалить файл + запись + добавить из «Мій набір»), Job token/attempt с нуля при том же TaskID, редирект вне списка зеркал на экране, тесты причин noDiskChosen/noFolderAccess/noFileAccess. Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
   - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт готов — 496b8e9 (KitCore) + 2739756 (UI «Імпортувати з Rubis…», предпросмотр); ревью Codex 3 круга (потолок): Block/Major закрыты, последние Minor внесены без 4-го круга; юзабилити-walkthrough — Codex + Antigravity (тексты и порядок f53f5de). Осталось: ручная проверка Di-kairos (экспорт из Rubis → импорт → сколько нашлось); тексты импорта (en+uk, f53f5de) утверждены Di-kairos 2026-12-09; aliases в каталоге — 7fa309e (20 позиций, вручную в lists_pick.json; новым полкам — добавлять там же, если тег альбома не совпадает с title/creator)"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
   - "Pack 5B (D-019): музыка 11/15 жанров по 50 (561); дальше африканская, театр и кино, регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
