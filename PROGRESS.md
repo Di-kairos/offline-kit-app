@@ -7,14 +7,14 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: b764eee
 tests: "swift test KitCore 116/116; xcodebuild test OfflineKit 68/68"
-last_session: 08
-last_reviewed: 2026-12-15
+last_session: 09
+last_reviewed: 2026-12-16
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_09_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_10_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
@@ -85,6 +85,7 @@ ark-hub S04 (2026-12-15): «Огляд» с тремя комнатами ков
 ark-hub S05 (2026-12-15): HEAD `33f5ae2` fix: Downloads and Overview never show a failed re-check as checked (Codex major 1 Pack 1); OfflineKit 66/66.
 ark-hub S05 (2026-12-15): HEAD `b764eee` fix: a re-check that can't be saved never brings back the old result (Codex major 2); OfflineKit 68/68.
 S09: «Авторська пісня і фолк-відродження» 50/50 (музыка 561); HEAD `705f169` feat: Ark singer-songwriter shelf filled to 50 albums. Bob Dylan остался в роке (одно произведение на автора) — вместо него Phil Ochs. Тесты: KitCore 113/113, OfflineKit 59/59.
+S09 (2026-12-16): закрыта после сбоя ноутбука, отчёт — `progress-report-session09.md`; HEAD `b764eee`, KitCore 116/116, OfflineKit 68/68.
 D-017: одна дизайн-система с Rubis — Огляд, сайдбар, ковчег.
 Шапка ковчега: «Сто творів, які варто зберегти» + принцип отбора и «ваш ковчег — ваша спадщина».
 Все экраны в стиле Rubis (D-017).
