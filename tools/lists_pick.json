@@ -282,6 +282,19 @@
    "genre": "soul-funk-rnb"
   },
   {
+   "id": "ark:snow-white-songs",
+   "title": {
+    "en": "Snow White and the Seven Dwarfs",
+    "uk": "Snow White and the Seven Dwarfs"
+   },
+   "creator": {
+    "en": "Frank Churchill & Larry Morey",
+    "uk": "Френк Черчилль і Ларрі Морі"
+   },
+   "year": 1938,
+   "genre": "stage-screen"
+  },
+  {
    "id": "ark:ellington-never-no-lament",
    "title": {
     "en": "Never No Lament: The Blanton–Webster Band",
@@ -319,6 +332,19 @@
    },
    "year": 1940,
    "genre": "blues"
+  },
+  {
+   "id": "Q134377471",
+   "title": {
+    "en": "Oklahoma!",
+    "uk": "Oklahoma!"
+   },
+   "creator": {
+    "en": "Rodgers & Hammerstein",
+    "uk": "Роджерс і Гаммерстайн"
+   },
+   "year": 1943,
+   "genre": "stage-screen"
   },
   {
    "id": "Q15855778",
@@ -693,6 +719,32 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:the-man-with-the-golden-arm",
+   "title": {
+    "en": "The Man with the Golden Arm",
+    "uk": "The Man with the Golden Arm"
+   },
+   "creator": {
+    "en": "Elmer Bernstein",
+    "uk": "Елмер Бернстайн"
+   },
+   "year": 1956,
+   "genre": "stage-screen"
+  },
+  {
+   "id": "Q6945347",
+   "title": {
+    "en": "My Fair Lady",
+    "uk": "My Fair Lady"
+   },
+   "creator": {
+    "en": "Lerner & Loewe",
+    "uk": "Лернер і Лоу"
+   },
+   "year": 1956,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q1035513",
    "title": {
     "en": "Here's Little Richard",
@@ -890,6 +942,19 @@
   {
    "id": "Q283221",
    "genre": "jazz"
+  },
+  {
+   "id": "Q7922948",
+   "title": {
+    "en": "Vertigo",
+    "uk": "Vertigo"
+   },
+   "creator": {
+    "en": "Bernard Herrmann",
+    "uk": "Бернард Германн"
+   },
+   "year": 1958,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:ne-me-quitte-pas",
@@ -1137,6 +1202,19 @@
    },
    "year": 1960,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q107804112",
+   "title": {
+    "en": "Mughal-e-Azam",
+    "uk": "Mughal-e-Azam"
+   },
+   "creator": {
+    "en": "Naushad",
+    "uk": "Наушад"
+   },
+   "year": 1960,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:evans-village-vanguard",
@@ -1516,6 +1594,32 @@
    },
    "year": 1964,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q133887535",
+   "title": {
+    "en": "Fiddler on the Roof",
+    "uk": "Fiddler on the Roof"
+   },
+   "creator": {
+    "en": "Jerry Bock & Sheldon Harnick",
+    "uk": "Джеррі Бок і Шелдон Гарнік"
+   },
+   "year": 1964,
+   "genre": "stage-screen"
+  },
+  {
+   "id": "ark:les-parapluies-de-cherbourg",
+   "title": {
+    "en": "Les Parapluies de Cherbourg",
+    "uk": "Les Parapluies de Cherbourg"
+   },
+   "creator": {
+    "en": "Michel Legrand",
+    "uk": "Мішель Легран"
+   },
+   "year": 1964,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:a-love-supreme",
@@ -2090,6 +2194,19 @@
    },
    "year": 1968,
    "genre": "electronic"
+  },
+  {
+   "id": "Q5639475",
+   "title": {
+    "en": "Hair",
+    "uk": "Hair"
+   },
+   "creator": {
+    "en": "Galt MacDermot",
+    "uk": "Ґалт Макдермот"
+   },
+   "year": 1968,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:let-it-bleed",
@@ -2890,6 +3007,19 @@
    ]
   },
   {
+   "id": "ark:the-godfather-soundtrack",
+   "title": {
+    "en": "The Godfather",
+    "uk": "The Godfather"
+   },
+   "creator": {
+    "en": "Nino Rota",
+    "uk": "Ніно Рота"
+   },
+   "year": 1972,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q3090545",
    "title": {
     "en": "Fuente y caudal",
@@ -2944,6 +3074,19 @@
   {
    "id": "Q150901",
    "genre": "rock"
+  },
+  {
+   "id": "ark:rocky-horror-show-london-cast",
+   "title": {
+    "en": "The Rocky Horror Show",
+    "uk": "The Rocky Horror Show"
+   },
+   "creator": {
+    "en": "Richard O'Brien",
+    "uk": "Річард О'Браєн"
+   },
+   "year": 1973,
+   "genre": "stage-screen"
   },
   {
    "id": "Q1518441",
@@ -3286,6 +3429,19 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:sholay",
+   "title": {
+    "en": "Sholay",
+    "uk": "Sholay"
+   },
+   "creator": {
+    "en": "R. D. Burman",
+    "uk": "Р. Д. Бурман"
+   },
+   "year": 1975,
+   "genre": "stage-screen"
+  },
+  {
    "id": "ark:zombie",
    "title": {
     "en": "Zombie",
@@ -3597,6 +3753,19 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "Q3978305",
+   "title": {
+    "en": "Suspiria",
+    "uk": "Suspiria"
+   },
+   "creator": {
+    "en": "Goblin",
+    "uk": "Goblin"
+   },
+   "year": 1977,
+   "genre": "stage-screen"
+  },
+  {
    "id": "ark:music-for-airports",
    "title": {
     "en": "Music for Airports",
@@ -3740,6 +3909,19 @@
    "genre": "electronic"
   },
   {
+   "id": "ark:aiye-ogunde",
+   "title": {
+    "en": "Aiye",
+    "uk": "Aiye"
+   },
+   "creator": {
+    "en": "Hubert Ogunde",
+    "uk": "Г'юберт Огунде"
+   },
+   "year": 1979,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q155715",
    "title": {
     "en": "Back in Black",
@@ -3881,6 +4063,32 @@
    },
    "year": 1981,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "ark:cats-london-cast",
+   "title": {
+    "en": "Cats",
+    "uk": "Cats"
+   },
+   "creator": {
+    "en": "Andrew Lloyd Webber",
+    "uk": "Ендрю Ллойд Веббер"
+   },
+   "year": 1981,
+   "genre": "stage-screen"
+  },
+  {
+   "id": "Q136202373",
+   "title": {
+    "en": "Das Boot",
+    "uk": "Das Boot"
+   },
+   "creator": {
+    "en": "Klaus Doldinger",
+    "uk": "Клаус Дольдінґер"
+   },
+   "year": 1981,
+   "genre": "stage-screen"
   },
   {
    "id": "ark:the-message",
@@ -4254,6 +4462,32 @@
    },
    "year": 1985,
    "genre": "metal"
+  },
+  {
+   "id": "Q140697754",
+   "title": {
+    "en": "Les Misérables",
+    "uk": "Les Misérables"
+   },
+   "creator": {
+    "en": "Claude-Michel Schönberg & Alain Boublil",
+    "uk": "Клод-Мішель Шенберг і Ален Бубліль"
+   },
+   "year": 1985,
+   "genre": "stage-screen"
+  },
+  {
+   "id": "Q124518423",
+   "title": {
+    "en": "Sindhu Bhairavi",
+    "uk": "Sindhu Bhairavi"
+   },
+   "creator": {
+    "en": "Ilaiyaraaja",
+    "uk": "Ілаяраджа"
+   },
+   "year": 1985,
+   "genre": "stage-screen"
   },
   {
    "id": "Q853308",
@@ -4672,6 +4906,38 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "Q134978359",
+   "title": {
+    "en": "Symphonic Suite Akira",
+    "uk": "Symphonic Suite Akira"
+   },
+   "creator": {
+    "en": "Geinoh Yamashirogumi",
+    "uk": "Ґейно Ямасіроґумі"
+   },
+   "year": 1988,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "芸能山城組",
+     "title": "交響組曲AKIRA"
+    }
+   ]
+  },
+  {
+   "id": "ark:sarafina-broadway-cast",
+   "title": {
+    "en": "Sarafina!",
+    "uk": "Sarafina!"
+   },
+   "creator": {
+    "en": "Mbongeni Ngema & Hugh Masekela",
+    "uk": "Мбонґені Нґема і Г'ю Масекела"
+   },
+   "year": 1988,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q909006",
    "title": {
     "en": "Doolittle",
@@ -5003,6 +5269,19 @@
    ]
   },
   {
+   "id": "Q3683573",
+   "title": {
+    "en": "Soundtrack from Twin Peaks",
+    "uk": "Soundtrack from Twin Peaks"
+   },
+   "creator": {
+    "en": "Angelo Badalamenti",
+    "uk": "Анджело Бадаламенті"
+   },
+   "year": 1990,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q17444",
    "title": {
     "en": "Nevermind",
@@ -5330,6 +5609,32 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q7359900",
+   "title": {
+    "en": "Roja",
+    "uk": "Roja"
+   },
+   "creator": {
+    "en": "A. R. Rahman",
+    "uk": "А. Р. Рахман"
+   },
+   "year": 1992,
+   "genre": "stage-screen"
+  },
+  {
+   "id": "ark:como-agua-para-chocolate",
+   "title": {
+    "en": "Como agua para chocolate",
+    "uk": "Como agua para chocolate"
+   },
+   "creator": {
+    "en": "Leo Brouwer",
+    "uk": "Лео Брауер"
+   },
+   "year": 1992,
+   "genre": "stage-screen"
+  },
+  {
    "id": "ark:wilson-blue-light",
    "title": {
     "en": "Blue Light ’til Dawn",
@@ -5451,6 +5756,63 @@
    },
    "year": 1993,
    "genre": "hip-hop"
+  },
+  {
+   "id": "ark:green-snake-soundtrack",
+   "title": {
+    "en": "Green Snake",
+    "uk": "Green Snake"
+   },
+   "creator": {
+    "en": "James Wong & Mark Lui",
+    "uk": "Джеймс Вонґ і Марк Луй"
+   },
+   "year": 1993,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "黃霑",
+     "title": "青蛇"
+    }
+   ]
+  },
+  {
+   "id": "ark:farewell-my-concubine-soundtrack",
+   "title": {
+    "en": "Farewell My Concubine",
+    "uk": "Farewell My Concubine"
+   },
+   "creator": {
+    "en": "Zhao Jiping",
+    "uk": "Чжао Цзіпін"
+   },
+   "year": 1993,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "趙季平",
+     "title": "霸王別姬"
+    }
+   ]
+  },
+  {
+   "id": "Q7797394",
+   "title": {
+    "en": "Trois couleurs : Bleu",
+    "uk": "Trois couleurs : Bleu"
+   },
+   "creator": {
+    "en": "Zbigniew Preisner",
+    "uk": "Збіґнєв Прайснер"
+   },
+   "year": 1993,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Zbigniew Preisner",
+     "title": "Three Colors: Blue"
+    }
+   ]
   },
   {
    "id": "ark:cafe-tacvba-re",
@@ -5713,6 +6075,19 @@
    "genre": "hip-hop"
   },
   {
+   "id": "ark:final-fantasy-vi-osv",
+   "title": {
+    "en": "Final Fantasy VI Original Sound Version",
+    "uk": "Final Fantasy VI Original Sound Version"
+   },
+   "creator": {
+    "en": "Nobuo Uematsu",
+    "uk": "Нобуо Уемацу"
+   },
+   "year": 1994,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q1811946",
    "title": {
     "en": "Slaughter of the Soul",
@@ -5776,6 +6151,25 @@
    },
    "year": 1995,
    "genre": "hip-hop"
+  },
+  {
+   "id": "ark:ghost-in-the-shell-ost",
+   "title": {
+    "en": "Ghost in the Shell",
+    "uk": "Ghost in the Shell"
+   },
+   "creator": {
+    "en": "Kenji Kawai",
+    "uk": "Кендзі Каваї"
+   },
+   "year": 1995,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "川井憲次",
+     "title": "攻殻機動隊"
+    }
+   ]
   },
   {
    "id": "ark:faye-wong-restless",
@@ -6219,6 +6613,19 @@
    "genre": "hip-hop"
   },
   {
+   "id": "ark:central-do-brasil",
+   "title": {
+    "en": "Central do Brasil",
+    "uk": "Central do Brasil"
+   },
+   "creator": {
+    "en": "Antônio Pinto & Jaques Morelenbaum",
+    "uk": "Антоніу Пінту і Жакіс Мореленбаум"
+   },
+   "year": 1998,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q645514",
    "title": {
     "en": "First Love",
@@ -6603,6 +7010,38 @@
    ]
   },
   {
+   "id": "ark:oldboy-ost",
+   "title": {
+    "en": "Oldboy",
+    "uk": "Oldboy"
+   },
+   "creator": {
+    "en": "Jo Yeong-wook",
+    "uk": "Чо Йон Ук"
+   },
+   "year": 2003,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "조영욱",
+     "title": "올드보이"
+    }
+   ]
+  },
+  {
+   "id": "ark:whale-rider",
+   "title": {
+    "en": "Whale Rider",
+    "uk": "Whale Rider"
+   },
+   "creator": {
+    "en": "Lisa Gerrard",
+    "uk": "Ліза Джеррард"
+   },
+   "year": 2003,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q526196",
    "title": {
     "en": "Funeral",
@@ -6757,6 +7196,25 @@
    },
    "year": 2005,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "Q3267491",
+   "title": {
+    "en": "Shadow of the Colossus: Roar of the Earth",
+    "uk": "Shadow of the Colossus: Roar of the Earth"
+   },
+   "creator": {
+    "en": "Kow Otani",
+    "uk": "Ко Отані"
+   },
+   "year": 2005,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "大谷幸",
+     "title": "ワンダと巨像 大地の咆哮"
+    }
+   ]
   },
   {
    "id": "Q156670",
@@ -6928,6 +7386,19 @@
    "genre": "latin"
   },
   {
+   "id": "ark:up-soundtrack",
+   "title": {
+    "en": "Up",
+    "uk": "Up"
+   },
+   "creator": {
+    "en": "Michael Giacchino",
+    "uk": "Майкл Джаккіно"
+   },
+   "year": 2009,
+   "genre": "stage-screen"
+  },
+  {
    "id": "ark:rio-arriba",
    "title": {
     "en": "Río Arriba",
@@ -6952,6 +7423,25 @@
    },
    "year": 2010,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q140157708",
+   "title": {
+    "en": "El secreto de sus ojos",
+    "uk": "El secreto de sus ojos"
+   },
+   "creator": {
+    "en": "Emilio Kauderer & Federico Jusid",
+    "uk": "Еміліо Каудерер і Федеріко Хусід"
+   },
+   "year": 2010,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Emilio Kauderer",
+     "title": "The Secret in Their Eyes"
+    }
+   ]
   },
   {
    "id": "Q734093",
@@ -7073,6 +7563,25 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:spalovac-mrtvol",
+   "title": {
+    "en": "Spalovač mrtvol",
+    "uk": "Spalovač mrtvol"
+   },
+   "creator": {
+    "en": "Zdeněk Liška",
+    "uk": "Зденек Лішка"
+   },
+   "year": 2013,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Zdeněk Liška",
+     "title": "The Cremator"
+    }
+   ]
+  },
+  {
    "id": "Q17544553",
    "title": {
     "en": "1989",
@@ -7164,6 +7673,32 @@
    },
    "year": 2015,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q22678066",
+   "title": {
+    "en": "Hamilton",
+    "uk": "Hamilton"
+   },
+   "creator": {
+    "en": "Lin-Manuel Miranda",
+    "uk": "Лін-Мануель Міранда"
+   },
+   "year": 2015,
+   "genre": "stage-screen"
+  },
+  {
+   "id": "Q63523710",
+   "title": {
+    "en": "Undertale Soundtrack",
+    "uk": "Undertale Soundtrack"
+   },
+   "creator": {
+    "en": "Toby Fox",
+    "uk": "Тобі Фокс"
+   },
+   "year": 2015,
+   "genre": "stage-screen"
   },
   {
    "id": "Q27157287",
@@ -7280,6 +7815,19 @@
    "genre": "electronic"
   },
   {
+   "id": "ark:hollow-knight-ost",
+   "title": {
+    "en": "Hollow Knight",
+    "uk": "Hollow Knight"
+   },
+   "creator": {
+    "en": "Christopher Larkin",
+    "uk": "Крістофер Ларкін"
+   },
+   "year": 2017,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q55094184",
    "title": {
     "en": "Oil of Every Pearl's Un-Insides",
@@ -7312,6 +7860,19 @@
    ]
   },
   {
+   "id": "ark:capharnaum-ost",
+   "title": {
+    "en": "Capharnaüm",
+    "uk": "Capharnaüm"
+   },
+   "creator": {
+    "en": "Khaled Mouzanar",
+    "uk": "Халед Музанар"
+   },
+   "year": 2018,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q61978178",
    "title": {
     "en": "Grey Area",
@@ -7336,6 +7897,44 @@
    },
    "year": 2019,
    "genre": "hip-hop"
+  },
+  {
+   "id": "ark:the-blue-elephant-ost",
+   "title": {
+    "en": "The Blue Elephant",
+    "uk": "The Blue Elephant"
+   },
+   "creator": {
+    "en": "Hesham Nazih",
+    "uk": "Гішам Назіх"
+   },
+   "year": 2019,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "هشام نزيه",
+     "title": "الفيل الأزرق"
+    }
+   ]
+  },
+  {
+   "id": "ark:parasite-ost",
+   "title": {
+    "en": "Parasite",
+    "uk": "Parasite"
+   },
+   "creator": {
+    "en": "Jung Jae-il",
+    "uk": "Чон Дже Іль"
+   },
+   "year": 2019,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "정재일",
+     "title": "기생충"
+    }
+   ]
   },
   {
    "id": "Q96054303",
@@ -7377,6 +7976,19 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:dakh-daughters-make-up",
+   "title": {
+    "en": "Make Up",
+    "uk": "Make Up"
+   },
+   "creator": {
+    "en": "Dakh Daughters",
+    "uk": "Dakh Daughters"
+   },
+   "year": 2021,
+   "genre": "stage-screen"
+  },
+  {
    "id": "ark:meeting-with-the-king",
    "title": {
     "en": "Meeting with the King",
@@ -7416,6 +8028,19 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:severance-season-1",
+   "title": {
+    "en": "Severance: Season 1",
+    "uk": "Severance: Season 1"
+   },
+   "creator": {
+    "en": "Theodore Shapiro",
+    "uk": "Теодор Шапіро"
+   },
+   "year": 2022,
+   "genre": "stage-screen"
+  },
+  {
    "id": "Q120534831",
    "title": {
     "en": "False Lankum",
@@ -7429,6 +8054,44 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:dovbush-ost",
+   "title": {
+    "en": "Dovbush",
+    "uk": "Довбуш"
+   },
+   "creator": {
+    "en": "Oleksandr Chornyi & Alla Zahaikevych",
+    "uk": "Олександр Чорний і Алла Загайкевич"
+   },
+   "year": 2023,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Alexander Chorny",
+     "title": "Довбуш"
+    }
+   ]
+  },
+  {
+   "id": "ark:mavka-forest-song",
+   "title": {
+    "en": "Mavka: The Forest Song",
+    "uk": "Мавка. Лісова пісня"
+   },
+   "creator": {
+    "en": "Dario Vero",
+    "uk": "Даріо Веро"
+   },
+   "year": 2023,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "Dario Vero",
+     "title": "Mavka. The Forest Song"
+    }
+   ]
+  },
+  {
    "id": "Q124749464",
    "title": {
     "en": "Bright Future",
@@ -7440,6 +8103,25 @@
    },
    "year": 2024,
    "genre": "singer-songwriter"
+  },
+  {
+   "id": "ark:mur-ty-romantyka",
+   "title": {
+    "en": "Ty [Romantyka]",
+    "uk": "Ти [Романтика]"
+   },
+   "creator": {
+    "en": "MUR",
+    "uk": "МУР"
+   },
+   "year": 2024,
+   "genre": "stage-screen",
+   "aliases": [
+    {
+     "artist": "МУР",
+     "title": "Ти [Романтика]"
+    }
+   ]
   }
  ],
  "classical": [
