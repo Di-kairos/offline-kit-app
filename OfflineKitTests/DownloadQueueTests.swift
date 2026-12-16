@@ -276,6 +276,32 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     #expect(got == [.unavailable(.diskNotConnected), .unavailable(.outsideFolder), .unavailable(.unreadable), .unavailable(.fileMissing)])
 }
 
+@MainActor @Test func sameFolderPathOnAnotherDiskNeitherChecksNorClearsAMismatch() async throws {
+    // архив скачан на том «old», не совпал; теперь под тем же путём смонтирован другой диск («ext») с правильным файлом
+    let (q, item, qf, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    var onDisk = q.items
+    onDisk[0].volumeUUID = "old"; onDisk[0].verified = false
+    try JSONEncoder().encode(onDisk).write(to: qf)
+    let dir = item.finished!.deletingLastPathComponent()
+    let q2 = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: DirFolders(dir: dir), file: qf)
+    await q2.start()
+    nonisolated(unsafe) var hashed = false
+    await q2.recheck(q2.items[0]) { _ in hashed = true; return abcSHA }
+    #expect(!hashed && q2.items.first?.checked?.outcome == .unavailable(.diskNotConnected))
+    #expect(await reloaded(qf).items.first?.failedCheck == true)
+}
+
+@MainActor @Test func queuedDownloadRemembersItsDiskAndOldEntriesGetItOnRecheck() async throws {
+    let first = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: FakeFolders(), file: tempQueueFile())
+    await first.start()
+    await first.add([try await medicineEntry()])
+    #expect(first.items.first?.volumeUUID == "ext")
+    let (q, item, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    #expect(item.volumeUUID == nil)   // старый файл очереди без поля читается
+    await q.recheck(item)
+    #expect(q.items.first?.volumeUUID == "ext" && q.items.first?.checked?.outcome == .matched)
+}
+
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
     let shown = Set(CheckYourselfView.connections.flatMap(\.hosts))
     #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))

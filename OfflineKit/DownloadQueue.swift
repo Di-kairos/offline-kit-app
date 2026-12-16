@@ -20,6 +20,9 @@ struct QueueItem: Codable, Identifiable, Equatable {
     /// Последний ОКОНЧАТЕЛЬНЫЙ итог: false — сумма не совпала, и снимает это только новое совпадение
     /// (неудавшаяся проверка его не трогает). nil — не было несовпадения.
     var verified: Bool?
+    /// UUID тома, на который ставилась загрузка: другой диск под тем же путём — не наш файл (не проверяет и
+    /// не снимает несовпадение). nil в старых файлах — штампуется томом первой пересчитанной проверки.
+    var volumeUUID: String?
 }
 
 /// Попытка проверки суммы с датой («Перевір сам», контракт честности v1). Сохраняется в очереди. nil у готового
@@ -215,7 +218,10 @@ final class DownloadQueue {
         let outcome: ArchiveCheck.Outcome
         do {
             let folder = try folders.open()
-            outcome = await Self.check(url, expected: item.release.sha256, in: folder.url, hash: hash)
+            if items[i0].volumeUUID == nil { items[i0].volumeUUID = folder.volumeUUID }   // ASSUMPTION: старые записи до UUID — том текущей папки
+            outcome = items[i0].volumeUUID == folder.volumeUUID
+                ? await Self.check(url, expected: item.release.sha256, in: folder.url, hash: hash)
+                : .unavailable(.diskNotConnected)
             folder.close()
         } catch {
             let reason: UnavailableReason = switch error {
@@ -236,7 +242,6 @@ final class DownloadQueue {
     }
 
     /// Доступ есть только к выбранной сейчас папке: архив из прежней папки проверить нельзя — так и говорим.
-    /// ponytail: другой том, смонтированный под тем же путём, не отличаем — совпадение суммы и там доказывает содержимое.
     private static func check(_ url: URL, expected: String, in folder: URL,
                               hash: @Sendable (URL) async throws -> String) async -> ArchiveCheck.Outcome {
         let path = url.standardizedFileURL.path
@@ -272,8 +277,13 @@ final class DownloadQueue {
         }
         var queued = 0
         for r in releases {
-            do { _ = try await downloader.enqueue(r, into: folder); queued += 1 }
-            catch { phases[r.taskID] = .failed(error) }
+            do {
+                _ = try await downloader.enqueue(r, into: folder); queued += 1
+                if let i = items.firstIndex(where: { $0.id == r.taskID }) { items[i].volumeUUID = folder.volumeUUID }
+            } catch { phases[r.taskID] = .failed(error) }
+        }
+        if queued > 0 && !save() {
+            problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.")
         }
         // Загрузчик держит доступ, пока у него есть задачи; если ни одна не встала — закрываем сами.
         if queued == 0 { folder.close() }
