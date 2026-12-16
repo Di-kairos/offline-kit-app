@@ -246,10 +246,16 @@ final class DownloadQueue {
                               hash: @Sendable (URL) async throws -> String) async -> ArchiveCheck.Outcome {
         let path = url.standardizedFileURL.path
         guard path.hasPrefix(folder.standardizedFileURL.path + "/") else { return .unavailable(.outsideFolder) }
-        // errno, а не fileExists: та возвращает false и тогда, когда существование не определить
-        let fd = open(path, O_RDONLY | O_NOFOLLOW)
-        if fd < 0 { return .unavailable(errno == ENOENT ? .fileMissing : errno == EACCES || errno == EPERM ? .noFileAccess : .unreadable) }
-        close(fd)
+        // Вне главного потока: open на зависшем диске или FIFO не держит интерфейс. O_NONBLOCK — FIFO не ждёт писателя,
+        // fstat — только обычный файл. errno, а не fileExists: та возвращает false и тогда, когда существование не определить.
+        let probe = await Task.detached { () -> UnavailableReason? in
+            let fd = open(path, O_RDONLY | O_NOFOLLOW | O_NONBLOCK)
+            if fd < 0 { return errno == ENOENT ? .fileMissing : errno == EACCES || errno == EPERM ? .noFileAccess : .unreadable }
+            defer { close(fd) }
+            var st = stat()
+            return fstat(fd, &st) == 0 && (st.st_mode & S_IFMT) == S_IFREG ? nil : .unreadable
+        }.value
+        if let probe { return .unavailable(probe) }
         guard let hex = try? await hash(url) else { return .unavailable(.unreadable) }
         return hex == expected ? .matched : .mismatch
     }

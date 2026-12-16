@@ -448,7 +448,7 @@ public actor Downloader: DownloadManaging {
                           report: @escaping @Sendable (Int64) -> Void) async throws -> Hashed? {
         try await withCheckedThrowingContinuation { (c: CheckedContinuation<Hashed?, Error>) in
             DispatchQueue.global(qos: .utility).async {
-                let fd = open(url.path, O_RDONLY | O_NOFOLLOW)
+                let fd = open(url.path, O_RDONLY | O_NOFOLLOW | O_NONBLOCK)   // FIFO не ждёт писателя — его отсечёт fstat
                 guard fd >= 0 else { return c.resume(throwing: FS.Err(errno: errno)) }
                 defer { close(fd) }
                 var st = stat()

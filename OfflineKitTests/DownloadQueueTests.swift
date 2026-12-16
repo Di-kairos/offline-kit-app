@@ -302,6 +302,15 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     #expect(q.items.first?.volumeUUID == "ext" && q.items.first?.checked?.outcome == .matched)
 }
 
+@MainActor @Test(.timeLimit(.minutes(1))) func aFIFOInPlaceOfTheArchiveIsUnreadableNotAHang() async throws {
+    let (q, item, _, dir) = try await finishedQueue(data: nil, sha: abcSHA)
+    let fifo = dir.appendingPathComponent("check.zim")
+    #expect(mkfifo(fifo.path, 0o600) == 0)
+    await q.recheck(item)                                   // проверка до хеша: open без писателя не висит
+    #expect(q.items.first?.checked?.outcome == .unavailable(.unreadable))
+    await #expect(throws: (any Error).self) { try await Downloader.sha256(of: fifo) }   // и сам хеш не висит
+}
+
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
     let shown = Set(CheckYourselfView.connections.flatMap(\.hosts))
     #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))
