@@ -61,6 +61,8 @@ public actor Downloader: DownloadManaging {
 
     /// Держит ли загрузчик assertion «не засыпать» (правило 7). Для тестов.
     var isHoldingActivity: Bool { activity != nil }
+    /// Поколение запуска и номер попытки задачи. Для тестов.
+    func generation(_ id: TaskID) -> (token: Int, attempt: Int)? { jobs[id].map { ($0.token, $0.attempt) } }
 
     public init(hopPolicy: @escaping DownloadHopPolicy = NetworkPolicy.isAllowedDownloadHop) {
         self.init(hopPolicy: hopPolicy, configuration: .ephemeral, hooks: DownloaderHooks())
@@ -81,12 +83,16 @@ public actor Downloader: DownloadManaging {
         if let max = hooks.maxFileSize(folder.url), release.sizeBytes > max {
             throw .fileTooLargeForVolume(size: release.sizeBytes, max: max)
         }
-        if let old = jobs[release.taskID] {
+        let old = jobs[release.taskID]
+        if let old {
             if old.cancelRequested { throw .invalidRelease("task is still being cancelled") }
             if old.state != .finished { return release.taskID }
             jobs[old.id] = nil; order.removeAll { $0 == old.id }   // завершённую задачу с тем же id можно поставить заново
         }
         let job = Job(release, folder)
+        // Счёт продолжается с прошлой задачи с тем же id: её запоздалые колбэки находят новую задачу по id
+        // и не должны пройти сверку token/attempt.
+        if let old { job.token = old.token; job.attempt = old.attempt }
         jobs[job.id] = job; order.append(job.id)
         folderRefs[ObjectIdentifier(folder), default: 0] += 1
         emit(job, .queued)

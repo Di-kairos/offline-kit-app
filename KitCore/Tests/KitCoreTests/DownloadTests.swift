@@ -92,6 +92,18 @@ private func exists(_ u: URL) -> Bool { FileManager.default.fileExists(atPath: u
 
 @Suite(.serialized) struct DownloaderTests {
 
+    @Test func reenqueuedTaskKeepsCountingSoLateCallbacksOfTheOldRunAreIgnored() async throws {
+        let rig = try await Rig.make()
+        defer { rig.server.stop() }
+        let d = downloader()
+        #expect(try await rig.run(d) == .done(rig.zim))
+        let old = try #require(await d.generation(rig.release.taskID))
+        _ = try await d.enqueue(rig.release, into: rig.folder)   // завершённую задачу с тем же id — заново
+        let new = try #require(await d.generation(rig.release.taskID))
+        #expect(new.token > old.token && new.attempt >= old.attempt)
+        await d.cancel(rig.release.taskID)
+    }
+
     @Test func cleanDownloadMatchesAndReleasesResources() async throws {
         let rig = try await Rig.make()
         defer { rig.server.stop() }
