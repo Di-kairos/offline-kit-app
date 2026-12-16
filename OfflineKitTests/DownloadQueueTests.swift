@@ -311,6 +311,23 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     await #expect(throws: (any Error).self) { try await Downloader.sha256(of: fifo) }   // и сам хеш не висит
 }
 
+@MainActor @Test func eachReasonForACheckThatCouldNotRunIsNamed() async throws {
+    // диск не выбран
+    let (q1, i1, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, folders: FakeFolders(error: .noBookmark))
+    await q1.recheck(i1)
+    // нет доступа к папке
+    let (q2, i2, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, folders: FakeFolders(error: .accessDenied))
+    await q2.recheck(i2)
+    // нет доступа к файлу
+    let (q3, i3, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA)
+    let file = try #require(i3.finished)
+    try FileManager.default.setAttributes([.posixPermissions: 0o000], ofItemAtPath: file.path)
+    defer { try? FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: file.path) }
+    await q3.recheck(i3)
+    let got = [q1, q2, q3].map { $0.items.first?.checked?.outcome }
+    #expect(got == [.unavailable(.noDiskChosen), .unavailable(.noFolderAccess), .unavailable(.noFileAccess)])
+}
+
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
     let shown = Set(CheckYourselfView.connections.flatMap(\.hosts))
     #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))
