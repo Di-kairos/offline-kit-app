@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 756601c
-tests: "swift test KitCore 117/117; xcodebuild test OfflineKit 73/73"
+head: fe0ed30
+tests: "swift test KitCore 117/117; xcodebuild test OfflineKit 76/76"
 last_session: 09
 last_reviewed: 2026-12-16
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -101,3 +101,4 @@ D-017: одна дизайн-система с Rubis — Огляд, сайдб�
 S06 (2026-12-08): закрыта, отчёт — `progress-report-session06.md`.
 HEAD `e5f1c5d` (feat: pin the download bar to the bottom of My Kit).
 ark-hub S07: HEAD `756601c` feat: say how to download a failed archive again and flag an off-list server; OfflineKit 73/73. Все minor Pack 1 закрыты; дальше ревью Codex.
+ark-hub S07: ревью Codex остатка Pack 1 (круг 1, Needs changes: 5 major + 4 minor). Major 1–5 — `fe0ed30` fix: re-check and counting stay tied to the archive's own disk; OfflineKit 76/76. Minor 7 отклонён (после cancel приложение ставит новый TaskID); minor 6 (удаление не отменяет пересчёт), 8 (детерминированный тест запоздалого колбэка), 9 (тесты A→B→A, отказ итогового save) — бэклог.
