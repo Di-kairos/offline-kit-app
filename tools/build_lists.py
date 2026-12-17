@@ -349,7 +349,7 @@ def build(name):
         for key in ("title", "creator"):   # ручные переводы и правки поверх данных
             if key in p:
                 r[key] = {**(r.get(key) or {}), **p[key]}
-        for key in ("title", "creator"):   # D-012: русского интерфейса нет, новые позиции без ru; формат требует поле
+        for key in ("title", "creator"):   # нет ru в данных и в lists_pick.json — en (D-023: ru задаётся вручную)
             if r.get(key):
                 r[key].setdefault("ru", r[key]["en"])
         if "year" in p:

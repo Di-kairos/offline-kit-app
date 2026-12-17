@@ -6,7 +6,7 @@
     "id": "rock",
     "title": {
      "en": "Rock",
-     "ru": "Rock",
+     "ru": "Рок",
      "uk": "Рок"
     }
    },
@@ -14,7 +14,7 @@
     "id": "metal",
     "title": {
      "en": "Metal",
-     "ru": "Metal",
+     "ru": "Метал",
      "uk": "Метал"
     }
    },
@@ -22,7 +22,7 @@
     "id": "pop",
     "title": {
      "en": "Pop",
-     "ru": "Pop",
+     "ru": "Поп и эстрада",
      "uk": "Поп і естрада"
     }
    },
@@ -30,7 +30,7 @@
     "id": "electronic",
     "title": {
      "en": "Electronic",
-     "ru": "Electronic",
+     "ru": "Электроника",
      "uk": "Електроніка"
     }
    },
@@ -38,7 +38,7 @@
     "id": "hip-hop",
     "title": {
      "en": "Hip-Hop",
-     "ru": "Hip-Hop",
+     "ru": "Хип-хоп",
      "uk": "Хіп-хоп"
     }
    },
@@ -46,7 +46,7 @@
     "id": "soul-funk-rnb",
     "title": {
      "en": "Soul, Funk & R&B",
-     "ru": "Soul, Funk & R&B",
+     "ru": "Соул, фанк и R&B",
      "uk": "Соул, фанк і R&B"
     }
    },
@@ -54,7 +54,7 @@
     "id": "jazz",
     "title": {
      "en": "Jazz & Ragtime",
-     "ru": "Jazz & Ragtime",
+     "ru": "Джаз и регтайм",
      "uk": "Джаз і регтайм"
     }
    },
@@ -62,7 +62,7 @@
     "id": "blues",
     "title": {
      "en": "Blues",
-     "ru": "Blues",
+     "ru": "Блюз",
      "uk": "Блюз"
     }
    },
@@ -70,7 +70,7 @@
     "id": "reggae-caribbean",
     "title": {
      "en": "Reggae & Caribbean",
-     "ru": "Reggae & Caribbean",
+     "ru": "Регги и карибская музыка",
      "uk": "Реггі та карибська музика"
     }
    },
@@ -78,7 +78,7 @@
     "id": "latin",
     "title": {
      "en": "Latin American",
-     "ru": "Latin American",
+     "ru": "Латиноамериканская музыка",
      "uk": "Латиноамериканська музика"
     }
    },
@@ -86,7 +86,7 @@
     "id": "country",
     "title": {
      "en": "Country & Americana",
-     "ru": "Country & Americana",
+     "ru": "Кантри и американа",
      "uk": "Кантрі та американа"
     }
    },
@@ -94,7 +94,7 @@
     "id": "traditional",
     "title": {
      "en": "Traditional Music of the World",
-     "ru": "Traditional Music of the World",
+     "ru": "Традиционная музыка мира",
      "uk": "Традиційна музика світу"
     }
    },
@@ -102,7 +102,7 @@
     "id": "singer-songwriter",
     "title": {
      "en": "Singer-Songwriter & Folk Revival",
-     "ru": "Singer-Songwriter & Folk Revival",
+     "ru": "Авторская песня и фолк-возрождение",
      "uk": "Авторська пісня і фолк-відродження"
     }
    },
@@ -110,7 +110,7 @@
     "id": "african-popular",
     "title": {
      "en": "African Popular",
-     "ru": "African Popular",
+     "ru": "Африканская популярная музыка",
      "uk": "Африканська популярна музика"
     }
    },
@@ -118,7 +118,7 @@
     "id": "stage-screen",
     "title": {
      "en": "Stage & Screen",
-     "ru": "Stage & Screen",
+     "ru": "Сцена и экран",
      "uk": "Сцена та екран"
     }
    }
@@ -131,7 +131,7 @@
     "id": "orchestral",
     "title": {
      "en": "Orchestral",
-     "ru": "Orchestral",
+     "ru": "Оркестровая музыка",
      "uk": "Оркестрова музика"
     }
    },
@@ -139,7 +139,7 @@
     "id": "concerto",
     "title": {
      "en": "Concerto",
-     "ru": "Concerto",
+     "ru": "Инструментальный концерт",
      "uk": "Інструментальний концерт"
     }
    },
@@ -147,7 +147,7 @@
     "id": "opera",
     "title": {
      "en": "Opera & Music Theatre",
-     "ru": "Opera & Music Theatre",
+     "ru": "Опера и музыкальный театр",
      "uk": "Опера та музичний театр"
     }
    },
@@ -155,7 +155,7 @@
     "id": "ballet-stage-screen",
     "title": {
      "en": "Ballet, Stage & Screen",
-     "ru": "Ballet, Stage & Screen",
+     "ru": "Балет, сцена и экран",
      "uk": "Балет, сцена та екран"
     }
    },
@@ -163,7 +163,7 @@
     "id": "sacred",
     "title": {
      "en": "Sacred Music & Oratorio",
-     "ru": "Sacred Music & Oratorio",
+     "ru": "Духовная музыка и оратория",
      "uk": "Духовна музика й ораторія"
     }
    },
@@ -171,7 +171,7 @@
     "id": "choral",
     "title": {
      "en": "Secular Choral",
-     "ru": "Secular Choral",
+     "ru": "Светская хоровая музыка",
      "uk": "Світська хорова музика"
     }
    },
@@ -179,7 +179,7 @@
     "id": "song",
     "title": {
      "en": "Art Song",
-     "ru": "Art Song",
+     "ru": "Камерно-вокальная музыка",
      "uk": "Камерно-вокальна музика"
     }
    },
@@ -187,7 +187,7 @@
     "id": "chamber",
     "title": {
      "en": "Chamber & Ensemble",
-     "ru": "Chamber & Ensemble",
+     "ru": "Камерная и ансамблевая музыка",
      "uk": "Камерна й ансамблева музика"
     }
    },
@@ -195,7 +195,7 @@
     "id": "keyboard",
     "title": {
      "en": "Solo Keyboard",
-     "ru": "Solo Keyboard",
+     "ru": "Клавишные соло",
      "uk": "Клавішні соло"
     }
    },
@@ -203,7 +203,7 @@
     "id": "solo",
     "title": {
      "en": "Other Solo Instruments",
-     "ru": "Other Solo Instruments",
+     "ru": "Другие инструменты соло",
      "uk": "Інші інструменти соло"
     }
    },
@@ -211,7 +211,7 @@
     "id": "electroacoustic",
     "title": {
      "en": "Electroacoustic & Open Form",
-     "ru": "Electroacoustic & Open Form",
+     "ru": "Электроакустика и открытая форма",
      "uk": "Електроакустика та відкрита форма"
     }
    }
@@ -224,7 +224,7 @@
     "id": "epic",
     "title": {
      "en": "Epic, Myth & Folklore",
-     "ru": "Epic, Myth & Folklore",
+     "ru": "Эпос, миф и фольклор",
      "uk": "Епос, міф і фольклор"
     }
    },
@@ -232,7 +232,7 @@
     "id": "poetry",
     "title": {
      "en": "Poetry",
-     "ru": "Poetry",
+     "ru": "Поэзия",
      "uk": "Поезія"
     }
    },
@@ -240,7 +240,7 @@
     "id": "drama",
     "title": {
      "en": "Drama",
-     "ru": "Drama",
+     "ru": "Драматургия",
      "uk": "Драматургія"
     }
    },
@@ -248,7 +248,7 @@
     "id": "literary",
     "title": {
      "en": "Literary & Experimental Fiction",
-     "ru": "Literary & Experimental Fiction",
+     "ru": "Художественная и экспериментальная проза",
      "uk": "Художня й експериментальна проза"
     }
    },
@@ -256,7 +256,7 @@
     "id": "historical",
     "title": {
      "en": "Historical Fiction",
-     "ru": "Historical Fiction",
+     "ru": "Историческая проза",
      "uk": "Історична проза"
     }
    },
@@ -264,7 +264,7 @@
     "id": "sci-fi",
     "title": {
      "en": "Science Fiction & Dystopia",
-     "ru": "Science Fiction & Dystopia",
+     "ru": "Фантастика и антиутопия",
      "uk": "Фантастика й антиутопія"
     }
    },
@@ -272,7 +272,7 @@
     "id": "fantasy",
     "title": {
      "en": "Fantasy & Magical Realism",
-     "ru": "Fantasy & Magical Realism",
+     "ru": "Фэнтези и магический реализм",
      "uk": "Фентезі та магічний реалізм"
     }
    },
@@ -280,7 +280,7 @@
     "id": "horror",
     "title": {
      "en": "Horror & Gothic",
-     "ru": "Horror & Gothic",
+     "ru": "Хоррор и готика",
      "uk": "Горор і готика"
     }
    },
@@ -288,7 +288,7 @@
     "id": "crime",
     "title": {
      "en": "Crime, Mystery & Thriller",
-     "ru": "Crime, Mystery & Thriller",
+     "ru": "Детектив, криминал и триллер",
      "uk": "Детектив, кримінал і трилер"
     }
    },
@@ -296,7 +296,7 @@
     "id": "adventure",
     "title": {
      "en": "Adventure & Western",
-     "ru": "Adventure & Western",
+     "ru": "Приключения и вестерн",
      "uk": "Пригоди та вестерн"
     }
    },
@@ -304,7 +304,7 @@
     "id": "romance",
     "title": {
      "en": "Romance",
-     "ru": "Romance",
+     "ru": "Любовный роман",
      "uk": "Любовний роман"
     }
    },
@@ -312,7 +312,7 @@
     "id": "satire",
     "title": {
      "en": "Satire, Humour & Parable",
-     "ru": "Satire, Humour & Parable",
+     "ru": "Сатира, юмор и притча",
      "uk": "Сатира, гумор і притча"
     }
    },
@@ -320,7 +320,7 @@
     "id": "children",
     "title": {
      "en": "Children's & Young Adult",
-     "ru": "Children's & Young Adult",
+     "ru": "Детская и подростковая",
      "uk": "Дитяча та підліткова"
     }
    },
@@ -328,7 +328,7 @@
     "id": "graphic",
     "title": {
      "en": "Graphic Literature",
-     "ru": "Graphic Literature",
+     "ru": "Графическая литература",
      "uk": "Графічна література"
     }
    },
@@ -336,7 +336,7 @@
     "id": "philosophy",
     "title": {
      "en": "Philosophy & Essays",
-     "ru": "Philosophy & Essays",
+     "ru": "Философия и эссеистика",
      "uk": "Філософія та есеїстика"
     }
    },
@@ -344,7 +344,7 @@
     "id": "memoir",
     "title": {
      "en": "Memoir, Diaries & Travel",
-     "ru": "Memoir, Diaries & Travel",
+     "ru": "Мемуары, дневники, путешествия",
      "uk": "Мемуари, щоденники, подорожі"
     }
    },
@@ -352,7 +352,7 @@
     "id": "nonfiction",
     "title": {
      "en": "Science, History & Society",
-     "ru": "Science, History & Society",
+     "ru": "Наука, история, общество",
      "uk": "Наука, історія, суспільство"
     }
    }
@@ -365,7 +365,7 @@
     "id": "drama",
     "title": {
      "en": "Drama",
-     "ru": "Drama",
+     "ru": "Драма",
      "uk": "Драма"
     }
    },
@@ -373,7 +373,7 @@
     "id": "comedy",
     "title": {
      "en": "Comedy",
-     "ru": "Comedy",
+     "ru": "Комедия",
      "uk": "Комедія"
     }
    },
@@ -381,7 +381,7 @@
     "id": "romance",
     "title": {
      "en": "Romance",
-     "ru": "Romance",
+     "ru": "Мелодрама",
      "uk": "Мелодрама"
     }
    },
@@ -389,7 +389,7 @@
     "id": "action",
     "title": {
      "en": "Action & Adventure",
-     "ru": "Action & Adventure",
+     "ru": "Боевик и приключения",
      "uk": "Бойовик і пригоди"
     }
    },
@@ -397,7 +397,7 @@
     "id": "thriller",
     "title": {
      "en": "Thriller & Mystery",
-     "ru": "Thriller & Mystery",
+     "ru": "Триллер и детектив",
      "uk": "Трилер і детектив"
     }
    },
@@ -405,7 +405,7 @@
     "id": "crime",
     "title": {
      "en": "Crime & Noir",
-     "ru": "Crime & Noir",
+     "ru": "Криминал и нуар",
      "uk": "Кримінал і нуар"
     }
    },
@@ -413,7 +413,7 @@
     "id": "sci-fi",
     "title": {
      "en": "Science Fiction",
-     "ru": "Science Fiction",
+     "ru": "Научная фантастика",
      "uk": "Наукова фантастика"
     }
    },
@@ -421,7 +421,7 @@
     "id": "fantasy",
     "title": {
      "en": "Fantasy",
-     "ru": "Fantasy",
+     "ru": "Фэнтези",
      "uk": "Фентезі"
     }
    },
@@ -429,7 +429,7 @@
     "id": "horror",
     "title": {
      "en": "Horror",
-     "ru": "Horror",
+     "ru": "Ужасы",
      "uk": "Горор"
     }
    },
@@ -437,7 +437,7 @@
     "id": "historical",
     "title": {
      "en": "Historical",
-     "ru": "Historical",
+     "ru": "Историческое кино",
      "uk": "Історичне кіно"
     }
    },
@@ -445,7 +445,7 @@
     "id": "war",
     "title": {
      "en": "War",
-     "ru": "War",
+     "ru": "Военное кино",
      "uk": "Воєнне кіно"
     }
    },
@@ -453,7 +453,7 @@
     "id": "western",
     "title": {
      "en": "Western",
-     "ru": "Western",
+     "ru": "Вестерн",
      "uk": "Вестерн"
     }
    },
@@ -461,7 +461,7 @@
     "id": "musical",
     "title": {
      "en": "Musical",
-     "ru": "Musical",
+     "ru": "Мюзикл",
      "uk": "Мюзикл"
     }
    },
@@ -469,7 +469,7 @@
     "id": "documentary",
     "title": {
      "en": "Documentary",
-     "ru": "Documentary",
+     "ru": "Документальное кино",
      "uk": "Документальне кіно"
     }
    },
@@ -477,7 +477,7 @@
     "id": "animation",
     "title": {
      "en": "Animation",
-     "ru": "Animation",
+     "ru": "Анимация",
      "uk": "Анімація"
     }
    },
@@ -485,7 +485,7 @@
     "id": "experimental",
     "title": {
      "en": "Experimental",
-     "ru": "Experimental",
+     "ru": "Экспериментальное кино",
      "uk": "Експериментальне кіно"
     }
    }

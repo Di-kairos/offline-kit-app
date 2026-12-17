@@ -32,14 +32,14 @@
  {
   "creator": {
    "en": "Sappho",
-   "ru": "Sappho",
+   "ru": "Сапфо",
    "uk": "Сапфо"
   },
   "genre": "poetry",
   "id": "ark:sappho",
   "title": {
    "en": "Poems",
-   "ru": "Poems",
+   "ru": "Стихи",
    "uk": "Вірші"
   },
   "year": null
@@ -122,14 +122,14 @@
  {
   "creator": {
    "en": "Valmiki",
-   "ru": "Valmiki",
+   "ru": "Вальмики",
    "uk": "Вальмікі"
   },
   "genre": "epic",
   "id": "ark:ramayana",
   "title": {
    "en": "Ramayana",
-   "ru": "Ramayana",
+   "ru": "Рамаяна",
    "uk": "Рамаяна"
   },
   "year": null
@@ -167,14 +167,14 @@
  {
   "creator": {
    "en": "Ovid",
-   "ru": "Ovid",
+   "ru": "Овидий",
    "uk": "Овідій"
   },
   "genre": "epic",
   "id": "ark:metamorphoses",
   "title": {
    "en": "Metamorphoses",
-   "ru": "Metamorphoses",
+   "ru": "Метаморфозы",
    "uk": "Метаморфози"
   },
   "year": null
@@ -182,14 +182,14 @@
  {
   "creator": {
    "en": "Li Bai",
-   "ru": "Li Bai",
+   "ru": "Ли Бо",
    "uk": "Лі Бо"
   },
   "genre": "poetry",
   "id": "ark:li-bai",
   "title": {
    "en": "Poems",
-   "ru": "Poems",
+   "ru": "Стихи",
    "uk": "Вірші"
   },
   "year": null
@@ -212,14 +212,14 @@
  {
   "creator": {
    "en": "Anglo-Saxon epic",
-   "ru": "Anglo-Saxon epic",
+   "ru": "Англосаксонский эпос",
    "uk": "Англосаксонський епос"
   },
   "genre": "epic",
   "id": "ark:beowulf",
   "title": {
    "en": "Beowulf",
-   "ru": "Beowulf",
+   "ru": "Беовульф",
    "uk": "Беовульф"
   },
   "year": null
@@ -242,14 +242,14 @@
  {
   "creator": {
    "en": "Ferdowsi",
-   "ru": "Ferdowsi",
+   "ru": "Фирдоуси",
    "uk": "Фірдоусі"
   },
   "genre": "epic",
   "id": "ark:shahnameh",
   "title": {
    "en": "Shahnameh",
-   "ru": "Shahnameh",
+   "ru": "Шахнаме",
    "uk": "Шахнаме"
   },
   "year": 1010
@@ -257,14 +257,14 @@
  {
   "creator": {
    "en": "Omar Khayyam",
-   "ru": "Omar Khayyam",
+   "ru": "Омар Хайям",
    "uk": "Омар Хаям"
   },
   "genre": "poetry",
   "id": "ark:rubaiyat",
   "title": {
    "en": "Rubaiyat",
-   "ru": "Rubaiyat",
+   "ru": "Рубаи",
    "uk": "Рубаї"
   },
   "year": null
@@ -287,14 +287,14 @@
  {
   "creator": {
    "en": "Mande oral tradition, Mali",
-   "ru": "Mande oral tradition, Mali",
+   "ru": "Устная традиция манде, Мали",
    "uk": "Усна традиція манде, Малі"
   },
   "genre": "epic",
   "id": "ark:sundiata",
   "title": {
    "en": "Epic of Sundiata",
-   "ru": "Epic of Sundiata",
+   "ru": "Эпос о Сундиате",
    "uk": "Епос про Сундіату"
   },
   "year": null
@@ -332,14 +332,14 @@
  {
   "creator": {
    "en": "Giovanni Boccaccio",
-   "ru": "Giovanni Boccaccio",
+   "ru": "Джованни Боккаччо",
    "uk": "Джованні Боккаччо"
   },
   "genre": "satire",
   "id": "ark:decameron",
   "title": {
    "en": "The Decameron",
-   "ru": "The Decameron",
+   "ru": "Декамерон",
    "uk": "Декамерон"
   },
   "year": 1353
@@ -347,14 +347,14 @@
  {
   "creator": {
    "en": "Luo Guanzhong",
-   "ru": "Luo Guanzhong",
+   "ru": "Ло Гуаньчжун",
    "uk": "Ло Гуаньчжун"
   },
   "genre": "historical",
   "id": "ark:romance-three-kingdoms",
   "title": {
    "en": "Romance of the Three Kingdoms",
-   "ru": "Romance of the Three Kingdoms",
+   "ru": "Троецарствие",
    "uk": "Трицарство"
   },
   "year": null
@@ -362,14 +362,14 @@
  {
   "creator": {
    "en": "Geoffrey Chaucer",
-   "ru": "Geoffrey Chaucer",
+   "ru": "Джеффри Чосер",
    "uk": "Джеффрі Чосер"
   },
   "genre": "poetry",
   "id": "ark:canterbury-tales",
   "title": {
    "en": "The Canterbury Tales",
-   "ru": "The Canterbury Tales",
+   "ru": "Кентерберийские рассказы",
    "uk": "Кентерберійські оповіді"
   },
   "year": null
@@ -377,14 +377,14 @@
  {
   "creator": {
    "en": "K'iche' Maya",
-   "ru": "K'iche' Maya",
+   "ru": "Майя киче",
    "uk": "Майя кіче"
   },
   "genre": "epic",
   "id": "ark:popol-vuh",
   "title": {
    "en": "Popol Vuh",
-   "ru": "Popol Vuh",
+   "ru": "Пополь-Вух",
    "uk": "Пополь-Вух"
   },
   "year": null
@@ -392,14 +392,14 @@
  {
   "creator": {
    "en": "Michel de Montaigne",
-   "ru": "Michel de Montaigne",
+   "ru": "Мишель де Монтень",
    "uk": "Мішель де Монтень"
   },
   "genre": "philosophy",
   "id": "ark:montaigne-essays",
   "title": {
    "en": "Essays",
-   "ru": "Essays",
+   "ru": "Опыты",
    "uk": "Проби"
   },
   "year": 1580
@@ -452,14 +452,14 @@
  {
   "creator": {
    "en": "John Milton",
-   "ru": "John Milton",
+   "ru": "Джон Мильтон",
    "uk": "Джон Мілтон"
   },
   "genre": "poetry",
   "id": "ark:paradise-lost",
   "title": {
    "en": "Paradise Lost",
-   "ru": "Paradise Lost",
+   "ru": "Потерянный рай",
    "uk": "Утрачений рай"
   },
   "year": 1667
@@ -467,14 +467,14 @@
  {
   "creator": {
    "en": "Matsuo Bashō",
-   "ru": "Matsuo Bashō",
+   "ru": "Мацуо Басё",
    "uk": "Мацуо Басьо"
   },
   "genre": "memoir",
   "id": "ark:narrow-road",
   "title": {
    "en": "The Narrow Road to the Deep North",
-   "ru": "The Narrow Road to the Deep North",
+   "ru": "По тропинкам Севера",
    "uk": "Стежками Півночі"
   },
   "year": 1702
@@ -512,14 +512,14 @@
  {
   "creator": {
    "en": "Voltaire",
-   "ru": "Voltaire",
+   "ru": "Вольтер",
    "uk": "Вольтер"
   },
   "genre": "satire",
   "id": "ark:candide",
   "title": {
    "en": "Candide",
-   "ru": "Candide",
+   "ru": "Кандид",
    "uk": "Кандід"
   },
   "year": 1759
@@ -527,14 +527,14 @@
  {
   "creator": {
    "en": "Cao Xueqin",
-   "ru": "Cao Xueqin",
+   "ru": "Цао Сюэцинь",
    "uk": "Цао Сюецінь"
   },
   "genre": "literary",
   "id": "ark:red-chamber",
   "title": {
    "en": "Dream of the Red Chamber",
-   "ru": "Dream of the Red Chamber",
+   "ru": "Сон в красном тереме",
    "uk": "Сон у червоному теремі"
   },
   "year": 1791
@@ -542,14 +542,14 @@
  {
   "creator": {
    "en": "Ivan Kotliarevsky",
-   "ru": "Ivan Kotliarevsky",
+   "ru": "Иван Котляревский",
    "uk": "Іван Котляревський"
   },
   "genre": "poetry",
   "id": "ark:eneida",
   "title": {
    "en": "Eneida",
-   "ru": "Eneida",
+   "ru": "Энеида",
    "uk": "Енеїда"
   },
   "year": 1798
@@ -602,14 +602,14 @@
  {
   "creator": {
    "en": "Mary Shelley",
-   "ru": "Mary Shelley",
+   "ru": "Мэри Шелли",
    "uk": "Мері Шеллі"
   },
   "genre": "sci-fi",
   "id": "ark:frankenstein",
   "title": {
    "en": "Frankenstein",
-   "ru": "Frankenstein",
+   "ru": "Франкенштейн",
    "uk": "Франкенштейн"
   },
   "year": 1818
@@ -662,14 +662,14 @@
  {
   "creator": {
    "en": "Elias Lönnrot",
-   "ru": "Elias Lönnrot",
+   "ru": "Элиас Лённрот",
    "uk": "Еліас Леннрот"
   },
   "genre": "epic",
   "id": "ark:kalevala",
   "title": {
    "en": "Kalevala",
-   "ru": "Kalevala",
+   "ru": "Калевала",
    "uk": "Калевала"
   },
   "year": 1835
@@ -707,14 +707,14 @@
  {
   "creator": {
    "en": "Alexandre Dumas",
-   "ru": "Alexandre Dumas",
+   "ru": "Александр Дюма",
    "uk": "Александр Дюма"
   },
   "genre": "adventure",
   "id": "ark:three-musketeers",
   "title": {
    "en": "The Three Musketeers",
-   "ru": "The Three Musketeers",
+   "ru": "Три мушкетёра",
    "uk": "Три мушкетери"
   },
   "year": 1844
@@ -722,14 +722,14 @@
  {
   "creator": {
    "en": "Charlotte Brontë",
-   "ru": "Charlotte Brontë",
+   "ru": "Шарлотта Бронте",
    "uk": "Шарлотта Бронте"
   },
   "genre": "romance",
   "id": "ark:jane-eyre",
   "title": {
    "en": "Jane Eyre",
-   "ru": "Jane Eyre",
+   "ru": "Джейн Эйр",
    "uk": "Джейн Ейр"
   },
   "year": 1847
@@ -737,14 +737,14 @@
  {
   "creator": {
    "en": "Herman Melville",
-   "ru": "Herman Melville",
+   "ru": "Герман Мелвилл",
    "uk": "Герман Мелвілл"
   },
   "genre": "literary",
   "id": "ark:moby-dick",
   "title": {
    "en": "Moby-Dick",
-   "ru": "Moby-Dick",
+   "ru": "Моби Дик",
    "uk": "Мобі Дік"
   },
   "year": 1851
@@ -752,14 +752,14 @@
  {
   "creator": {
    "en": "Gustave Flaubert",
-   "ru": "Gustave Flaubert",
+   "ru": "Гюстав Флобер",
    "uk": "Гюстав Флобер"
   },
   "genre": "literary",
   "id": "ark:madame-bovary",
   "title": {
    "en": "Madame Bovary",
-   "ru": "Madame Bovary",
+   "ru": "Госпожа Бовари",
    "uk": "Пані Боварі"
   },
   "year": 1857
@@ -767,14 +767,14 @@
  {
   "creator": {
    "en": "Charles Darwin",
-   "ru": "Charles Darwin",
+   "ru": "Чарльз Дарвин",
    "uk": "Чарлз Дарвін"
   },
   "genre": "nonfiction",
   "id": "ark:origin-of-species",
   "title": {
    "en": "On the Origin of Species",
-   "ru": "On the Origin of Species",
+   "ru": "Происхождение видов",
    "uk": "Походження видів"
   },
   "year": 1859
@@ -857,14 +857,14 @@
  {
   "creator": {
    "en": "Robert Louis Stevenson",
-   "ru": "Robert Louis Stevenson",
+   "ru": "Роберт Льюис Стивенсон",
    "uk": "Роберт Луїс Стівенсон"
   },
   "genre": "children",
   "id": "ark:treasure-island",
   "title": {
    "en": "Treasure Island",
-   "ru": "Treasure Island",
+   "ru": "Остров сокровищ",
    "uk": "Острів скарбів"
   },
   "year": 1883
@@ -872,14 +872,14 @@
  {
   "creator": {
    "en": "Carlo Collodi",
-   "ru": "Carlo Collodi",
+   "ru": "Карло Коллоди",
    "uk": "Карло Коллоді"
   },
   "genre": "children",
   "id": "ark:pinocchio",
   "title": {
    "en": "The Adventures of Pinocchio",
-   "ru": "The Adventures of Pinocchio",
+   "ru": "Приключения Пиноккио",
    "uk": "Пригоди Піноккіо"
   },
   "year": 1883
@@ -887,14 +887,14 @@
  {
   "creator": {
    "en": "Ivan Franko",
-   "ru": "Ivan Franko",
+   "ru": "Иван Франко",
    "uk": "Іван Франко"
   },
   "genre": "historical",
   "id": "ark:zakhar-berkut",
   "title": {
    "en": "Zakhar Berkut",
-   "ru": "Zakhar Berkut",
+   "ru": "Захар Беркут",
    "uk": "Захар Беркут"
   },
   "year": 1883
@@ -917,14 +917,14 @@
  {
   "creator": {
    "en": "Rudyard Kipling",
-   "ru": "Rudyard Kipling",
+   "ru": "Редьярд Киплинг",
    "uk": "Редьярд Кіплінг"
   },
   "genre": "children",
   "id": "ark:jungle-book",
   "title": {
    "en": "The Jungle Book",
-   "ru": "The Jungle Book",
+   "ru": "Книга джунглей",
    "uk": "Книга джунглів"
   },
   "year": 1894
@@ -947,14 +947,14 @@
  {
   "creator": {
    "en": "Rabindranath Tagore",
-   "ru": "Rabindranath Tagore",
+   "ru": "Рабиндранат Тагор",
    "uk": "Рабіндранат Тагор"
   },
   "genre": "poetry",
   "id": "ark:gitanjali",
   "title": {
    "en": "Gitanjali",
-   "ru": "Gitanjali",
+   "ru": "Гитанджали",
    "uk": "Ґітанджалі"
   },
   "year": 1910
@@ -977,14 +977,14 @@
  {
   "creator": {
    "en": "Marcel Proust",
-   "ru": "Marcel Proust",
+   "ru": "Марсель Пруст",
    "uk": "Марсель Пруст"
   },
   "genre": "literary",
   "id": "ark:in-search-of-lost-time",
   "title": {
    "en": "In Search of Lost Time",
-   "ru": "In Search of Lost Time",
+   "ru": "В поисках утраченного времени",
    "uk": "У пошуках втраченого часу"
   },
   "year": 1913
@@ -992,14 +992,14 @@
  {
   "creator": {
    "en": "Franz Kafka",
-   "ru": "Franz Kafka",
+   "ru": "Франц Кафка",
    "uk": "Франц Кафка"
   },
   "genre": "fantasy",
   "id": "ark:metamorphosis",
   "title": {
    "en": "The Metamorphosis",
-   "ru": "The Metamorphosis",
+   "ru": "Превращение",
    "uk": "Перевтілення"
   },
   "year": 1915
@@ -1007,14 +1007,14 @@
  {
   "creator": {
    "en": "Lu Xun",
-   "ru": "Lu Xun",
+   "ru": "Лу Синь",
    "uk": "Лу Сінь"
   },
   "genre": "satire",
   "id": "ark:ah-q",
   "title": {
    "en": "The True Story of Ah Q",
-   "ru": "The True Story of Ah Q",
+   "ru": "Подлинная история А-Кью",
    "uk": "Справжня історія А-К'ю"
   },
   "year": 1921
@@ -1022,14 +1022,14 @@
  {
   "creator": {
    "en": "James Joyce",
-   "ru": "James Joyce",
+   "ru": "Джеймс Джойс",
    "uk": "Джеймс Джойс"
   },
   "genre": "literary",
   "id": "ark:ulysses",
   "title": {
    "en": "Ulysses",
-   "ru": "Ulysses",
+   "ru": "Улисс",
    "uk": "Улісс"
   },
   "year": 1922
@@ -1037,14 +1037,14 @@
  {
   "creator": {
    "en": "F. Scott Fitzgerald",
-   "ru": "F. Scott Fitzgerald",
+   "ru": "Фрэнсис Скотт Фицджеральд",
    "uk": "Френсіс Скотт Фіцджеральд"
   },
   "genre": "literary",
   "id": "ark:great-gatsby",
   "title": {
    "en": "The Great Gatsby",
-   "ru": "The Great Gatsby",
+   "ru": "Великий Гэтсби",
    "uk": "Великий Ґетсбі"
   },
   "year": 1925
@@ -1052,14 +1052,14 @@
  {
   "creator": {
    "en": "Virginia Woolf",
-   "ru": "Virginia Woolf",
+   "ru": "Вирджиния Вулф",
    "uk": "Вірджинія Вулф"
   },
   "genre": "literary",
   "id": "ark:mrs-dalloway",
   "title": {
    "en": "Mrs Dalloway",
-   "ru": "Mrs Dalloway",
+   "ru": "Миссис Дэллоуэй",
    "uk": "Місіс Делловей"
   },
   "year": 1925
@@ -1097,14 +1097,14 @@
  {
   "creator": {
    "en": "Albert Camus",
-   "ru": "Albert Camus",
+   "ru": "Альбер Камю",
    "uk": "Альбер Камю"
   },
   "genre": "literary",
   "id": "ark:the-stranger",
   "title": {
    "en": "The Stranger",
-   "ru": "The Stranger",
+   "ru": "Посторонний",
    "uk": "Сторонній"
   },
   "year": 1942
@@ -1127,14 +1127,14 @@
  {
   "creator": {
    "en": "Jorge Luis Borges",
-   "ru": "Jorge Luis Borges",
+   "ru": "Хорхе Луис Борхес",
    "uk": "Хорхе Луїс Борхес"
   },
   "genre": "fantasy",
   "id": "ark:ficciones",
   "title": {
    "en": "Ficciones",
-   "ru": "Ficciones",
+   "ru": "Вымыслы",
    "uk": "Фікції"
   },
   "year": 1944
@@ -1142,14 +1142,14 @@
  {
   "creator": {
    "en": "Astrid Lindgren",
-   "ru": "Astrid Lindgren",
+   "ru": "Астрид Линдгрен",
    "uk": "Астрід Ліндгрен"
   },
   "genre": "children",
   "id": "ark:pippi",
   "title": {
    "en": "Pippi Longstocking",
-   "ru": "Pippi Longstocking",
+   "ru": "Пеппи Длинныйчулок",
    "uk": "Пеппі Довгапанчоха"
   },
   "year": 1945
@@ -1157,14 +1157,14 @@
  {
   "creator": {
    "en": "Anne Frank",
-   "ru": "Anne Frank",
+   "ru": "Анна Франк",
    "uk": "Анна Франк"
   },
   "genre": "memoir",
   "id": "ark:anne-frank",
   "title": {
    "en": "The Diary of a Young Girl",
-   "ru": "The Diary of a Young Girl",
+   "ru": "Дневник Анны Франк",
    "uk": "Щоденник Анни Франк"
   },
   "year": 1947
@@ -1187,14 +1187,14 @@
  {
   "creator": {
    "en": "Ernest Hemingway",
-   "ru": "Ernest Hemingway",
+   "ru": "Эрнест Хемингуэй",
    "uk": "Ернест Гемінгвей"
   },
   "genre": "literary",
   "id": "ark:old-man-sea",
   "title": {
    "en": "The Old Man and the Sea",
-   "ru": "The Old Man and the Sea",
+   "ru": "Старик и море",
    "uk": "Старий і море"
   },
   "year": 1952
@@ -1217,14 +1217,14 @@
  {
   "creator": {
    "en": "Juan Rulfo",
-   "ru": "Juan Rulfo",
+   "ru": "Хуан Рульфо",
    "uk": "Хуан Рульфо"
   },
   "genre": "fantasy",
   "id": "ark:pedro-paramo",
   "title": {
    "en": "Pedro Páramo",
-   "ru": "Pedro Páramo",
+   "ru": "Педро Парамо",
    "uk": "Педро Парамо"
   },
   "year": 1955
@@ -1232,14 +1232,14 @@
  {
   "creator": {
    "en": "Naguib Mahfouz",
-   "ru": "Naguib Mahfouz",
+   "ru": "Нагиб Махфуз",
    "uk": "Нагіб Махфуз"
   },
   "genre": "historical",
   "id": "ark:palace-walk",
   "title": {
    "en": "Palace Walk",
-   "ru": "Palace Walk",
+   "ru": "Между двух дворцов",
    "uk": "Між двох палаців"
   },
   "year": 1956
@@ -1277,14 +1277,14 @@
  {
   "creator": {
    "en": "Stanisław Lem",
-   "ru": "Stanisław Lem",
+   "ru": "Станислав Лем",
    "uk": "Станіслав Лем"
   },
   "genre": "sci-fi",
   "id": "ark:solaris",
   "title": {
    "en": "Solaris",
-   "ru": "Solaris",
+   "ru": "Солярис",
    "uk": "Соляріс"
   },
   "year": 1961
@@ -1292,14 +1292,14 @@
  {
   "creator": {
    "en": "Frank Herbert",
-   "ru": "Frank Herbert",
+   "ru": "Фрэнк Герберт",
    "uk": "Френк Герберт"
   },
   "genre": "sci-fi",
   "id": "ark:dune",
   "title": {
    "en": "Dune",
-   "ru": "Dune",
+   "ru": "Дюна",
    "uk": "Дюна"
   },
   "year": 1965
@@ -1307,14 +1307,14 @@
  {
   "creator": {
    "en": "Tayeb Salih",
-   "ru": "Tayeb Salih",
+   "ru": "Тайиб Салих",
    "uk": "Таєб Саліх"
   },
   "genre": "literary",
   "id": "ark:season-of-migration",
   "title": {
    "en": "Season of Migration to the North",
-   "ru": "Season of Migration to the North",
+   "ru": "Сезон паломничества на Север",
    "uk": "Сезон паломництва на Північ"
   },
   "year": 1966
@@ -1337,14 +1337,14 @@
  {
   "creator": {
    "en": "Lina Kostenko",
-   "ru": "Lina Kostenko",
+   "ru": "Лина Костенко",
    "uk": "Ліна Костенко"
   },
   "genre": "poetry",
   "id": "ark:marusia-churai",
   "title": {
    "en": "Marusia Churai",
-   "ru": "Marusia Churai",
+   "ru": "Маруся Чурай",
    "uk": "Маруся Чурай"
   },
   "year": 1979
@@ -1367,14 +1367,14 @@
  {
   "creator": {
    "en": "Salman Rushdie",
-   "ru": "Salman Rushdie",
+   "ru": "Салман Рушди",
    "uk": "Салман Рушді"
   },
   "genre": "fantasy",
   "id": "ark:midnights-children",
   "title": {
    "en": "Midnight's Children",
-   "ru": "Midnight's Children",
+   "ru": "Дети полуночи",
    "uk": "Опівнічні діти"
   },
   "year": 1981
@@ -1427,14 +1427,14 @@
  {
   "creator": {
    "en": "Arundhati Roy",
-   "ru": "Arundhati Roy",
+   "ru": "Арундати Рой",
    "uk": "Арундаті Рой"
   },
   "genre": "literary",
   "id": "ark:god-of-small-things",
   "title": {
    "en": "The God of Small Things",
-   "ru": "The God of Small Things",
+   "ru": "Бог мелочей",
    "uk": "Бог дрібниць"
   },
   "year": 1997
@@ -1472,14 +1472,14 @@
  {
   "creator": {
    "en": "Chimamanda Ngozi Adichie",
-   "ru": "Chimamanda Ngozi Adichie",
+   "ru": "Чимаманда Нгози Адичи",
    "uk": "Чімаманда Нґозі Адічі"
   },
   "genre": "historical",
   "id": "ark:half-yellow-sun",
   "title": {
    "en": "Half of a Yellow Sun",
-   "ru": "Half of a Yellow Sun",
+   "ru": "Половина жёлтого солнца",
    "uk": "Половина жовтого сонця"
   },
   "year": 2006

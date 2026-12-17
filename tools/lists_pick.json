@@ -26,11 +26,13 @@
    "id": "ark:chervona-kalyna",
    "title": {
     "en": "Oi u luzi chervona kalyna",
-    "uk": "Ой у лузі червона калина"
+    "uk": "Ой у лузі червона калина",
+    "ru": "Ой у лузі червона калина"
    },
    "creator": {
     "en": "Stepan Charnetskyi, Ukrainian Sich Riflemen",
-    "uk": "Степан Чарнецький, Українські січові стрільці"
+    "uk": "Степан Чарнецький, Українські січові стрільці",
+    "ru": "Степан Чарнецкий, Украинские сечевые стрельцы"
    },
    "year": 1914,
    "genre": "singer-songwriter",
@@ -49,7 +51,8 @@
    },
    "creator": {
     "en": "Naftule Brandwein",
-    "uk": "Нафтуле Брандвайн"
+    "uk": "Нафтуле Брандвайн",
+    "ru": "Нафтуле Брандвайн"
    },
    "year": 1922,
    "genre": "traditional"
@@ -62,7 +65,8 @@
    },
    "creator": {
     "en": "Ma Rainey",
-    "uk": "Ма Рейні"
+    "uk": "Ма Рейні",
+    "ru": "Ма Рейни"
    },
    "year": 1923,
    "genre": "blues"
@@ -75,7 +79,8 @@
    },
    "creator": {
     "en": "Louis Armstrong",
-    "uk": "Луї Армстронг"
+    "uk": "Луї Армстронг",
+    "ru": "Луи Армстронг"
    },
    "year": 1925,
    "genre": "jazz"
@@ -88,7 +93,8 @@
    },
    "creator": {
     "en": "Bessie Smith",
-    "uk": "Бессі Сміт"
+    "uk": "Бессі Сміт",
+    "ru": "Бесси Смит"
    },
    "year": 1925,
    "genre": "blues"
@@ -101,7 +107,8 @@
    },
    "creator": {
     "en": "Jelly Roll Morton",
-    "uk": "Джеллі Ролл Мортон"
+    "uk": "Джеллі Ролл Мортон",
+    "ru": "Джелли Ролл Мортон"
    },
    "year": 1926,
    "genre": "jazz"
@@ -114,7 +121,8 @@
    },
    "creator": {
     "en": "Blind Lemon Jefferson",
-    "uk": "Сліпий Лемон Джефферсон"
+    "uk": "Сліпий Лемон Джефферсон",
+    "ru": "Блайнд Лемон Джефферсон"
    },
    "year": 1926,
    "genre": "blues"
@@ -127,7 +135,8 @@
    },
    "creator": {
     "en": "Blind Willie Johnson",
-    "uk": "Сліпий Віллі Джонсон"
+    "uk": "Сліпий Віллі Джонсон",
+    "ru": "Слепой Вилли Джонсон"
    },
    "year": 1927,
    "genre": "blues"
@@ -140,7 +149,8 @@
    },
    "creator": {
     "en": "Pixinguinha",
-    "uk": "Пішинґінья"
+    "uk": "Пішинґінья",
+    "ru": "Пишингинья"
    },
    "year": 1928,
    "genre": "latin"
@@ -153,7 +163,8 @@
    },
    "creator": {
     "en": "Mississippi John Hurt",
-    "uk": "Міссісіпі Джон Герт"
+    "uk": "Міссісіпі Джон Герт",
+    "ru": "Миссисипи Джон Хёрт"
    },
    "year": 1928,
    "genre": "blues"
@@ -166,7 +177,8 @@
    },
    "creator": {
     "en": "Charley Patton",
-    "uk": "Чарлі Паттон"
+    "uk": "Чарлі Паттон",
+    "ru": "Чарли Паттон"
    },
    "year": 1929,
    "genre": "blues"
@@ -192,7 +204,8 @@
    },
    "creator": {
     "en": "Markos Vamvakaris",
-    "uk": "Маркос Вамвакаріс"
+    "uk": "Маркос Вамвакаріс",
+    "ru": "Маркос Вамвакарис"
    },
    "year": 1932,
    "genre": "traditional"
@@ -205,7 +218,8 @@
    },
    "creator": {
     "en": "Navajo singers (rec. Laura Boulton)",
-    "uk": "Співаки навахо (запис Лори Боултон)"
+    "uk": "Співаки навахо (запис Лори Боултон)",
+    "ru": "Певцы навахо (запись Лоры Боултон)"
    },
    "year": 1933,
    "genre": "traditional"
@@ -218,7 +232,8 @@
    },
    "creator": {
     "en": "Memphis Minnie",
-    "uk": "Мемфіс Мінні"
+    "uk": "Мемфіс Мінні",
+    "ru": "Мемфис Минни"
    },
    "year": 1933,
    "genre": "blues",
@@ -237,7 +252,8 @@
    },
    "creator": {
     "en": "Carlos Gardel",
-    "uk": "Карлос Гардель"
+    "uk": "Карлос Гардель",
+    "ru": "Карлос Гардель"
    },
    "year": 1935,
    "genre": "latin"
@@ -250,7 +266,8 @@
    },
    "creator": {
     "en": "Robert Johnson",
-    "uk": "Роберт Джонсон"
+    "uk": "Роберт Джонсон",
+    "ru": "Роберт Джонсон"
    },
    "year": 1936,
    "genre": "blues"
@@ -263,7 +280,8 @@
    },
    "creator": {
     "en": "Benny Goodman",
-    "uk": "Бенні Гудмен"
+    "uk": "Бенні Гудмен",
+    "ru": "Бенни Гудмен"
    },
    "year": 1938,
    "genre": "jazz"
@@ -276,7 +294,8 @@
    },
    "creator": {
     "en": "Louis Jordan and His Tympany Five",
-    "uk": "Луї Джордан і His Tympany Five"
+    "uk": "Луї Джордан і His Tympany Five",
+    "ru": "Луис Джордан и His Tympany Five"
    },
    "year": 1938,
    "genre": "soul-funk-rnb"
@@ -289,7 +308,8 @@
    },
    "creator": {
     "en": "Frank Churchill & Larry Morey",
-    "uk": "Френк Черчилль і Ларрі Морі"
+    "uk": "Френк Черчилль і Ларрі Морі",
+    "ru": "Фрэнк Черчилль и Ларри Мори"
    },
    "year": 1938,
    "genre": "stage-screen"
@@ -302,7 +322,8 @@
    },
    "creator": {
     "en": "Duke Ellington",
-    "uk": "Дюк Еллінгтон"
+    "uk": "Дюк Еллінгтон",
+    "ru": "Дюк Эллингтон"
    },
    "year": 1940,
    "genre": "jazz"
@@ -315,7 +336,8 @@
    },
    "creator": {
     "en": "Carmen Miranda with Bando da Lua",
-    "uk": "Кармен Міранда і Bando da Lua"
+    "uk": "Кармен Міранда і Bando da Lua",
+    "ru": "Кармен Миранда и Bando da Lua"
    },
    "year": 1940,
    "genre": "latin"
@@ -328,7 +350,8 @@
    },
    "creator": {
     "en": "Lead Belly and the Golden Gate Quartet",
-    "uk": "Лід Беллі і Golden Gate Quartet"
+    "uk": "Лід Беллі і Golden Gate Quartet",
+    "ru": "Лид Белли и Golden Gate Quartet"
    },
    "year": 1940,
    "genre": "blues"
@@ -341,7 +364,8 @@
    },
    "creator": {
     "en": "Rodgers & Hammerstein",
-    "uk": "Роджерс і Гаммерстайн"
+    "uk": "Роджерс і Гаммерстайн",
+    "ru": "Роджерс и Хаммерстайн"
    },
    "year": 1943,
    "genre": "stage-screen"
@@ -354,7 +378,8 @@
    },
    "creator": {
     "en": "Mary Lou Williams",
-    "uk": "Мері Лу Вільямс"
+    "uk": "Мері Лу Вільямс",
+    "ru": "Мэри Лу Уильямс"
    },
    "year": 1945,
    "genre": "jazz"
@@ -367,7 +392,8 @@
    },
    "creator": {
     "en": "Charlie Parker",
-    "uk": "Чарлі Паркер"
+    "uk": "Чарлі Паркер",
+    "ru": "Чарли Паркер"
    },
    "year": 1945,
    "genre": "jazz"
@@ -380,7 +406,8 @@
    },
    "creator": {
     "en": "Bing Crosby",
-    "uk": "Бінг Кросбі"
+    "uk": "Бінг Кросбі",
+    "ru": "Бинг Кросби"
    },
    "year": 1945,
    "genre": "pop"
@@ -393,7 +420,8 @@
    },
    "creator": {
     "en": "Mahalia Jackson",
-    "uk": "Магалія Джексон"
+    "uk": "Магалія Джексон",
+    "ru": "Махалия Джексон"
    },
    "year": 1946,
    "genre": "soul-funk-rnb"
@@ -421,7 +449,8 @@
    },
    "creator": {
     "en": "Various artists (comp. Quantic)",
-    "uk": "Різні виконавці (упор. Quantic)"
+    "uk": "Різні виконавці (упор. Quantic)",
+    "ru": "Разные исполнители (сост. Quantic)"
    },
    "year": 1948,
    "genre": "latin"
@@ -434,7 +463,8 @@
    },
    "creator": {
     "en": "Django Reinhardt, Stéphane Grappelli",
-    "uk": "Джанго Рейнарт, Стефан Граппеллі"
+    "uk": "Джанго Рейнарт, Стефан Граппеллі",
+    "ru": "Джанго Рейнхардт, Стефан Граппелли"
    },
    "year": 1949,
    "genre": "jazz",
@@ -453,7 +483,8 @@
    },
    "creator": {
     "en": "Blind Willie McTell",
-    "uk": "Сліпий Віллі Мактелл"
+    "uk": "Сліпий Віллі Мактелл",
+    "ru": "Слепой Вилли Мактелл"
    },
    "year": 1949,
    "genre": "blues"
@@ -466,7 +497,8 @@
    },
    "creator": {
     "en": "Woody Guthrie",
-    "uk": "Вуді Гатрі"
+    "uk": "Вуді Гатрі",
+    "ru": "Вуди Гатри"
    },
    "year": 1951,
    "genre": "singer-songwriter"
@@ -479,7 +511,8 @@
    },
    "creator": {
     "en": "Elmore James",
-    "uk": "Елмор Джеймс"
+    "uk": "Елмор Джеймс",
+    "ru": "Элмор Джеймс"
    },
    "year": 1951,
    "genre": "blues"
@@ -488,11 +521,13 @@
    "id": "Q4771901",
    "title": {
     "en": "Anthology of American Folk Music",
-    "uk": "Антологія американської народної музики"
+    "uk": "Антологія американської народної музики",
+    "ru": "Антология американской народной музыки"
    },
    "creator": {
     "en": "Various artists (comp. Harry Smith)",
-    "uk": "Різні виконавці (упор. Гаррі Сміт)"
+    "uk": "Різні виконавці (упор. Гаррі Сміт)",
+    "ru": "Разные исполнители (сост. Гарри Смит)"
    },
    "year": 1952,
    "genre": "traditional"
@@ -505,7 +540,8 @@
    },
    "creator": {
     "en": "Aboriginal musicians of Arnhem Land (rec. A. P. Elkin)",
-    "uk": "Музиканти-аборигени Арнемленду (запис А. П. Елкіна)"
+    "uk": "Музиканти-аборигени Арнемленду (запис А. П. Елкіна)",
+    "ru": "Музыканты-аборигены Арнемленда (запись А. П. Элкина)"
    },
    "year": 1953,
    "genre": "traditional"
@@ -518,7 +554,8 @@
    },
    "creator": {
     "en": "Chet Baker",
-    "uk": "Чет Бейкер"
+    "uk": "Чет Бейкер",
+    "ru": "Чет Бейкер"
    },
    "year": 1954,
    "genre": "jazz"
@@ -531,7 +568,8 @@
    },
    "creator": {
     "en": "Dizzy Gillespie",
-    "uk": "Діззі Гіллеспі"
+    "uk": "Діззі Гіллеспі",
+    "ru": "Диззи Гиллеспи"
    },
    "year": 1954,
    "genre": "jazz"
@@ -544,7 +582,8 @@
    },
    "creator": {
     "en": "Sarah Vaughan",
-    "uk": "Сара Вон"
+    "uk": "Сара Вон",
+    "ru": "Сара Вон"
    },
    "year": 1955,
    "genre": "jazz"
@@ -557,7 +596,8 @@
    },
    "creator": {
     "en": "Ali Akbar Khan",
-    "uk": "Алі Акбар Хан"
+    "uk": "Алі Акбар Хан",
+    "ru": "Али Акбар Хан"
    },
    "year": 1955,
    "genre": "traditional"
@@ -570,7 +610,8 @@
    },
    "creator": {
     "en": "Frank Sinatra",
-    "uk": "Френк Сінатра"
+    "uk": "Френк Сінатра",
+    "ru": "Фрэнк Синатра"
    },
    "year": 1955,
    "genre": "pop"
@@ -583,7 +624,8 @@
    },
    "creator": {
     "en": "Luiz Gonzaga",
-    "uk": "Луїс Гонзага"
+    "uk": "Луїс Гонзага",
+    "ru": "Луис Гонзага"
    },
    "year": 1955,
    "genre": "latin"
@@ -596,7 +638,8 @@
    },
    "creator": {
     "en": "Otto Luening & Vladimir Ussachevsky",
-    "uk": "Отто Люнінг і Володимир Усачевський"
+    "uk": "Отто Люнінг і Володимир Усачевський",
+    "ru": "Отто Люнинг и Владимир Усачевский"
    },
    "year": 1955,
    "genre": "electronic"
@@ -609,7 +652,8 @@
    },
    "creator": {
     "en": "Elvis Presley",
-    "uk": "Елвіс Преслі"
+    "uk": "Елвіс Преслі",
+    "ru": "Элвис Пресли"
    },
    "year": 1956,
    "genre": "rock"
@@ -622,7 +666,8 @@
    },
    "creator": {
     "en": "Harry Belafonte",
-    "uk": "Гаррі Белафонте"
+    "uk": "Гаррі Белафонте",
+    "ru": "Гарри Белафонте"
    },
    "year": 1956,
    "genre": "reggae-caribbean"
@@ -635,7 +680,8 @@
    },
    "creator": {
     "en": "Ella Fitzgerald",
-    "uk": "Елла Фіцджеральд"
+    "uk": "Елла Фіцджеральд",
+    "ru": "Элла Фицджеральд"
    },
    "year": 1956,
    "genre": "jazz"
@@ -648,7 +694,8 @@
    },
    "creator": {
     "en": "Sonny Rollins",
-    "uk": "Сонні Роллінз"
+    "uk": "Сонні Роллінз",
+    "ru": "Сонни Роллинз"
    },
    "year": 1956,
    "genre": "jazz"
@@ -661,7 +708,8 @@
    },
    "creator": {
     "en": "Billie Holiday",
-    "uk": "Біллі Голідей"
+    "uk": "Біллі Голідей",
+    "ru": "Билли Холидей"
    },
    "year": 1956,
    "genre": "jazz"
@@ -674,7 +722,8 @@
    },
    "creator": {
     "en": "Ravi Shankar",
-    "uk": "Раві Шанкар"
+    "uk": "Раві Шанкар",
+    "ru": "Рави Шанкар"
    },
    "year": 1956,
    "genre": "traditional"
@@ -687,7 +736,8 @@
    },
    "creator": {
     "en": "Pérez Prado and His Orchestra",
-    "uk": "Перес Прадо і його оркестр"
+    "uk": "Перес Прадо і його оркестр",
+    "ru": "Перес Прадо и его оркестр"
    },
    "year": 1956,
    "genre": "latin"
@@ -700,7 +750,8 @@
    },
    "creator": {
     "en": "Ewan MacColl",
-    "uk": "Юен Макколл"
+    "uk": "Юен Макколл",
+    "ru": "Юэн Макколл"
    },
    "year": 1956,
    "genre": "singer-songwriter"
@@ -713,7 +764,8 @@
    },
    "creator": {
     "en": "Odetta",
-    "uk": "Одетта"
+    "uk": "Одетта",
+    "ru": "Одетта"
    },
    "year": 1956,
    "genre": "singer-songwriter"
@@ -726,7 +778,8 @@
    },
    "creator": {
     "en": "Elmer Bernstein",
-    "uk": "Елмер Бернстайн"
+    "uk": "Елмер Бернстайн",
+    "ru": "Элмер Бернстайн"
    },
    "year": 1956,
    "genre": "stage-screen"
@@ -739,7 +792,8 @@
    },
    "creator": {
     "en": "Lerner & Loewe",
-    "uk": "Лернер і Лоу"
+    "uk": "Лернер і Лоу",
+    "ru": "Лернер и Лоу"
    },
    "year": 1956,
    "genre": "stage-screen"
@@ -752,7 +806,8 @@
    },
    "creator": {
     "en": "Little Richard",
-    "uk": "Літл Річард"
+    "uk": "Літл Річард",
+    "ru": "Литл Ричард"
    },
    "year": 1957,
    "genre": "rock"
@@ -778,7 +833,8 @@
    },
    "creator": {
     "en": "Thelonious Monk",
-    "uk": "Телоніус Монк"
+    "uk": "Телоніус Монк",
+    "ru": "Телониус Монк"
    },
    "year": 1957,
    "genre": "jazz"
@@ -791,7 +847,8 @@
    },
    "creator": {
     "en": "Leda y María",
-    "uk": "Леда і Марія"
+    "uk": "Леда і Марія",
+    "ru": "Леда и Мария"
    },
    "year": 1957,
    "genre": "traditional"
@@ -804,7 +861,8 @@
    },
    "creator": {
     "en": "Nat King Cole",
-    "uk": "Нет Кінг Коул"
+    "uk": "Нет Кінг Коул",
+    "ru": "Нат Кинг Коул"
    },
    "year": 1957,
    "genre": "pop"
@@ -817,7 +875,8 @@
    },
    "creator": {
     "en": "Arsenio Rodríguez",
-    "uk": "Арсеніо Родрігес"
+    "uk": "Арсеніо Родрігес",
+    "ru": "Арсенио Родригес"
    },
    "year": 1957,
    "genre": "latin"
@@ -830,7 +889,8 @@
    },
    "creator": {
     "en": "Little Walter",
-    "uk": "Літтл Волтер"
+    "uk": "Літтл Волтер",
+    "ru": "Литл Уолтер"
    },
    "year": 1957,
    "genre": "blues"
@@ -843,7 +903,8 @@
    },
    "creator": {
     "en": "Count Basie",
-    "uk": "Каунт Бейсі"
+    "uk": "Каунт Бейсі",
+    "ru": "Каунт Бейси"
    },
    "year": 1958,
    "genre": "jazz"
@@ -856,7 +917,8 @@
    },
    "creator": {
     "en": "Cannonball Adderley",
-    "uk": "Кеннонболл Еддерлі"
+    "uk": "Кеннонболл Еддерлі",
+    "ru": "Кэннонбол Эддерли"
    },
    "year": 1958,
    "genre": "jazz"
@@ -869,7 +931,8 @@
    },
    "creator": {
     "en": "Mariachi Vargas de Tecalitlán",
-    "uk": "Марьячі Варгас де Текалітлан"
+    "uk": "Марьячі Варгас де Текалітлан",
+    "ru": "Мариачи Варгас де Текалитлан"
    },
    "year": 1958,
    "genre": "traditional"
@@ -882,7 +945,8 @@
    },
    "creator": {
     "en": "Domenico Modugno",
-    "uk": "Доменіко Модуньйо"
+    "uk": "Доменіко Модуньйо",
+    "ru": "Доменико Модуньо"
    },
    "year": 1958,
    "genre": "pop"
@@ -895,7 +959,8 @@
    },
    "creator": {
     "en": "Beny Moré",
-    "uk": "Бені Море"
+    "uk": "Бені Море",
+    "ru": "Бени Море"
    },
    "year": 1958,
    "genre": "latin"
@@ -908,7 +973,8 @@
    },
    "creator": {
     "en": "Tito Puente",
-    "uk": "Тіто Пуенте"
+    "uk": "Тіто Пуенте",
+    "ru": "Тито Пуэнте"
    },
    "year": 1958,
    "genre": "latin"
@@ -921,7 +987,8 @@
    },
    "creator": {
     "en": "Jimmy Reed",
-    "uk": "Джиммі Рід"
+    "uk": "Джиммі Рід",
+    "ru": "Джимми Рид"
    },
    "year": 1958,
    "genre": "blues"
@@ -934,7 +1001,8 @@
    },
    "creator": {
     "en": "Elizabeth Cotten",
-    "uk": "Елізабет Коттен"
+    "uk": "Елізабет Коттен",
+    "ru": "Элизабет Коттен"
    },
    "year": 1958,
    "genre": "blues"
@@ -951,7 +1019,8 @@
    },
    "creator": {
     "en": "Bernard Herrmann",
-    "uk": "Бернард Германн"
+    "uk": "Бернард Германн",
+    "ru": "Бернард Херрманн"
    },
    "year": 1958,
    "genre": "stage-screen"
@@ -964,7 +1033,8 @@
    },
    "creator": {
     "en": "Jacques Brel",
-    "uk": "Жак Брель"
+    "uk": "Жак Брель",
+    "ru": "Жак Брель"
    },
    "year": 1959,
    "genre": "singer-songwriter"
@@ -977,7 +1047,8 @@
    },
    "creator": {
     "en": "Chuck Berry",
-    "uk": "Чак Беррі"
+    "uk": "Чак Беррі",
+    "ru": "Чак Берри"
    },
    "year": 1959,
    "genre": "rock"
@@ -990,7 +1061,8 @@
    },
    "creator": {
     "en": "Art Blakey and the Jazz Messengers",
-    "uk": "Арт Блейкі та The Jazz Messengers"
+    "uk": "Арт Блейкі та The Jazz Messengers",
+    "ru": "Арт Блейки и The Jazz Messengers"
    },
    "year": 1959,
    "genre": "jazz"
@@ -1003,7 +1075,8 @@
    },
    "creator": {
     "en": "Charles Mingus",
-    "uk": "Чарльз Мінгус"
+    "uk": "Чарльз Мінгус",
+    "ru": "Чарльз Мингус"
    },
    "year": 1959,
    "genre": "jazz"
@@ -1016,7 +1089,8 @@
    },
    "creator": {
     "en": "Ornette Coleman",
-    "uk": "Орнетт Коулман"
+    "uk": "Орнетт Коулман",
+    "ru": "Орнетт Коулман"
    },
    "year": 1959,
    "genre": "jazz"
@@ -1029,7 +1103,8 @@
    },
    "creator": {
     "en": "Nina Simone",
-    "uk": "Ніна Сімон"
+    "uk": "Ніна Сімон",
+    "ru": "Нина Симон"
    },
    "year": 1959,
    "genre": "jazz"
@@ -1042,7 +1117,8 @@
    },
    "creator": {
     "en": "Sun Ra and His Arkestra",
-    "uk": "Сан Ра та його Arkestra"
+    "uk": "Сан Ра та його Arkestra",
+    "ru": "Сан Ра и его Arkestra"
    },
    "year": 1959,
    "genre": "jazz"
@@ -1055,7 +1131,8 @@
    },
    "creator": {
     "en": "Dave Brubeck Quartet",
-    "uk": "Квартет Дейва Брубека"
+    "uk": "Квартет Дейва Брубека",
+    "ru": "Квартет Дейва Брубека"
    },
    "year": 1959,
    "genre": "jazz"
@@ -1068,7 +1145,8 @@
    },
    "creator": {
     "en": "Ray Charles",
-    "uk": "Рей Чарлз"
+    "uk": "Рей Чарлз",
+    "ru": "Рэй Чарльз"
    },
    "year": 1959,
    "genre": "soul-funk-rnb"
@@ -1081,7 +1159,8 @@
    },
    "creator": {
     "en": "Champion Jack Dupree",
-    "uk": "Чемпіон Джек Дюпрі"
+    "uk": "Чемпіон Джек Дюпрі",
+    "ru": "Чемпион Джек Дюпри"
    },
    "year": 1959,
    "genre": "blues"
@@ -1094,7 +1173,8 @@
    },
    "creator": {
     "en": "T-Bone Walker",
-    "uk": "Ті-Боун Вокер"
+    "uk": "Ті-Боун Вокер",
+    "ru": "Ти-Боун Уокер"
    },
    "year": 1959,
    "genre": "blues"
@@ -1107,7 +1187,8 @@
    },
    "creator": {
     "en": "Lightnin' Hopkins",
-    "uk": "Лайтнін Гопкінс"
+    "uk": "Лайтнін Гопкінс",
+    "ru": "Лайтнин Хопкинс"
    },
    "year": 1959,
    "genre": "blues"
@@ -1120,7 +1201,8 @@
    },
    "creator": {
     "en": "Howlin' Wolf",
-    "uk": "Гаулін Вулф"
+    "uk": "Гаулін Вулф",
+    "ru": "Хаулин Вулф"
    },
    "year": 1959,
    "genre": "blues"
@@ -1133,7 +1215,8 @@
    },
    "creator": {
     "en": "Max Roach",
-    "uk": "Макс Роуч"
+    "uk": "Макс Роуч",
+    "ru": "Макс Роуч"
    },
    "year": 1960,
    "genre": "jazz"
@@ -1146,7 +1229,8 @@
    },
    "creator": {
     "en": "Babatunde Olatunji",
-    "uk": "Бабатунде Олатунджі"
+    "uk": "Бабатунде Олатунджі",
+    "ru": "Бабатунде Олатунджи"
    },
    "year": 1960,
    "genre": "traditional"
@@ -1159,7 +1243,8 @@
    },
    "creator": {
     "en": "Etta James",
-    "uk": "Етта Джеймс"
+    "uk": "Етта Джеймс",
+    "ru": "Этта Джеймс"
    },
    "year": 1960,
    "genre": "soul-funk-rnb"
@@ -1172,7 +1257,8 @@
    },
    "creator": {
     "en": "Muddy Waters",
-    "uk": "Мадді Вотерс"
+    "uk": "Мадді Вотерс",
+    "ru": "Мадди Уотерс"
    },
    "year": 1960,
    "genre": "blues"
@@ -1185,7 +1271,8 @@
    },
    "creator": {
     "en": "Reverend Gary Davis",
-    "uk": "Преподобний Гері Девіс"
+    "uk": "Преподобний Гері Девіс",
+    "ru": "Преподобный Гэри Дэвис"
    },
    "year": 1960,
    "genre": "blues"
@@ -1198,7 +1285,8 @@
    },
    "creator": {
     "en": "Joan Baez",
-    "uk": "Джоан Баез"
+    "uk": "Джоан Баез",
+    "ru": "Джоан Баэз"
    },
    "year": 1960,
    "genre": "singer-songwriter"
@@ -1211,7 +1299,8 @@
    },
    "creator": {
     "en": "Naushad",
-    "uk": "Наушад"
+    "uk": "Наушад",
+    "ru": "Наушад"
    },
    "year": 1960,
    "genre": "stage-screen"
@@ -1224,7 +1313,8 @@
    },
    "creator": {
     "en": "Bill Evans Trio",
-    "uk": "Тріо Білла Еванса"
+    "uk": "Тріо Білла Еванса",
+    "ru": "Трио Билла Эванса"
    },
    "year": 1961,
    "genre": "jazz"
@@ -1237,7 +1327,8 @@
    },
    "creator": {
     "en": "Mbuti people (rec. Colin Turnbull)",
-    "uk": "Народ мбуті (запис Коліна Тернбулла)"
+    "uk": "Народ мбуті (запис Коліна Тернбулла)",
+    "ru": "Народ мбути (запись Колина Тёрнбулла)"
    },
    "year": 1961,
    "genre": "traditional"
@@ -1250,7 +1341,8 @@
    },
    "creator": {
     "en": "Chavela Vargas",
-    "uk": "Чавела Варгас"
+    "uk": "Чавела Варгас",
+    "ru": "Чавела Варгас"
    },
    "year": 1961,
    "genre": "latin"
@@ -1263,7 +1355,8 @@
    },
    "creator": {
     "en": "Otis Spann",
-    "uk": "Отіс Спенн"
+    "uk": "Отіс Спенн",
+    "ru": "Отис Спэнн"
    },
    "year": 1961,
    "genre": "blues"
@@ -1276,7 +1369,8 @@
    },
    "creator": {
     "en": "Bobby Bland",
-    "uk": "Боббі Бленд"
+    "uk": "Боббі Бленд",
+    "ru": "Бобби Блэнд"
    },
    "year": 1961,
    "genre": "blues"
@@ -1289,7 +1383,8 @@
    },
    "creator": {
     "en": "Freddy King",
-    "uk": "Фредді Кінг"
+    "uk": "Фредді Кінг",
+    "ru": "Фредди Кинг"
    },
    "year": 1961,
    "genre": "blues"
@@ -1302,7 +1397,8 @@
    },
    "creator": {
     "en": "Anne Sylvestre",
-    "uk": "Анн Сільвестр"
+    "uk": "Анн Сільвестр",
+    "ru": "Анн Сильвестр"
    },
    "year": 1961,
    "genre": "singer-songwriter"
@@ -1315,7 +1411,8 @@
    },
    "creator": {
     "en": "Amália Rodrigues",
-    "uk": "Амалія Родріґеш"
+    "uk": "Амалія Родріґеш",
+    "ru": "Амалия Родригеш"
    },
    "year": 1962,
    "genre": "traditional"
@@ -1341,7 +1438,8 @@
    },
    "creator": {
     "en": "Big Bill Broonzy",
-    "uk": "Біг Білл Брунзі"
+    "uk": "Біг Білл Брунзі",
+    "ru": "Биг Билл Брунзи"
    },
    "year": 1962,
    "genre": "blues"
@@ -1354,7 +1452,8 @@
    },
    "creator": {
     "en": "John Lee Hooker",
-    "uk": "Джон Лі Гукер"
+    "uk": "Джон Лі Гукер",
+    "ru": "Джон Ли Хукер"
    },
    "year": 1962,
    "genre": "blues"
@@ -1367,7 +1466,8 @@
    },
    "creator": {
     "en": "Oscar Peterson Trio",
-    "uk": "Тріо Оскара Пітерсона"
+    "uk": "Тріо Оскара Пітерсона",
+    "ru": "Трио Оскара Питерсона"
    },
    "year": 1963,
    "genre": "jazz"
@@ -1393,7 +1493,8 @@
    },
    "creator": {
     "en": "Roberto Murolo",
-    "uk": "Роберто Муроло"
+    "uk": "Роберто Муроло",
+    "ru": "Роберто Муроло"
    },
    "year": 1963,
    "genre": "pop"
@@ -1406,7 +1507,8 @@
    },
    "creator": {
     "en": "Kyu Sakamoto",
-    "uk": "Кю Сакамото"
+    "uk": "Кю Сакамото",
+    "ru": "Кю Сакамото"
    },
    "year": 1963,
    "genre": "pop"
@@ -1419,7 +1521,8 @@
    },
    "creator": {
     "en": "Barbra Streisand",
-    "uk": "Барбра Стрейзанд"
+    "uk": "Барбра Стрейзанд",
+    "ru": "Барбра Стрейзанд"
    },
    "year": 1963,
    "genre": "pop"
@@ -1432,7 +1535,8 @@
    },
    "creator": {
     "en": "James Brown",
-    "uk": "Джеймс Браун"
+    "uk": "Джеймс Браун",
+    "ru": "Джеймс Браун"
    },
    "year": 1963,
    "genre": "soul-funk-rnb"
@@ -1445,7 +1549,8 @@
    },
    "creator": {
     "en": "Sam Cooke",
-    "uk": "Сем Кук"
+    "uk": "Сем Кук",
+    "ru": "Сэм Кук"
    },
    "year": 1963,
    "genre": "soul-funk-rnb"
@@ -1458,7 +1563,8 @@
    },
    "creator": {
     "en": "Aníbal Troilo y su Orquesta Típica",
-    "uk": "Анібал Троіло"
+    "uk": "Анібал Троіло",
+    "ru": "Анибаль Троило"
    },
    "year": 1963,
    "genre": "latin"
@@ -1492,7 +1598,8 @@
    },
    "creator": {
     "en": "Lata Mangeshkar",
-    "uk": "Лата Мангешкар"
+    "uk": "Лата Мангешкар",
+    "ru": "Лата Мангешкар"
    },
    "year": 1964,
    "genre": "stage-screen"
@@ -1501,11 +1608,13 @@
    "id": "ark:zorbas-dance",
    "title": {
     "en": "Zorba's Dance (Syrtaki)",
-    "uk": "Танець Зорби (сиртакі)"
+    "uk": "Танець Зорби (сиртакі)",
+    "ru": "Танец Зорбы (сиртаки)"
    },
    "creator": {
     "en": "Mikis Theodorakis",
-    "uk": "Мікіс Теодоракіс"
+    "uk": "Мікіс Теодоракіс",
+    "ru": "Микис Теодоракис"
    },
    "year": 1964,
    "genre": "stage-screen",
@@ -1524,7 +1633,8 @@
    },
    "creator": {
     "en": "Eric Dolphy",
-    "uk": "Ерік Долфі"
+    "uk": "Ерік Долфі",
+    "ru": "Эрик Долфи"
    },
    "year": 1964,
    "genre": "jazz"
@@ -1533,11 +1643,13 @@
    "id": "ark:enta-omri",
    "title": {
     "en": "Enta Omri (You Are My Life)",
-    "uk": "Ента Омрі (Ти — моє життя)"
+    "uk": "Ента Омрі (Ти — моє життя)",
+    "ru": "Энта Омри (Ты — моя жизнь)"
    },
    "creator": {
     "en": "Umm Kulthum",
-    "uk": "Умм Кульсум"
+    "uk": "Умм Кульсум",
+    "ru": "Умм Кульсум"
    },
    "year": 1964,
    "genre": "traditional",
@@ -1577,7 +1689,8 @@
    },
    "creator": {
     "en": "Eydie Gormé & Trío Los Panchos",
-    "uk": "Ейді Горме і Trío Los Panchos"
+    "uk": "Ейді Горме і Trío Los Panchos",
+    "ru": "Эйди Горме и Trío Los Panchos"
    },
    "year": 1964,
    "genre": "latin"
@@ -1590,7 +1703,8 @@
    },
    "creator": {
     "en": "Barbara",
-    "uk": "Барбара"
+    "uk": "Барбара",
+    "ru": "Барбара"
    },
    "year": 1964,
    "genre": "singer-songwriter"
@@ -1603,7 +1717,8 @@
    },
    "creator": {
     "en": "Jerry Bock & Sheldon Harnick",
-    "uk": "Джеррі Бок і Шелдон Гарнік"
+    "uk": "Джеррі Бок і Шелдон Гарнік",
+    "ru": "Джерри Бок и Шелдон Харник"
    },
    "year": 1964,
    "genre": "stage-screen"
@@ -1616,7 +1731,8 @@
    },
    "creator": {
     "en": "Michel Legrand",
-    "uk": "Мішель Легран"
+    "uk": "Мішель Легран",
+    "ru": "Мишель Легран"
    },
    "year": 1964,
    "genre": "stage-screen"
@@ -1648,7 +1764,8 @@
    },
    "creator": {
     "en": "Herbie Hancock",
-    "uk": "Гербі Генкок"
+    "uk": "Гербі Генкок",
+    "ru": "Херби Хэнкок"
    },
    "year": 1965,
    "genre": "jazz"
@@ -1661,7 +1778,8 @@
    },
    "creator": {
     "en": "Albert Ayler",
-    "uk": "Альберт Айлер"
+    "uk": "Альберт Айлер",
+    "ru": "Альберт Эйлер"
    },
    "year": 1965,
    "genre": "jazz"
@@ -1674,7 +1792,8 @@
    },
    "creator": {
     "en": "The Horace Silver Quintet",
-    "uk": "Квінтет Гораса Сільвера"
+    "uk": "Квінтет Гораса Сільвера",
+    "ru": "Квинтет Хораса Силвера"
    },
    "year": 1965,
    "genre": "jazz"
@@ -1687,7 +1806,8 @@
    },
    "creator": {
     "en": "France Gall",
-    "uk": "Франс Галль"
+    "uk": "Франс Галль",
+    "ru": "Франс Галль"
    },
    "year": 1965,
    "genre": "pop"
@@ -1700,7 +1820,8 @@
    },
    "creator": {
     "en": "Roberto Carlos",
-    "uk": "Роберто Карлос"
+    "uk": "Роберто Карлос",
+    "ru": "Роберту Карлус"
    },
    "year": 1965,
    "genre": "pop"
@@ -1713,7 +1834,8 @@
    },
    "creator": {
     "en": "Otis Redding",
-    "uk": "Отіс Реддінг"
+    "uk": "Отіс Реддінг",
+    "ru": "Отис Реддинг"
    },
    "year": 1965,
    "genre": "soul-funk-rnb"
@@ -1739,7 +1861,8 @@
    },
    "creator": {
     "en": "Various artists, Panama",
-    "uk": "Різні виконавці, Панама"
+    "uk": "Різні виконавці, Панама",
+    "ru": "Разные исполнители, Панама"
    },
    "year": 1965,
    "genre": "latin",
@@ -1758,7 +1881,8 @@
    },
    "creator": {
     "en": "B.B. King",
-    "uk": "Бі Бі Кінг"
+    "uk": "Бі Бі Кінг",
+    "ru": "Би Би Кинг"
    },
    "year": 1965,
    "genre": "blues"
@@ -1771,7 +1895,8 @@
    },
    "creator": {
     "en": "Son House",
-    "uk": "Сон Гаус"
+    "uk": "Сон Гаус",
+    "ru": "Сон Хаус"
    },
    "year": 1965,
    "genre": "blues"
@@ -1784,7 +1909,8 @@
    },
    "creator": {
     "en": "Bert Jansch",
-    "uk": "Берт Янш"
+    "uk": "Берт Янш",
+    "ru": "Берт Дженш"
    },
    "year": 1965,
    "genre": "singer-songwriter"
@@ -1797,7 +1923,8 @@
    },
    "creator": {
     "en": "Phil Ochs",
-    "uk": "Філ Оукс"
+    "uk": "Філ Оукс",
+    "ru": "Фил Окс"
    },
    "year": 1965,
    "genre": "singer-songwriter"
@@ -1810,7 +1937,8 @@
    },
    "creator": {
     "en": "Krzysztof Komeda",
-    "uk": "Кшиштоф Комеда"
+    "uk": "Кшиштоф Комеда",
+    "ru": "Кшиштоф Комеда"
    },
    "year": 1966,
    "genre": "jazz"
@@ -1836,7 +1964,8 @@
    },
    "creator": {
     "en": "Mina",
-    "uk": "Міна"
+    "uk": "Міна",
+    "ru": "Мина"
    },
    "year": 1966,
    "genre": "pop"
@@ -1862,7 +1991,8 @@
    },
    "creator": {
     "en": "Baden Powell & Vinícius de Moraes",
-    "uk": "Баден Пауелл і Вінісіус ді Морайс"
+    "uk": "Баден Пауелл і Вінісіус ді Морайс",
+    "ru": "Баден Пауэлл и Винисиус ди Морайс"
    },
    "year": 1966,
    "genre": "latin"
@@ -1875,7 +2005,8 @@
    },
    "creator": {
     "en": "Skip James",
-    "uk": "Скіп Джеймс"
+    "uk": "Скіп Джеймс",
+    "ru": "Скип Джеймс"
    },
    "year": 1966,
    "genre": "blues"
@@ -1888,7 +2019,8 @@
    },
    "creator": {
     "en": "Slim Harpo",
-    "uk": "Слім Гарпо"
+    "uk": "Слім Гарпо",
+    "ru": "Слим Харпо"
    },
    "year": 1966,
    "genre": "blues"
@@ -1901,7 +2033,8 @@
    },
    "creator": {
     "en": "John Mayall with Eric Clapton",
-    "uk": "Джон Мейолл та Ерік Клептон"
+    "uk": "Джон Мейолл та Ерік Клептон",
+    "ru": "Джон Мейолл и Эрик Клэптон"
    },
    "year": 1966,
    "genre": "blues"
@@ -1918,7 +2051,8 @@
    },
    "creator": {
     "en": "Violeta Parra",
-    "uk": "Віолета Парра"
+    "uk": "Віолета Парра",
+    "ru": "Виолета Парра"
    },
    "year": 1966,
    "genre": "singer-songwriter"
@@ -1946,7 +2080,8 @@
    },
    "creator": {
     "en": "Miriam Makeba",
-    "uk": "Міріам Макеба"
+    "uk": "Міріам Макеба",
+    "ru": "Мириам Макеба"
    },
    "year": 1967,
    "genre": "african-popular"
@@ -1985,7 +2120,8 @@
    },
    "creator": {
     "en": "M. S. Subbulakshmi",
-    "uk": "М. С. Суббулакшмі"
+    "uk": "М. С. Суббулакшмі",
+    "ru": "М. С. Суббулакшми"
    },
    "year": 1967,
    "genre": "traditional"
@@ -1994,11 +2130,13 @@
    "id": "ark:fairuz-al-quds",
    "title": {
     "en": "Al Quds Fil Bal",
-    "uk": "Аль-Кудс філ-баль"
+    "uk": "Аль-Кудс філ-баль",
+    "ru": "Аль-Кудс филь-баль"
    },
    "creator": {
     "en": "Fairuz",
-    "uk": "Фейруз"
+    "uk": "Фейруз",
+    "ru": "Фейруз"
    },
    "year": 1967,
    "genre": "pop"
@@ -2011,7 +2149,8 @@
    },
    "creator": {
     "en": "Aretha Franklin",
-    "uk": "Арета Франклін"
+    "uk": "Арета Франклін",
+    "ru": "Арета Франклин"
    },
    "year": 1967,
    "genre": "soul-funk-rnb"
@@ -2024,7 +2163,8 @@
    },
    "creator": {
     "en": "Chabuca Granda & Óscar Avilés",
-    "uk": "Чабука Гранда й Оскар Авілес"
+    "uk": "Чабука Гранда й Оскар Авілес",
+    "ru": "Чабука Гранда и Оскар Авилес"
    },
    "year": 1967,
    "genre": "latin"
@@ -2037,7 +2177,8 @@
    },
    "creator": {
     "en": "Albert King",
-    "uk": "Альберт Кінг"
+    "uk": "Альберт Кінг",
+    "ru": "Альберт Кинг"
    },
    "year": 1967,
    "genre": "blues"
@@ -2050,7 +2191,8 @@
    },
    "creator": {
     "en": "Pierre Henry & Michel Colombier",
-    "uk": "П'єр Анрі і Мішель Коломб'є"
+    "uk": "П'єр Анрі і Мішель Коломб'є",
+    "ru": "Пьер Анри и Мишель Коломбье"
    },
    "year": 1967,
    "genre": "electronic"
@@ -2063,7 +2205,8 @@
    },
    "creator": {
     "en": "Leonard Cohen",
-    "uk": "Леонард Коен"
+    "uk": "Леонард Коен",
+    "ru": "Леонард Коэн"
    },
    "year": 1967,
    "genre": "singer-songwriter"
@@ -2076,7 +2219,8 @@
    },
    "creator": {
     "en": "Johnny Cash",
-    "uk": "Джонні Кеш"
+    "uk": "Джонні Кеш",
+    "ru": "Джонни Кэш"
    },
    "year": 1968,
    "genre": "country"
@@ -2115,7 +2259,8 @@
    },
    "creator": {
     "en": "Nils-Aslak Valkeapää",
-    "uk": "Нільс-Аслак Валкеапяя"
+    "uk": "Нільс-Аслак Валкеапяя",
+    "ru": "Нильс-Аслак Валкеапяя"
    },
    "year": 1968,
    "genre": "traditional"
@@ -2128,7 +2273,8 @@
    },
    "creator": {
     "en": "Northern California State Youth Choir (The Edwin Hawkins Singers)",
-    "uk": "Молодіжний хор Північної Каліфорнії (The Edwin Hawkins Singers)"
+    "uk": "Молодіжний хор Північної Каліфорнії (The Edwin Hawkins Singers)",
+    "ru": "Молодёжный хор Северной Калифорнии (The Edwin Hawkins Singers)"
    },
    "year": 1968,
    "genre": "soul-funk-rnb"
@@ -2141,7 +2287,8 @@
    },
    "creator": {
     "en": "Various artists (Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes, Tom Zé)",
-    "uk": "Різні виконавці (Каетану Велозу, Жилберту Жил, Гал Кошта, Os Mutantes, Том Зе)"
+    "uk": "Різні виконавці (Каетану Велозу, Жилберту Жил, Гал Кошта, Os Mutantes, Том Зе)",
+    "ru": "Разные исполнители (Каэтану Велозу, Жилберту Жил, Гал Коста, Os Mutantes, Том Зе)"
    },
    "year": 1968,
    "genre": "latin",
@@ -2177,7 +2324,8 @@
    },
    "creator": {
     "en": "Taj Mahal",
-    "uk": "Тадж Махал"
+    "uk": "Тадж Махал",
+    "ru": "Тадж Махал"
    },
    "year": 1968,
    "genre": "blues"
@@ -2190,7 +2338,8 @@
    },
    "creator": {
     "en": "Wendy Carlos",
-    "uk": "Венді Карлос"
+    "uk": "Венді Карлос",
+    "ru": "Венди Карлос"
    },
    "year": 1968,
    "genre": "electronic"
@@ -2203,7 +2352,8 @@
    },
    "creator": {
     "en": "Galt MacDermot",
-    "uk": "Ґалт Макдермот"
+    "uk": "Ґалт Макдермот",
+    "ru": "Голт Макдермот"
    },
    "year": 1968,
    "genre": "stage-screen"
@@ -2242,7 +2392,8 @@
    },
    "creator": {
     "en": "Mulatu Astatke",
-    "uk": "Мулату Астатке"
+    "uk": "Мулату Астатке",
+    "ru": "Мулату Астатке"
    },
    "year": 1969,
    "genre": "jazz"
@@ -2255,7 +2406,8 @@
    },
    "creator": {
     "en": "Gorō Yamaguchi",
-    "uk": "Ґоро Ямаґуті"
+    "uk": "Ґоро Ямаґуті",
+    "ru": "Горо Ямагути"
    },
    "year": 1969,
    "genre": "traditional"
@@ -2268,7 +2420,8 @@
    },
    "creator": {
     "en": "Shirley & Dolly Collins",
-    "uk": "Ширлі й Доллі Коллінз"
+    "uk": "Ширлі й Доллі Коллінз",
+    "ru": "Ширли и Долли Коллинз"
    },
    "year": 1969,
    "genre": "traditional"
@@ -2281,7 +2434,8 @@
    },
    "creator": {
     "en": "Balinese gamelan and kecak chorus (rec. David Lewiston)",
-    "uk": "Балійський гамелан і хор кечак (запис Девіда Льюїстона)"
+    "uk": "Балійський гамелан і хор кечак (запис Девіда Льюїстона)",
+    "ru": "Балийский гамелан и хор кечак (запись Дэвида Льюистона)"
    },
    "year": 1969,
    "genre": "traditional"
@@ -2294,7 +2448,8 @@
    },
    "creator": {
     "en": "Andean musicians of Peru (rec. David Lewiston)",
-    "uk": "Андські музиканти Перу (запис Девіда Льюїстона)"
+    "uk": "Андські музиканти Перу (запис Девіда Льюїстона)",
+    "ru": "Андские музыканты Перу (запись Дэвида Льюистона)"
    },
    "year": 1969,
    "genre": "traditional"
@@ -2307,7 +2462,8 @@
    },
    "creator": {
     "en": "Dusty Springfield",
-    "uk": "Дасті Спрингфілд"
+    "uk": "Дасті Спрингфілд",
+    "ru": "Дасти Спрингфилд"
    },
    "year": 1969,
    "genre": "soul-funk-rnb"
@@ -2320,7 +2476,8 @@
    },
    "creator": {
     "en": "Isaac Hayes",
-    "uk": "Айзек Гейз"
+    "uk": "Айзек Гейз",
+    "ru": "Айзек Хейз"
    },
    "year": 1969,
    "genre": "soul-funk-rnb"
@@ -2346,7 +2503,8 @@
    },
    "creator": {
     "en": "Roberta Flack",
-    "uk": "Роберта Флек"
+    "uk": "Роберта Флек",
+    "ru": "Роберта Флэк"
    },
    "year": 1969,
    "genre": "soul-funk-rnb"
@@ -2359,7 +2517,8 @@
    },
    "creator": {
     "en": "Big Mama Thornton",
-    "uk": "Біг Мама Торнтон"
+    "uk": "Біг Мама Торнтон",
+    "ru": "Биг Мама Торнтон"
    },
    "year": 1969,
    "genre": "blues"
@@ -2372,7 +2531,8 @@
    },
    "creator": {
     "en": "Mississippi Fred McDowell",
-    "uk": "Міссісіпі Фред Макдавелл"
+    "uk": "Міссісіпі Фред Макдавелл",
+    "ru": "Миссисипи Фред Макдауэлл"
    },
    "year": 1969,
    "genre": "blues"
@@ -2398,7 +2558,8 @@
    },
    "creator": {
     "en": "Karel Kryl",
-    "uk": "Карел Крил"
+    "uk": "Карел Крил",
+    "ru": "Карел Крыл"
    },
    "year": 1969,
    "genre": "singer-songwriter"
@@ -2411,7 +2572,8 @@
    },
    "creator": {
     "en": "Víctor Jara",
-    "uk": "Віктор Хара"
+    "uk": "Віктор Хара",
+    "ru": "Виктор Хара"
    },
    "year": 1969,
    "genre": "singer-songwriter"
@@ -2450,7 +2612,8 @@
    },
    "creator": {
     "en": "Joshua Rifkin",
-    "uk": "Джошуа Ріфкін"
+    "uk": "Джошуа Ріфкін",
+    "ru": "Джошуа Рифкин"
    },
    "year": 1970,
    "genre": "jazz"
@@ -2476,7 +2639,8 @@
    },
    "creator": {
     "en": "Curtis Mayfield",
-    "uk": "Кертіс Мейфілд"
+    "uk": "Кертіс Мейфілд",
+    "ru": "Кёртис Мэйфилд"
    },
    "year": 1970,
    "genre": "soul-funk-rnb"
@@ -2489,7 +2653,8 @@
    },
    "creator": {
     "en": "Willie Dixon",
-    "uk": "Віллі Діксон"
+    "uk": "Віллі Діксон",
+    "ru": "Вилли Диксон"
    },
    "year": 1970,
    "genre": "blues"
@@ -2584,7 +2749,8 @@
    },
    "creator": {
     "en": "Alice Coltrane",
-    "uk": "Еліс Колтрейн"
+    "uk": "Еліс Колтрейн",
+    "ru": "Элис Колтрейн"
    },
    "year": 1971,
    "genre": "jazz"
@@ -2597,7 +2763,8 @@
    },
    "creator": {
     "en": "Gamelan of the Pura Paku Alaman, K.R.T. Wasitodipuro",
-    "uk": "Гамелан палацу Паку Аламан, К. Р. Т. Васітодіпуро"
+    "uk": "Гамелан палацу Паку Аламан, К. Р. Т. Васітодіпуро",
+    "ru": "Гамелан дворца Паку Аламан, К. Р. Т. Васитодипуро"
    },
    "year": 1971,
    "genre": "traditional",
@@ -2616,7 +2783,8 @@
    },
    "creator": {
     "en": "The Master Musicians of Joujouka",
-    "uk": "Майстри-музиканти Джуджуки"
+    "uk": "Майстри-музиканти Джуджуки",
+    "ru": "Мастера-музыканты Джуджуки"
    },
    "year": 1971,
    "genre": "traditional"
@@ -2629,7 +2797,8 @@
    },
    "creator": {
     "en": "Munir Bashir",
-    "uk": "Мунір Башир"
+    "uk": "Мунір Башир",
+    "ru": "Мунир Башир"
    },
    "year": 1971,
    "genre": "traditional"
@@ -2642,7 +2811,8 @@
    },
    "creator": {
     "en": "Serge Gainsbourg",
-    "uk": "Серж Генсбур"
+    "uk": "Серж Генсбур",
+    "ru": "Серж Генсбур"
    },
    "year": 1971,
    "genre": "pop"
@@ -2681,7 +2851,8 @@
    },
    "creator": {
     "en": "Bill Withers",
-    "uk": "Білл Візерс"
+    "uk": "Білл Візерс",
+    "ru": "Билл Уизерс"
    },
    "year": 1971,
    "genre": "soul-funk-rnb"
@@ -2694,7 +2865,8 @@
    },
    "creator": {
     "en": "Gil Scott-Heron",
-    "uk": "Ґіл Скотт-Герон"
+    "uk": "Ґіл Скотт-Герон",
+    "ru": "Гил Скотт-Херон"
    },
    "year": 1971,
    "genre": "soul-funk-rnb"
@@ -2722,7 +2894,8 @@
    },
    "creator": {
     "en": "Chico Buarque",
-    "uk": "Шику Буарки"
+    "uk": "Шику Буарки",
+    "ru": "Шику Буарки"
    },
    "year": 1971,
    "genre": "latin"
@@ -2735,7 +2908,8 @@
    },
    "creator": {
     "en": "Gal Costa",
-    "uk": "Гал Кошта"
+    "uk": "Гал Кошта",
+    "ru": "Гал Коста"
    },
    "year": 1971,
    "genre": "latin"
@@ -2761,7 +2935,8 @@
    },
    "creator": {
     "en": "Carole King",
-    "uk": "Керол Кінг"
+    "uk": "Керол Кінг",
+    "ru": "Кэрол Кинг"
    },
    "year": 1971,
    "genre": "singer-songwriter"
@@ -2774,7 +2949,8 @@
    },
    "creator": {
     "en": "Fabrizio De André",
-    "uk": "Фабріціо Де Андре"
+    "uk": "Фабріціо Де Андре",
+    "ru": "Фабрицио Де Андре"
    },
    "year": 1971,
    "genre": "singer-songwriter"
@@ -2787,7 +2963,8 @@
    },
    "creator": {
     "en": "Joan Manuel Serrat",
-    "uk": "Жоан Мануель Серрат"
+    "uk": "Жоан Мануель Серрат",
+    "ru": "Жоан Мануэль Серрат"
    },
    "year": 1971,
    "genre": "singer-songwriter"
@@ -2800,7 +2977,8 @@
    },
    "creator": {
     "en": "Joni Mitchell",
-    "uk": "Джоні Мітчелл"
+    "uk": "Джоні Мітчелл",
+    "ru": "Джони Митчелл"
    },
    "year": 1971,
    "genre": "singer-songwriter"
@@ -2813,7 +2991,8 @@
    },
    "creator": {
     "en": "José Afonso",
-    "uk": "Жозе Афонсу"
+    "uk": "Жозе Афонсу",
+    "ru": "Жозе Афонсу"
    },
    "year": 1971,
    "genre": "singer-songwriter"
@@ -2826,7 +3005,8 @@
    },
    "creator": {
     "en": "David Bowie",
-    "uk": "Девід Бові"
+    "uk": "Девід Бові",
+    "ru": "Дэвид Боуи"
    },
    "year": 1972,
    "genre": "rock"
@@ -2839,7 +3019,8 @@
    },
    "creator": {
     "en": "Kim So-hee",
-    "uk": "Кім Со Хі"
+    "uk": "Кім Со Хі",
+    "ru": "Ким Со Хи"
    },
    "year": 1972,
    "genre": "traditional"
@@ -2852,7 +3033,8 @@
    },
    "creator": {
     "en": "Gabby Pahinui",
-    "uk": "Ґаббі Пагінуї"
+    "uk": "Ґаббі Пагінуї",
+    "ru": "Габби Пахинуи"
    },
    "year": 1972,
    "genre": "traditional"
@@ -2861,11 +3043,13 @@
    "id": "ark:rotaru-1972",
    "title": {
     "en": "Sofia Rotaru",
-    "uk": "Софія Ротару"
+    "uk": "Софія Ротару",
+    "ru": "София Ротару"
    },
    "creator": {
     "en": "Sofia Rotaru",
-    "uk": "Софія Ротару"
+    "uk": "Софія Ротару",
+    "ru": "София Ротару"
    },
    "year": 1972,
    "genre": "pop"
@@ -2878,7 +3062,8 @@
    },
    "creator": {
     "en": "Al Green",
-    "uk": "Ел Грін"
+    "uk": "Ел Грін",
+    "ru": "Эл Грин"
    },
    "year": 1972,
    "genre": "soul-funk-rnb"
@@ -2891,7 +3076,8 @@
    },
    "creator": {
     "en": "Donny Hathaway",
-    "uk": "Донні Гетевей"
+    "uk": "Донні Гетевей",
+    "ru": "Донни Хэтэуэй"
    },
    "year": 1972,
    "genre": "soul-funk-rnb"
@@ -2930,7 +3116,8 @@
    },
    "creator": {
     "en": "Milton Nascimento & Lô Borges",
-    "uk": "Мілтон Насіменту і Ло Борджес"
+    "uk": "Мілтон Насіменту і Ло Борджес",
+    "ru": "Милтон Насименту и Лу Боржес"
    },
    "year": 1972,
    "genre": "latin"
@@ -2969,7 +3156,8 @@
    },
    "creator": {
     "en": "Francesco Guccini",
-    "uk": "Франческо Ґуччіні"
+    "uk": "Франческо Ґуччіні",
+    "ru": "Франческо Гуччини"
    },
    "year": 1972,
    "genre": "singer-songwriter"
@@ -2982,7 +3170,8 @@
    },
    "creator": {
     "en": "Nick Drake",
-    "uk": "Нік Дрейк"
+    "uk": "Нік Дрейк",
+    "ru": "Ник Дрейк"
    },
    "year": 1972,
    "genre": "singer-songwriter"
@@ -2991,11 +3180,13 @@
    "id": "Q11387923",
    "title": {
     "en": "Genki desu",
-    "uk": "Ґенкі десу"
+    "uk": "Ґенкі десу",
+    "ru": "Гэнки дэсу"
    },
    "creator": {
     "en": "Takuro Yoshida",
-    "uk": "Такуро Йосіда"
+    "uk": "Такуро Йосіда",
+    "ru": "Такуро Ёсида"
    },
    "year": 1972,
    "genre": "singer-songwriter",
@@ -3014,7 +3205,8 @@
    },
    "creator": {
     "en": "Nino Rota",
-    "uk": "Ніно Рота"
+    "uk": "Ніно Рота",
+    "ru": "Нино Рота"
    },
    "year": 1972,
    "genre": "stage-screen"
@@ -3027,7 +3219,8 @@
    },
    "creator": {
     "en": "Paco de Lucía",
-    "uk": "Пако де Лусія"
+    "uk": "Пако де Лусія",
+    "ru": "Пако де Лусия"
    },
    "year": 1973,
    "genre": "traditional"
@@ -3040,7 +3233,8 @@
    },
    "creator": {
     "en": "Shona mbira players (rec. Paul Berliner)",
-    "uk": "Гравці на мбірі народу шона (запис Пола Берлінера)"
+    "uk": "Гравці на мбірі народу шона (запис Пола Берлінера)",
+    "ru": "Исполнители на мбире народа шона (запись Пола Берлинера)"
    },
    "year": 1973,
    "genre": "traditional"
@@ -3053,7 +3247,8 @@
    },
    "creator": {
     "en": "Elton John",
-    "uk": "Елтон Джон"
+    "uk": "Елтон Джон",
+    "ru": "Элтон Джон"
    },
    "year": 1973,
    "genre": "pop"
@@ -3066,7 +3261,8 @@
    },
    "creator": {
     "en": "Sonny Terry & Brownie McGhee",
-    "uk": "Санні Террі і Брауні Макгі"
+    "uk": "Санні Террі і Брауні Макгі",
+    "ru": "Сонни Терри и Брауни Макги"
    },
    "year": 1973,
    "genre": "blues"
@@ -3083,7 +3279,8 @@
    },
    "creator": {
     "en": "Richard O'Brien",
-    "uk": "Річард О'Браєн"
+    "uk": "Річард О'Браєн",
+    "ru": "Ричард О'Брайен"
    },
    "year": 1973,
    "genre": "stage-screen"
@@ -3096,7 +3293,8 @@
    },
    "creator": {
     "en": "Jan Garbarek–Bobo Stenson Quartet",
-    "uk": "Квартет Яна Ґарбарека та Бобо Стенсона"
+    "uk": "Квартет Яна Ґарбарека та Бобо Стенсона",
+    "ru": "Квартет Яна Гарбарека и Бобо Стенсона"
    },
    "year": 1974,
    "genre": "jazz"
@@ -3109,7 +3307,8 @@
    },
    "creator": {
     "en": "Dollar Brand (Abdullah Ibrahim)",
-    "uk": "Доллар Бренд (Абдулла Ібрагім)"
+    "uk": "Доллар Бренд (Абдулла Ібрагім)",
+    "ru": "Доллар Брэнд (Абдулла Ибрагим)"
    },
    "year": 1974,
    "genre": "jazz"
@@ -3122,7 +3321,8 @@
    },
    "creator": {
     "en": "Toshiko Akiyoshi–Lew Tabackin Big Band",
-    "uk": "Біг-бенд Тосіко Акійосі та Лью Табакіна"
+    "uk": "Біг-бенд Тосіко Акійосі та Лью Табакіна",
+    "ru": "Биг-бэнд Тосико Акиёси и Лью Табакина"
    },
    "year": 1974,
    "genre": "jazz"
@@ -3135,7 +3335,8 @@
    },
    "creator": {
     "en": "Ustad Mohammad Omar",
-    "uk": "Устад Мохаммад Омар"
+    "uk": "Устад Мохаммад Омар",
+    "ru": "Устад Мохаммад Омар"
    },
    "year": 1974,
    "genre": "traditional"
@@ -3148,7 +3349,8 @@
    },
    "creator": {
     "en": "Dalida",
-    "uk": "Даліда"
+    "uk": "Даліда",
+    "ru": "Далида"
    },
    "year": 1974,
    "genre": "pop"
@@ -3174,7 +3376,8 @@
    },
    "creator": {
     "en": "Elis Regina & Tom Jobim",
-    "uk": "Еліс Режина і Том Жобім"
+    "uk": "Еліс Режина і Том Жобім",
+    "ru": "Элис Регина и Том Жобим"
    },
    "year": 1974,
    "genre": "latin"
@@ -3187,7 +3390,8 @@
    },
    "creator": {
     "en": "Celia Cruz & Johnny Pacheco",
-    "uk": "Селія Крус і Джонні Пачеко"
+    "uk": "Селія Крус і Джонні Пачеко",
+    "ru": "Селия Крус и Джонни Пачеко"
    },
    "year": 1974,
    "genre": "latin"
@@ -3200,7 +3404,8 @@
    },
    "creator": {
     "en": "Cartola",
-    "uk": "Картола"
+    "uk": "Картола",
+    "ru": "Картола"
    },
    "year": 1974,
    "genre": "latin"
@@ -3213,7 +3418,8 @@
    },
    "creator": {
     "en": "Jorge Ben",
-    "uk": "Жорже Бен"
+    "uk": "Жорже Бен",
+    "ru": "Жорже Бен"
    },
    "year": 1974,
    "genre": "latin"
@@ -3226,7 +3432,8 @@
    },
    "creator": {
     "en": "Eddie Palmieri",
-    "uk": "Едді Пальмієрі"
+    "uk": "Едді Пальмієрі",
+    "ru": "Эдди Пальмиери"
    },
    "year": 1974,
    "genre": "latin"
@@ -3252,7 +3459,8 @@
    },
    "creator": {
     "en": "Simón Díaz",
-    "uk": "Сімон Діас"
+    "uk": "Сімон Діас",
+    "ru": "Симон Диас"
    },
    "year": 1974,
    "genre": "latin"
@@ -3278,7 +3486,8 @@
    },
    "creator": {
     "en": "Isao Tomita",
-    "uk": "Ісао Томіта"
+    "uk": "Ісао Томіта",
+    "ru": "Исао Томита"
    },
    "year": 1974,
    "genre": "electronic"
@@ -3306,7 +3515,8 @@
    },
    "creator": {
     "en": "Bruce Springsteen",
-    "uk": "Брюс Спрінгстін"
+    "uk": "Брюс Спрінгстін",
+    "ru": "Брюс Спрингстин"
    },
    "year": 1975,
    "genre": "rock"
@@ -3319,7 +3529,8 @@
    },
    "creator": {
     "en": "Patti Smith",
-    "uk": "Патті Сміт"
+    "uk": "Патті Сміт",
+    "ru": "Патти Смит"
    },
    "year": 1975,
    "genre": "rock"
@@ -3345,7 +3556,8 @@
    },
    "creator": {
     "en": "Keith Jarrett",
-    "uk": "Кіт Джарретт"
+    "uk": "Кіт Джарретт",
+    "ru": "Кит Джарретт"
    },
    "year": 1975,
    "genre": "jazz"
@@ -3358,7 +3570,8 @@
    },
    "creator": {
     "en": "Bulgarian State Television Female Vocal Choir",
-    "uk": "Жіночий хор Болгарського державного телебачення"
+    "uk": "Жіночий хор Болгарського державного телебачення",
+    "ru": "Женский хор Болгарского государственного телевидения"
    },
    "year": 1975,
    "genre": "traditional"
@@ -3371,7 +3584,8 @@
    },
    "creator": {
     "en": "Googoosh",
-    "uk": "Гугуш"
+    "uk": "Гугуш",
+    "ru": "Гугуш"
    },
    "year": 1975,
    "genre": "pop"
@@ -3384,7 +3598,8 @@
    },
    "creator": {
     "en": "Tim Maia",
-    "uk": "Тім Майя"
+    "uk": "Тім Майя",
+    "ru": "Тим Майя"
    },
    "year": 1975,
    "genre": "soul-funk-rnb"
@@ -3397,7 +3612,8 @@
    },
    "creator": {
     "en": "Héctor Lavoe",
-    "uk": "Ектор Лаво"
+    "uk": "Ектор Лаво",
+    "ru": "Эктор Лаво"
    },
    "year": 1975,
    "genre": "latin"
@@ -3410,7 +3626,8 @@
    },
    "creator": {
     "en": "Koko Taylor",
-    "uk": "Коко Тейлор"
+    "uk": "Коко Тейлор",
+    "ru": "Коко Тейлор"
    },
    "year": 1975,
    "genre": "blues"
@@ -3423,7 +3640,8 @@
    },
    "creator": {
     "en": "Silvio Rodríguez",
-    "uk": "Сільвіо Родрігес"
+    "uk": "Сільвіо Родрігес",
+    "ru": "Сильвио Родригес"
    },
    "year": 1975,
    "genre": "singer-songwriter"
@@ -3436,7 +3654,8 @@
    },
    "creator": {
     "en": "R. D. Burman",
-    "uk": "Р. Д. Бурман"
+    "uk": "Р. Д. Бурман",
+    "ru": "Р. Д. Бурман"
    },
    "year": 1975,
    "genre": "stage-screen"
@@ -3477,7 +3696,8 @@
    },
    "creator": {
     "en": "Pat Metheny",
-    "uk": "Пат Метені"
+    "uk": "Пат Метені",
+    "ru": "Пэт Метени"
    },
    "year": 1976,
    "genre": "jazz"
@@ -3503,7 +3723,8 @@
    },
    "creator": {
     "en": "Abdel Halim Hafez",
-    "uk": "Абдель Халім Хафез"
+    "uk": "Абдель Халім Хафез",
+    "ru": "Абдель Халим Хафез"
    },
    "year": 1976,
    "genre": "pop"
@@ -3516,7 +3737,8 @@
    },
    "creator": {
     "en": "Stevie Wonder",
-    "uk": "Стіві Вандер"
+    "uk": "Стіві Вандер",
+    "ru": "Стиви Уандер"
    },
    "year": 1976,
    "genre": "soul-funk-rnb"
@@ -3529,7 +3751,8 @@
    },
    "creator": {
     "en": "Cerrone",
-    "uk": "Серрон"
+    "uk": "Серрон",
+    "ru": "Серрон"
    },
    "year": 1976,
    "genre": "soul-funk-rnb"
@@ -3542,7 +3765,8 @@
    },
    "creator": {
     "en": "Otis Rush",
-    "uk": "Отіс Раш"
+    "uk": "Отіс Раш",
+    "ru": "Отис Раш"
    },
    "year": 1976,
    "genre": "blues"
@@ -3568,7 +3792,8 @@
    },
    "creator": {
     "en": "Jean-Michel Jarre",
-    "uk": "Жан-Мішель Жарр"
+    "uk": "Жан-Мішель Жарр",
+    "ru": "Жан-Мишель Жарр"
    },
    "year": 1976,
    "genre": "electronic"
@@ -3581,7 +3806,8 @@
    },
    "creator": {
     "en": "Belchior",
-    "uk": "Белшіор"
+    "uk": "Белшіор",
+    "ru": "Белшиор"
    },
    "year": 1976,
    "genre": "singer-songwriter"
@@ -3590,11 +3816,13 @@
    "id": "ark:promises-of-the-storm",
    "title": {
     "en": "Promises of the Storm",
-    "uk": "Обіцянки бурі"
+    "uk": "Обіцянки бурі",
+    "ru": "Обещания бури"
    },
    "creator": {
     "en": "Marcel Khalife",
-    "uk": "Марсель Халіфе"
+    "uk": "Марсель Халіфе",
+    "ru": "Марсель Халифе"
    },
    "year": 1976,
    "genre": "singer-songwriter",
@@ -3682,7 +3910,8 @@
    },
    "creator": {
     "en": "Hermeto Pascoal",
-    "uk": "Ермету Паскоал"
+    "uk": "Ермету Паскоал",
+    "ru": "Эрмету Паскоал"
    },
    "year": 1977,
    "genre": "jazz"
@@ -3708,7 +3937,8 @@
    },
    "creator": {
     "en": "Donna Summer",
-    "uk": "Донна Саммер"
+    "uk": "Донна Саммер",
+    "ru": "Донна Саммер"
    },
    "year": 1977,
    "genre": "soul-funk-rnb"
@@ -3734,7 +3964,8 @@
    },
    "creator": {
     "en": "Giorgio Moroder",
-    "uk": "Джорджо Мородер"
+    "uk": "Джорджо Мородер",
+    "ru": "Джорджо Мородер"
    },
    "year": 1977,
    "genre": "electronic"
@@ -3747,7 +3978,8 @@
    },
    "creator": {
     "en": "Kate & Anna McGarrigle",
-    "uk": "Кейт і Анна Макґарріґл"
+    "uk": "Кейт і Анна Макґарріґл",
+    "ru": "Кейт и Анна Макгэрригл"
    },
    "year": 1977,
    "genre": "singer-songwriter"
@@ -3773,7 +4005,8 @@
    },
    "creator": {
     "en": "Brian Eno",
-    "uk": "Браян Іно"
+    "uk": "Браян Іно",
+    "ru": "Брайан Ино"
    },
    "year": 1978,
    "genre": "electronic"
@@ -3795,11 +4028,13 @@
    "id": "Q4191541",
    "title": {
     "en": "Zerkalo dushi",
-    "uk": "Дзеркало душі"
+    "uk": "Дзеркало душі",
+    "ru": "Зеркало души"
    },
    "creator": {
     "en": "Alla Pugacheva",
-    "uk": "Алла Пугачова"
+    "uk": "Алла Пугачова",
+    "ru": "Алла Пугачёва"
    },
    "year": 1978,
    "genre": "pop"
@@ -3825,7 +4060,8 @@
    },
    "creator": {
     "en": "Willie Colón & Rubén Blades",
-    "uk": "Віллі Колон і Рубен Блейдс"
+    "uk": "Віллі Колон і Рубен Блейдс",
+    "ru": "Вилли Колон и Рубен Блейдс"
    },
    "year": 1978,
    "genre": "latin"
@@ -3838,7 +4074,8 @@
    },
    "creator": {
     "en": "Albert Collins",
-    "uk": "Альберт Коллінз"
+    "uk": "Альберт Коллінз",
+    "ru": "Альберт Коллинз"
    },
    "year": 1978,
    "genre": "blues"
@@ -3851,7 +4088,8 @@
    },
    "creator": {
     "en": "William Onyeabor",
-    "uk": "Вільям Оньєбор"
+    "uk": "Вільям Оньєбор",
+    "ru": "Уильям Оньеабор"
    },
    "year": 1978,
    "genre": "electronic"
@@ -3890,7 +4128,8 @@
    },
    "creator": {
     "en": "Camarón de la Isla",
-    "uk": "Камарон де ла Ісла"
+    "uk": "Камарон де ла Ісла",
+    "ru": "Камарон де ла Исла"
    },
    "year": 1979,
    "genre": "traditional"
@@ -3916,7 +4155,8 @@
    },
    "creator": {
     "en": "Hubert Ogunde",
-    "uk": "Г'юберт Огунде"
+    "uk": "Г'юберт Огунде",
+    "ru": "Хьюберт Огунде"
    },
    "year": 1979,
    "genre": "stage-screen"
@@ -3994,7 +4234,8 @@
    },
    "creator": {
     "en": "Nazia Hassan",
-    "uk": "Назія Хассан"
+    "uk": "Назія Хассан",
+    "ru": "Назия Хассан"
    },
    "year": 1981,
    "genre": "pop"
@@ -4007,7 +4248,8 @@
    },
    "creator": {
     "en": "Luther Vandross",
-    "uk": "Лютер Вендросс"
+    "uk": "Лютер Вендросс",
+    "ru": "Лютер Вандросс"
    },
    "year": 1981,
    "genre": "soul-funk-rnb"
@@ -4033,7 +4275,8 @@
    },
    "creator": {
     "en": "Jessie Mae Hemphill",
-    "uk": "Джессі Мей Гемфілл"
+    "uk": "Джессі Мей Гемфілл",
+    "ru": "Джесси Мэй Хемфилл"
    },
    "year": 1981,
    "genre": "blues"
@@ -4059,7 +4302,8 @@
    },
    "creator": {
     "en": "Iwan Fals",
-    "uk": "Іван Фалс"
+    "uk": "Іван Фалс",
+    "ru": "Иван Фалс"
    },
    "year": 1981,
    "genre": "singer-songwriter"
@@ -4072,7 +4316,8 @@
    },
    "creator": {
     "en": "Andrew Lloyd Webber",
-    "uk": "Ендрю Ллойд Веббер"
+    "uk": "Ендрю Ллойд Веббер",
+    "ru": "Эндрю Ллойд Уэббер"
    },
    "year": 1981,
    "genre": "stage-screen"
@@ -4085,7 +4330,8 @@
    },
    "creator": {
     "en": "Klaus Doldinger",
-    "uk": "Клаус Дольдінґер"
+    "uk": "Клаус Дольдінґер",
+    "ru": "Клаус Дольдингер"
    },
    "year": 1981,
    "genre": "stage-screen"
@@ -4126,7 +4372,8 @@
    },
    "creator": {
     "en": "Tatsuro Yamashita",
-    "uk": "Тацуро Ямасіта"
+    "uk": "Тацуро Ямасіта",
+    "ru": "Тацуро Ямасита"
    },
    "year": 1982,
    "genre": "soul-funk-rnb"
@@ -4169,7 +4416,8 @@
    },
    "creator": {
     "en": "Charanjit Singh",
-    "uk": "Чаранджит Сінгх"
+    "uk": "Чаранджит Сінгх",
+    "ru": "Чаранджит Сингх"
    },
    "year": 1982,
    "genre": "electronic"
@@ -4182,7 +4430,8 @@
    },
    "creator": {
     "en": "Djivan Gasparyan",
-    "uk": "Дживан Гаспарян"
+    "uk": "Дживан Гаспарян",
+    "ru": "Дживан Гаспарян"
    },
    "year": 1983,
    "genre": "traditional"
@@ -4191,11 +4440,13 @@
    "id": "ark:teng-dandan-youqing",
    "title": {
     "en": "Dan Dan You Qing (Light Exquisite Feeling)",
-    "uk": "Dan Dan You Qing (Легке витончене почуття)"
+    "uk": "Dan Dan You Qing (Легке витончене почуття)",
+    "ru": "Dan Dan You Qing (Лёгкое изысканное чувство)"
    },
    "creator": {
     "en": "Teresa Teng",
-    "uk": "Тереза Тенг"
+    "uk": "Тереза Тенг",
+    "ru": "Тереза Тенг"
    },
    "year": 1983,
    "genre": "pop",
@@ -4218,7 +4469,8 @@
    },
    "creator": {
     "en": "Stevie Ray Vaughan and Double Trouble",
-    "uk": "Стіві Рей Вон і Double Trouble"
+    "uk": "Стіві Рей Вон і Double Trouble",
+    "ru": "Стиви Рэй Вон и Double Trouble"
    },
    "year": 1983,
    "genre": "blues"
@@ -4270,7 +4522,8 @@
    },
    "creator": {
     "en": "Prince and the Revolution",
-    "uk": "Прінс і The Revolution"
+    "uk": "Прінс і The Revolution",
+    "ru": "Принс и The Revolution"
    },
    "year": 1984,
    "genre": "stage-screen"
@@ -4283,7 +4536,8 @@
    },
    "creator": {
     "en": "Ofra Haza",
-    "uk": "Офра Газа"
+    "uk": "Офра Газа",
+    "ru": "Офра Хаза"
    },
    "year": 1984,
    "genre": "traditional"
@@ -4296,7 +4550,8 @@
    },
    "creator": {
     "en": "Sade",
-    "uk": "Шаде"
+    "uk": "Шаде",
+    "ru": "Шаде"
    },
    "year": 1984,
    "genre": "soul-funk-rnb"
@@ -4309,7 +4564,8 @@
    },
    "creator": {
     "en": "Juan Gabriel",
-    "uk": "Хуан Габріель"
+    "uk": "Хуан Габріель",
+    "ru": "Хуан Габриэль"
    },
    "year": 1984,
    "genre": "latin"
@@ -4361,7 +4617,8 @@
    },
    "creator": {
     "en": "Franco & TPOK Jazz",
-    "uk": "Франко і TPOK Jazz"
+    "uk": "Франко і TPOK Jazz",
+    "ru": "Франко и TPOK Jazz"
    },
    "year": 1985,
    "genre": "african-popular"
@@ -4374,7 +4631,8 @@
    },
    "creator": {
     "en": "Wynton Marsalis",
-    "uk": "Вінтон Марсаліс"
+    "uk": "Вінтон Марсаліс",
+    "ru": "Уинтон Марсалис"
    },
    "year": 1985,
    "genre": "jazz",
@@ -4393,7 +4651,8 @@
    },
    "creator": {
     "en": "Mohammad Reza Shajarian",
-    "uk": "Мохаммад Реза Шаджарян"
+    "uk": "Мохаммад Реза Шаджарян",
+    "ru": "Мохаммад Реза Шаджарян"
    },
    "year": 1985,
    "genre": "traditional"
@@ -4406,7 +4665,8 @@
    },
    "creator": {
     "en": "Kate Bush",
-    "uk": "Кейт Буш"
+    "uk": "Кейт Буш",
+    "ru": "Кейт Буш"
    },
    "year": 1985,
    "genre": "pop"
@@ -4419,7 +4679,8 @@
    },
    "creator": {
     "en": "Whitney Houston",
-    "uk": "Вітні Г'юстон"
+    "uk": "Вітні Г'юстон",
+    "ru": "Уитни Хьюстон"
    },
    "year": 1985,
    "genre": "pop"
@@ -4471,7 +4732,8 @@
    },
    "creator": {
     "en": "Claude-Michel Schönberg & Alain Boublil",
-    "uk": "Клод-Мішель Шенберг і Ален Бубліль"
+    "uk": "Клод-Мішель Шенберг і Ален Бубліль",
+    "ru": "Клод-Мишель Шёнберг и Ален Бублиль"
    },
    "year": 1985,
    "genre": "stage-screen"
@@ -4484,7 +4746,8 @@
    },
    "creator": {
     "en": "Ilaiyaraaja",
-    "uk": "Ілаяраджа"
+    "uk": "Ілаяраджа",
+    "ru": "Илайяраджа"
    },
    "year": 1985,
    "genre": "stage-screen"
@@ -4510,7 +4773,8 @@
    },
    "creator": {
     "en": "Muzsikás & Márta Sebestyén",
-    "uk": "Muzsikás і Марта Шебештьєн"
+    "uk": "Muzsikás і Марта Шебештьєн",
+    "ru": "Muzsikás и Марта Шебештьен"
    },
    "year": 1986,
    "genre": "traditional"
@@ -4523,7 +4787,8 @@
    },
    "creator": {
     "en": "Anita Baker",
-    "uk": "Аніта Бейкер"
+    "uk": "Аніта Бейкер",
+    "ru": "Анита Бейкер"
    },
    "year": 1986,
    "genre": "soul-funk-rnb"
@@ -4536,7 +4801,8 @@
    },
    "creator": {
     "en": "Astor Piazzolla y su Quinteto Tango Nuevo",
-    "uk": "Астор П'яццолла і його Quinteto Tango Nuevo"
+    "uk": "Астор П'яццолла і його Quinteto Tango Nuevo",
+    "ru": "Астор Пьяццолла и его Quinteto Tango Nuevo"
    },
    "year": 1986,
    "genre": "latin"
@@ -4549,7 +4815,8 @@
    },
    "creator": {
     "en": "Joe Arroyo y La Verdad",
-    "uk": "Джо Арройо і La Verdad"
+    "uk": "Джо Арройо і La Verdad",
+    "ru": "Джо Арройо и La Verdad"
    },
    "year": 1986,
    "genre": "latin"
@@ -4614,7 +4881,8 @@
    },
    "creator": {
     "en": "Hiroshi Yoshimura",
-    "uk": "Хіроші Йошімура"
+    "uk": "Хіроші Йошімура",
+    "ru": "Хироси Ёсимура"
    },
    "year": 1986,
    "genre": "electronic"
@@ -4653,7 +4921,8 @@
    },
    "creator": {
     "en": "The Gyuto Monks",
-    "uk": "Ченці монастиря Ґ'юто"
+    "uk": "Ченці монастиря Ґ'юто",
+    "ru": "Монахи монастыря Гьюто"
    },
    "year": 1987,
    "genre": "traditional"
@@ -4753,11 +5022,13 @@
    "id": "Q2725250",
    "title": {
     "en": "Gruppa krovi",
-    "uk": "Группа крови"
+    "uk": "Группа крови",
+    "ru": "Группа крови"
    },
    "creator": {
     "en": "Kino",
-    "uk": "Кіно"
+    "uk": "Кіно",
+    "ru": "Кино"
    },
    "year": 1988,
    "genre": "rock"
@@ -4770,7 +5041,8 @@
    },
    "creator": {
     "en": "Toumani Diabaté",
-    "uk": "Тумані Діабате"
+    "uk": "Тумані Діабате",
+    "ru": "Тумани Диабате"
    },
    "year": 1988,
    "genre": "traditional"
@@ -4783,7 +5055,8 @@
    },
    "creator": {
     "en": "Hibari Misora",
-    "uk": "Хібарі Місора"
+    "uk": "Хібарі Місора",
+    "ru": "Хибари Мисора"
    },
    "year": 1988,
    "genre": "pop"
@@ -4900,7 +5173,8 @@
    },
    "creator": {
     "en": "Tracy Chapman",
-    "uk": "Трейсі Чепмен"
+    "uk": "Трейсі Чепмен",
+    "ru": "Трейси Чепмен"
    },
    "year": 1988,
    "genre": "singer-songwriter"
@@ -4913,7 +5187,8 @@
    },
    "creator": {
     "en": "Geinoh Yamashirogumi",
-    "uk": "Ґейно Ямасіроґумі"
+    "uk": "Ґейно Ямасіроґумі",
+    "ru": "Гэйно Ямасирогуми"
    },
    "year": 1988,
    "genre": "stage-screen",
@@ -4932,7 +5207,8 @@
    },
    "creator": {
     "en": "Mbongeni Ngema & Hugh Masekela",
-    "uk": "Мбонґені Нґема і Г'ю Масекела"
+    "uk": "Мбонґені Нґема і Г'ю Масекела",
+    "ru": "Мбонгени Нгема и Хью Масекела"
    },
    "year": 1988,
    "genre": "stage-screen"
@@ -4971,7 +5247,8 @@
    },
    "creator": {
     "en": "Cui Jian",
-    "uk": "Цуй Цзянь"
+    "uk": "Цуй Цзянь",
+    "ru": "Цуй Цзянь"
    },
    "year": 1989,
    "genre": "rock"
@@ -4997,7 +5274,8 @@
    },
    "creator": {
     "en": "The Rustavi Choir",
-    "uk": "Хор «Руставі»"
+    "uk": "Хор «Руставі»",
+    "ru": "Хор «Рустави»"
    },
    "year": 1989,
    "genre": "traditional"
@@ -5010,7 +5288,8 @@
    },
    "creator": {
     "en": "Nusrat Fateh Ali Khan & Party",
-    "uk": "Нусрат Фатех Алі Хан і партія"
+    "uk": "Нусрат Фатех Алі Хан і партія",
+    "ru": "Нусрат Фатех Али Хан и ансамбль"
    },
    "year": 1989,
    "genre": "traditional"
@@ -5023,7 +5302,8 @@
    },
    "creator": {
     "en": "Madonna",
-    "uk": "Мадонна"
+    "uk": "Мадонна",
+    "ru": "Мадонна"
    },
    "year": 1989,
    "genre": "pop"
@@ -5036,7 +5316,8 @@
    },
    "creator": {
     "en": "Janet Jackson",
-    "uk": "Джанет Джексон"
+    "uk": "Джанет Джексон",
+    "ru": "Джанет Джексон"
    },
    "year": 1989,
    "genre": "soul-funk-rnb"
@@ -5153,7 +5434,8 @@
    },
    "creator": {
     "en": "Jacek Kaczmarski",
-    "uk": "Яцек Качмарський"
+    "uk": "Яцек Качмарський",
+    "ru": "Яцек Качмарский"
    },
    "year": 1989,
    "genre": "singer-songwriter"
@@ -5179,7 +5461,8 @@
    },
    "creator": {
     "en": "Juan Luis Guerra 4.40",
-    "uk": "Хуан Луїс Герра 4.40"
+    "uk": "Хуан Луїс Герра 4.40",
+    "ru": "Хуан Луис Герра 4.40"
    },
    "year": 1990,
    "genre": "latin"
@@ -5231,7 +5514,8 @@
    },
    "creator": {
     "en": "Archie Roach",
-    "uk": "Арчі Роуч"
+    "uk": "Арчі Роуч",
+    "ru": "Арчи Роуч"
    },
    "year": 1990,
    "genre": "singer-songwriter"
@@ -5244,7 +5528,8 @@
    },
    "creator": {
     "en": "Geoffrey Oryema",
-    "uk": "Джеффрі Орʼєма"
+    "uk": "Джеффрі Орʼєма",
+    "ru": "Джеффри Орьема"
    },
    "year": 1990,
    "genre": "singer-songwriter"
@@ -5253,11 +5538,13 @@
    "id": "Q12135390",
    "title": {
     "en": "Oi ne kvitny, vesno",
-    "uk": "Ой не квітни, весно"
+    "uk": "Ой не квітни, весно",
+    "ru": "Ой не квітни, весно"
    },
    "creator": {
     "en": "Mariia Burmaka",
-    "uk": "Марія Бурмака"
+    "uk": "Марія Бурмака",
+    "ru": "Мария Бурмака"
    },
    "year": 1990,
    "genre": "singer-songwriter",
@@ -5276,7 +5563,8 @@
    },
    "creator": {
     "en": "Angelo Badalamenti",
-    "uk": "Анджело Бадаламенті"
+    "uk": "Анджело Бадаламенті",
+    "ru": "Анджело Бадаламенти"
    },
    "year": 1990,
    "genre": "stage-screen"
@@ -5317,7 +5605,8 @@
    },
    "creator": {
     "en": "Taraf de Haïdouks",
-    "uk": "Тараф де Гайдукс"
+    "uk": "Тараф де Гайдукс",
+    "ru": "Тараф де Гайдукс"
    },
    "year": 1991,
    "genre": "traditional"
@@ -5330,7 +5619,8 @@
    },
    "creator": {
     "en": "Dmitri Pokrovsky Ensemble",
-    "uk": "Ансамбль Дмитра Покровського"
+    "uk": "Ансамбль Дмитра Покровського",
+    "ru": "Ансамбль Дмитрия Покровского"
    },
    "year": 1991,
    "genre": "traditional"
@@ -5343,7 +5633,8 @@
    },
    "creator": {
     "en": "Sezen Aksu",
-    "uk": "Сезен Аксу"
+    "uk": "Сезен Аксу",
+    "ru": "Сезен Аксу"
    },
    "year": 1991,
    "genre": "pop"
@@ -5356,7 +5647,8 @@
    },
    "creator": {
     "en": "Luis Miguel",
-    "uk": "Луїс Мігель"
+    "uk": "Луїс Мігель",
+    "ru": "Луис Мигель"
    },
    "year": 1991,
    "genre": "latin"
@@ -5369,7 +5661,8 @@
    },
    "creator": {
     "en": "Buddy Guy",
-    "uk": "Бадді Гай"
+    "uk": "Бадді Гай",
+    "ru": "Бадди Гай"
    },
    "year": 1991,
    "genre": "blues"
@@ -5447,7 +5740,8 @@
    },
    "creator": {
     "en": "Khaled",
-    "uk": "Халед"
+    "uk": "Халед",
+    "ru": "Халед"
    },
    "year": 1992,
    "genre": "african-popular"
@@ -5460,7 +5754,8 @@
    },
    "creator": {
     "en": "Cesária Évora",
-    "uk": "Сезарія Евора"
+    "uk": "Сезарія Евора",
+    "ru": "Сезария Эвора"
    },
    "year": 1992,
    "genre": "traditional"
@@ -5486,7 +5781,8 @@
    },
    "creator": {
     "en": "Warda",
-    "uk": "Варда"
+    "uk": "Варда",
+    "ru": "Варда"
    },
    "year": 1992,
    "genre": "pop"
@@ -5499,7 +5795,8 @@
    },
    "creator": {
     "en": "Junior Kimbrough and the Soul Blues Boys",
-    "uk": "Джуніор Кімбро і Soul Blues Boys"
+    "uk": "Джуніор Кімбро і Soul Blues Boys",
+    "ru": "Джуниор Кимбро и Soul Blues Boys"
    },
    "year": 1992,
    "genre": "blues"
@@ -5577,7 +5874,8 @@
    },
    "creator": {
     "en": "Jeff Mills",
-    "uk": "Джефф Міллз"
+    "uk": "Джефф Міллз",
+    "ru": "Джефф Миллс"
    },
    "year": 1992,
    "genre": "electronic"
@@ -5616,7 +5914,8 @@
    },
    "creator": {
     "en": "A. R. Rahman",
-    "uk": "А. Р. Рахман"
+    "uk": "А. Р. Рахман",
+    "ru": "А. Р. Рахман"
    },
    "year": 1992,
    "genre": "stage-screen"
@@ -5629,7 +5928,8 @@
    },
    "creator": {
     "en": "Leo Brouwer",
-    "uk": "Лео Брауер"
+    "uk": "Лео Брауер",
+    "ru": "Лео Брауэр"
    },
    "year": 1992,
    "genre": "stage-screen"
@@ -5642,7 +5942,8 @@
    },
    "creator": {
     "en": "Cassandra Wilson",
-    "uk": "Кассандра Вілсон"
+    "uk": "Кассандра Вілсон",
+    "ru": "Кассандра Уилсон"
    },
    "year": 1993,
    "genre": "jazz"
@@ -5655,7 +5956,8 @@
    },
    "creator": {
     "en": "Huun-Huur-Tu",
-    "uk": "Хуун-Хуур-Ту"
+    "uk": "Хуун-Хуур-Ту",
+    "ru": "Хуун-Хуур-Ту"
    },
    "year": 1993,
    "genre": "traditional"
@@ -5668,7 +5970,8 @@
    },
    "creator": {
     "en": "Björk",
-    "uk": "Бйорк"
+    "uk": "Бйорк",
+    "ru": "Бьорк"
    },
    "year": 1993,
    "genre": "pop"
@@ -5681,7 +5984,8 @@
    },
    "creator": {
     "en": "Totó la Momposina y sus Tambores",
-    "uk": "Тото ла Момпосіна"
+    "uk": "Тото ла Момпосіна",
+    "ru": "Тото ла Момпосина"
    },
    "year": 1993,
    "genre": "latin"
@@ -5694,7 +5998,8 @@
    },
    "creator": {
     "en": "Carlos Vives",
-    "uk": "Карлос Вівес"
+    "uk": "Карлос Вівес",
+    "ru": "Карлос Вивес"
    },
    "year": 1993,
    "genre": "latin"
@@ -5765,7 +6070,8 @@
    },
    "creator": {
     "en": "James Wong & Mark Lui",
-    "uk": "Джеймс Вонґ і Марк Луй"
+    "uk": "Джеймс Вонґ і Марк Луй",
+    "ru": "Джеймс Вонг и Марк Луй"
    },
    "year": 1993,
    "genre": "stage-screen",
@@ -5784,7 +6090,8 @@
    },
    "creator": {
     "en": "Zhao Jiping",
-    "uk": "Чжао Цзіпін"
+    "uk": "Чжао Цзіпін",
+    "ru": "Чжао Цзипин"
    },
    "year": 1993,
    "genre": "stage-screen",
@@ -5803,7 +6110,8 @@
    },
    "creator": {
     "en": "Zbigniew Preisner",
-    "uk": "Збіґнєв Прайснер"
+    "uk": "Збіґнєв Прайснер",
+    "ru": "Збигнев Прайснер"
    },
    "year": 1993,
    "genre": "stage-screen",
@@ -5835,7 +6143,8 @@
    },
    "creator": {
     "en": "Hirini Melbourne & Richard Nunns",
-    "uk": "Гіріні Мелборн і Річард Нанз"
+    "uk": "Гіріні Мелборн і Річард Нанз",
+    "ru": "Хирини Мелборн и Ричард Нанз"
    },
    "year": 1994,
    "genre": "traditional"
@@ -5848,7 +6157,8 @@
    },
    "creator": {
     "en": "Monâjât Yultchieva & Ensemble Shavkat Mirzaev",
-    "uk": "Мунаджат Юлчієва й ансамбль Шавката Мірзаєва"
+    "uk": "Мунаджат Юлчієва й ансамбль Шавката Мірзаєва",
+    "ru": "Мунаджат Юлчиева и ансамбль Шавката Мирзаева"
    },
    "year": 1994,
    "genre": "traditional"
@@ -5874,7 +6184,8 @@
    },
    "creator": {
     "en": "Mary J. Blige",
-    "uk": "Мері Джей Блайдж"
+    "uk": "Мері Джей Блайдж",
+    "ru": "Мэри Джей Блайдж"
    },
    "year": 1994,
    "genre": "soul-funk-rnb"
@@ -5887,7 +6198,8 @@
    },
    "creator": {
     "en": "Marisa Monte",
-    "uk": "Маріза Монті"
+    "uk": "Маріза Монті",
+    "ru": "Мариза Монти"
    },
    "year": 1994,
    "genre": "latin"
@@ -5913,7 +6225,8 @@
    },
    "creator": {
     "en": "Selena",
-    "uk": "Селена"
+    "uk": "Селена",
+    "ru": "Селена"
    },
    "year": 1994,
    "genre": "latin"
@@ -5926,7 +6239,8 @@
    },
    "creator": {
     "en": "R. L. Burnside",
-    "uk": "Р. Л. Бернсайд"
+    "uk": "Р. Л. Бернсайд",
+    "ru": "Р. Л. Бернсайд"
    },
    "year": 1994,
    "genre": "blues"
@@ -5939,7 +6253,8 @@
    },
    "creator": {
     "en": "Ali Farka Touré with Ry Cooder",
-    "uk": "Алі Фарка Туре і Рай Кудер"
+    "uk": "Алі Фарка Туре і Рай Кудер",
+    "ru": "Али Фарка Туре и Рай Кудер"
    },
    "year": 1994,
    "genre": "blues"
@@ -5952,7 +6267,8 @@
    },
    "creator": {
     "en": "Keb' Mo'",
-    "uk": "Кеб Мо"
+    "uk": "Кеб Мо",
+    "ru": "Кеб Мо"
    },
    "year": 1994,
    "genre": "blues"
@@ -6082,7 +6398,8 @@
    },
    "creator": {
     "en": "Nobuo Uematsu",
-    "uk": "Нобуо Уемацу"
+    "uk": "Нобуо Уемацу",
+    "ru": "Нобуо Уэмацу"
    },
    "year": 1994,
    "genre": "stage-screen"
@@ -6108,7 +6425,8 @@
    },
    "creator": {
     "en": "Goldie",
-    "uk": "Голді"
+    "uk": "Голді",
+    "ru": "Голди"
    },
    "year": 1995,
    "genre": "electronic"
@@ -6160,7 +6478,8 @@
    },
    "creator": {
     "en": "Kenji Kawai",
-    "uk": "Кендзі Каваї"
+    "uk": "Кендзі Каваї",
+    "ru": "Кэндзи Каваи"
    },
    "year": 1995,
    "genre": "stage-screen",
@@ -6179,7 +6498,8 @@
    },
    "creator": {
     "en": "Faye Wong",
-    "uk": "Фей Вонг"
+    "uk": "Фей Вонг",
+    "ru": "Фэй Вонг"
    },
    "year": 1996,
    "genre": "pop",
@@ -6202,7 +6522,8 @@
    },
    "creator": {
     "en": "Celine Dion",
-    "uk": "Селін Діон"
+    "uk": "Селін Діон",
+    "ru": "Селин Дион"
    },
    "year": 1996,
    "genre": "pop"
@@ -6215,7 +6536,8 @@
    },
    "creator": {
     "en": "Amr Diab",
-    "uk": "Амр Діаб"
+    "uk": "Амр Діаб",
+    "ru": "Амр Диаб"
    },
    "year": 1996,
    "genre": "pop"
@@ -6241,7 +6563,8 @@
    },
    "creator": {
     "en": "Aaliyah",
-    "uk": "Алія"
+    "uk": "Алія",
+    "ru": "Алия"
    },
    "year": 1996,
    "genre": "soul-funk-rnb"
@@ -6254,7 +6577,8 @@
    },
    "creator": {
     "en": "Rubén Rada",
-    "uk": "Рубен Рада"
+    "uk": "Рубен Рада",
+    "ru": "Рубен Рада"
    },
    "year": 1996,
    "genre": "latin"
@@ -6319,7 +6643,8 @@
    },
    "creator": {
     "en": "Paul van Dyk",
-    "uk": "Пауль ван Дайк"
+    "uk": "Пауль ван Дайк",
+    "ru": "Пол ван Дайк"
    },
    "year": 1996,
    "genre": "electronic"
@@ -6345,7 +6670,8 @@
    },
    "creator": {
     "en": "Gillian Welch",
-    "uk": "Ґілліан Велч"
+    "uk": "Ґілліан Велч",
+    "ru": "Гиллиан Уэлч"
    },
    "year": 1996,
    "genre": "singer-songwriter"
@@ -6399,7 +6725,8 @@
    },
    "creator": {
     "en": "Alim Qasimov",
-    "uk": "Алім Гасимов"
+    "uk": "Алім Гасимов",
+    "ru": "Алим Гасымов"
    },
    "year": 1997,
    "genre": "traditional"
@@ -6425,7 +6752,8 @@
    },
    "creator": {
     "en": "Erykah Badu",
-    "uk": "Еріка Баду"
+    "uk": "Еріка Баду",
+    "ru": "Эрика Баду"
    },
    "year": 1997,
    "genre": "soul-funk-rnb"
@@ -6451,7 +6779,8 @@
    },
    "creator": {
     "en": "Susana Baca",
-    "uk": "Сусана Бака"
+    "uk": "Сусана Бака",
+    "ru": "Сусана Бака"
    },
    "year": 1997,
    "genre": "latin"
@@ -6464,7 +6793,8 @@
    },
    "creator": {
     "en": "Amon Tobin",
-    "uk": "Амон Тобін"
+    "uk": "Амон Тобін",
+    "ru": "Амон Тобин"
    },
    "year": 1997,
    "genre": "electronic"
@@ -6477,7 +6807,8 @@
    },
    "creator": {
     "en": "Roni Size / Reprazent",
-    "uk": "Роні Сайз і Reprazent"
+    "uk": "Роні Сайз і Reprazent",
+    "ru": "Рони Сайз и Reprazent"
    },
    "year": 1997,
    "genre": "electronic"
@@ -6529,7 +6860,8 @@
    },
    "creator": {
     "en": "Missy Elliott",
-    "uk": "Міссі Елліотт"
+    "uk": "Міссі Елліотт",
+    "ru": "Мисси Эллиотт"
    },
    "year": 1997,
    "genre": "hip-hop"
@@ -6542,7 +6874,8 @@
    },
    "creator": {
     "en": "Lauryn Hill",
-    "uk": "Лорін Гілл"
+    "uk": "Лорін Гілл",
+    "ru": "Лорин Хилл"
    },
    "year": 1998,
    "genre": "hip-hop"
@@ -6603,11 +6936,13 @@
    "id": "Q12107133",
    "title": {
     "en": "Zroby meni hip-hop",
-    "uk": "Зроби мені хіп-хоп"
+    "uk": "Зроби мені хіп-хоп",
+    "ru": "Зроби мені хіп-хоп"
    },
    "creator": {
     "en": "TNMK",
-    "uk": "ТНМК"
+    "uk": "ТНМК",
+    "ru": "ТНМК"
    },
    "year": 1998,
    "genre": "hip-hop"
@@ -6620,7 +6955,8 @@
    },
    "creator": {
     "en": "Antônio Pinto & Jaques Morelenbaum",
-    "uk": "Антоніу Пінту і Жакіс Мореленбаум"
+    "uk": "Антоніу Пінту і Жакіс Мореленбаум",
+    "ru": "Антониу Пинту и Жакес Мореленбаум"
    },
    "year": 1998,
    "genre": "stage-screen"
@@ -6633,7 +6969,8 @@
    },
    "creator": {
     "en": "Hikaru Utada",
-    "uk": "Хікару Утада"
+    "uk": "Хікару Утада",
+    "ru": "Хикару Утада"
    },
    "year": 1999,
    "genre": "pop"
@@ -6646,7 +6983,8 @@
    },
    "creator": {
     "en": "Susumu Yokota",
-    "uk": "Сусуму Йокота"
+    "uk": "Сусуму Йокота",
+    "ru": "Сусуму Ёкота"
    },
    "year": 1999,
    "genre": "electronic"
@@ -6668,7 +7006,8 @@
    "id": "ark:respect-rhymester",
    "title": {
     "en": "Respect",
-    "uk": "リスペクト"
+    "uk": "リスペクト",
+    "ru": "リスペクト"
    },
    "creator": {
     "en": "RHYMESTER",
@@ -6698,7 +7037,8 @@
    },
    "creator": {
     "en": "Guan Pinghu",
-    "uk": "Ґуань Пінху"
+    "uk": "Ґуань Пінху",
+    "ru": "Гуань Пинху"
    },
    "year": 2000,
    "genre": "traditional",
@@ -6739,11 +7079,13 @@
    "id": "ark:treba-vstaty-i-vyity",
    "title": {
     "en": "Treba vstaty i vyity",
-    "uk": "Треба встати і вийти"
+    "uk": "Треба встати і вийти",
+    "ru": "Треба встати і вийти"
    },
    "creator": {
     "en": "Viktor Morozov & Chetvertyi Kut",
-    "uk": "Віктор Морозов і Четвертий кут"
+    "uk": "Віктор Морозов і Четвертий кут",
+    "ru": "Виктор Морозов и Четвертий кут"
    },
    "year": 2000,
    "genre": "singer-songwriter",
@@ -6773,11 +7115,13 @@
    "id": "ark:okean-elzy-model",
    "title": {
     "en": "Model",
-    "uk": "Модель"
+    "uk": "Модель",
+    "ru": "Модель"
    },
    "creator": {
     "en": "Okean Elzy",
-    "uk": "Океан Ельзи"
+    "uk": "Океан Ельзи",
+    "ru": "Океан Эльзы"
    },
    "year": 2001,
    "genre": "rock"
@@ -6790,7 +7134,8 @@
    },
    "creator": {
     "en": "Julian Kytasty",
-    "uk": "Юліан Китастий"
+    "uk": "Юліан Китастий",
+    "ru": "Юлиан Китастый"
    },
    "year": 2001,
    "genre": "traditional"
@@ -6803,7 +7148,8 @@
    },
    "creator": {
     "en": "Jay Chou",
-    "uk": "Джей Чоу"
+    "uk": "Джей Чоу",
+    "ru": "Джей Чоу"
    },
    "year": 2001,
    "genre": "pop"
@@ -6816,7 +7162,8 @@
    },
    "creator": {
     "en": "Kylie Minogue",
-    "uk": "Кайлі Міноуг"
+    "uk": "Кайлі Міноуг",
+    "ru": "Кайли Миноуг"
    },
    "year": 2001,
    "genre": "pop"
@@ -6907,7 +7254,8 @@
    },
    "creator": {
     "en": "Souad Massi",
-    "uk": "Суад Массі"
+    "uk": "Суад Массі",
+    "ru": "Суад Масси"
    },
    "year": 2001,
    "genre": "singer-songwriter"
@@ -6920,7 +7268,8 @@
    },
    "creator": {
     "en": "Shemekia Copeland",
-    "uk": "Шемекія Коупленд"
+    "uk": "Шемекія Коупленд",
+    "ru": "Шемекия Коупленд"
    },
    "year": 2002,
    "genre": "blues"
@@ -6985,7 +7334,8 @@
    },
    "creator": {
     "en": "Rokia Traoré",
-    "uk": "Рокіа Траоре"
+    "uk": "Рокіа Траоре",
+    "ru": "Рокиа Траоре"
    },
    "year": 2003,
    "genre": "singer-songwriter"
@@ -6994,11 +7344,13 @@
    "id": "Q12151282",
    "title": {
     "en": "Svitlo i spovid, Part 1",
-    "uk": "Світло і сповідь, ч. 1"
+    "uk": "Світло і сповідь, ч. 1",
+    "ru": "Світло і сповідь, ч. 1"
    },
    "creator": {
     "en": "Plach Yeremiyi (Taras Chubai)",
-    "uk": "Плач Єремії (Тарас Чубай)"
+    "uk": "Плач Єремії (Тарас Чубай)",
+    "ru": "Плач Иеремии (Тарас Чубай)"
    },
    "year": 2003,
    "genre": "singer-songwriter",
@@ -7017,7 +7369,8 @@
    },
    "creator": {
     "en": "Jo Yeong-wook",
-    "uk": "Чо Йон Ук"
+    "uk": "Чо Йон Ук",
+    "ru": "Чо Ён Ук"
    },
    "year": 2003,
    "genre": "stage-screen",
@@ -7036,7 +7389,8 @@
    },
    "creator": {
     "en": "Lisa Gerrard",
-    "uk": "Ліза Джеррард"
+    "uk": "Ліза Джеррард",
+    "ru": "Лиза Джеррард"
    },
    "year": 2003,
    "genre": "stage-screen"
@@ -7062,7 +7416,8 @@
    },
    "creator": {
     "en": "Maria Schneider Orchestra",
-    "uk": "Оркестр Марії Шнайдер"
+    "uk": "Оркестр Марії Шнайдер",
+    "ru": "Оркестр Марии Шнайдер"
    },
    "year": 2004,
    "genre": "jazz"
@@ -7075,7 +7430,8 @@
    },
    "creator": {
     "en": "Ruslana",
-    "uk": "Руслана"
+    "uk": "Руслана",
+    "ru": "Руслана"
    },
    "year": 2004,
    "genre": "pop"
@@ -7088,7 +7444,8 @@
    },
    "creator": {
     "en": "Daddy Yankee",
-    "uk": "Дедді Янкі"
+    "uk": "Дедді Янкі",
+    "ru": "Дэдди Янки"
    },
    "year": 2004,
    "genre": "latin"
@@ -7153,7 +7510,8 @@
    },
    "creator": {
     "en": "Kanye West",
-    "uk": "Каньє Вест"
+    "uk": "Каньє Вест",
+    "ru": "Канье Уэст"
    },
    "year": 2004,
    "genre": "hip-hop"
@@ -7179,7 +7537,8 @@
    },
    "creator": {
     "en": "Zavoloka",
-    "uk": "Заволока"
+    "uk": "Заволока",
+    "ru": "Заволока"
    },
    "year": 2005,
    "genre": "electronic"
@@ -7192,7 +7551,8 @@
    },
    "creator": {
     "en": "Sufjan Stevens",
-    "uk": "Суфʼян Стівенс"
+    "uk": "Суфʼян Стівенс",
+    "ru": "Суфьян Стивенс"
    },
    "year": 2005,
    "genre": "singer-songwriter"
@@ -7205,7 +7565,8 @@
    },
    "creator": {
     "en": "Kow Otani",
-    "uk": "Ко Отані"
+    "uk": "Ко Отані",
+    "ru": "Ко Отани"
    },
    "year": 2005,
    "genre": "stage-screen",
@@ -7263,7 +7624,8 @@
    },
    "creator": {
     "en": "Joanna Newsom",
-    "uk": "Джоанна Ньюсом"
+    "uk": "Джоанна Ньюсом",
+    "ru": "Джоанна Ньюсом"
    },
    "year": 2006,
    "genre": "singer-songwriter"
@@ -7276,7 +7638,8 @@
    },
    "creator": {
     "en": "Egschiglen",
-    "uk": "Егшиґлен"
+    "uk": "Егшиґлен",
+    "ru": "Эгшиглэн"
    },
    "year": 2007,
    "genre": "traditional"
@@ -7289,7 +7652,8 @@
    },
    "creator": {
     "en": "Andy Palacio & The Garifuna Collective",
-    "uk": "Енді Паласіо і The Garifuna Collective"
+    "uk": "Енді Паласіо і The Garifuna Collective",
+    "ru": "Энди Паласио и The Garifuna Collective"
    },
    "year": 2007,
    "genre": "latin"
@@ -7393,7 +7757,8 @@
    },
    "creator": {
     "en": "Michael Giacchino",
-    "uk": "Майкл Джаккіно"
+    "uk": "Майкл Джаккіно",
+    "ru": "Майкл Джаккино"
    },
    "year": 2009,
    "genre": "stage-screen"
@@ -7432,7 +7797,8 @@
    },
    "creator": {
     "en": "Emilio Kauderer & Federico Jusid",
-    "uk": "Еміліо Каудерер і Федеріко Хусід"
+    "uk": "Еміліо Каудерер і Федеріко Хусід",
+    "ru": "Эмилио Каудерер и Федерико Хусид"
    },
    "year": 2010,
    "genre": "stage-screen",
@@ -7451,7 +7817,8 @@
    },
    "creator": {
     "en": "PJ Harvey",
-    "uk": "Пі Джей Гарві"
+    "uk": "Пі Джей Гарві",
+    "ru": "Пи Джей Харви"
    },
    "year": 2011,
    "genre": "rock"
@@ -7505,7 +7872,8 @@
    },
    "creator": {
     "en": "Frank Ocean",
-    "uk": "Френк Оушен"
+    "uk": "Френк Оушен",
+    "ru": "Фрэнк Оушен"
    },
    "year": 2012,
    "genre": "soul-funk-rnb"
@@ -7518,7 +7886,8 @@
    },
    "creator": {
     "en": "Gary Clark Jr.",
-    "uk": "Гері Кларк-молодший"
+    "uk": "Гері Кларк-молодший",
+    "ru": "Гэри Кларк-младший"
    },
    "year": 2012,
    "genre": "blues"
@@ -7544,7 +7913,8 @@
    },
    "creator": {
     "en": "Lorde",
-    "uk": "Лорд"
+    "uk": "Лорд",
+    "ru": "Лорд"
    },
    "year": 2013,
    "genre": "pop"
@@ -7557,7 +7927,8 @@
    },
    "creator": {
     "en": "Rodrigo Amarante",
-    "uk": "Родріґу Амаранті"
+    "uk": "Родріґу Амаранті",
+    "ru": "Родригу Амаранти"
    },
    "year": 2013,
    "genre": "singer-songwriter"
@@ -7570,7 +7941,8 @@
    },
    "creator": {
     "en": "Zdeněk Liška",
-    "uk": "Зденек Лішка"
+    "uk": "Зденек Лішка",
+    "ru": "Зденек Лишка"
    },
    "year": 2013,
    "genre": "stage-screen",
@@ -7589,7 +7961,8 @@
    },
    "creator": {
     "en": "Taylor Swift",
-    "uk": "Тейлор Свіфт"
+    "uk": "Тейлор Свіфт",
+    "ru": "Тейлор Свифт"
    },
    "year": 2014,
    "genre": "pop"
@@ -7643,7 +8016,8 @@
    },
    "creator": {
     "en": "Kamasi Washington",
-    "uk": "Камасі Вашингтон"
+    "uk": "Камасі Вашингтон",
+    "ru": "Камаси Вашингтон"
    },
    "year": 2015,
    "genre": "jazz"
@@ -7656,7 +8030,8 @@
    },
    "creator": {
     "en": "Tigran Hamasyan",
-    "uk": "Тигран Амасян"
+    "uk": "Тигран Амасян",
+    "ru": "Тигран Амасян"
    },
    "year": 2015,
    "genre": "jazz"
@@ -7682,7 +8057,8 @@
    },
    "creator": {
     "en": "Lin-Manuel Miranda",
-    "uk": "Лін-Мануель Міранда"
+    "uk": "Лін-Мануель Міранда",
+    "ru": "Лин-Мануэль Миранда"
    },
    "year": 2015,
    "genre": "stage-screen"
@@ -7695,7 +8071,8 @@
    },
    "creator": {
     "en": "Toby Fox",
-    "uk": "Тобі Фокс"
+    "uk": "Тобі Фокс",
+    "ru": "Тоби Фокс"
    },
    "year": 2015,
    "genre": "stage-screen"
@@ -7721,7 +8098,8 @@
    },
    "creator": {
     "en": "Beyoncé",
-    "uk": "Бейонсе"
+    "uk": "Бейонсе",
+    "ru": "Бейонсе"
    },
    "year": 2016,
    "genre": "soul-funk-rnb"
@@ -7734,7 +8112,8 @@
    },
    "creator": {
     "en": "Solange",
-    "uk": "Соланж"
+    "uk": "Соланж",
+    "ru": "Соланж"
    },
    "year": 2016,
    "genre": "soul-funk-rnb"
@@ -7747,7 +8126,8 @@
    },
    "creator": {
     "en": "Fiona Boyes",
-    "uk": "Фіона Бойз"
+    "uk": "Фіона Бойз",
+    "ru": "Фиона Бойз"
    },
    "year": 2016,
    "genre": "blues"
@@ -7773,7 +8153,8 @@
    },
    "creator": {
     "en": "Danny Brown",
-    "uk": "Денні Браун"
+    "uk": "Денні Браун",
+    "ru": "Дэнни Браун"
    },
    "year": 2016,
    "genre": "hip-hop"
@@ -7782,11 +8163,13 @@
    "id": "Q28707305",
    "title": {
     "en": "Shliakh (The Road)",
-    "uk": "Шлях"
+    "uk": "Шлях",
+    "ru": "Шлях"
    },
    "creator": {
     "en": "DakhaBrakha",
-    "uk": "ДахаБраха"
+    "uk": "ДахаБраха",
+    "ru": "ДахаБраха"
    },
    "year": 2016,
    "genre": "singer-songwriter",
@@ -7822,7 +8205,8 @@
    },
    "creator": {
     "en": "Christopher Larkin",
-    "uk": "Крістофер Ларкін"
+    "uk": "Крістофер Ларкін",
+    "ru": "Кристофер Ларкин"
    },
    "year": 2017,
    "genre": "stage-screen"
@@ -7835,7 +8219,8 @@
    },
    "creator": {
     "en": "SOPHIE",
-    "uk": "Софі"
+    "uk": "Софі",
+    "ru": "Софи"
    },
    "year": 2018,
    "genre": "electronic"
@@ -7844,11 +8229,13 @@
    "id": "Q57900294",
    "title": {
     "en": "Liubyi druh",
-    "uk": "Любий друг"
+    "uk": "Любий друг",
+    "ru": "Любий друг"
    },
    "creator": {
     "en": "Khrystyna Soloviy",
-    "uk": "Христина Соловій"
+    "uk": "Христина Соловій",
+    "ru": "Христина Соловей"
    },
    "year": 2018,
    "genre": "singer-songwriter",
@@ -7867,7 +8254,8 @@
    },
    "creator": {
     "en": "Khaled Mouzanar",
-    "uk": "Халед Музанар"
+    "uk": "Халед Музанар",
+    "ru": "Халед Музанар"
    },
    "year": 2018,
    "genre": "stage-screen"
@@ -7889,7 +8277,8 @@
    "id": "ark:pushka",
    "title": {
     "en": "Pushka",
-    "uk": "Пушка"
+    "uk": "Пушка",
+    "ru": "Пушка"
    },
    "creator": {
     "en": "alyona alyona",
@@ -7906,7 +8295,8 @@
    },
    "creator": {
     "en": "Hesham Nazih",
-    "uk": "Гішам Назіх"
+    "uk": "Гішам Назіх",
+    "ru": "Хишам Назих"
    },
    "year": 2019,
    "genre": "stage-screen",
@@ -7925,7 +8315,8 @@
    },
    "creator": {
     "en": "Jung Jae-il",
-    "uk": "Чон Дже Іль"
+    "uk": "Чон Дже Іль",
+    "ru": "Чон Джэ Иль"
    },
    "year": 2019,
    "genre": "stage-screen",
@@ -7970,7 +8361,8 @@
    },
    "creator": {
     "en": "Arooj Aftab",
-    "uk": "Арудж Афтаб"
+    "uk": "Арудж Афтаб",
+    "ru": "Арудж Афтаб"
    },
    "year": 2021,
    "genre": "singer-songwriter"
@@ -8022,7 +8414,8 @@
    },
    "creator": {
     "en": "Natalia Lafourcade",
-    "uk": "Наталія Лафуркаде"
+    "uk": "Наталія Лафуркаде",
+    "ru": "Наталия Лафуркаде"
    },
    "year": 2022,
    "genre": "singer-songwriter"
@@ -8035,7 +8428,8 @@
    },
    "creator": {
     "en": "Theodore Shapiro",
-    "uk": "Теодор Шапіро"
+    "uk": "Теодор Шапіро",
+    "ru": "Теодор Шапиро"
    },
    "year": 2022,
    "genre": "stage-screen"
@@ -8057,11 +8451,13 @@
    "id": "ark:dovbush-ost",
    "title": {
     "en": "Dovbush",
-    "uk": "Довбуш"
+    "uk": "Довбуш",
+    "ru": "Довбуш"
    },
    "creator": {
     "en": "Oleksandr Chornyi & Alla Zahaikevych",
-    "uk": "Олександр Чорний і Алла Загайкевич"
+    "uk": "Олександр Чорний і Алла Загайкевич",
+    "ru": "Александр Чёрный и Алла Загайкевич"
    },
    "year": 2023,
    "genre": "stage-screen",
@@ -8076,11 +8472,13 @@
    "id": "ark:mavka-forest-song",
    "title": {
     "en": "Mavka: The Forest Song",
-    "uk": "Мавка. Лісова пісня"
+    "uk": "Мавка. Лісова пісня",
+    "ru": "Мавка. Лесная песня"
    },
    "creator": {
     "en": "Dario Vero",
-    "uk": "Даріо Веро"
+    "uk": "Даріо Веро",
+    "ru": "Дарио Веро"
    },
    "year": 2023,
    "genre": "stage-screen",
@@ -8099,7 +8497,8 @@
    },
    "creator": {
     "en": "Adrianne Lenker",
-    "uk": "Едріенн Ленкер"
+    "uk": "Едріенн Ленкер",
+    "ru": "Эдриенн Ленкер"
    },
    "year": 2024,
    "genre": "singer-songwriter"
@@ -8108,11 +8507,13 @@
    "id": "ark:mur-ty-romantyka",
    "title": {
     "en": "Ty [Romantyka]",
-    "uk": "Ти [Романтика]"
+    "uk": "Ти [Романтика]",
+    "ru": "Ти [Романтика]"
    },
    "creator": {
     "en": "MUR",
-    "uk": "МУР"
+    "uk": "МУР",
+    "ru": "МУР"
    },
    "year": 2024,
    "genre": "stage-screen",
@@ -8129,11 +8530,13 @@
    "id": "ark:seikilos",
    "title": {
     "en": "Seikilos epitaph",
-    "uk": "Епітафія Сейкіла"
+    "uk": "Епітафія Сейкіла",
+    "ru": "Эпитафия Сейкила"
    },
    "creator": {
     "en": "Ancient Greece",
-    "uk": "Стародавня Греція"
+    "uk": "Стародавня Греція",
+    "ru": "Древняя Греция"
    },
    "year": null,
    "genre": "song"
@@ -8142,11 +8545,13 @@
    "id": "ark:etenraku",
    "title": {
     "en": "Etenraku",
-    "uk": "Етенраку"
+    "uk": "Етенраку",
+    "ru": "Этэнраку"
    },
    "creator": {
     "en": "Japanese court music (gagaku)",
-    "uk": "Японська придворна музика (ґаґаку)"
+    "uk": "Японська придворна музика (ґаґаку)",
+    "ru": "Японская придворная музыка (гагаку)"
    },
    "year": null,
    "genre": "orchestral"
@@ -8189,7 +8594,8 @@
    },
    "creator": {
     "en": "Pérotin",
-    "uk": "Перотін"
+    "uk": "Перотін",
+    "ru": "Перотин"
    },
    "year": 1198,
    "genre": "sacred"
@@ -8198,11 +8604,13 @@
    "id": "ark:machaut-messe",
    "title": {
     "en": "Messe de Nostre Dame",
-    "uk": "Меса Богоматері"
+    "uk": "Меса Богоматері",
+    "ru": "Месса Нотр-Дам"
    },
    "creator": {
     "en": "Guillaume de Machaut",
-    "uk": "Гійом де Машо"
+    "uk": "Гійом де Машо",
+    "ru": "Гийом де Машо"
    },
    "year": null,
    "genre": "sacred"
@@ -8215,7 +8623,8 @@
    },
    "creator": {
     "en": "Josquin des Prez",
-    "uk": "Жоскен Депре"
+    "uk": "Жоскен Депре",
+    "ru": "Жоскен Депре"
    },
    "year": null,
    "genre": "sacred"
@@ -8243,7 +8652,8 @@
    },
    "creator": {
     "en": "Thomas Tallis",
-    "uk": "Томас Талліс"
+    "uk": "Томас Талліс",
+    "ru": "Томас Таллис"
    },
    "year": null,
    "genre": "sacred"
@@ -8297,11 +8707,13 @@
    "id": "ark:pachelbel-canon",
    "title": {
     "en": "Canon in D",
-    "uk": "Канон ре мажор"
+    "uk": "Канон ре мажор",
+    "ru": "Канон ре мажор"
    },
    "creator": {
     "en": "Johann Pachelbel",
-    "uk": "Йоганн Пахельбель"
+    "uk": "Йоганн Пахельбель",
+    "ru": "Иоганн Пахельбель"
    },
    "year": null,
    "genre": "chamber"
@@ -8310,11 +8722,13 @@
    "id": "ark:christmas-concerto",
    "title": {
     "en": "Christmas Concerto, Op. 6 No. 8",
-    "uk": "Різдвяний концерт, op. 6 № 8"
+    "uk": "Різдвяний концерт, op. 6 № 8",
+    "ru": "Рождественский концерт, op. 6 № 8"
    },
    "creator": {
     "en": "Arcangelo Corelli",
-    "uk": "Арканджело Кореллі"
+    "uk": "Арканджело Кореллі",
+    "ru": "Арканджело Корелли"
    },
    "year": 1714,
    "genre": "concerto"
@@ -8353,11 +8767,13 @@
    "id": "ark:indes-galantes",
    "title": {
     "en": "Les Indes galantes",
-    "uk": "Галантні Індії"
+    "uk": "Галантні Індії",
+    "ru": "Галантные Индии"
    },
    "creator": {
     "en": "Jean-Philippe Rameau",
-    "uk": "Жан-Філіп Рамо"
+    "uk": "Жан-Філіп Рамо",
+    "ru": "Жан-Филипп Рамо"
    },
    "year": 1735,
    "genre": "opera"
@@ -8370,7 +8786,8 @@
    },
    "creator": {
     "en": "Giovanni Battista Pergolesi",
-    "uk": "Джованні Баттіста Перголезі"
+    "uk": "Джованні Баттіста Перголезі",
+    "ru": "Джованни Баттиста Перголези"
    },
    "year": 1736,
    "genre": "sacred"
@@ -8394,11 +8811,13 @@
    "id": "ark:orfeo-gluck",
    "title": {
     "en": "Orfeo ed Euridice",
-    "uk": "Орфей і Еврідіка"
+    "uk": "Орфей і Еврідіка",
+    "ru": "Орфей и Эвридика"
    },
    "creator": {
     "en": "Christoph Willibald Gluck",
-    "uk": "Крістоф Віллібальд Глюк"
+    "uk": "Крістоф Віллібальд Глюк",
+    "ru": "Кристоф Виллибальд Глюк"
    },
    "year": 1762,
    "genre": "opera"
@@ -8407,11 +8826,13 @@
    "id": "ark:boccherini-minuet",
    "title": {
     "en": "Minuet, String Quintet Op. 11 No. 5",
-    "uk": "Менует, струнний квінтет op. 11 № 5"
+    "uk": "Менует, струнний квінтет op. 11 № 5",
+    "ru": "Менуэт, струнный квинтет op. 11 № 5"
    },
    "creator": {
     "en": "Luigi Boccherini",
-    "uk": "Луїджі Боккеріні"
+    "uk": "Луїджі Боккеріні",
+    "ru": "Луиджи Боккерини"
    },
    "year": 1771,
    "genre": "chamber"
@@ -8435,11 +8856,13 @@
    "id": "ark:bortniansky-32",
    "title": {
     "en": "Choral Concerto No. 32",
-    "uk": "Хоровий концерт № 32"
+    "uk": "Хоровий концерт № 32",
+    "ru": "Хоровой концерт № 32"
    },
    "creator": {
     "en": "Dmytro Bortniansky",
-    "uk": "Дмитро Бортнянський"
+    "uk": "Дмитро Бортнянський",
+    "ru": "Дмитрий Бортнянский"
    },
    "year": null,
    "genre": "sacred"
@@ -8478,11 +8901,13 @@
    "id": "ark:paganini-caprices",
    "title": {
     "en": "24 Caprices, Op. 1",
-    "uk": "24 каприси, op. 1"
+    "uk": "24 каприси, op. 1",
+    "ru": "24 каприса, op. 1"
    },
    "creator": {
     "en": "Niccolò Paganini",
-    "uk": "Нікколо Паганіні"
+    "uk": "Нікколо Паганіні",
+    "ru": "Никколо Паганини"
    },
    "year": 1820,
    "genre": "solo"
@@ -8491,11 +8916,13 @@
    "id": "ark:freischutz",
    "title": {
     "en": "Der Freischütz",
-    "uk": "Вільний стрілець"
+    "uk": "Вільний стрілець",
+    "ru": "Вольный стрелок"
    },
    "creator": {
     "en": "Carl Maria von Weber",
-    "uk": "Карл Марія фон Вебер"
+    "uk": "Карл Марія фон Вебер",
+    "ru": "Карл Мария фон Вебер"
    },
    "year": 1821,
    "genre": "opera"
@@ -8534,11 +8961,13 @@
    "id": "ark:symphonie-fantastique",
    "title": {
     "en": "Symphonie fantastique",
-    "uk": "Фантастична симфонія"
+    "uk": "Фантастична симфонія",
+    "ru": "Фантастическая симфония"
    },
    "creator": {
     "en": "Hector Berlioz",
-    "uk": "Гектор Берліоз"
+    "uk": "Гектор Берліоз",
+    "ru": "Гектор Берлиоз"
    },
    "year": 1830,
    "genre": "orchestral"
@@ -8562,11 +8991,13 @@
    "id": "ark:kinderszenen",
    "title": {
     "en": "Kinderszenen (Scenes from Childhood)",
-    "uk": "Дитячі сцени"
+    "uk": "Дитячі сцени",
+    "ru": "Детские сцены"
    },
    "creator": {
     "en": "Robert Schumann",
-    "uk": "Роберт Шуман"
+    "uk": "Роберт Шуман",
+    "ru": "Роберт Шуман"
    },
    "year": 1839,
    "genre": "keyboard",
@@ -8581,11 +9012,13 @@
    "id": "ark:mendelssohn-violin",
    "title": {
     "en": "Violin Concerto in E minor",
-    "uk": "Концерт для скрипки мі мінор"
+    "uk": "Концерт для скрипки мі мінор",
+    "ru": "Концерт для скрипки ми минор"
    },
    "creator": {
     "en": "Felix Mendelssohn",
-    "uk": "Фелікс Мендельсон"
+    "uk": "Фелікс Мендельсон",
+    "ru": "Феликс Мендельсон"
    },
    "year": 1845,
    "genre": "concerto"
@@ -8594,11 +9027,13 @@
    "id": "ark:clara-piano-trio",
    "title": {
     "en": "Piano Trio in G minor",
-    "uk": "Фортепіанне тріо соль мінор"
+    "uk": "Фортепіанне тріо соль мінор",
+    "ru": "Фортепианное трио соль минор"
    },
    "creator": {
     "en": "Clara Schumann",
-    "uk": "Клара Шуман"
+    "uk": "Клара Шуман",
+    "ru": "Клара Шуман"
    },
    "year": 1847,
    "genre": "chamber"
@@ -8607,11 +9042,13 @@
    "id": "ark:hungarian-rhapsody-2",
    "title": {
     "en": "Hungarian Rhapsody No. 2",
-    "uk": "Угорська рапсодія № 2"
+    "uk": "Угорська рапсодія № 2",
+    "ru": "Венгерская рапсодия № 2"
    },
    "creator": {
     "en": "Franz Liszt",
-    "uk": "Ференц Ліст"
+    "uk": "Ференц Ліст",
+    "ru": "Ференц Лист"
    },
    "year": 1851,
    "genre": "keyboard"
@@ -8635,11 +9072,13 @@
    "id": "ark:orpheus-underworld",
    "title": {
     "en": "Orpheus in the Underworld",
-    "uk": "Орфей у пеклі"
+    "uk": "Орфей у пеклі",
+    "ru": "Орфей в аду"
    },
    "creator": {
     "en": "Jacques Offenbach",
-    "uk": "Жак Оффенбах"
+    "uk": "Жак Оффенбах",
+    "ru": "Жак Оффенбах"
    },
    "year": 1858,
    "genre": "opera"
@@ -8663,11 +9102,13 @@
    "id": "ark:german-requiem",
    "title": {
     "en": "A German Requiem",
-    "uk": "Німецький реквієм"
+    "uk": "Німецький реквієм",
+    "ru": "Немецкий реквием"
    },
    "creator": {
     "en": "Johannes Brahms",
-    "uk": "Йоганнес Брамс"
+    "uk": "Йоганнес Брамс",
+    "ru": "Иоганнес Брамс"
    },
    "year": 1868,
    "genre": "sacred"
@@ -8772,11 +9213,13 @@
    "id": "ark:carnival-animals",
    "title": {
     "en": "The Carnival of the Animals",
-    "uk": "Карнавал тварин"
+    "uk": "Карнавал тварин",
+    "ru": "Карнавал животных"
    },
    "creator": {
     "en": "Camille Saint-Saëns",
-    "uk": "Каміль Сен-Санс"
+    "uk": "Каміль Сен-Санс",
+    "ru": "Камиль Сен-Санс"
    },
    "year": 1886,
    "genre": "chamber"
@@ -8800,11 +9243,13 @@
    "id": "ark:faure-requiem",
    "title": {
     "en": "Requiem",
-    "uk": "Реквієм"
+    "uk": "Реквієм",
+    "ru": "Реквием"
    },
    "creator": {
     "en": "Gabriel Fauré",
-    "uk": "Габріель Форе"
+    "uk": "Габріель Форе",
+    "ru": "Габриэль Форе"
    },
    "year": 1888,
    "genre": "sacred"
@@ -8813,11 +9258,13 @@
    "id": "ark:gymnopedies",
    "title": {
     "en": "Gymnopédies",
-    "uk": "Гімнопедії"
+    "uk": "Гімнопедії",
+    "ru": "Гимнопедии"
    },
    "creator": {
     "en": "Erik Satie",
-    "uk": "Ерік Саті"
+    "uk": "Ерік Саті",
+    "ru": "Эрик Сати"
    },
    "year": 1888,
    "genre": "keyboard"
@@ -8841,11 +9288,13 @@
    "id": "ark:asturias",
    "title": {
     "en": "Asturias (Leyenda)",
-    "uk": "Астурія («Легенда»)"
+    "uk": "Астурія («Легенда»)",
+    "ru": "Астурия («Легенда»)"
    },
    "creator": {
     "en": "Isaac Albéniz",
-    "uk": "Ісаак Альбеніс"
+    "uk": "Ісаак Альбеніс",
+    "ru": "Исаак Альбенис"
    },
    "year": 1892,
    "genre": "keyboard",
@@ -8890,11 +9339,13 @@
    "id": "ark:zarathustra",
    "title": {
     "en": "Also sprach Zarathustra",
-    "uk": "Так казав Заратустра"
+    "uk": "Так казав Заратустра",
+    "ru": "Так говорил Заратустра"
    },
    "creator": {
     "en": "Richard Strauss",
-    "uk": "Ріхард Штраус"
+    "uk": "Ріхард Штраус",
+    "ru": "Рихард Штраус"
    },
    "year": 1896,
    "genre": "orchestral"
@@ -8918,11 +9369,13 @@
    "id": "ark:finlandia",
    "title": {
     "en": "Finlandia",
-    "uk": "Фінляндія"
+    "uk": "Фінляндія",
+    "ru": "Финляндия"
    },
    "creator": {
     "en": "Jean Sibelius",
-    "uk": "Ян Сібеліус"
+    "uk": "Ян Сібеліус",
+    "ru": "Ян Сибелиус"
    },
    "year": 1899,
    "genre": "orchestral"
@@ -8961,11 +9414,13 @@
    "id": "ark:mahler-5",
    "title": {
     "en": "Symphony No. 5",
-    "uk": "Симфонія № 5"
+    "uk": "Симфонія № 5",
+    "ru": "Симфония № 5"
    },
    "creator": {
     "en": "Gustav Mahler",
-    "uk": "Густав Малер"
+    "uk": "Густав Малер",
+    "ru": "Густав Малер"
    },
    "year": 1904,
    "genre": "orchestral"
@@ -8974,11 +9429,13 @@
    "id": "ark:pierrot-lunaire",
    "title": {
     "en": "Pierrot lunaire",
-    "uk": "Місячний П'єро"
+    "uk": "Місячний П'єро",
+    "ru": "Лунный Пьеро"
    },
    "creator": {
     "en": "Arnold Schoenberg",
-    "uk": "Арнольд Шенберг"
+    "uk": "Арнольд Шенберг",
+    "ru": "Арнольд Шёнберг"
    },
    "year": 1912,
    "genre": "song"
@@ -9002,11 +9459,13 @@
    "id": "ark:amor-brujo",
    "title": {
     "en": "El amor brujo",
-    "uk": "Любов-чарівниця"
+    "uk": "Любов-чарівниця",
+    "ru": "Любовь-волшебница"
    },
    "creator": {
     "en": "Manuel de Falla",
-    "uk": "Мануель де Фалья"
+    "uk": "Мануель де Фалья",
+    "ru": "Мануэль де Фалья"
    },
    "year": 1915,
    "genre": "ballet-stage-screen"
@@ -9055,11 +9514,13 @@
    "id": "ark:lark-ascending",
    "title": {
     "en": "The Lark Ascending",
-    "uk": "Жайворонок"
+    "uk": "Жайворонок",
+    "ru": "Взлетающий жаворонок"
    },
    "creator": {
     "en": "Ralph Vaughan Williams",
-    "uk": "Рейф Воан-Вільямс"
+    "uk": "Рейф Воан-Вільямс",
+    "ru": "Ральф Воан-Уильямс"
    },
    "year": 1920,
    "genre": "concerto"
@@ -9083,11 +9544,13 @@
    "id": "ark:sinfonietta",
    "title": {
     "en": "Sinfonietta",
-    "uk": "Симфонієта"
+    "uk": "Симфонієта",
+    "ru": "Симфониетта"
    },
    "creator": {
     "en": "Leoš Janáček",
-    "uk": "Леош Яначек"
+    "uk": "Леош Яначек",
+    "ru": "Леош Яначек"
    },
    "year": 1926,
    "genre": "orchestral"
@@ -9175,7 +9638,8 @@
    },
    "creator": {
     "en": "Silvestre Revueltas",
-    "uk": "Сільвестре Ревуельтас"
+    "uk": "Сільвестре Ревуельтас",
+    "ru": "Сильвестре Ревуэльтас"
    },
    "year": 1938,
    "genre": "orchestral"
@@ -9184,11 +9648,13 @@
    "id": "ark:aranjuez",
    "title": {
     "en": "Concierto de Aranjuez",
-    "uk": "Аранхуеський концерт"
+    "uk": "Аранхуеський концерт",
+    "ru": "Аранхуэсский концерт"
    },
    "creator": {
     "en": "Joaquín Rodrigo",
-    "uk": "Хоакін Родріго"
+    "uk": "Хоакін Родріго",
+    "ru": "Хоакин Родриго"
    },
    "year": 1940,
    "genre": "concerto"
@@ -9227,11 +9693,13 @@
    "id": "ark:gayane",
    "title": {
     "en": "Gayane",
-    "uk": "Гаяне"
+    "uk": "Гаяне",
+    "ru": "Гаянэ"
    },
    "creator": {
     "en": "Aram Khachaturian",
-    "uk": "Арам Хачатурян"
+    "uk": "Арам Хачатурян",
+    "ru": "Арам Хачатурян"
    },
    "year": 1942,
    "genre": "ballet-stage-screen"
@@ -9240,11 +9708,13 @@
    "id": "ark:estancia",
    "title": {
     "en": "Estancia",
-    "uk": "Естансія"
+    "uk": "Естансія",
+    "ru": "Эстансия"
    },
    "creator": {
     "en": "Alberto Ginastera",
-    "uk": "Альберто Хінастера"
+    "uk": "Альберто Хінастера",
+    "ru": "Альберто Хинастера"
    },
    "year": 1943,
    "genre": "ballet-stage-screen"
@@ -9253,11 +9723,13 @@
    "id": "ark:concerto-orchestra",
    "title": {
     "en": "Concerto for Orchestra",
-    "uk": "Концерт для оркестру"
+    "uk": "Концерт для оркестру",
+    "ru": "Концерт для оркестра"
    },
    "creator": {
     "en": "Béla Bartók",
-    "uk": "Бела Барток"
+    "uk": "Бела Барток",
+    "ru": "Бела Барток"
    },
    "year": 1944,
    "genre": "orchestral"
@@ -9266,11 +9738,13 @@
    "id": "ark:appalachian-spring",
    "title": {
     "en": "Appalachian Spring",
-    "uk": "Аппалачська весна"
+    "uk": "Аппалачська весна",
+    "ru": "Весна в Аппалачах"
    },
    "creator": {
     "en": "Aaron Copland",
-    "uk": "Аарон Копленд"
+    "uk": "Аарон Копленд",
+    "ru": "Аарон Копленд"
    },
    "year": 1944,
    "genre": "ballet-stage-screen"
@@ -9298,7 +9772,8 @@
    },
    "creator": {
     "en": "John Cage",
-    "uk": "Джон Кейдж"
+    "uk": "Джон Кейдж",
+    "ru": "Джон Кейдж"
    },
    "year": 1952,
    "genre": "electroacoustic"
@@ -9307,11 +9782,13 @@
    "id": "ark:west-side-story",
    "title": {
     "en": "West Side Story",
-    "uk": "Вестсайдська історія"
+    "uk": "Вестсайдська історія",
+    "ru": "Вестсайдская история"
    },
    "creator": {
     "en": "Leonard Bernstein",
-    "uk": "Леонард Бернстайн"
+    "uk": "Леонард Бернстайн",
+    "ru": "Леонард Бернстайн"
    },
    "year": 1957,
    "genre": "opera"
@@ -9320,11 +9797,13 @@
    "id": "ark:atmospheres",
    "title": {
     "en": "Atmosphères",
-    "uk": "Атмосфери"
+    "uk": "Атмосфери",
+    "ru": "Атмосферы"
    },
    "creator": {
     "en": "György Ligeti",
-    "uk": "Дьордь Лігеті"
+    "uk": "Дьордь Лігеті",
+    "ru": "Дьёрдь Лигети"
    },
    "year": 1961,
    "genre": "orchestral"
@@ -9363,11 +9842,13 @@
    "id": "ark:music-18-musicians",
    "title": {
     "en": "Music for 18 Musicians",
-    "uk": "Музика для 18 музикантів"
+    "uk": "Музика для 18 музикантів",
+    "ru": "Музыка для 18 музыкантов"
    },
    "creator": {
     "en": "Steve Reich",
-    "uk": "Стів Райх"
+    "uk": "Стів Райх",
+    "ru": "Стив Райх"
    },
    "year": 1976,
    "genre": "chamber"
@@ -9376,11 +9857,13 @@
    "id": "ark:silent-songs",
    "title": {
     "en": "Silent Songs",
-    "uk": "Тихі пісні"
+    "uk": "Тихі пісні",
+    "ru": "Тихие песни"
    },
    "creator": {
     "en": "Valentyn Silvestrov",
-    "uk": "Валентин Сильвестров"
+    "uk": "Валентин Сильвестров",
+    "ru": "Валентин Сильвестров"
    },
    "year": 1977,
    "genre": "song"
@@ -9423,7 +9906,8 @@
    },
    "creator": {
     "en": "Philip Glass",
-    "uk": "Філіп Гласс"
+    "uk": "Філіп Гласс",
+    "ru": "Филип Гласс"
    },
    "year": 1982,
    "genre": "ballet-stage-screen"
@@ -9432,11 +9916,13 @@
    "id": "ark:merry-christmas-lawrence",
    "title": {
     "en": "Merry Christmas, Mr. Lawrence",
-    "uk": "Щасливого Різдва, містере Лоуренс"
+    "uk": "Щасливого Різдва, містере Лоуренс",
+    "ru": "Счастливого Рождества, мистер Лоуренс"
    },
    "creator": {
     "en": "Ryuichi Sakamoto",
-    "uk": "Рюїті Сакамото"
+    "uk": "Рюїті Сакамото",
+    "ru": "Рюити Сакамото"
    },
    "year": 1983,
    "genre": "ballet-stage-screen"
@@ -9490,11 +9976,13 @@
    "id": "ark:crouching-tiger",
    "title": {
     "en": "Crouching Tiger, Hidden Dragon",
-    "uk": "Тигр підкрадається, дракон ховається"
+    "uk": "Тигр підкрадається, дракон ховається",
+    "ru": "Крадущийся тигр, затаившийся дракон"
    },
    "creator": {
     "en": "Tan Dun",
-    "uk": "Тань Дунь"
+    "uk": "Тань Дунь",
+    "ru": "Тань Дунь"
    },
    "year": 2000,
    "genre": "ballet-stage-screen"
@@ -9503,11 +9991,13 @@
    "id": "ark:lamour-de-loin",
    "title": {
     "en": "L'Amour de loin",
-    "uk": "Далека любов"
+    "uk": "Далека любов",
+    "ru": "Любовь издалека"
    },
    "creator": {
     "en": "Kaija Saariaho",
-    "uk": "Кайя Сааріахо"
+    "uk": "Кайя Сааріахо",
+    "ru": "Кайя Саариахо"
    },
    "year": 2000,
    "genre": "opera"
@@ -9531,11 +10021,13 @@
    "id": "ark:merry-go-round-life",
    "title": {
     "en": "Merry-Go-Round of Life (Howl's Moving Castle)",
-    "uk": "Карусель життя («Мандрівний замок»)"
+    "uk": "Карусель життя («Мандрівний замок»)",
+    "ru": "Карусель жизни («Ходячий замок»)"
    },
    "creator": {
     "en": "Joe Hisaishi",
-    "uk": "Дзьо Хісайсі"
+    "uk": "Дзьо Хісайсі",
+    "ru": "Дзё Хисаиси"
    },
    "year": 2004,
    "genre": "ballet-stage-screen",
@@ -9554,7 +10046,8 @@
    },
    "creator": {
     "en": "Ludovico Einaudi",
-    "uk": "Людовіко Ейнауді"
+    "uk": "Людовіко Ейнауді",
+    "ru": "Людовико Эйнауди"
    },
    "year": 2004,
    "genre": "keyboard"
@@ -9595,11 +10088,13 @@
    "id": "ark:great-train-robbery",
    "title": {
     "en": "The Great Train Robbery",
-    "uk": "Велике пограбування потяга"
+    "uk": "Велике пограбування потяга",
+    "ru": "Большое ограбление поезда"
    },
    "creator": {
     "en": "Edwin S. Porter",
-    "uk": "Едвін Портер"
+    "uk": "Едвін Портер",
+    "ru": "Эдвин Портер"
    },
    "year": 1903,
    "genre": "western"
@@ -9608,11 +10103,13 @@
    "id": "ark:caligari",
    "title": {
     "en": "The Cabinet of Dr. Caligari",
-    "uk": "Кабінет доктора Калігарі"
+    "uk": "Кабінет доктора Калігарі",
+    "ru": "Кабинет доктора Калигари"
    },
    "creator": {
     "en": "Robert Wiene",
-    "uk": "Роберт Віне"
+    "uk": "Роберт Віне",
+    "ru": "Роберт Вине"
    },
    "year": 1920,
    "genre": "horror"
@@ -9636,11 +10133,13 @@
    "id": "ark:nanook",
    "title": {
     "en": "Nanook of the North",
-    "uk": "Нанук з Півночі"
+    "uk": "Нанук з Півночі",
+    "ru": "Нанук с Севера"
    },
    "creator": {
     "en": "Robert J. Flaherty",
-    "uk": "Роберт Флаерті"
+    "uk": "Роберт Флаерті",
+    "ru": "Роберт Флаэрти"
    },
    "year": 1922,
    "genre": "documentary"
@@ -9694,11 +10193,13 @@
    "id": "ark:joan-of-arc",
    "title": {
     "en": "The Passion of Joan of Arc",
-    "uk": "Страсті Жанни д'Арк"
+    "uk": "Страсті Жанни д'Арк",
+    "ru": "Страсти Жанны д'Арк"
    },
    "creator": {
     "en": "Carl Theodor Dreyer",
-    "uk": "Карл Теодор Дреєр"
+    "uk": "Карл Теодор Дреєр",
+    "ru": "Карл Теодор Дрейер"
    },
    "year": 1928,
    "genre": "drama"
@@ -9722,11 +10223,13 @@
    "id": "ark:un-chien-andalou",
    "title": {
     "en": "Un Chien Andalou",
-    "uk": "Андалузький пес"
+    "uk": "Андалузький пес",
+    "ru": "Андалузский пёс"
    },
    "creator": {
     "en": "Luis Buñuel",
-    "uk": "Луїс Бунюель"
+    "uk": "Луїс Бунюель",
+    "ru": "Луис Бунюэль"
    },
    "year": 1929,
    "genre": "experimental"
@@ -9750,11 +10253,13 @@
    "id": "ark:king-kong",
    "title": {
     "en": "King Kong",
-    "uk": "Кінг-Конг"
+    "uk": "Кінг-Конг",
+    "ru": "Кинг-Конг"
    },
    "creator": {
     "en": "Merian C. Cooper, Ernest B. Schoedsack",
-    "uk": "Меріан Купер, Ернест Шодсак"
+    "uk": "Меріан Купер, Ернест Шодсак",
+    "ru": "Мериан Купер, Эрнест Шодсак"
    },
    "year": 1933,
    "genre": "action"
@@ -9823,11 +10328,13 @@
    "id": "ark:stagecoach",
    "title": {
     "en": "Stagecoach",
-    "uk": "Диліжанс"
+    "uk": "Диліжанс",
+    "ru": "Дилижанс"
    },
    "creator": {
     "en": "John Ford",
-    "uk": "Джон Форд"
+    "uk": "Джон Форд",
+    "ru": "Джон Форд"
    },
    "year": 1939,
    "genre": "western"
@@ -9855,11 +10362,13 @@
    "id": "ark:rome-open-city",
    "title": {
     "en": "Rome, Open City",
-    "uk": "Рим — відкрите місто"
+    "uk": "Рим — відкрите місто",
+    "ru": "Рим — открытый город"
    },
    "creator": {
     "en": "Roberto Rossellini",
-    "uk": "Роберто Росселліні"
+    "uk": "Роберто Росселліні",
+    "ru": "Роберто Росселлини"
    },
    "year": 1945,
    "genre": "war"
@@ -9868,11 +10377,13 @@
    "id": "ark:children-of-paradise",
    "title": {
     "en": "Children of Paradise",
-    "uk": "Діти райка"
+    "uk": "Діти райка",
+    "ru": "Дети райка"
    },
    "creator": {
     "en": "Marcel Carné",
-    "uk": "Марсель Карне"
+    "uk": "Марсель Карне",
+    "ru": "Марсель Карне"
    },
    "year": 1945,
    "genre": "romance"
@@ -9881,11 +10392,13 @@
    "id": "ark:wonderful-life",
    "title": {
     "en": "It's a Wonderful Life",
-    "uk": "Це дивовижне життя"
+    "uk": "Це дивовижне життя",
+    "ru": "Эта замечательная жизнь"
    },
    "creator": {
     "en": "Frank Capra",
-    "uk": "Френк Капра"
+    "uk": "Френк Капра",
+    "ru": "Фрэнк Капра"
    },
    "year": 1946,
    "genre": "fantasy"
@@ -9909,11 +10422,13 @@
    "id": "ark:third-man",
    "title": {
     "en": "The Third Man",
-    "uk": "Третя людина"
+    "uk": "Третя людина",
+    "ru": "Третий человек"
    },
    "creator": {
     "en": "Carol Reed",
-    "uk": "Керол Рід"
+    "uk": "Керол Рід",
+    "ru": "Кэрол Рид"
    },
    "year": 1949,
    "genre": "crime"
@@ -9922,11 +10437,13 @@
    "id": "ark:singin-in-the-rain",
    "title": {
     "en": "Singin' in the Rain",
-    "uk": "Співаючи під дощем"
+    "uk": "Співаючи під дощем",
+    "ru": "Поющие под дождём"
    },
    "creator": {
     "en": "Gene Kelly, Stanley Donen",
-    "uk": "Джин Келлі, Стенлі Донен"
+    "uk": "Джин Келлі, Стенлі Донен",
+    "ru": "Джин Келли, Стэнли Донен"
    },
    "year": 1952,
    "genre": "musical"
@@ -9950,11 +10467,13 @@
    "id": "ark:ugetsu",
    "title": {
     "en": "Ugetsu",
-    "uk": "Казки туманного місяця після дощу"
+    "uk": "Казки туманного місяця після дощу",
+    "ru": "Сказки туманной луны после дождя"
    },
    "creator": {
     "en": "Kenji Mizoguchi",
-    "uk": "Кендзі Мідзоґуті"
+    "uk": "Кендзі Мідзоґуті",
+    "ru": "Кэндзи Мидзогути"
    },
    "year": 1953,
    "genre": "fantasy"
@@ -9963,11 +10482,13 @@
    "id": "ark:wages-of-fear",
    "title": {
     "en": "The Wages of Fear",
-    "uk": "Плата за страх"
+    "uk": "Плата за страх",
+    "ru": "Плата за страх"
    },
    "creator": {
     "en": "Henri-Georges Clouzot",
-    "uk": "Анрі-Жорж Клузо"
+    "uk": "Анрі-Жорж Клузо",
+    "ru": "Анри-Жорж Клузо"
    },
    "year": 1953,
    "genre": "thriller"
@@ -10014,11 +10535,13 @@
    "id": "ark:mother-india",
    "title": {
     "en": "Mother India",
-    "uk": "Мати Індія"
+    "uk": "Мати Індія",
+    "ru": "Мать Индия"
    },
    "creator": {
     "en": "Mehboob Khan",
-    "uk": "Мехбуб Хан"
+    "uk": "Мехбуб Хан",
+    "ru": "Мехбуб Хан"
    },
    "year": 1957,
    "genre": "drama"
@@ -10027,11 +10550,13 @@
    "id": "ark:cranes-are-flying",
    "title": {
     "en": "The Cranes Are Flying",
-    "uk": "Летять журавлі"
+    "uk": "Летять журавлі",
+    "ru": "Летят журавли"
    },
    "creator": {
     "en": "Mikhail Kalatozov",
-    "uk": "Михайло Калатозов"
+    "uk": "Михайло Калатозов",
+    "ru": "Михаил Калатозов"
    },
    "year": 1957,
    "genre": "war"
@@ -10085,11 +10610,13 @@
    "id": "ark:black-orpheus",
    "title": {
     "en": "Black Orpheus",
-    "uk": "Чорний Орфей"
+    "uk": "Чорний Орфей",
+    "ru": "Чёрный Орфей"
    },
    "creator": {
     "en": "Marcel Camus",
-    "uk": "Марсель Камю"
+    "uk": "Марсель Камю",
+    "ru": "Марсель Камю"
    },
    "year": 1959,
    "genre": "musical"
@@ -10098,11 +10625,13 @@
    "id": "ark:breathless",
    "title": {
     "en": "Breathless",
-    "uk": "На останньому подиху"
+    "uk": "На останньому подиху",
+    "ru": "На последнем дыхании"
    },
    "creator": {
     "en": "Jean-Luc Godard",
-    "uk": "Жан-Люк Годар"
+    "uk": "Жан-Люк Годар",
+    "ru": "Жан-Люк Годар"
    },
    "year": 1960,
    "genre": "crime"
@@ -10111,11 +10640,13 @@
    "id": "ark:lavventura",
    "title": {
     "en": "L'Avventura",
-    "uk": "Пригода"
+    "uk": "Пригода",
+    "ru": "Приключение"
    },
    "creator": {
     "en": "Michelangelo Antonioni",
-    "uk": "Мікеланджело Антоніоні"
+    "uk": "Мікеланджело Антоніоні",
+    "ru": "Микеланджело Антониони"
    },
    "year": 1960,
    "genre": "drama"
@@ -10128,11 +10659,13 @@
    "id": "ark:cleo-5-to-7",
    "title": {
     "en": "Cléo from 5 to 7",
-    "uk": "Клео від 5 до 7"
+    "uk": "Клео від 5 до 7",
+    "ru": "Клео от 5 до 7"
    },
    "creator": {
     "en": "Agnès Varda",
-    "uk": "Аньєс Варда"
+    "uk": "Аньєс Варда",
+    "ru": "Аньес Варда"
    },
    "year": 1962,
    "genre": "drama"
@@ -10171,11 +10704,13 @@
    "id": "ark:sound-of-music",
    "title": {
     "en": "The Sound of Music",
-    "uk": "Звуки музики"
+    "uk": "Звуки музики",
+    "ru": "Звуки музыки"
    },
    "creator": {
     "en": "Robert Wise",
-    "uk": "Роберт Вайз"
+    "uk": "Роберт Вайз",
+    "ru": "Роберт Уайз"
    },
    "year": 1965,
    "genre": "musical"
@@ -10214,11 +10749,13 @@
    "id": "ark:black-girl",
    "title": {
     "en": "Black Girl",
-    "uk": "Чорна дівчина"
+    "uk": "Чорна дівчина",
+    "ru": "Чернокожая из…"
    },
    "creator": {
     "en": "Ousmane Sembène",
-    "uk": "Усман Сембен"
+    "uk": "Усман Сембен",
+    "ru": "Усман Сембен"
    },
    "year": 1966,
    "genre": "drama"
@@ -10227,11 +10764,13 @@
    "id": "ark:battle-of-algiers",
    "title": {
     "en": "The Battle of Algiers",
-    "uk": "Битва за Алжир"
+    "uk": "Битва за Алжир",
+    "ru": "Битва за Алжир"
    },
    "creator": {
     "en": "Gillo Pontecorvo",
-    "uk": "Джилло Понтекорво"
+    "uk": "Джилло Понтекорво",
+    "ru": "Джилло Понтекорво"
    },
    "year": 1966,
    "genre": "war"
@@ -10248,11 +10787,13 @@
    "id": "ark:aguirre",
    "title": {
     "en": "Aguirre, the Wrath of God",
-    "uk": "Агірре, гнів Божий"
+    "uk": "Агірре, гнів Божий",
+    "ru": "Агирре, гнев Божий"
    },
    "creator": {
     "en": "Werner Herzog",
-    "uk": "Вернер Герцог"
+    "uk": "Вернер Герцог",
+    "ru": "Вернер Херцог"
    },
    "year": 1972,
    "genre": "historical"
@@ -10261,11 +10802,13 @@
    "id": "ark:only-old-men",
    "title": {
     "en": "Only Old Men Are Going to Battle",
-    "uk": "В бій ідуть лише «старі»"
+    "uk": "В бій ідуть лише «старі»",
+    "ru": "В бой идут одни «старики»"
    },
    "creator": {
     "en": "Leonid Bykov",
-    "uk": "Леонід Биков"
+    "uk": "Леонід Биков",
+    "ru": "Леонид Быков"
    },
    "year": 1973,
    "genre": "war"
@@ -10304,11 +10847,13 @@
    "id": "ark:sholay",
    "title": {
     "en": "Sholay",
-    "uk": "Помста і закон"
+    "uk": "Помста і закон",
+    "ru": "Месть и закон"
    },
    "creator": {
     "en": "Ramesh Sippy",
-    "uk": "Рамеш Сіппі"
+    "uk": "Рамеш Сіппі",
+    "ru": "Рамеш Сиппи"
    },
    "year": 1975,
    "genre": "action"
@@ -10317,11 +10862,13 @@
    "id": "ark:jeanne-dielman",
    "title": {
     "en": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
-    "uk": "Жанна Дільман, набережна Коммерс, будинок 23, 1080, Брюссель"
+    "uk": "Жанна Дільман, набережна Коммерс, будинок 23, 1080, Брюссель",
+    "ru": "Жанна Дильман, набережная Коммерции, 23, Брюссель 1080"
    },
    "creator": {
     "en": "Chantal Akerman",
-    "uk": "Шанталь Акерман"
+    "uk": "Шанталь Акерман",
+    "ru": "Шанталь Акерман"
    },
    "year": 1975,
    "genre": "drama"
@@ -10330,11 +10877,13 @@
    "id": "ark:taxi-driver",
    "title": {
     "en": "Taxi Driver",
-    "uk": "Таксист"
+    "uk": "Таксист",
+    "ru": "Таксист"
    },
    "creator": {
     "en": "Martin Scorsese",
-    "uk": "Мартін Скорсезе"
+    "uk": "Мартін Скорсезе",
+    "ru": "Мартин Скорсезе"
    },
    "year": 1976,
    "genre": "crime"
@@ -10347,11 +10896,13 @@
    "id": "ark:blade-runner",
    "title": {
     "en": "Blade Runner",
-    "uk": "Той, хто біжить по лезу"
+    "uk": "Той, хто біжить по лезу",
+    "ru": "Бегущий по лезвию"
    },
    "creator": {
     "en": "Ridley Scott",
-    "uk": "Рідлі Скотт"
+    "uk": "Рідлі Скотт",
+    "ru": "Ридли Скотт"
    },
    "year": 1982,
    "genre": "sci-fi"
@@ -10375,11 +10926,13 @@
    "id": "ark:come-and-see",
    "title": {
     "en": "Come and See",
-    "uk": "Іди і дивись"
+    "uk": "Іди і дивись",
+    "ru": "Иди и смотри"
    },
    "creator": {
     "en": "Elem Klimov",
-    "uk": "Елем Климов"
+    "uk": "Елем Климов",
+    "ru": "Элем Климов"
    },
    "year": 1985,
    "genre": "war"
@@ -10388,11 +10941,13 @@
    "id": "ark:wings-of-desire",
    "title": {
     "en": "Wings of Desire",
-    "uk": "Небо над Берліном"
+    "uk": "Небо над Берліном",
+    "ru": "Небо над Берлином"
    },
    "creator": {
     "en": "Wim Wenders",
-    "uk": "Вім Вендерс"
+    "uk": "Вім Вендерс",
+    "ru": "Вим Вендерс"
    },
    "year": 1987,
    "genre": "fantasy"
@@ -10401,11 +10956,13 @@
    "id": "ark:yeelen",
    "title": {
     "en": "Yeelen",
-    "uk": "Світло"
+    "uk": "Світло",
+    "ru": "Яркий свет"
    },
    "creator": {
     "en": "Souleymane Cissé",
-    "uk": "Сулейман Сіссе"
+    "uk": "Сулейман Сіссе",
+    "ru": "Сулейман Сиссе"
    },
    "year": 1987,
    "genre": "fantasy"
@@ -10414,11 +10971,13 @@
    "id": "ark:cinema-paradiso",
    "title": {
     "en": "Cinema Paradiso",
-    "uk": "Новий кінотеатр «Парадізо»"
+    "uk": "Новий кінотеатр «Парадізо»",
+    "ru": "Новый кинотеатр «Парадизо»"
    },
    "creator": {
     "en": "Giuseppe Tornatore",
-    "uk": "Джузеппе Торнаторе"
+    "uk": "Джузеппе Торнаторе",
+    "ru": "Джузеппе Торнаторе"
    },
    "year": 1988,
    "genre": "drama"
@@ -10427,11 +10986,13 @@
    "id": "ark:grave-of-fireflies",
    "title": {
     "en": "Grave of the Fireflies",
-    "uk": "Могила світлячків"
+    "uk": "Могила світлячків",
+    "ru": "Могила светлячков"
    },
    "creator": {
     "en": "Isao Takahata",
-    "uk": "Ісао Такахата"
+    "uk": "Ісао Такахата",
+    "ru": "Исао Такахата"
    },
    "year": 1988,
    "genre": "animation"
@@ -10440,11 +11001,13 @@
    "id": "ark:close-up",
    "title": {
     "en": "Close-Up",
-    "uk": "Крупним планом"
+    "uk": "Крупним планом",
+    "ru": "Крупный план"
    },
    "creator": {
     "en": "Abbas Kiarostami",
-    "uk": "Аббас Кіаростамі"
+    "uk": "Аббас Кіаростамі",
+    "ru": "Аббас Киаростами"
    },
    "year": 1990,
    "genre": "documentary"
@@ -10457,11 +11020,13 @@
    "id": "ark:farewell-my-concubine",
    "title": {
     "en": "Farewell My Concubine",
-    "uk": "Прощавай, моя наложнице"
+    "uk": "Прощавай, моя наложнице",
+    "ru": "Прощай, моя наложница"
    },
    "creator": {
     "en": "Chen Kaige",
-    "uk": "Чень Кайге"
+    "uk": "Чень Кайге",
+    "ru": "Чэнь Кайгэ"
    },
    "year": 1993,
    "genre": "historical"
@@ -10470,11 +11035,13 @@
    "id": "ark:the-piano",
    "title": {
     "en": "The Piano",
-    "uk": "Фортепіано"
+    "uk": "Фортепіано",
+    "ru": "Пианино"
    },
    "creator": {
     "en": "Jane Campion",
-    "uk": "Джейн Кемпіон"
+    "uk": "Джейн Кемпіон",
+    "ru": "Джейн Кэмпион"
    },
    "year": 1993,
    "genre": "romance"
@@ -10528,11 +11095,13 @@
    "id": "ark:three-colours-red",
    "title": {
     "en": "Three Colours: Red",
-    "uk": "Три кольори: Червоний"
+    "uk": "Три кольори: Червоний",
+    "ru": "Три цвета: Красный"
    },
    "creator": {
     "en": "Krzysztof Kieślowski",
-    "uk": "Кшиштоф Кесльовський"
+    "uk": "Кшиштоф Кесльовський",
+    "ru": "Кшиштоф Кесьлёвский"
    },
    "year": 1994,
    "genre": "drama"
@@ -10541,11 +11110,13 @@
    "id": "ark:pulp-fiction",
    "title": {
     "en": "Pulp Fiction",
-    "uk": "Кримінальне чтиво"
+    "uk": "Кримінальне чтиво",
+    "ru": "Криминальное чтиво"
    },
    "creator": {
     "en": "Quentin Tarantino",
-    "uk": "Квентін Тарантіно"
+    "uk": "Квентін Тарантіно",
+    "ru": "Квентин Тарантино"
    },
    "year": 1994,
    "genre": "crime"
@@ -10599,11 +11170,13 @@
    "id": "ark:central-station",
    "title": {
     "en": "Central Station",
-    "uk": "Центральний вокзал"
+    "uk": "Центральний вокзал",
+    "ru": "Центральный вокзал"
    },
    "creator": {
     "en": "Walter Salles",
-    "uk": "Валтер Саллес"
+    "uk": "Валтер Саллес",
+    "ru": "Вальтер Саллес"
    },
    "year": 1998,
    "genre": "drama"
@@ -10642,11 +11215,13 @@
    "id": "ark:amores-perros",
    "title": {
     "en": "Amores perros",
-    "uk": "Сука-любов"
+    "uk": "Сука-любов",
+    "ru": "Сука-любовь"
    },
    "creator": {
     "en": "Alejandro González Iñárritu",
-    "uk": "Алехандро Гонсалес Іньярріту"
+    "uk": "Алехандро Гонсалес Іньярріту",
+    "ru": "Алехандро Гонсалес Иньярриту"
    },
    "year": 2000,
    "genre": "drama"
@@ -10655,11 +11230,13 @@
    "id": "ark:yi-yi",
    "title": {
     "en": "Yi Yi",
-    "uk": "Один і два"
+    "uk": "Один і два",
+    "ru": "Один и два"
    },
    "creator": {
     "en": "Edward Yang",
-    "uk": "Едвард Ян"
+    "uk": "Едвард Ян",
+    "ru": "Эдвард Янг"
    },
    "year": 2000,
    "genre": "drama"
@@ -10698,11 +11275,13 @@
    "id": "ark:city-of-god",
    "title": {
     "en": "City of God",
-    "uk": "Місто Бога"
+    "uk": "Місто Бога",
+    "ru": "Город Бога"
    },
    "creator": {
     "en": "Fernando Meirelles, Kátia Lund",
-    "uk": "Фернанду Мейрелліш, Кетія Лунд"
+    "uk": "Фернанду Мейрелліш, Кетія Лунд",
+    "ru": "Фернанду Мейреллиш, Катя Лунд"
    },
    "year": 2002,
    "genre": "crime"
@@ -10715,11 +11294,13 @@
    "id": "ark:oldboy",
    "title": {
     "en": "Oldboy",
-    "uk": "Олдбой"
+    "uk": "Олдбой",
+    "ru": "Олдбой"
    },
    "creator": {
     "en": "Park Chan-wook",
-    "uk": "Пак Чхан Ук"
+    "uk": "Пак Чхан Ук",
+    "ru": "Пак Чхан Ук"
    },
    "year": 2003,
    "genre": "thriller"
@@ -10728,11 +11309,13 @@
    "id": "ark:pans-labyrinth",
    "title": {
     "en": "Pan's Labyrinth",
-    "uk": "Лабіринт Фавна"
+    "uk": "Лабіринт Фавна",
+    "ru": "Лабиринт Фавна"
    },
    "creator": {
     "en": "Guillermo del Toro",
-    "uk": "Гільєрмо дель Торо"
+    "uk": "Гільєрмо дель Торо",
+    "ru": "Гильермо дель Торо"
    },
    "year": 2006,
    "genre": "fantasy"
@@ -10741,11 +11324,13 @@
    "id": "ark:lives-of-others",
    "title": {
     "en": "The Lives of Others",
-    "uk": "Життя інших"
+    "uk": "Життя інших",
+    "ru": "Жизнь других"
    },
    "creator": {
     "en": "Florian Henckel von Donnersmarck",
-    "uk": "Флоріан Генкель фон Доннерсмарк"
+    "uk": "Флоріан Генкель фон Доннерсмарк",
+    "ru": "Флориан Хенкель фон Доннерсмарк"
    },
    "year": 2006,
    "genre": "thriller"
@@ -10754,11 +11339,13 @@
    "id": "ark:children-of-men",
    "title": {
     "en": "Children of Men",
-    "uk": "Останній нащадок Землі"
+    "uk": "Останній нащадок Землі",
+    "ru": "Дитя человеческое"
    },
    "creator": {
     "en": "Alfonso Cuarón",
-    "uk": "Альфонсо Куарон"
+    "uk": "Альфонсо Куарон",
+    "ru": "Альфонсо Куарон"
    },
    "year": 2006,
    "genre": "sci-fi"
@@ -10767,11 +11354,13 @@
    "id": "ark:persepolis",
    "title": {
     "en": "Persepolis",
-    "uk": "Персеполіс"
+    "uk": "Персеполіс",
+    "ru": "Персеполис"
    },
    "creator": {
     "en": "Marjane Satrapi, Vincent Paronnaud",
-    "uk": "Марджан Сатрапі, Венсан Паронно"
+    "uk": "Марджан Сатрапі, Венсан Паронно",
+    "ru": "Маржан Сатрапи, Венсан Паронно"
    },
    "year": 2007,
    "genre": "animation"
@@ -10795,11 +11384,13 @@
    "id": "ark:up",
    "title": {
     "en": "Up",
-    "uk": "Вперед і вгору"
+    "uk": "Вперед і вгору",
+    "ru": "Вверх"
    },
    "creator": {
     "en": "Pete Docter, Bob Peterson",
-    "uk": "Піт Доктер, Боб Пітерсон"
+    "uk": "Піт Доктер, Боб Пітерсон",
+    "ru": "Пит Доктер, Боб Питерсон"
    },
    "year": 2009,
    "genre": "animation"
@@ -10838,11 +11429,13 @@
    "id": "ark:timbuktu",
    "title": {
     "en": "Timbuktu",
-    "uk": "Тімбукту"
+    "uk": "Тімбукту",
+    "ru": "Тимбукту"
    },
    "creator": {
     "en": "Abderrahmane Sissako",
-    "uk": "Абдеррахман Сіссако"
+    "uk": "Абдеррахман Сіссако",
+    "ru": "Абдеррахман Сиссако"
    },
    "year": 2014,
    "genre": "drama"
@@ -10898,11 +11491,13 @@
    "id": "ark:sappho",
    "title": {
     "en": "Poems",
-    "uk": "Вірші"
+    "uk": "Вірші",
+    "ru": "Стихи"
    },
    "creator": {
     "en": "Sappho",
-    "uk": "Сапфо"
+    "uk": "Сапфо",
+    "ru": "Сапфо"
    },
    "year": null,
    "genre": "poetry"
@@ -10986,11 +11581,13 @@
    "id": "ark:ramayana",
    "title": {
     "en": "Ramayana",
-    "uk": "Рамаяна"
+    "uk": "Рамаяна",
+    "ru": "Рамаяна"
    },
    "creator": {
     "en": "Valmiki",
-    "uk": "Вальмікі"
+    "uk": "Вальмікі",
+    "ru": "Вальмики"
    },
    "year": null,
    "genre": "epic"
@@ -11029,11 +11626,13 @@
    "id": "ark:metamorphoses",
    "title": {
     "en": "Metamorphoses",
-    "uk": "Метаморфози"
+    "uk": "Метаморфози",
+    "ru": "Метаморфозы"
    },
    "creator": {
     "en": "Ovid",
-    "uk": "Овідій"
+    "uk": "Овідій",
+    "ru": "Овидий"
    },
    "year": null,
    "genre": "epic"
@@ -11042,11 +11641,13 @@
    "id": "ark:li-bai",
    "title": {
     "en": "Poems",
-    "uk": "Вірші"
+    "uk": "Вірші",
+    "ru": "Стихи"
    },
    "creator": {
     "en": "Li Bai",
-    "uk": "Лі Бо"
+    "uk": "Лі Бо",
+    "ru": "Ли Бо"
    },
    "year": null,
    "genre": "poetry"
@@ -11070,11 +11671,13 @@
    "id": "ark:beowulf",
    "title": {
     "en": "Beowulf",
-    "uk": "Беовульф"
+    "uk": "Беовульф",
+    "ru": "Беовульф"
    },
    "creator": {
     "en": "Anglo-Saxon epic",
-    "uk": "Англосаксонський епос"
+    "uk": "Англосаксонський епос",
+    "ru": "Англосаксонский эпос"
    },
    "year": null,
    "genre": "epic"
@@ -11098,11 +11701,13 @@
    "id": "ark:shahnameh",
    "title": {
     "en": "Shahnameh",
-    "uk": "Шахнаме"
+    "uk": "Шахнаме",
+    "ru": "Шахнаме"
    },
    "creator": {
     "en": "Ferdowsi",
-    "uk": "Фірдоусі"
+    "uk": "Фірдоусі",
+    "ru": "Фирдоуси"
    },
    "year": 1010,
    "genre": "epic"
@@ -11111,11 +11716,13 @@
    "id": "ark:rubaiyat",
    "title": {
     "en": "Rubaiyat",
-    "uk": "Рубаї"
+    "uk": "Рубаї",
+    "ru": "Рубаи"
    },
    "creator": {
     "en": "Omar Khayyam",
-    "uk": "Омар Хаям"
+    "uk": "Омар Хаям",
+    "ru": "Омар Хайям"
    },
    "year": null,
    "genre": "poetry"
@@ -11139,11 +11746,13 @@
    "id": "ark:sundiata",
    "title": {
     "en": "Epic of Sundiata",
-    "uk": "Епос про Сундіату"
+    "uk": "Епос про Сундіату",
+    "ru": "Эпос о Сундиате"
    },
    "creator": {
     "en": "Mande oral tradition, Mali",
-    "uk": "Усна традиція манде, Малі"
+    "uk": "Усна традиція манде, Малі",
+    "ru": "Устная традиция манде, Мали"
    },
    "year": null,
    "genre": "epic"
@@ -11182,11 +11791,13 @@
    "id": "ark:decameron",
    "title": {
     "en": "The Decameron",
-    "uk": "Декамерон"
+    "uk": "Декамерон",
+    "ru": "Декамерон"
    },
    "creator": {
     "en": "Giovanni Boccaccio",
-    "uk": "Джованні Боккаччо"
+    "uk": "Джованні Боккаччо",
+    "ru": "Джованни Боккаччо"
    },
    "year": 1353,
    "genre": "satire"
@@ -11195,11 +11806,13 @@
    "id": "ark:romance-three-kingdoms",
    "title": {
     "en": "Romance of the Three Kingdoms",
-    "uk": "Трицарство"
+    "uk": "Трицарство",
+    "ru": "Троецарствие"
    },
    "creator": {
     "en": "Luo Guanzhong",
-    "uk": "Ло Гуаньчжун"
+    "uk": "Ло Гуаньчжун",
+    "ru": "Ло Гуаньчжун"
    },
    "year": null,
    "genre": "historical"
@@ -11208,11 +11821,13 @@
    "id": "ark:canterbury-tales",
    "title": {
     "en": "The Canterbury Tales",
-    "uk": "Кентерберійські оповіді"
+    "uk": "Кентерберійські оповіді",
+    "ru": "Кентерберийские рассказы"
    },
    "creator": {
     "en": "Geoffrey Chaucer",
-    "uk": "Джеффрі Чосер"
+    "uk": "Джеффрі Чосер",
+    "ru": "Джеффри Чосер"
    },
    "year": null,
    "genre": "poetry"
@@ -11221,11 +11836,13 @@
    "id": "ark:popol-vuh",
    "title": {
     "en": "Popol Vuh",
-    "uk": "Пополь-Вух"
+    "uk": "Пополь-Вух",
+    "ru": "Пополь-Вух"
    },
    "creator": {
     "en": "K'iche' Maya",
-    "uk": "Майя кіче"
+    "uk": "Майя кіче",
+    "ru": "Майя киче"
    },
    "year": null,
    "genre": "epic"
@@ -11234,11 +11851,13 @@
    "id": "ark:montaigne-essays",
    "title": {
     "en": "Essays",
-    "uk": "Проби"
+    "uk": "Проби",
+    "ru": "Опыты"
    },
    "creator": {
     "en": "Michel de Montaigne",
-    "uk": "Мішель де Монтень"
+    "uk": "Мішель де Монтень",
+    "ru": "Мишель де Монтень"
    },
    "year": 1580,
    "genre": "philosophy"
@@ -11270,11 +11889,13 @@
    "id": "ark:paradise-lost",
    "title": {
     "en": "Paradise Lost",
-    "uk": "Утрачений рай"
+    "uk": "Утрачений рай",
+    "ru": "Потерянный рай"
    },
    "creator": {
     "en": "John Milton",
-    "uk": "Джон Мілтон"
+    "uk": "Джон Мілтон",
+    "ru": "Джон Мильтон"
    },
    "year": 1667,
    "genre": "poetry"
@@ -11283,11 +11904,13 @@
    "id": "ark:narrow-road",
    "title": {
     "en": "The Narrow Road to the Deep North",
-    "uk": "Стежками Півночі"
+    "uk": "Стежками Півночі",
+    "ru": "По тропинкам Севера"
    },
    "creator": {
     "en": "Matsuo Bashō",
-    "uk": "Мацуо Басьо"
+    "uk": "Мацуо Басьо",
+    "ru": "Мацуо Басё"
    },
    "year": 1702,
    "genre": "memoir"
@@ -11326,11 +11949,13 @@
    "id": "ark:candide",
    "title": {
     "en": "Candide",
-    "uk": "Кандід"
+    "uk": "Кандід",
+    "ru": "Кандид"
    },
    "creator": {
     "en": "Voltaire",
-    "uk": "Вольтер"
+    "uk": "Вольтер",
+    "ru": "Вольтер"
    },
    "year": 1759,
    "genre": "satire"
@@ -11339,11 +11964,13 @@
    "id": "ark:red-chamber",
    "title": {
     "en": "Dream of the Red Chamber",
-    "uk": "Сон у червоному теремі"
+    "uk": "Сон у червоному теремі",
+    "ru": "Сон в красном тереме"
    },
    "creator": {
     "en": "Cao Xueqin",
-    "uk": "Цао Сюецінь"
+    "uk": "Цао Сюецінь",
+    "ru": "Цао Сюэцинь"
    },
    "year": 1791,
    "genre": "literary"
@@ -11352,11 +11979,13 @@
    "id": "ark:eneida",
    "title": {
     "en": "Eneida",
-    "uk": "Енеїда"
+    "uk": "Енеїда",
+    "ru": "Энеида"
    },
    "creator": {
     "en": "Ivan Kotliarevsky",
-    "uk": "Іван Котляревський"
+    "uk": "Іван Котляревський",
+    "ru": "Иван Котляревский"
    },
    "year": 1798,
    "genre": "poetry"
@@ -11399,11 +12028,13 @@
    "id": "ark:frankenstein",
    "title": {
     "en": "Frankenstein",
-    "uk": "Франкенштейн"
+    "uk": "Франкенштейн",
+    "ru": "Франкенштейн"
    },
    "creator": {
     "en": "Mary Shelley",
-    "uk": "Мері Шеллі"
+    "uk": "Мері Шеллі",
+    "ru": "Мэри Шелли"
    },
    "year": 1818,
    "genre": "sci-fi"
@@ -11446,11 +12077,13 @@
    "id": "ark:kalevala",
    "title": {
     "en": "Kalevala",
-    "uk": "Калевала"
+    "uk": "Калевала",
+    "ru": "Калевала"
    },
    "creator": {
     "en": "Elias Lönnrot",
-    "uk": "Еліас Леннрот"
+    "uk": "Еліас Леннрот",
+    "ru": "Элиас Лённрот"
    },
    "year": 1835,
    "genre": "epic"
@@ -11489,11 +12122,13 @@
    "id": "ark:three-musketeers",
    "title": {
     "en": "The Three Musketeers",
-    "uk": "Три мушкетери"
+    "uk": "Три мушкетери",
+    "ru": "Три мушкетёра"
    },
    "creator": {
     "en": "Alexandre Dumas",
-    "uk": "Александр Дюма"
+    "uk": "Александр Дюма",
+    "ru": "Александр Дюма"
    },
    "year": 1844,
    "genre": "adventure"
@@ -11502,11 +12137,13 @@
    "id": "ark:jane-eyre",
    "title": {
     "en": "Jane Eyre",
-    "uk": "Джейн Ейр"
+    "uk": "Джейн Ейр",
+    "ru": "Джейн Эйр"
    },
    "creator": {
     "en": "Charlotte Brontë",
-    "uk": "Шарлотта Бронте"
+    "uk": "Шарлотта Бронте",
+    "ru": "Шарлотта Бронте"
    },
    "year": 1847,
    "genre": "romance"
@@ -11515,11 +12152,13 @@
    "id": "ark:moby-dick",
    "title": {
     "en": "Moby-Dick",
-    "uk": "Мобі Дік"
+    "uk": "Мобі Дік",
+    "ru": "Моби Дик"
    },
    "creator": {
     "en": "Herman Melville",
-    "uk": "Герман Мелвілл"
+    "uk": "Герман Мелвілл",
+    "ru": "Герман Мелвилл"
    },
    "year": 1851,
    "genre": "literary"
@@ -11528,11 +12167,13 @@
    "id": "ark:madame-bovary",
    "title": {
     "en": "Madame Bovary",
-    "uk": "Пані Боварі"
+    "uk": "Пані Боварі",
+    "ru": "Госпожа Бовари"
    },
    "creator": {
     "en": "Gustave Flaubert",
-    "uk": "Гюстав Флобер"
+    "uk": "Гюстав Флобер",
+    "ru": "Гюстав Флобер"
    },
    "year": 1857,
    "genre": "literary"
@@ -11541,11 +12182,13 @@
    "id": "ark:origin-of-species",
    "title": {
     "en": "On the Origin of Species",
-    "uk": "Походження видів"
+    "uk": "Походження видів",
+    "ru": "Происхождение видов"
    },
    "creator": {
     "en": "Charles Darwin",
-    "uk": "Чарлз Дарвін"
+    "uk": "Чарлз Дарвін",
+    "ru": "Чарльз Дарвин"
    },
    "year": 1859,
    "genre": "nonfiction"
@@ -11585,11 +12228,13 @@
    "id": "ark:treasure-island",
    "title": {
     "en": "Treasure Island",
-    "uk": "Острів скарбів"
+    "uk": "Острів скарбів",
+    "ru": "Остров сокровищ"
    },
    "creator": {
     "en": "Robert Louis Stevenson",
-    "uk": "Роберт Луїс Стівенсон"
+    "uk": "Роберт Луїс Стівенсон",
+    "ru": "Роберт Льюис Стивенсон"
    },
    "year": 1883,
    "genre": "children"
@@ -11598,11 +12243,13 @@
    "id": "ark:pinocchio",
    "title": {
     "en": "The Adventures of Pinocchio",
-    "uk": "Пригоди Піноккіо"
+    "uk": "Пригоди Піноккіо",
+    "ru": "Приключения Пиноккио"
    },
    "creator": {
     "en": "Carlo Collodi",
-    "uk": "Карло Коллоді"
+    "uk": "Карло Коллоді",
+    "ru": "Карло Коллоди"
    },
    "year": 1883,
    "genre": "children"
@@ -11611,11 +12258,13 @@
    "id": "ark:zakhar-berkut",
    "title": {
     "en": "Zakhar Berkut",
-    "uk": "Захар Беркут"
+    "uk": "Захар Беркут",
+    "ru": "Захар Беркут"
    },
    "creator": {
     "en": "Ivan Franko",
-    "uk": "Іван Франко"
+    "uk": "Іван Франко",
+    "ru": "Иван Франко"
    },
    "year": 1883,
    "genre": "historical"
@@ -11628,11 +12277,13 @@
    "id": "ark:jungle-book",
    "title": {
     "en": "The Jungle Book",
-    "uk": "Книга джунглів"
+    "uk": "Книга джунглів",
+    "ru": "Книга джунглей"
    },
    "creator": {
     "en": "Rudyard Kipling",
-    "uk": "Редьярд Кіплінг"
+    "uk": "Редьярд Кіплінг",
+    "ru": "Редьярд Киплинг"
    },
    "year": 1894,
    "genre": "children"
@@ -11656,11 +12307,13 @@
    "id": "ark:gitanjali",
    "title": {
     "en": "Gitanjali",
-    "uk": "Ґітанджалі"
+    "uk": "Ґітанджалі",
+    "ru": "Гитанджали"
    },
    "creator": {
     "en": "Rabindranath Tagore",
-    "uk": "Рабіндранат Тагор"
+    "uk": "Рабіндранат Тагор",
+    "ru": "Рабиндранат Тагор"
    },
    "year": 1910,
    "genre": "poetry"
@@ -11684,11 +12337,13 @@
    "id": "ark:in-search-of-lost-time",
    "title": {
     "en": "In Search of Lost Time",
-    "uk": "У пошуках втраченого часу"
+    "uk": "У пошуках втраченого часу",
+    "ru": "В поисках утраченного времени"
    },
    "creator": {
     "en": "Marcel Proust",
-    "uk": "Марсель Пруст"
+    "uk": "Марсель Пруст",
+    "ru": "Марсель Пруст"
    },
    "year": 1913,
    "genre": "literary"
@@ -11697,11 +12352,13 @@
    "id": "ark:metamorphosis",
    "title": {
     "en": "The Metamorphosis",
-    "uk": "Перевтілення"
+    "uk": "Перевтілення",
+    "ru": "Превращение"
    },
    "creator": {
     "en": "Franz Kafka",
-    "uk": "Франц Кафка"
+    "uk": "Франц Кафка",
+    "ru": "Франц Кафка"
    },
    "year": 1915,
    "genre": "fantasy"
@@ -11710,11 +12367,13 @@
    "id": "ark:ah-q",
    "title": {
     "en": "The True Story of Ah Q",
-    "uk": "Справжня історія А-К'ю"
+    "uk": "Справжня історія А-К'ю",
+    "ru": "Подлинная история А-Кью"
    },
    "creator": {
     "en": "Lu Xun",
-    "uk": "Лу Сінь"
+    "uk": "Лу Сінь",
+    "ru": "Лу Синь"
    },
    "year": 1921,
    "genre": "satire"
@@ -11723,11 +12382,13 @@
    "id": "ark:ulysses",
    "title": {
     "en": "Ulysses",
-    "uk": "Улісс"
+    "uk": "Улісс",
+    "ru": "Улисс"
    },
    "creator": {
     "en": "James Joyce",
-    "uk": "Джеймс Джойс"
+    "uk": "Джеймс Джойс",
+    "ru": "Джеймс Джойс"
    },
    "year": 1922,
    "genre": "literary"
@@ -11736,11 +12397,13 @@
    "id": "ark:great-gatsby",
    "title": {
     "en": "The Great Gatsby",
-    "uk": "Великий Ґетсбі"
+    "uk": "Великий Ґетсбі",
+    "ru": "Великий Гэтсби"
    },
    "creator": {
     "en": "F. Scott Fitzgerald",
-    "uk": "Френсіс Скотт Фіцджеральд"
+    "uk": "Френсіс Скотт Фіцджеральд",
+    "ru": "Фрэнсис Скотт Фицджеральд"
    },
    "year": 1925,
    "genre": "literary"
@@ -11749,11 +12412,13 @@
    "id": "ark:mrs-dalloway",
    "title": {
     "en": "Mrs Dalloway",
-    "uk": "Місіс Делловей"
+    "uk": "Місіс Делловей",
+    "ru": "Миссис Дэллоуэй"
    },
    "creator": {
     "en": "Virginia Woolf",
-    "uk": "Вірджинія Вулф"
+    "uk": "Вірджинія Вулф",
+    "ru": "Вирджиния Вулф"
    },
    "year": 1925,
    "genre": "literary"
@@ -11792,11 +12457,13 @@
    "id": "ark:the-stranger",
    "title": {
     "en": "The Stranger",
-    "uk": "Сторонній"
+    "uk": "Сторонній",
+    "ru": "Посторонний"
    },
    "creator": {
     "en": "Albert Camus",
-    "uk": "Альбер Камю"
+    "uk": "Альбер Камю",
+    "ru": "Альбер Камю"
    },
    "year": 1942,
    "genre": "literary"
@@ -11809,11 +12476,13 @@
    "id": "ark:ficciones",
    "title": {
     "en": "Ficciones",
-    "uk": "Фікції"
+    "uk": "Фікції",
+    "ru": "Вымыслы"
    },
    "creator": {
     "en": "Jorge Luis Borges",
-    "uk": "Хорхе Луїс Борхес"
+    "uk": "Хорхе Луїс Борхес",
+    "ru": "Хорхе Луис Борхес"
    },
    "year": 1944,
    "genre": "fantasy"
@@ -11822,11 +12491,13 @@
    "id": "ark:pippi",
    "title": {
     "en": "Pippi Longstocking",
-    "uk": "Пеппі Довгапанчоха"
+    "uk": "Пеппі Довгапанчоха",
+    "ru": "Пеппи Длинныйчулок"
    },
    "creator": {
     "en": "Astrid Lindgren",
-    "uk": "Астрід Ліндгрен"
+    "uk": "Астрід Ліндгрен",
+    "ru": "Астрид Линдгрен"
    },
    "year": 1945,
    "genre": "children"
@@ -11835,11 +12506,13 @@
    "id": "ark:anne-frank",
    "title": {
     "en": "The Diary of a Young Girl",
-    "uk": "Щоденник Анни Франк"
+    "uk": "Щоденник Анни Франк",
+    "ru": "Дневник Анны Франк"
    },
    "creator": {
     "en": "Anne Frank",
-    "uk": "Анна Франк"
+    "uk": "Анна Франк",
+    "ru": "Анна Франк"
    },
    "year": 1947,
    "genre": "memoir"
@@ -11852,11 +12525,13 @@
    "id": "ark:old-man-sea",
    "title": {
     "en": "The Old Man and the Sea",
-    "uk": "Старий і море"
+    "uk": "Старий і море",
+    "ru": "Старик и море"
    },
    "creator": {
     "en": "Ernest Hemingway",
-    "uk": "Ернест Гемінгвей"
+    "uk": "Ернест Гемінгвей",
+    "ru": "Эрнест Хемингуэй"
    },
    "year": 1952,
    "genre": "literary"
@@ -11880,11 +12555,13 @@
    "id": "ark:pedro-paramo",
    "title": {
     "en": "Pedro Páramo",
-    "uk": "Педро Парамо"
+    "uk": "Педро Парамо",
+    "ru": "Педро Парамо"
    },
    "creator": {
     "en": "Juan Rulfo",
-    "uk": "Хуан Рульфо"
+    "uk": "Хуан Рульфо",
+    "ru": "Хуан Рульфо"
    },
    "year": 1955,
    "genre": "fantasy"
@@ -11893,11 +12570,13 @@
    "id": "ark:palace-walk",
    "title": {
     "en": "Palace Walk",
-    "uk": "Між двох палаців"
+    "uk": "Між двох палаців",
+    "ru": "Между двух дворцов"
    },
    "creator": {
     "en": "Naguib Mahfouz",
-    "uk": "Нагіб Махфуз"
+    "uk": "Нагіб Махфуз",
+    "ru": "Нагиб Махфуз"
    },
    "year": 1956,
    "genre": "historical"
@@ -11936,11 +12615,13 @@
    "id": "ark:solaris",
    "title": {
     "en": "Solaris",
-    "uk": "Соляріс"
+    "uk": "Соляріс",
+    "ru": "Солярис"
    },
    "creator": {
     "en": "Stanisław Lem",
-    "uk": "Станіслав Лем"
+    "uk": "Станіслав Лем",
+    "ru": "Станислав Лем"
    },
    "year": 1961,
    "genre": "sci-fi"
@@ -11949,11 +12630,13 @@
    "id": "ark:dune",
    "title": {
     "en": "Dune",
-    "uk": "Дюна"
+    "uk": "Дюна",
+    "ru": "Дюна"
    },
    "creator": {
     "en": "Frank Herbert",
-    "uk": "Френк Герберт"
+    "uk": "Френк Герберт",
+    "ru": "Фрэнк Герберт"
    },
    "year": 1965,
    "genre": "sci-fi"
@@ -11962,11 +12645,13 @@
    "id": "ark:season-of-migration",
    "title": {
     "en": "Season of Migration to the North",
-    "uk": "Сезон паломництва на Північ"
+    "uk": "Сезон паломництва на Північ",
+    "ru": "Сезон паломничества на Север"
    },
    "creator": {
     "en": "Tayeb Salih",
-    "uk": "Таєб Саліх"
+    "uk": "Таєб Саліх",
+    "ru": "Тайиб Салих"
    },
    "year": 1966,
    "genre": "literary"
@@ -11979,11 +12664,13 @@
    "id": "ark:marusia-churai",
    "title": {
     "en": "Marusia Churai",
-    "uk": "Маруся Чурай"
+    "uk": "Маруся Чурай",
+    "ru": "Маруся Чурай"
    },
    "creator": {
     "en": "Lina Kostenko",
-    "uk": "Ліна Костенко"
+    "uk": "Ліна Костенко",
+    "ru": "Лина Костенко"
    },
    "year": 1979,
    "genre": "poetry"
@@ -12007,11 +12694,13 @@
    "id": "ark:midnights-children",
    "title": {
     "en": "Midnight's Children",
-    "uk": "Опівнічні діти"
+    "uk": "Опівнічні діти",
+    "ru": "Дети полуночи"
    },
    "creator": {
     "en": "Salman Rushdie",
-    "uk": "Салман Рушді"
+    "uk": "Салман Рушді",
+    "ru": "Салман Рушди"
    },
    "year": 1981,
    "genre": "fantasy"
@@ -12065,11 +12754,13 @@
    "id": "ark:god-of-small-things",
    "title": {
     "en": "The God of Small Things",
-    "uk": "Бог дрібниць"
+    "uk": "Бог дрібниць",
+    "ru": "Бог мелочей"
    },
    "creator": {
     "en": "Arundhati Roy",
-    "uk": "Арундаті Рой"
+    "uk": "Арундаті Рой",
+    "ru": "Арундати Рой"
    },
    "year": 1997,
    "genre": "literary"
@@ -12108,11 +12799,13 @@
    "id": "ark:half-yellow-sun",
    "title": {
     "en": "Half of a Yellow Sun",
-    "uk": "Половина жовтого сонця"
+    "uk": "Половина жовтого сонця",
+    "ru": "Половина жёлтого солнца"
    },
    "creator": {
     "en": "Chimamanda Ngozi Adichie",
-    "uk": "Чімаманда Нґозі Адічі"
+    "uk": "Чімаманда Нґозі Адічі",
+    "ru": "Чимаманда Нгози Адичи"
    },
    "year": 2006,
    "genre": "historical"

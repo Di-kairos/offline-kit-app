@@ -32,14 +32,14 @@
  {
   "creator": {
    "en": "Edwin S. Porter",
-   "ru": "Edwin S. Porter",
+   "ru": "Эдвин Портер",
    "uk": "Едвін Портер"
   },
   "genre": "western",
   "id": "ark:great-train-robbery",
   "title": {
    "en": "The Great Train Robbery",
-   "ru": "The Great Train Robbery",
+   "ru": "Большое ограбление поезда",
    "uk": "Велике пограбування потяга"
   },
   "year": 1903
@@ -47,14 +47,14 @@
  {
   "creator": {
    "en": "Robert Wiene",
-   "ru": "Robert Wiene",
+   "ru": "Роберт Вине",
    "uk": "Роберт Віне"
   },
   "genre": "horror",
   "id": "ark:caligari",
   "title": {
    "en": "The Cabinet of Dr. Caligari",
-   "ru": "The Cabinet of Dr. Caligari",
+   "ru": "Кабинет доктора Калигари",
    "uk": "Кабінет доктора Калігарі"
   },
   "year": 1920
@@ -77,14 +77,14 @@
  {
   "creator": {
    "en": "Robert J. Flaherty",
-   "ru": "Robert J. Flaherty",
+   "ru": "Роберт Флаэрти",
    "uk": "Роберт Флаерті"
   },
   "genre": "documentary",
   "id": "ark:nanook",
   "title": {
    "en": "Nanook of the North",
-   "ru": "Nanook of the North",
+   "ru": "Нанук с Севера",
    "uk": "Нанук з Півночі"
   },
   "year": 1922
@@ -137,14 +137,14 @@
  {
   "creator": {
    "en": "Carl Theodor Dreyer",
-   "ru": "Carl Theodor Dreyer",
+   "ru": "Карл Теодор Дрейер",
    "uk": "Карл Теодор Дреєр"
   },
   "genre": "drama",
   "id": "ark:joan-of-arc",
   "title": {
    "en": "The Passion of Joan of Arc",
-   "ru": "The Passion of Joan of Arc",
+   "ru": "Страсти Жанны д'Арк",
    "uk": "Страсті Жанни д'Арк"
   },
   "year": 1928
@@ -167,14 +167,14 @@
  {
   "creator": {
    "en": "Luis Buñuel",
-   "ru": "Luis Buñuel",
+   "ru": "Луис Бунюэль",
    "uk": "Луїс Бунюель"
   },
   "genre": "experimental",
   "id": "ark:un-chien-andalou",
   "title": {
    "en": "Un Chien Andalou",
-   "ru": "Un Chien Andalou",
+   "ru": "Андалузский пёс",
    "uk": "Андалузький пес"
   },
   "year": 1929
@@ -197,14 +197,14 @@
  {
   "creator": {
    "en": "Merian C. Cooper, Ernest B. Schoedsack",
-   "ru": "Merian C. Cooper, Ernest B. Schoedsack",
+   "ru": "Мериан Купер, Эрнест Шодсак",
    "uk": "Меріан Купер, Ернест Шодсак"
   },
   "genre": "action",
   "id": "ark:king-kong",
   "title": {
    "en": "King Kong",
-   "ru": "King Kong",
+   "ru": "Кинг-Конг",
    "uk": "Кінг-Конг"
   },
   "year": 1933
@@ -272,14 +272,14 @@
  {
   "creator": {
    "en": "John Ford",
-   "ru": "John Ford",
+   "ru": "Джон Форд",
    "uk": "Джон Форд"
   },
   "genre": "western",
   "id": "ark:stagecoach",
   "title": {
    "en": "Stagecoach",
-   "ru": "Stagecoach",
+   "ru": "Дилижанс",
    "uk": "Диліжанс"
   },
   "year": 1939
@@ -317,14 +317,14 @@
  {
   "creator": {
    "en": "Roberto Rossellini",
-   "ru": "Roberto Rossellini",
+   "ru": "Роберто Росселлини",
    "uk": "Роберто Росселліні"
   },
   "genre": "war",
   "id": "ark:rome-open-city",
   "title": {
    "en": "Rome, Open City",
-   "ru": "Rome, Open City",
+   "ru": "Рим — открытый город",
    "uk": "Рим — відкрите місто"
   },
   "year": 1945
@@ -332,14 +332,14 @@
  {
   "creator": {
    "en": "Marcel Carné",
-   "ru": "Marcel Carné",
+   "ru": "Марсель Карне",
    "uk": "Марсель Карне"
   },
   "genre": "romance",
   "id": "ark:children-of-paradise",
   "title": {
    "en": "Children of Paradise",
-   "ru": "Children of Paradise",
+   "ru": "Дети райка",
    "uk": "Діти райка"
   },
   "year": 1945
@@ -347,14 +347,14 @@
  {
   "creator": {
    "en": "Frank Capra",
-   "ru": "Frank Capra",
+   "ru": "Фрэнк Капра",
    "uk": "Френк Капра"
   },
   "genre": "fantasy",
   "id": "ark:wonderful-life",
   "title": {
    "en": "It's a Wonderful Life",
-   "ru": "It's a Wonderful Life",
+   "ru": "Эта замечательная жизнь",
    "uk": "Це дивовижне життя"
   },
   "year": 1946
@@ -377,14 +377,14 @@
  {
   "creator": {
    "en": "Carol Reed",
-   "ru": "Carol Reed",
+   "ru": "Кэрол Рид",
    "uk": "Керол Рід"
   },
   "genre": "crime",
   "id": "ark:third-man",
   "title": {
    "en": "The Third Man",
-   "ru": "The Third Man",
+   "ru": "Третий человек",
    "uk": "Третя людина"
   },
   "year": 1949
@@ -392,14 +392,14 @@
  {
   "creator": {
    "en": "Gene Kelly, Stanley Donen",
-   "ru": "Gene Kelly, Stanley Donen",
+   "ru": "Джин Келли, Стэнли Донен",
    "uk": "Джин Келлі, Стенлі Донен"
   },
   "genre": "musical",
   "id": "ark:singin-in-the-rain",
   "title": {
    "en": "Singin' in the Rain",
-   "ru": "Singin' in the Rain",
+   "ru": "Поющие под дождём",
    "uk": "Співаючи під дощем"
   },
   "year": 1952
@@ -422,14 +422,14 @@
  {
   "creator": {
    "en": "Kenji Mizoguchi",
-   "ru": "Kenji Mizoguchi",
+   "ru": "Кэндзи Мидзогути",
    "uk": "Кендзі Мідзоґуті"
   },
   "genre": "fantasy",
   "id": "ark:ugetsu",
   "title": {
    "en": "Ugetsu",
-   "ru": "Ugetsu",
+   "ru": "Сказки туманной луны после дождя",
    "uk": "Казки туманного місяця після дощу"
   },
   "year": 1953
@@ -437,14 +437,14 @@
  {
   "creator": {
    "en": "Henri-Georges Clouzot",
-   "ru": "Henri-Georges Clouzot",
+   "ru": "Анри-Жорж Клузо",
    "uk": "Анрі-Жорж Клузо"
   },
   "genre": "thriller",
   "id": "ark:wages-of-fear",
   "title": {
    "en": "The Wages of Fear",
-   "ru": "The Wages of Fear",
+   "ru": "Плата за страх",
    "uk": "Плата за страх"
   },
   "year": 1953
@@ -512,14 +512,14 @@
  {
   "creator": {
    "en": "Mehboob Khan",
-   "ru": "Mehboob Khan",
+   "ru": "Мехбуб Хан",
    "uk": "Мехбуб Хан"
   },
   "genre": "drama",
   "id": "ark:mother-india",
   "title": {
    "en": "Mother India",
-   "ru": "Mother India",
+   "ru": "Мать Индия",
    "uk": "Мати Індія"
   },
   "year": 1957
@@ -527,14 +527,14 @@
  {
   "creator": {
    "en": "Mikhail Kalatozov",
-   "ru": "Mikhail Kalatozov",
+   "ru": "Михаил Калатозов",
    "uk": "Михайло Калатозов"
   },
   "genre": "war",
   "id": "ark:cranes-are-flying",
   "title": {
    "en": "The Cranes Are Flying",
-   "ru": "The Cranes Are Flying",
+   "ru": "Летят журавли",
    "uk": "Летять журавлі"
   },
   "year": 1957
@@ -587,14 +587,14 @@
  {
   "creator": {
    "en": "Marcel Camus",
-   "ru": "Marcel Camus",
+   "ru": "Марсель Камю",
    "uk": "Марсель Камю"
   },
   "genre": "musical",
   "id": "ark:black-orpheus",
   "title": {
    "en": "Black Orpheus",
-   "ru": "Black Orpheus",
+   "ru": "Чёрный Орфей",
    "uk": "Чорний Орфей"
   },
   "year": 1959
@@ -602,14 +602,14 @@
  {
   "creator": {
    "en": "Jean-Luc Godard",
-   "ru": "Jean-Luc Godard",
+   "ru": "Жан-Люк Годар",
    "uk": "Жан-Люк Годар"
   },
   "genre": "crime",
   "id": "ark:breathless",
   "title": {
    "en": "Breathless",
-   "ru": "Breathless",
+   "ru": "На последнем дыхании",
    "uk": "На останньому подиху"
   },
   "year": 1960
@@ -617,14 +617,14 @@
  {
   "creator": {
    "en": "Michelangelo Antonioni",
-   "ru": "Michelangelo Antonioni",
+   "ru": "Микеланджело Антониони",
    "uk": "Мікеланджело Антоніоні"
   },
   "genre": "drama",
   "id": "ark:lavventura",
   "title": {
    "en": "L'Avventura",
-   "ru": "L'Avventura",
+   "ru": "Приключение",
    "uk": "Пригода"
   },
   "year": 1960
@@ -647,14 +647,14 @@
  {
   "creator": {
    "en": "Agnès Varda",
-   "ru": "Agnès Varda",
+   "ru": "Аньес Варда",
    "uk": "Аньєс Варда"
   },
   "genre": "drama",
   "id": "ark:cleo-5-to-7",
   "title": {
    "en": "Cléo from 5 to 7",
-   "ru": "Cléo from 5 to 7",
+   "ru": "Клео от 5 до 7",
    "uk": "Клео від 5 до 7"
   },
   "year": 1962
@@ -692,14 +692,14 @@
  {
   "creator": {
    "en": "Robert Wise",
-   "ru": "Robert Wise",
+   "ru": "Роберт Уайз",
    "uk": "Роберт Вайз"
   },
   "genre": "musical",
   "id": "ark:sound-of-music",
   "title": {
    "en": "The Sound of Music",
-   "ru": "The Sound of Music",
+   "ru": "Звуки музыки",
    "uk": "Звуки музики"
   },
   "year": 1965
@@ -737,14 +737,14 @@
  {
   "creator": {
    "en": "Ousmane Sembène",
-   "ru": "Ousmane Sembène",
+   "ru": "Усман Сембен",
    "uk": "Усман Сембен"
   },
   "genre": "drama",
   "id": "ark:black-girl",
   "title": {
    "en": "Black Girl",
-   "ru": "Black Girl",
+   "ru": "Чернокожая из…",
    "uk": "Чорна дівчина"
   },
   "year": 1966
@@ -752,14 +752,14 @@
  {
   "creator": {
    "en": "Gillo Pontecorvo",
-   "ru": "Gillo Pontecorvo",
+   "ru": "Джилло Понтекорво",
    "uk": "Джилло Понтекорво"
   },
   "genre": "war",
   "id": "ark:battle-of-algiers",
   "title": {
    "en": "The Battle of Algiers",
-   "ru": "The Battle of Algiers",
+   "ru": "Битва за Алжир",
    "uk": "Битва за Алжир"
   },
   "year": 1966
@@ -797,14 +797,14 @@
  {
   "creator": {
    "en": "Werner Herzog",
-   "ru": "Werner Herzog",
+   "ru": "Вернер Херцог",
    "uk": "Вернер Герцог"
   },
   "genre": "historical",
   "id": "ark:aguirre",
   "title": {
    "en": "Aguirre, the Wrath of God",
-   "ru": "Aguirre, the Wrath of God",
+   "ru": "Агирре, гнев Божий",
    "uk": "Агірре, гнів Божий"
   },
   "year": 1972
@@ -812,14 +812,14 @@
  {
   "creator": {
    "en": "Leonid Bykov",
-   "ru": "Leonid Bykov",
+   "ru": "Леонид Быков",
    "uk": "Леонід Биков"
   },
   "genre": "war",
   "id": "ark:only-old-men",
   "title": {
    "en": "Only Old Men Are Going to Battle",
-   "ru": "Only Old Men Are Going to Battle",
+   "ru": "В бой идут одни «старики»",
    "uk": "В бій ідуть лише «старі»"
   },
   "year": 1973
@@ -857,14 +857,14 @@
  {
   "creator": {
    "en": "Ramesh Sippy",
-   "ru": "Ramesh Sippy",
+   "ru": "Рамеш Сиппи",
    "uk": "Рамеш Сіппі"
   },
   "genre": "action",
   "id": "ark:sholay",
   "title": {
    "en": "Sholay",
-   "ru": "Sholay",
+   "ru": "Месть и закон",
    "uk": "Помста і закон"
   },
   "year": 1975
@@ -872,14 +872,14 @@
  {
   "creator": {
    "en": "Chantal Akerman",
-   "ru": "Chantal Akerman",
+   "ru": "Шанталь Акерман",
    "uk": "Шанталь Акерман"
   },
   "genre": "drama",
   "id": "ark:jeanne-dielman",
   "title": {
    "en": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
-   "ru": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+   "ru": "Жанна Дильман, набережная Коммерции, 23, Брюссель 1080",
    "uk": "Жанна Дільман, набережна Коммерс, будинок 23, 1080, Брюссель"
   },
   "year": 1975
@@ -887,14 +887,14 @@
  {
   "creator": {
    "en": "Martin Scorsese",
-   "ru": "Martin Scorsese",
+   "ru": "Мартин Скорсезе",
    "uk": "Мартін Скорсезе"
   },
   "genre": "crime",
   "id": "ark:taxi-driver",
   "title": {
    "en": "Taxi Driver",
-   "ru": "Taxi Driver",
+   "ru": "Таксист",
    "uk": "Таксист"
   },
   "year": 1976
@@ -917,14 +917,14 @@
  {
   "creator": {
    "en": "Ridley Scott",
-   "ru": "Ridley Scott",
+   "ru": "Ридли Скотт",
    "uk": "Рідлі Скотт"
   },
   "genre": "sci-fi",
   "id": "ark:blade-runner",
   "title": {
    "en": "Blade Runner",
-   "ru": "Blade Runner",
+   "ru": "Бегущий по лезвию",
    "uk": "Той, хто біжить по лезу"
   },
   "year": 1982
@@ -947,14 +947,14 @@
  {
   "creator": {
    "en": "Elem Klimov",
-   "ru": "Elem Klimov",
+   "ru": "Элем Климов",
    "uk": "Елем Климов"
   },
   "genre": "war",
   "id": "ark:come-and-see",
   "title": {
    "en": "Come and See",
-   "ru": "Come and See",
+   "ru": "Иди и смотри",
    "uk": "Іди і дивись"
   },
   "year": 1985
@@ -962,14 +962,14 @@
  {
   "creator": {
    "en": "Wim Wenders",
-   "ru": "Wim Wenders",
+   "ru": "Вим Вендерс",
    "uk": "Вім Вендерс"
   },
   "genre": "fantasy",
   "id": "ark:wings-of-desire",
   "title": {
    "en": "Wings of Desire",
-   "ru": "Wings of Desire",
+   "ru": "Небо над Берлином",
    "uk": "Небо над Берліном"
   },
   "year": 1987
@@ -977,14 +977,14 @@
  {
   "creator": {
    "en": "Souleymane Cissé",
-   "ru": "Souleymane Cissé",
+   "ru": "Сулейман Сиссе",
    "uk": "Сулейман Сіссе"
   },
   "genre": "fantasy",
   "id": "ark:yeelen",
   "title": {
    "en": "Yeelen",
-   "ru": "Yeelen",
+   "ru": "Яркий свет",
    "uk": "Світло"
   },
   "year": 1987
@@ -992,14 +992,14 @@
  {
   "creator": {
    "en": "Giuseppe Tornatore",
-   "ru": "Giuseppe Tornatore",
+   "ru": "Джузеппе Торнаторе",
    "uk": "Джузеппе Торнаторе"
   },
   "genre": "drama",
   "id": "ark:cinema-paradiso",
   "title": {
    "en": "Cinema Paradiso",
-   "ru": "Cinema Paradiso",
+   "ru": "Новый кинотеатр «Парадизо»",
    "uk": "Новий кінотеатр «Парадізо»"
   },
   "year": 1988
@@ -1007,14 +1007,14 @@
  {
   "creator": {
    "en": "Isao Takahata",
-   "ru": "Isao Takahata",
+   "ru": "Исао Такахата",
    "uk": "Ісао Такахата"
   },
   "genre": "animation",
   "id": "ark:grave-of-fireflies",
   "title": {
    "en": "Grave of the Fireflies",
-   "ru": "Grave of the Fireflies",
+   "ru": "Могила светлячков",
    "uk": "Могила світлячків"
   },
   "year": 1988
@@ -1022,14 +1022,14 @@
  {
   "creator": {
    "en": "Abbas Kiarostami",
-   "ru": "Abbas Kiarostami",
+   "ru": "Аббас Киаростами",
    "uk": "Аббас Кіаростамі"
   },
   "genre": "documentary",
   "id": "ark:close-up",
   "title": {
    "en": "Close-Up",
-   "ru": "Close-Up",
+   "ru": "Крупный план",
    "uk": "Крупним планом"
   },
   "year": 1990
@@ -1052,14 +1052,14 @@
  {
   "creator": {
    "en": "Chen Kaige",
-   "ru": "Chen Kaige",
+   "ru": "Чэнь Кайгэ",
    "uk": "Чень Кайге"
   },
   "genre": "historical",
   "id": "ark:farewell-my-concubine",
   "title": {
    "en": "Farewell My Concubine",
-   "ru": "Farewell My Concubine",
+   "ru": "Прощай, моя наложница",
    "uk": "Прощавай, моя наложнице"
   },
   "year": 1993
@@ -1067,14 +1067,14 @@
  {
   "creator": {
    "en": "Jane Campion",
-   "ru": "Jane Campion",
+   "ru": "Джейн Кэмпион",
    "uk": "Джейн Кемпіон"
   },
   "genre": "romance",
   "id": "ark:the-piano",
   "title": {
    "en": "The Piano",
-   "ru": "The Piano",
+   "ru": "Пианино",
    "uk": "Фортепіано"
   },
   "year": 1993
@@ -1127,14 +1127,14 @@
  {
   "creator": {
    "en": "Krzysztof Kieślowski",
-   "ru": "Krzysztof Kieślowski",
+   "ru": "Кшиштоф Кесьлёвский",
    "uk": "Кшиштоф Кесльовський"
   },
   "genre": "drama",
   "id": "ark:three-colours-red",
   "title": {
    "en": "Three Colours: Red",
-   "ru": "Three Colours: Red",
+   "ru": "Три цвета: Красный",
    "uk": "Три кольори: Червоний"
   },
   "year": 1994
@@ -1142,14 +1142,14 @@
  {
   "creator": {
    "en": "Quentin Tarantino",
-   "ru": "Quentin Tarantino",
+   "ru": "Квентин Тарантино",
    "uk": "Квентін Тарантіно"
   },
   "genre": "crime",
   "id": "ark:pulp-fiction",
   "title": {
    "en": "Pulp Fiction",
-   "ru": "Pulp Fiction",
+   "ru": "Криминальное чтиво",
    "uk": "Кримінальне чтиво"
   },
   "year": 1994
@@ -1202,14 +1202,14 @@
  {
   "creator": {
    "en": "Walter Salles",
-   "ru": "Walter Salles",
+   "ru": "Вальтер Саллес",
    "uk": "Валтер Саллес"
   },
   "genre": "drama",
   "id": "ark:central-station",
   "title": {
    "en": "Central Station",
-   "ru": "Central Station",
+   "ru": "Центральный вокзал",
    "uk": "Центральний вокзал"
   },
   "year": 1998
@@ -1247,14 +1247,14 @@
  {
   "creator": {
    "en": "Alejandro González Iñárritu",
-   "ru": "Alejandro González Iñárritu",
+   "ru": "Алехандро Гонсалес Иньярриту",
    "uk": "Алехандро Гонсалес Іньярріту"
   },
   "genre": "drama",
   "id": "ark:amores-perros",
   "title": {
    "en": "Amores perros",
-   "ru": "Amores perros",
+   "ru": "Сука-любовь",
    "uk": "Сука-любов"
   },
   "year": 2000
@@ -1262,14 +1262,14 @@
  {
   "creator": {
    "en": "Edward Yang",
-   "ru": "Edward Yang",
+   "ru": "Эдвард Янг",
    "uk": "Едвард Ян"
   },
   "genre": "drama",
   "id": "ark:yi-yi",
   "title": {
    "en": "Yi Yi",
-   "ru": "Yi Yi",
+   "ru": "Один и два",
    "uk": "Один і два"
   },
   "year": 2000
@@ -1307,14 +1307,14 @@
  {
   "creator": {
    "en": "Fernando Meirelles, Kátia Lund",
-   "ru": "Fernando Meirelles, Kátia Lund",
+   "ru": "Фернанду Мейреллиш, Катя Лунд",
    "uk": "Фернанду Мейрелліш, Кетія Лунд"
   },
   "genre": "crime",
   "id": "ark:city-of-god",
   "title": {
    "en": "City of God",
-   "ru": "City of God",
+   "ru": "Город Бога",
    "uk": "Місто Бога"
   },
   "year": 2002
@@ -1337,14 +1337,14 @@
  {
   "creator": {
    "en": "Park Chan-wook",
-   "ru": "Park Chan-wook",
+   "ru": "Пак Чхан Ук",
    "uk": "Пак Чхан Ук"
   },
   "genre": "thriller",
   "id": "ark:oldboy",
   "title": {
    "en": "Oldboy",
-   "ru": "Oldboy",
+   "ru": "Олдбой",
    "uk": "Олдбой"
   },
   "year": 2003
@@ -1352,14 +1352,14 @@
  {
   "creator": {
    "en": "Guillermo del Toro",
-   "ru": "Guillermo del Toro",
+   "ru": "Гильермо дель Торо",
    "uk": "Гільєрмо дель Торо"
   },
   "genre": "fantasy",
   "id": "ark:pans-labyrinth",
   "title": {
    "en": "Pan's Labyrinth",
-   "ru": "Pan's Labyrinth",
+   "ru": "Лабиринт Фавна",
    "uk": "Лабіринт Фавна"
   },
   "year": 2006
@@ -1367,14 +1367,14 @@
  {
   "creator": {
    "en": "Florian Henckel von Donnersmarck",
-   "ru": "Florian Henckel von Donnersmarck",
+   "ru": "Флориан Хенкель фон Доннерсмарк",
    "uk": "Флоріан Генкель фон Доннерсмарк"
   },
   "genre": "thriller",
   "id": "ark:lives-of-others",
   "title": {
    "en": "The Lives of Others",
-   "ru": "The Lives of Others",
+   "ru": "Жизнь других",
    "uk": "Життя інших"
   },
   "year": 2006
@@ -1382,14 +1382,14 @@
  {
   "creator": {
    "en": "Alfonso Cuarón",
-   "ru": "Alfonso Cuarón",
+   "ru": "Альфонсо Куарон",
    "uk": "Альфонсо Куарон"
   },
   "genre": "sci-fi",
   "id": "ark:children-of-men",
   "title": {
    "en": "Children of Men",
-   "ru": "Children of Men",
+   "ru": "Дитя человеческое",
    "uk": "Останній нащадок Землі"
   },
   "year": 2006
@@ -1397,14 +1397,14 @@
  {
   "creator": {
    "en": "Marjane Satrapi, Vincent Paronnaud",
-   "ru": "Marjane Satrapi, Vincent Paronnaud",
+   "ru": "Маржан Сатрапи, Венсан Паронно",
    "uk": "Марджан Сатрапі, Венсан Паронно"
   },
   "genre": "animation",
   "id": "ark:persepolis",
   "title": {
    "en": "Persepolis",
-   "ru": "Persepolis",
+   "ru": "Персеполис",
    "uk": "Персеполіс"
   },
   "year": 2007
@@ -1427,14 +1427,14 @@
  {
   "creator": {
    "en": "Pete Docter, Bob Peterson",
-   "ru": "Pete Docter, Bob Peterson",
+   "ru": "Пит Доктер, Боб Питерсон",
    "uk": "Піт Доктер, Боб Пітерсон"
   },
   "genre": "animation",
   "id": "ark:up",
   "title": {
    "en": "Up",
-   "ru": "Up",
+   "ru": "Вверх",
    "uk": "Вперед і вгору"
   },
   "year": 2009
@@ -1472,14 +1472,14 @@
  {
   "creator": {
    "en": "Abderrahmane Sissako",
-   "ru": "Abderrahmane Sissako",
+   "ru": "Абдеррахман Сиссако",
    "uk": "Абдеррахман Сіссако"
   },
   "genre": "drama",
   "id": "ark:timbuktu",
   "title": {
    "en": "Timbuktu",
-   "ru": "Timbuktu",
+   "ru": "Тимбукту",
    "uk": "Тімбукту"
   },
   "year": 2014
