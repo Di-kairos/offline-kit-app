@@ -58,6 +58,8 @@ extension QueueItem {
     var lastCheckUnavailable: Bool { if case .unavailable? = checked?.outcome { true } else { false } }
     /// Готовый файл, который можно показывать проверенным и засчитывать: последний итог — совпадение.
     var checkedOK: Bool { finished != nil && !failedCheck && !lastCheckUnavailable }
+    /// Сервер, который отдаёт файл, — из списка зеркал `.meta4`. Нет — показываем: сюда привело перенаправление.
+    func isListedMirror(_ host: String) -> Bool { release.mirrors.contains { $0.host?.lowercased() == host.lowercased() } }
 }
 
 @MainActor @Observable

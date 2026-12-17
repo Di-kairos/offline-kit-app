@@ -143,6 +143,10 @@ private struct DownloadRow: View {
                 .font(Theme.Font.numeric).foregroundStyle(Theme.textSecondary)
             if let host {
                 Text("From the server \(host)").font(Theme.Font.numeric).foregroundStyle(Theme.textSecondary).textSelection(.enabled)
+                if !item.isListedMirror(host) {
+                    Label("This server isn't on the Kiwix mirror list. The file is still kept only if its checksum matches.", systemImage: "exclamationmark.triangle")
+                        .font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
+                }
             }
         case .verifying(let read, let total):
             ProgressView(value: Double(read), total: Double(max(total, 1))).tint(Theme.accent)
@@ -157,7 +161,7 @@ private struct DownloadRow: View {
             if model.downloads.rechecking.contains(item.id) {
                 Text("Checking the file…").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
             } else if item.failedCheck {
-                Label("The file didn't pass the check. Delete the file and download it again.", systemImage: "exclamationmark.triangle.fill")
+                Label("The file didn't pass the check. To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit.", systemImage: "exclamationmark.triangle.fill")
                     .font(Theme.Font.body.weight(.semibold))
             } else if case .unavailable(let reason)? = item.checked?.outcome {
                 // тот же текст, что на «Перевір сам»: один статус на всех экранах

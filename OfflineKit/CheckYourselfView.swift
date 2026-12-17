@@ -164,9 +164,9 @@ private struct ArchiveCheckRow: View {
             case .unavailable(let reason)?:
                 Label { Text("Couldn't check (\(item.checked!.date, format: day)): \(reason.text)") } icon: { Image(systemName: "questionmark.square") }
                     .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
-                if item.failedCheck { mismatchWarning(Text("The last completed check didn't match. Delete the file and download it again.")) }
+                if item.failedCheck { mismatchWarning(Text("The last completed check didn't match. To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit.")) }
             case .mismatch?:
-                mismatchWarning(Text("Didn't match (\(item.checked!.date, format: day)). Delete the file and download it again."))
+                mismatchWarning(Text("Didn't match (\(item.checked!.date, format: day)). To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit."))
             }
         }
     }

@@ -328,6 +328,14 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     #expect(got == [.unavailable(.noDiskChosen), .unavailable(.noFolderAccess), .unavailable(.noFileAccess)])
 }
 
+@Test func aServerOffTheMirrorListIsFlagged() {
+    let release = PinnedRelease(taskID: UUID(), fileName: "x.zim", sizeBytes: 1, sha256: abcSHA,
+                                mirrors: [URL(string: "https://Mirror.example.org/x.zim")!])
+    let item = QueueItem(entryID: "e", title: Localized(en: "T", ru: "Т", uk: "Т"), release: release)
+    #expect(item.isListedMirror("mirror.example.org"))
+    #expect(!item.isListedMirror("redirected.example.net"))
+}
+
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
     let shown = Set(CheckYourselfView.connections.flatMap(\.hosts))
     #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))

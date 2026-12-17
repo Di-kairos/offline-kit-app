@@ -1209,12 +1209,12 @@
         }
       }
     },
-    "Didn't match (%@). Delete the file and download it again." : {
+    "Didn't match (%@). To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit." : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не збіглося (%@). Видаліть файл і завантажте знову."
+            "value" : "Не збіглося (%@). Щоб завантажити знову: видаліть файл на диску, приберіть архів із «Завантажень» (✕) і додайте його знову з «Мій набір»."
           }
         }
       }
@@ -1551,6 +1551,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "З сервера %@"
+          }
+        }
+      }
+    },
+    "This server isn't on the Kiwix mirror list. The file is still kept only if its checksum matches." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цього сервера немає в списку дзеркал Kiwix. Файл однаково залишиться, лише якщо збіжеться контрольна сума."
           }
         }
       }
@@ -2982,12 +2992,12 @@
         }
       }
     },
-    "The file didn't pass the check. Delete the file and download it again." : {
+    "The file didn't pass the check. To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit." : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Файл не пройшов перевірку. Видаліть файл і завантажте знову."
+            "value" : "Файл не пройшов перевірку. Щоб завантажити знову: видаліть файл на диску, приберіть архів із «Завантажень» (✕) і додайте його знову з «Мій набір»."
           }
         }
       }
@@ -3042,12 +3052,12 @@
         }
       }
     },
-    "The last completed check didn't match. Delete the file and download it again." : {
+    "The last completed check didn't match. To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit." : {
       "localizations" : {
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Остання завершена перевірка не збіглася. Видаліть файл і завантажте знову."
+            "value" : "Остання завершена перевірка не збіглася. Щоб завантажити знову: видаліть файл на диску, приберіть архів із «Завантажень» (✕) і додайте його знову з «Мій набір»."
           }
         }
       }
