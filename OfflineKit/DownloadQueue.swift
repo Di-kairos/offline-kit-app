@@ -20,8 +20,9 @@ struct QueueItem: Codable, Identifiable, Equatable {
     /// Последний ОКОНЧАТЕЛЬНЫЙ итог: false — сумма не совпала, и снимает это только новое совпадение
     /// (неудавшаяся проверка его не трогает). nil — не было несовпадения.
     var verified: Bool?
-    /// UUID тома, на который ставилась загрузка: другой диск под тем же путём — не наш файл (не проверяет и
-    /// не снимает несовпадение). nil в старых файлах — штампуется томом первой пересчитанной проверки.
+    /// UUID тома, на который ставилась загрузка: другой диск под тем же путём — не наш файл (не проверяет,
+    /// не снимает несовпадение, не засчитывается). nil в старых файлах — штампуется томом первой проверки,
+    /// дошедшей до самого файла.
     var volumeUUID: String?
 }
 
@@ -59,6 +60,8 @@ extension QueueItem {
     /// Готовый файл, который можно показывать проверенным и засчитывать: последний итог — совпадение.
     var checkedOK: Bool { finished != nil && !failedCheck && !lastCheckUnavailable }
     /// Сервер, который отдаёт файл, — из списка зеркал `.meta4`. Нет — показываем: сюда привело перенаправление.
+    /// Файл на этом томе (nil у старой записи — том ещё не известен, не отказываем).
+    func isOn(volume uuid: String?) -> Bool { volumeUUID == nil || volumeUUID == uuid }
     func isListedMirror(_ host: String) -> Bool { release.mirrors.contains { $0.host?.lowercased() == host.lowercased() } }
 }
 
@@ -208,32 +211,35 @@ final class DownloadQueue {
               let i0 = items.firstIndex(where: { $0.id == item.id }) else { return }
         // Сначала на диск «прервано»: если итог потом не сохранится (или приложение закроют), после перезапуска
         // будет «не удалось проверить», а не прежний успех. Не записалось — не проверяем.
-        let before = items[i0].checked
+        // Не записалось — прежний успех не возвращаем и в памяти: попытка видна как прерванная.
         items[i0].checked = ArchiveCheck(date: .now, outcome: .unavailable(.interrupted))
         guard save() else {
-            items[i0].checked = before
             problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.")
             return
         }
         rechecking.insert(item.id)
         defer { rechecking.remove(item.id) }
-        let outcome: ArchiveCheck.Outcome
-        do {
-            let folder = try folders.open()
-            if items[i0].volumeUUID == nil { items[i0].volumeUUID = folder.volumeUUID }   // ASSUMPTION: старые записи до UUID — том текущей папки
-            outcome = items[i0].volumeUUID == folder.volumeUUID
-                ? await Self.check(url, expected: item.release.sha256, in: folder.url, hash: hash)
-                : .unavailable(.diskNotConnected)
-            folder.close()
-        } catch {
-            let reason: UnavailableReason = switch error {
-            case .noBookmark: .noDiskChosen
-            case .differentVolume, .unresolvable: .diskNotConnected
-            case .accessDenied: .noFolderAccess
+        // Закладка, UUID тома, файл и хеш — вне главного потока: зависший внешний диск не держит интерфейс.
+        let want = items[i0].volumeUUID, expected = item.release.sha256, folders = self.folders
+        let (outcome, volume) = await Task.detached { () -> (ArchiveCheck.Outcome, String?) in
+            let folder: FolderAccess
+            do throws(FolderAccessError) { folder = try folders.open() } catch {
+                let reason: UnavailableReason = switch error {
+                case .noBookmark: .noDiskChosen
+                case .differentVolume, .unresolvable: .diskNotConnected
+                case .accessDenied: .noFolderAccess
+                }
+                return (.unavailable(reason), nil)
             }
-            outcome = .unavailable(reason)
-        }
+            defer { folder.close() }
+            if let want, want != folder.volumeUUID { return (.unavailable(.diskNotConnected), nil) }
+            return (await Self.check(url, expected: expected, in: folder.url, hash: hash), folder.volumeUUID)
+        }.value
         guard let i = items.firstIndex(where: { $0.id == item.id }) else { return }
+        // Старая запись без UUID привязывается к тому, только если проверка дошла до файла в выбранной папке.
+        // ponytail: старая запись с несовпадением, впервые проверенная на другом диске под тем же путём, этого
+        // не отличит; до выхода в App Store такие записи есть только на машине разработки.
+        if want == nil, let volume, outcome == .matched || outcome == .mismatch { items[i].volumeUUID = volume }
         items[i].checked = ArchiveCheck(date: .now, outcome: outcome)
         switch outcome {
         case .matched: items[i].verified = nil
@@ -244,7 +250,7 @@ final class DownloadQueue {
     }
 
     /// Доступ есть только к выбранной сейчас папке: архив из прежней папки проверить нельзя — так и говорим.
-    private static func check(_ url: URL, expected: String, in folder: URL,
+    nonisolated private static func check(_ url: URL, expected: String, in folder: URL,
                               hash: @Sendable (URL) async throws -> String) async -> ArchiveCheck.Outcome {
         let path = url.standardizedFileURL.path
         guard path.hasPrefix(folder.standardizedFileURL.path + "/") else { return .unavailable(.outsideFolder) }
@@ -272,29 +278,28 @@ final class DownloadQueue {
 
     @discardableResult
     private func enqueue(_ releases: [PinnedRelease]) async -> Int {
-        guard !releases.isEmpty else { return 0 }
-        let folder: FolderAccess
-        do { folder = try folders.open() } catch {
-            problem = switch error {
-            case .noBookmark: String(localized: "Choose a disk for the kit on This Mac first.")
-            case .differentVolume, .unresolvable:
-                String(localized: "The disk you chose isn't connected. Connect it to continue the downloads.")
-            case .accessDenied: String(localized: "No access to the chosen folder. Choose it again on This Mac.")
-            }
-            return 0
-        }
         var queued = 0
+        // Доступ к папке — свой у каждой задачи: загрузчик закрывает его, когда задача кончилась, и быстро
+        // завершившаяся первая задача не закроет доступ следующей.
         for r in releases {
+            let folder: FolderAccess
+            do { folder = try folders.open() } catch {
+                problem = switch error {
+                case .noBookmark: String(localized: "Choose a disk for the kit on This Mac first.")
+                case .differentVolume, .unresolvable:
+                    String(localized: "The disk you chose isn't connected. Connect it to continue the downloads.")
+                case .accessDenied: String(localized: "No access to the chosen folder. Choose it again on This Mac.")
+                }
+                break
+            }
             do {
                 _ = try await downloader.enqueue(r, into: folder); queued += 1
                 if let i = items.firstIndex(where: { $0.id == r.taskID }) { items[i].volumeUUID = folder.volumeUUID }
-            } catch { phases[r.taskID] = .failed(error) }
+            } catch { phases[r.taskID] = .failed(error); folder.close() }   // задача не встала — доступ закрываем сами
         }
         if queued > 0 && !save() {
             problem = String(localized: "Couldn't save the download queue. Check free space on the Mac's disk and try again.")
         }
-        // Загрузчик держит доступ, пока у него есть задачи; если ни одна не встала — закрываем сами.
-        if queued == 0 { folder.close() }
         return queued
     }
 

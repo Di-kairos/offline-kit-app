@@ -127,7 +127,7 @@ struct OverviewView: View {
         defer { folder.close() }
         let root = folder.url.standardizedFileURL.path + "/"
         return Set(model.downloads.items.compactMap { item in
-            guard item.checkedOK, let url = item.finished?.standardizedFileURL, url.path.hasPrefix(root),
+            guard item.checkedOK, item.isOn(volume: folder.volumeUUID), let url = item.finished?.standardizedFileURL, url.path.hasPrefix(root),
                   let attrs = try? FileManager.default.attributesOfItem(atPath: url.path),
                   attrs[.type] as? FileAttributeType == .typeRegular,
                   (attrs[.size] as? NSNumber)?.int64Value == item.release.sizeBytes else { return nil }

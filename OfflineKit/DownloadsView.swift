@@ -181,7 +181,8 @@ private struct DownloadRow: View {
         let queue = model.downloads
         if let url = item.finished {
             // не совпавший файл не открываем и не «продолжаем»: задача завершена, нужен новый файл
-            if !item.failedCheck { Button("Open in Kiwix") { NSWorkspace.shared.open(url) }.buttonStyle(.link) }
+            // и не открываем файл с другого диска под тем же путём
+            if !item.failedCheck, item.isOn(volume: model.chosenVolume?.uuid) { Button("Open in Kiwix") { NSWorkspace.shared.open(url) }.buttonStyle(.link) }
         } else {
             switch phase {
             case .downloading, .queued, .verifying:

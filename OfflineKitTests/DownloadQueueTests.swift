@@ -5,8 +5,9 @@ import KitCore
 
 private actor FakeDownloader: DownloadManaging {
     var enqueued: [TaskID] = []
+    var folders: [any FolderAccess] = []   // держим объекты: иначе адрес освобождённого переиспользуется
     func enqueue(_ release: PinnedRelease, into folder: FolderAccess) throws(DownloadError) -> TaskID {
-        enqueued.append(release.taskID); return release.taskID
+        enqueued.append(release.taskID); folders.append(folder); return release.taskID
     }
     func pause(_ id: TaskID) {}
     func resume(_ id: TaskID) {}
@@ -254,7 +255,8 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     try FileManager.default.createDirectory(at: qf, withIntermediateDirectories: true)   // запись файла очереди упадёт
     nonisolated(unsafe) var hashed = false
     await q.recheck(item) { _ in hashed = true; return abcSHA }
-    #expect(!hashed && q.items.first?.checked == nil && q.problem != nil)
+    // проверка не идёт, прежний успех не возвращается и в памяти
+    #expect(!hashed && q.items.first?.checked?.outcome == .unavailable(.interrupted) && q.items.first?.checkedOK == false && q.problem != nil)
 }
 
 @MainActor @Test func couldNotCheckIsNeverSuccess() async throws {
@@ -334,6 +336,40 @@ private let abcSHA = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f2
     let item = QueueItem(entryID: "e", title: Localized(en: "T", ru: "Т", uk: "Т"), release: release)
     #expect(item.isListedMirror("mirror.example.org"))
     #expect(!item.isListedMirror("redirected.example.net"))
+}
+
+@MainActor @Test func oldEntryIsTiedToADiskOnlyWhenTheCheckReachedTheFile() async throws {
+    // архив вне выбранной сейчас папки (выбран другой диск): к этому диску старую запись не привязываем
+    let elsewhere = FileManager.default.temporaryDirectory.appendingPathComponent("old-\(UUID().uuidString)")
+    try FileManager.default.createDirectory(at: elsewhere, withIntermediateDirectories: true)
+    let (q, item, _, _) = try await finishedQueue(data: Data("abc".utf8), sha: abcSHA, fileIn: elsewhere)
+    await q.recheck(item)
+    #expect(q.items.first?.checked?.outcome == .unavailable(.outsideFolder) && q.items.first?.volumeUUID == nil)
+}
+
+@Test func archiveOnAnotherDiskIsNotCountedOrOpened() {
+    var item = QueueItem(entryID: "e", title: Localized(en: "T", ru: "Т", uk: "Т"),
+                         release: PinnedRelease(taskID: UUID(), fileName: "x.zim", sizeBytes: 1, sha256: abcSHA,
+                                                mirrors: [URL(string: "https://download.kiwix.org/x.zim")!]))
+    #expect(item.isOn(volume: "B"))   // старая запись: том неизвестен
+    item.volumeUUID = "A"
+    #expect(item.isOn(volume: "A") && !item.isOn(volume: "B") && !item.isOn(volume: nil))
+}
+
+/// Каждое open() — новый объект доступа.
+private struct FreshFolders: FolderAccessStoring {
+    func save(_ url: URL) throws(FolderAccessError) {}
+    func open() throws(FolderAccessError) -> FolderAccess { FakeAccess() }
+}
+
+@MainActor @Test func eachQueuedDownloadGetsItsOwnFolderAccess() async throws {
+    let (catalog, _) = await AppModel.defaultCatalogStore(fetch: { _ in throw URLError(.notConnectedToInternet) }).load()
+    let d = FakeDownloader()
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: FreshFolders(), file: tempQueueFile())
+    await q.start()
+    await q.add(Array(catalog.kiwix.filter { $0.flavour.rawValue == "maxi" }.prefix(2)))   // FakeResolver отдаёт только maxi
+    let used = await d.folders
+    #expect(used.count == 2 && used[0] !== used[1])   // быстро завершившаяся первая не закроет доступ второй
 }
 
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
