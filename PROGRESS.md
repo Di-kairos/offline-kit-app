@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 9e2fc2d
-tests: "swift test KitCore 117/117; xcodebuild test OfflineKit 79/79"
+head: 8fa8c8a
+tests: KitCore 117/117, OfflineKit 80/80
 last_session: 09
 last_reviewed: 2026-12-16
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -104,3 +104,4 @@ ark-hub S07: HEAD `756601c` feat: say how to download a failed archive again and
 ark-hub S07: ревью Codex остатка Pack 1 (круг 1, Needs changes: 5 major + 4 minor). Major 1–5 — `fe0ed30` fix: re-check and counting stay tied to the archive's own disk; OfflineKit 76/76. Minor 7 отклонён (после cancel приложение ставит новый TaskID); minor 6 (удаление не отменяет пересчёт), 8 (детерминированный тест запоздалого колбэка), 9 (тесты A→B→A, отказ итогового save) — бэклог.
 ark-hub S07: ревью Codex круг 2 — major 1–5 закрыты; новые major (гонка освежения закладки, постановка удалённой записи) и minor (остаток пачки при потере доступа, тесты пачки) — `b76e796`; KitCore 117/117, OfflineKit 78/78. Дальше круг 3 (потолок).
 ark-hub S07: ревью Codex круг 3 (потолок) — major 1–2 круга 2 закрыты, новых block нет. Major «затирание фаз при повторном start()» — корень: .task окна перезапускает start() при каждом открытии окна; `9e2fc2d` start() однократный; OfflineKit 79/79. Бэклог Pack 1: повторная авторизация той же папки при accessDenied (заблокирована hasUnfinished — решение UX за Di-kairos), удаление не отменяет пересчёт, тест отмены после await различать от remove, детерминированный тест запоздалого колбэка, тесты A→B→A и отказа итогового save.
+- ark-hub S07: повторный выбор той же папки при незаконченных загрузках возвращает доступ и продолжает их (8fa8c8a).
