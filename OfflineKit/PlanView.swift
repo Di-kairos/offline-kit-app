@@ -272,6 +272,6 @@ enum Links {
 extension Localized {
     /// Текст на языке интерфейса; нет перевода — английский.
     var current: String {
-        Bundle.main.preferredLocalizations.first == "uk" ? uk : en   // интерфейс: uk + en (D-012), ru — только в данных
+        switch Bundle.main.preferredLocalizations.first { case "uk": uk; case "ru": ru; default: en }   // ark-hub D-007
     }
 }
