@@ -11,7 +11,8 @@ private actor FakeDownloader: DownloadManaging {
     }
     func pause(_ id: TaskID) {}
     func resume(_ id: TaskID) {}
-    func cancel(_ id: TaskID) {}
+    var cancelled: [TaskID] = []
+    func cancel(_ id: TaskID) { cancelled.append(id) }
     nonisolated func phases() -> AsyncStream<(TaskID, DownloadPhase)> { AsyncStream { _ in } }
 }
 
@@ -370,6 +371,47 @@ private struct FreshFolders: FolderAccessStoring {
     await q.add(Array(catalog.kiwix.filter { $0.flavour.rawValue == "maxi" }.prefix(2)))   // FakeResolver отдаёт только maxi
     let used = await d.folders
     #expect(used.count == 2 && used[0] !== used[1])   // быстро завершившаяся первая не закроет доступ второй
+}
+
+/// open() по счёту: `fail` — на каком вызове отказать, `hook` — что сделать при вызове (на MainActor очереди).
+private final class ScriptedFolders: FolderAccessStoring, @unchecked Sendable {
+    var calls = 0, fail: (Int, FolderAccessError)?, hook: ((Int) -> Void)?
+    func save(_ url: URL) throws(FolderAccessError) {}
+    func open() throws(FolderAccessError) -> FolderAccess {
+        calls += 1
+        hook?(calls)
+        if let (n, e) = fail, n == calls { throw e }
+        return FakeAccess()
+    }
+}
+
+@MainActor private func twoMaxi() async -> [KiwixEntry] {
+    let (catalog, _) = await AppModel.defaultCatalogStore(fetch: { _ in throw URLError(.notConnectedToInternet) }).load()
+    return Array(catalog.kiwix.filter { $0.flavour.rawValue == "maxi" }.prefix(2))   // FakeResolver отдаёт только maxi
+}
+
+@MainActor @Test func accessLostMidBatchLeavesTheRestResumable() async throws {
+    let folders = ScriptedFolders()
+    folders.fail = (3, .accessDenied)   // 1 — проверка в add, 2 — первая задача, 3 — вторая
+    let d = FakeDownloader()
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: folders, file: tempQueueFile())
+    await q.start()
+    await q.add(await twoMaxi())
+    #expect(await d.enqueued.count == 1 && q.problem != nil)
+    #expect(q.phases[q.items[1].id] == .failed(.folderAccessLost))
+}
+
+@MainActor @Test func anEntryRemovedWhileTheBatchIsQueuedIsNotDownloaded() async throws {
+    let folders = ScriptedFolders(), d = FakeDownloader()
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: folders, file: tempQueueFile())
+    await q.start()
+    folders.hook = { n in
+        guard n == 2 else { return }   // первая задача: пока она ставится, пользователь убирает обе записи
+        MainActor.assumeIsolated { for i in q.items { q.remove(i) } }
+    }
+    await q.add(await twoMaxi())
+    let enqueued = await d.enqueued, cancelled = await d.cancelled
+    #expect(enqueued.count == 1 && cancelled.contains(enqueued[0]) && q.items.isEmpty)
 }
 
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {

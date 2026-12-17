@@ -27,6 +27,9 @@ public struct BookmarkFolderStore: FolderAccessStoring, @unchecked Sendable {
     /// Закладка и UUID тома — одной записью, чтобы не разъехались.
     static let recordKey = "folderAccessRecord"
     struct Record: Codable { var bookmark: Data; var volumeUUID: String }
+    /// save и «сравнить и освежить» в open — под одной блокировкой: open идёт и из фона (пересчёт), и выбор
+    /// другой папки между сравнением и записью не должен затираться старой закладкой.
+    private static let lock = NSLock()
 
     static func encode(bookmark: Data, volumeUUID: String) -> Data {
         (try? JSONEncoder().encode(Record(bookmark: bookmark, volumeUUID: volumeUUID))) ?? Data()
@@ -44,7 +47,7 @@ public struct BookmarkFolderStore: FolderAccessStoring, @unchecked Sendable {
     public func save(_ url: URL) throws(FolderAccessError) {
         guard let data = try? url.bookmarkData(options: [.withSecurityScope], includingResourceValuesForKeys: nil, relativeTo: nil),
               let uuid = Self.volumeUUID(url) else { throw .accessDenied }
-        defaults.set(Self.encode(bookmark: data, volumeUUID: uuid), forKey: Self.recordKey)
+        Self.lock.withLock { defaults.set(Self.encode(bookmark: data, volumeUUID: uuid), forKey: Self.recordKey) }
     }
 
     public func open() throws(FolderAccessError) -> FolderAccess {
@@ -55,9 +58,10 @@ public struct BookmarkFolderStore: FolderAccessStoring, @unchecked Sendable {
         guard url.startAccessingSecurityScopedResource() else { throw .accessDenied }
         guard let now = Self.volumeUUID(url), now == rec.volumeUUID else { stop(url); throw .differentVolume }
         // освежаем, пока доступ открыт, и только если запись всё ещё та, что прочитана (не затираем чужое save)
-        if stale, defaults.data(forKey: Self.recordKey) == raw,
-           let fresh = try? url.bookmarkData(options: [.withSecurityScope], includingResourceValuesForKeys: nil, relativeTo: nil) {
-            defaults.set(Self.encode(bookmark: fresh, volumeUUID: now), forKey: Self.recordKey)
+        if stale, let fresh = try? url.bookmarkData(options: [.withSecurityScope], includingResourceValuesForKeys: nil, relativeTo: nil) {
+            Self.lock.withLock {
+                if defaults.data(forKey: Self.recordKey) == raw { defaults.set(Self.encode(bookmark: fresh, volumeUUID: now), forKey: Self.recordKey) }
+            }
         }
         return BookmarkFolderAccess(url: url, volumeUUID: now, stop: stop)
     }

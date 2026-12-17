@@ -281,9 +281,13 @@ final class DownloadQueue {
         var queued = 0
         // Доступ к папке — свой у каждой задачи: загрузчик закрывает его, когда задача кончилась, и быстро
         // завершившаяся первая задача не закроет доступ следующей.
-        for r in releases {
+        for (n, r) in releases.enumerated() {
+            // запись могли убрать, пока шла постановка предыдущих (await): удалённое не качаем
+            guard items.contains(where: { $0.id == r.taskID }) else { continue }
             let folder: FolderAccess
             do { folder = try folders.open() } catch {
+                // остаток пачки — с кнопкой «Продовжити», а не вечное «Очікування»
+                for rest in releases[n...] { phases[rest.taskID] = .failed(.folderAccessLost) }
                 problem = switch error {
                 case .noBookmark: String(localized: "Choose a disk for the kit on This Mac first.")
                 case .differentVolume, .unresolvable:
@@ -293,8 +297,10 @@ final class DownloadQueue {
                 break
             }
             do {
-                _ = try await downloader.enqueue(r, into: folder); queued += 1
-                if let i = items.firstIndex(where: { $0.id == r.taskID }) { items[i].volumeUUID = folder.volumeUUID }
+                _ = try await downloader.enqueue(r, into: folder)
+                guard let i = items.firstIndex(where: { $0.id == r.taskID }) else { await downloader.cancel(r.taskID); continue }
+                queued += 1
+                items[i].volumeUUID = folder.volumeUUID
             } catch { phases[r.taskID] = .failed(error); folder.close() }   // задача не встала — доступ закрываем сами
         }
         if queued > 0 && !save() {
