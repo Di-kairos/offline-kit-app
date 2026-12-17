@@ -434,3 +434,38 @@ private final class ScriptedFolders: FolderAccessStoring, @unchecked Sendable {
     let fixed = [Links.lmStudio, Links.organicMaps, Links.kiwixIOS, Links.paranoidVault, Links.paranoidDrill]
     #expect(Set(fixed.compactMap(\.host)).isSubset(of: Set(CheckYourselfView.linkHosts)))
 }
+
+/// Папка, к которой macOS не даёт доступа, пока её не выбрали заново.
+private final class DeniedFolders: FolderAccessStoring, @unchecked Sendable {
+    let saved = URL(fileURLWithPath: "/Volumes/Kit/Ark")
+    var granted = false, saves = 0
+    func save(_ url: URL) throws(FolderAccessError) { saves += 1; granted = true }
+    func open() throws(FolderAccessError) -> FolderAccess {
+        guard granted else { throw .accessDenied }
+        return FakeAccess()
+    }
+    func savedURL() -> URL? { saved }
+}
+
+@MainActor @Test func choosingTheSameFolderAgainRestoresAccessAndResumes() async throws {
+    let medicine = try await medicineEntry()
+    let file = tempQueueFile()
+    let first = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: FakeFolders(), file: file)
+    await first.start()
+    await first.add([medicine])
+
+    let folders = DeniedFolders(), d = FakeDownloader()
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: folders, file: file)
+    await q.start()
+    #expect(await d.enqueued.isEmpty)
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: folders, downloads: q, defaults: freshDefaults())
+
+    await m.choose(folder: URL(fileURLWithPath: "/Volumes/Other/Ark"))   // другая папка — нельзя, .part в старой
+    #expect(folders.saves == 0)
+    #expect(m.diskProblem != nil)
+
+    await m.choose(folder: folders.saved)
+    #expect(folders.saves == 1)
+    #expect(m.diskProblem == nil)
+    #expect(await d.enqueued == [first.items[0].id])
+}

@@ -99,9 +99,8 @@ struct ChooseDiskButton: View {
     var body: some View {
         Button("Choose Disk…") { picking = true }
             .buttonStyle(OutlineButtonStyle())
-            .disabled(model.downloads.hasUnfinished)
             .fileImporter(isPresented: $picking, allowedContentTypes: [.folder]) { result in
-                if case .success(let url) = result { model.choose(folder: url) }
+                if case .success(let url) = result { Task { await model.choose(folder: url) } }
             }
     }
 }

@@ -66,6 +66,12 @@ public struct BookmarkFolderStore: FolderAccessStoring, @unchecked Sendable {
         return BookmarkFolderAccess(url: url, volumeUUID: now, stop: stop)
     }
 
+    public func savedURL() -> URL? {
+        guard let raw = defaults.data(forKey: Self.recordKey), let rec = try? JSONDecoder().decode(Record.self, from: raw) else { return nil }
+        var stale = false
+        return try? URL(resolvingBookmarkData: rec.bookmark, options: [.withSecurityScope, .withoutUI], relativeTo: nil, bookmarkDataIsStale: &stale)
+    }
+
     private static func volumeUUID(_ url: URL) -> String? {
         (try? url.resourceValues(forKeys: [.volumeUUIDStringKey]))?.volumeUUIDString
     }

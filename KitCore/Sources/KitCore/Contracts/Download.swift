@@ -83,4 +83,11 @@ public protocol FolderAccessStoring: Sendable {
     func save(_ url: URL) throws(FolderAccessError)
     /// Открывает доступ; устаревшая закладка освежается, пока доступ открыт.
     func open() throws(FolderAccessError) -> FolderAccess
+    /// Куда указывает запомненная закладка, без открытия доступа: узнать ту же папку, когда доступа к ней нет.
+    func savedURL() -> URL?
+}
+
+public extension FolderAccessStoring {
+    /// Куда указывает запомненная закладка, без открытия доступа; nil — неизвестно.
+    func savedURL() -> URL? { nil }
 }

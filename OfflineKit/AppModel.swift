@@ -167,8 +167,13 @@ final class AppModel {
     }
 
     /// Папка из NSOpenPanel: запомнить закладку и прочитать её том.
-    func choose(folder url: URL) {
-        guard !downloads.hasUnfinished else { return }   // .part незаконченных задач лежат в текущей папке
+    /// При незаконченных загрузках — только та же папка (их .part лежат в ней): заново дать доступ и продолжить.
+    func choose(folder url: URL) async {
+        let again = downloads.hasUnfinished
+        if again, folders.savedURL()?.resolvingSymlinksInPath() != url.resolvingSymlinksInPath() {
+            diskProblem = String(localized: "Finish or remove the current downloads to change the disk.")
+            return
+        }
         let started = url.startAccessingSecurityScopedResource()
         defer { if started { url.stopAccessingSecurityScopedResource() } }
         do {
@@ -179,6 +184,7 @@ final class AppModel {
             diskProblem = String(localized: "Couldn't read this disk. Choose another folder.")
         }
         resetBudget()
+        if again, diskProblem == nil { await downloads.diskReturned() }
     }
 
     /// Запомненное место для этого тома, иначе значение по умолчанию. Не урезаем до свободного места:
