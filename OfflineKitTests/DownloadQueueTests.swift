@@ -414,6 +414,18 @@ private final class ScriptedFolders: FolderAccessStoring, @unchecked Sendable {
     #expect(enqueued.count == 1 && cancelled.contains(enqueued[0]) && q.items.isEmpty)
 }
 
+@MainActor @Test func reopeningTheWindowDoesNotRestartTheQueue() async throws {
+    let file = tempQueueFile()
+    let first = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: FakeFolders(), file: file)
+    await first.start()
+    await first.add([try await medicineEntry()])
+    let d = FakeDownloader()
+    let q = DownloadQueue(downloader: d, resolver: FakeResolver(), folders: FakeFolders(), file: file)
+    await q.start()
+    await q.start()   // окно открыли ещё раз
+    #expect(await d.enqueued.count == 1)
+}
+
 @MainActor @Test func checkYourselfListsEveryHostTheAppContacts() {
     let shown = Set(CheckYourselfView.connections.flatMap(\.hosts))
     #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))

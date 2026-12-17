@@ -94,7 +94,9 @@ final class DownloadQueue {
     }
 
     /// При запуске: прочитать сохранённую очередь и продолжить незаконченное в той же папке.
+    /// Однократно: `.task` окна запускается заново при каждом открытии окна, а приложение живёт без окон.
     func start() async {
+        guard listener == nil else { return }
         let stream = await downloader.phases()
         listener = Task { [weak self] in
             for await (id, phase) in stream { self?.apply(id, phase) }
