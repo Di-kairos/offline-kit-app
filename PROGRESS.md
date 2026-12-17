@@ -7,14 +7,14 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: 7084883
 tests: KitCore 117/117, OfflineKit 80/80
-last_session: 09
+last_session: 10
 last_reviewed: 2026-12-16
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_10_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_11_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
@@ -84,8 +84,8 @@ S08 (2026-12-14): закрыта, отчёт — `progress-report-session08.md`;
 ark-hub S04 (2026-12-15): «Огляд» с тремя комнатами ковчега — Знання (архіви на диску), Цифровий ковчег, Ключі («під замком», без данных); шевроны и контур под курсором у строк. HEAD `236c01c` feat: Overview shows the three rooms of the Ark. Codex Approve ×2, юзабилити Antigravity; OfflineKit 59/59.
 ark-hub S05 (2026-12-15): HEAD `33f5ae2` fix: Downloads and Overview never show a failed re-check as checked (Codex major 1 Pack 1); OfflineKit 66/66.
 ark-hub S05 (2026-12-15): HEAD `b764eee` fix: a re-check that can't be saved never brings back the old result (Codex major 2); OfflineKit 68/68.
-S09: «Авторська пісня і фолк-відродження» 50/50 (музыка 561); HEAD `705f169` feat: Ark singer-songwriter shelf filled to 50 albums. Bob Dylan остался в роке (одно произведение на автора) — вместо него Phil Ochs. Тесты: KitCore 113/113, OfflineKit 59/59.
-S09: «Сцена та екран» 50/50 (музыка 607); HEAD `4971b1a` feat: Ark stage and screen shelf filled to 50 albums. Композиторы из классики (Morricone, Hisaishi, Williams, Bernstein, Скорик) не повторяются. Тесты: KitCore 117/117, OfflineKit 72/72.
+S10: «Авторська пісня і фолк-відродження» 50/50 (музыка 561); HEAD `705f169` feat: Ark singer-songwriter shelf filled to 50 albums. Bob Dylan остался в роке (одно произведение на автора) — вместо него Phil Ochs. Тесты: KitCore 113/113, OfflineKit 59/59.
+S10: «Сцена та екран» 50/50 (музыка 607); HEAD `4971b1a` feat: Ark stage and screen shelf filled to 50 albums. Композиторы из классики (Morricone, Hisaishi, Williams, Bernstein, Скорик) не повторяются. Тесты: KitCore 117/117, OfflineKit 72/72.
 S09 (2026-12-16): закрыта после сбоя ноутбука, отчёт — `progress-report-session09.md`; HEAD `b764eee`, KitCore 116/116, OfflineKit 68/68.
 
 ark-hub S06 (2026-12-16): HEAD `58503ab` fix: a re-check on another disk under the same path never clears a mismatch (Codex major 3); OfflineKit 70/70.
@@ -108,3 +108,4 @@ ark-hub S07: ревью Codex круг 3 (потолок) — major 1–2 кру
 - ark-hub S07: панель «Мій набір» показывает причину отказа в смене диска (7398534).
 - ark-hub S07: русский интерфейс, 376 строк + шаблон «Ключі» (47b7811, D-023); формулировки ждут Di-kairos; ru-поля данных списков — отдельный пакет.
 - ark-hub S07: русские названия в списках ковчега, 752 поля, сверка Antigravity (7084883). Тесты Keychain (9) не перепроверены: экран был заблокирован.
+S10 (2026-12-17): закрыта, отчёт — `progress-report-session10.md`; полки «Авторська пісня» и «Сцена та екран» 50/50, музыка 607 (12/15). Тесты на `c1e8946`: KitCore 117/117, OfflineKit 80/80.
