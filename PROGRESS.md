@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 8fa8c8a
+head: 7398534
 tests: KitCore 117/117, OfflineKit 80/80
 last_session: 09
 last_reviewed: 2026-12-16
@@ -105,3 +105,4 @@ ark-hub S07: ревью Codex остатка Pack 1 (круг 1, Needs changes: 
 ark-hub S07: ревью Codex круг 2 — major 1–5 закрыты; новые major (гонка освежения закладки, постановка удалённой записи) и minor (остаток пачки при потере доступа, тесты пачки) — `b76e796`; KitCore 117/117, OfflineKit 78/78. Дальше круг 3 (потолок).
 ark-hub S07: ревью Codex круг 3 (потолок) — major 1–2 круга 2 закрыты, новых block нет. Major «затирание фаз при повторном start()» — корень: .task окна перезапускает start() при каждом открытии окна; `9e2fc2d` start() однократный; OfflineKit 79/79. Бэклог Pack 1: повторная авторизация той же папки при accessDenied (заблокирована hasUnfinished — решение UX за Di-kairos), удаление не отменяет пересчёт, тест отмены после await различать от remove, детерминированный тест запоздалого колбэка, тесты A→B→A и отказа итогового save.
 - ark-hub S07: повторный выбор той же папки при незаконченных загрузках возвращает доступ и продолжает их (8fa8c8a).
+- ark-hub S07: панель «Мій набір» показывает причину отказа в смене диска (7398534).
