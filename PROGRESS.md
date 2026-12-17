@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 4971b1a
-tests: "swift test KitCore 117/117; xcodebuild test OfflineKit 72/72"
+head: 756601c
+tests: "swift test KitCore 117/117; xcodebuild test OfflineKit 73/73"
 last_session: 09
 last_reviewed: 2026-12-16
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,7 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
-  - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. (1) СДЕЛАНО ark-hub S05 33f5ae2 — единый статус QueueItem.checkedOK на «Завантаженнях»/«Огляді». (2) СДЕЛАНО b764eee — «перевірку перервано» пишется до пересчёта (новая строка uk ждёт взгляда Di-kairos). (3) СДЕЛАНО 58503ab — UUID тома в QueueItem, пересчёт на другом диске → «диск не подключён» (OfflineKit 70/70). (4) СДЕЛАНО d2908de — проба файла вне MainActor, O_NONBLOCK+fstat в пробе и хеше, FIFO → «не удалось прочитать» (OfflineKit 71/71). ОСТАЛОСЬ minor: инструкция перезагрузки (удалить файл + запись + добавить из «Мій набір»), Job token/attempt с нуля при том же TaskID — СДЕЛАНО 5a5053b (KitCore 117/117), редирект вне списка зеркал на экране, тесты причин noDiskChosen/noFolderAccess/noFileAccess — СДЕЛАНО 66acf8b (OfflineKit 72/72). Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
+  - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. (1) СДЕЛАНО ark-hub S05 33f5ae2 — единый статус QueueItem.checkedOK на «Завантаженнях»/«Огляді». (2) СДЕЛАНО b764eee — «перевірку перервано» пишется до пересчёта (новая строка uk ждёт взгляда Di-kairos). (3) СДЕЛАНО 58503ab — UUID тома в QueueItem, пересчёт на другом диске → «диск не подключён» (OfflineKit 70/70). (4) СДЕЛАНО d2908de — проба файла вне MainActor, O_NONBLOCK+fstat в пробе и хеше, FIFO → «не удалось прочитать» (OfflineKit 71/71). minor: инструкция перезагрузки и редирект вне списка зеркал — СДЕЛАНО 756601c (строки утверждены Di-kairos 2026-12-17; OfflineKit 73/73), Job token/attempt с нуля при том же TaskID — СДЕЛАНО 5a5053b (KitCore 117/117), тесты причин noDiskChosen/noFolderAccess/noFileAccess — СДЕЛАНО 66acf8b (OfflineKit 72/72). Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
   - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт готов — 496b8e9 (KitCore) + 2739756 (UI «Імпортувати з Rubis…», предпросмотр); ревью Codex 3 круга (потолок): Block/Major закрыты, последние Minor внесены без 4-го круга; юзабилити-walkthrough — Codex + Antigravity (тексты и порядок f53f5de). Осталось: ручная проверка Di-kairos (экспорт из Rubis → импорт → сколько нашлось); тексты импорта (en+uk, f53f5de) утверждены Di-kairos 2026-12-09; aliases в каталоге — 7fa309e (20 позиций, вручную в lists_pick.json; новым полкам — добавлять там же, если тег альбома не совпадает с title/creator)"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
   - "Pack 5B (D-019): музыка 12/15 жанров по 50 (607); дальше африканская, регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
@@ -100,3 +100,4 @@ D-017: одна дизайн-система с Rubis — Огляд, сайдб�
 Экран «Маніфест» в группе «Про застосунок». D-018: ковчег по жанрам (Pack 5B).
 S06 (2026-12-08): закрыта, отчёт — `progress-report-session06.md`.
 HEAD `e5f1c5d` (feat: pin the download bar to the bottom of My Kit).
+ark-hub S07: HEAD `756601c` feat: say how to download a failed archive again and flag an off-list server; OfflineKit 73/73. Все minor Pack 1 закрыты; дальше ревью Codex.
