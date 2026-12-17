@@ -102,6 +102,9 @@ struct DownloadKitButton: View {
         if let problem = model.downloads.problem {
             Label(problem, systemImage: "exclamationmark.triangle").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
         }
+        if let problem = model.diskProblem, !model.isManual {
+            Label(problem, systemImage: "exclamationmark.triangle").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
+        }
         if model.isManual {
             Note("Downloads are for this Mac. Turn off “Kit for another computer” on This Mac.")
         } else if model.chosenVolume == nil {
