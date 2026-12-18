@@ -11,6 +11,10 @@ struct OverviewView: View {
     @AppStorage("lists.have") private var haveRaw = ""
     /// entryID готовых архивов, чей файл лежит в текущей папке набора (проверка с доступом песочницы).
     @State private var onDisk: Set<String> = []
+    /// Где установлен Rubis (комната «Музика»); nil — не установлен. Ищет LaunchServices, без сети.
+    @State private var rubis: URL?
+    static let rubisID = "com.dikairos.escapement"
+    static let rubisDownload = URL(string: "https://github.com/Di-kairos/rubis-releases/releases/latest")!
 
     private struct Step: Identifiable {
         let section: AppSection, detail: Text, status: Text, done: Bool
@@ -45,18 +49,26 @@ struct OverviewView: View {
                 Button(next == nil ? "Open Collection" : "Continue") { selection = next ?? .ark }
                     .buttonStyle(OutlineButtonStyle())
                     .keyboardShortcut(.defaultAction)
-                // Три комнаты ковчега (ark-hub D-002): знания, культура, ключи. Ключи — без данных: они только за Touch ID.
+                // Комнаты ковчега (ark-hub D-002, D-009): знания, музыка (Rubis), коллекция, ключи. Ключи — без данных: они только за Touch ID.
                 VStack(alignment: .leading, spacing: 0) {
                     SectionLabel("Ark").padding(.bottom, 4)
                     // Знання — не повтор шагов, а состояние комнаты: сколько архивов уже на диске.
                     roomRow("Knowledge", detail: Text("AI model and knowledge archives for your disk"),
                             status: next == nil ? Text("done") : archivesOnDisk.map { Text("archives: \($0.done) of \($0.total)") } ?? Text(verbatim: "—"),
                             done: next == nil) { selection = next ?? .kit }
+                    // Музика — отдельное приложение Rubis: открыть его или страницу загрузки (браузер, только по нажатию).
+                    roomRow("Music", detail: Text("Rubis — a player that plays music exactly as it was recorded") + Text(verbatim: " · ")
+                                + (rubis == nil ? Text("the download page opens in your browser") : Text("opens Rubis")),
+                            status: rubis == nil ? Text("not installed") : Text("installed"), done: rubis != nil) {
+                        if let rubis { NSWorkspace.shared.openApplication(at: rubis, configuration: .init()) }
+                        else { NSWorkspace.shared.open(Self.rubisDownload) }
+                    }
                     roomRow("Your Collection", detail: Text("Music, films and books worth keeping"),
                             status: Text("you have \(haveCount)"), done: false) { selection = .ark }
                     // Заранее говорим, чем открывается: чтобы запрос пароля Mac не стал неожиданностью.
                     roomRow("Keys", detail: Text("Where the things you can't lose are kept") + Text(verbatim: " · ")
-                                + Text("opens with a fingerprint or the Mac password"),
+                                + Text("opens with a fingerprint or the Mac password") + Text(verbatim: "\n")
+                                + Text("An encrypted safe and shares of a secret are made with the free Paranoid Tools app — instructions inside."),
                             status: Text(Image(systemName: "lock")) + Text(verbatim: " ") + Text("under lock"),
                             spoken: Text("under lock"), done: false) { selection = .keys }
                 }
@@ -66,6 +78,10 @@ struct OverviewView: View {
             .frame(maxWidth: .infinity)
         }
         .navigationTitle("Overview")
+        .task { rubis = NSWorkspace.shared.urlForApplication(withBundleIdentifier: Self.rubisID) }
+        .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
+            rubis = NSWorkspace.shared.urlForApplication(withBundleIdentifier: Self.rubisID)
+        }
         // Перепроверка при смене готовых файлов и при подключении/отключении/смене диска; при каждом входе на экран — тоже.
         // ponytail: две папки на одном томе различаются только при повторном входе на «Огляд».
         .task(id: model.downloads.items.compactMap { $0.checkedOK ? $0.finished?.path : nil } + [model.chosenVolume?.uuid ?? "-"]) { onDisk = filesOnDisk() }

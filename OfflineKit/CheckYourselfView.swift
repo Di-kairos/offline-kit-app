@@ -27,7 +27,7 @@ struct CheckYourselfView: View {
     /// Ссылки, которые открываются в браузере по нажатию. github.com — инструкции Paranoid Tools в «Ключах».
     static let linkHosts = NetworkPolicy.userLinkHosts.union(["github.com"]).sorted()
 
-    // ASSUMPTION: в MAS-копии имя бандла = PRODUCT_NAME (OfflineKit). OID 1.2.840.113635.100.6.1.9 — сертификат
+    // ASSUMPTION: в MAS-копии имя бандла = PRODUCT_NAME (Digital Ark). OID 1.2.840.113635.100.6.1.9 — сертификат
     // Mac App Store Application (Apple TN3127, сверено Antigravity 2026-12-15). Сверить путь на первой магазинной сборке.
     static let verifyCommand = """
         A="/Applications/Digital Ark.app"; codesign --verify --strict -R='anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists and identifier "com.dikairos.digitalark"' "$A" && echo "signature: Mac App Store, com.dikairos.digitalark" && plutil -extract CFBundleShortVersionString raw "$A/Contents/Info.plist" && plutil -extract CFBundleVersion raw "$A/Contents/Info.plist"

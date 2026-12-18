@@ -6239,6 +6239,118 @@
           }
         }
       }
+    },
+    "Music" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музыка"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музика"
+          }
+        }
+      }
+    },
+    "Rubis — a player that plays music exactly as it was recorded" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rubis — плеер, который играет музыку ровно так, как её записали"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rubis — плеєр, що грає музику саме так, як її записано"
+          }
+        }
+      }
+    },
+    "the download page opens in your browser" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "страница загрузки откроется в браузере"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "сторінка завантаження відкриється в браузері"
+          }
+        }
+      }
+    },
+    "opens Rubis" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "откроет Rubis"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "відкриє Rubis"
+          }
+        }
+      }
+    },
+    "installed" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "установлен"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "встановлено"
+          }
+        }
+      }
+    },
+    "not installed" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "не установлен"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "не встановлено"
+          }
+        }
+      }
+    },
+    "An encrypted safe and shares of a secret are made with the free Paranoid Tools app — instructions inside." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зашифрованный сейф и доли секрета делает бесплатное приложение Paranoid Tools — инструкции внутри."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зашифрований сейф і частки секрету робить безкоштовний застосунок Paranoid Tools — інструкції всередині."
+          }
+        }
+      }
     }
   },
   "version" : "1.3"
