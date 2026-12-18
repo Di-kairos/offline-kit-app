@@ -37,11 +37,11 @@ struct MyMacView: View {
                 if let v = model.archiveVolume {
                     LeaderRow(title: Text(v.name)) { Text("\(formatBytes(v.availableBytes)) free") }
                     BudgetSlider(budget: $model.budget, available: max(v.availableBytes, model.budget))
-                    if !model.isManual {
-                        ChooseDiskButton()
-                        if model.downloads.hasUnfinished {
-                            Note("Finish or remove the current downloads to change the disk.")
-                        }
+                }
+                if !model.isManual {   // и без прочитанного тома: иначе выхода нет (Codex, юзабилити S08)
+                    ChooseDiskButton()
+                    if model.downloads.hasUnfinished {
+                        Note("Finish or remove the current downloads to change the disk.")
                     }
                 }
                 if let problem = model.diskProblem, !model.isManual {
