@@ -12,7 +12,7 @@ enum AppSection: String, CaseIterable, Identifiable {
         case .kit: "My Kit"
         case .downloads: "Downloads"
         case .check: "Offline Check"
-        case .ark: "Digital Ark"
+        case .ark: "Your Collection"
         case .keys: "Keys"
         case .manifesto: "Manifesto"
         case .checkYourself: "Check It Yourself"
@@ -22,7 +22,7 @@ enum AppSection: String, CaseIterable, Identifiable {
     /// Пояснение: подзаголовок экрана и подсказка у пункта меню — в самом меню только 1–2 слова (Apple HIG).
     var subtitle: LocalizedStringKey {
         switch self {
-        case .overview: "Your offline kit, step by step"
+        case .overview: "Your Digital Ark, step by step"
         case .myMac: "Chip, memory and the space for the kit"
         case .kit: "AI model and knowledge archives for your disk"
         case .downloads: "Kiwix knowledge archives from your kit"
@@ -59,7 +59,7 @@ struct RootView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
                     row(.overview).padding(.bottom, 16)
-                    SectionLabel("Offline Kit").padding(.horizontal, 12).padding(.vertical, 4)
+                    SectionLabel("Knowledge").padding(.horizontal, 12).padding(.vertical, 4)
                     ForEach([AppSection.myMac, .kit, .downloads, .check]) { row($0) }
                     SectionLabel("Ark").padding(.horizontal, 12).padding(.vertical, 4).padding(.top, 16)
                     row(.ark)

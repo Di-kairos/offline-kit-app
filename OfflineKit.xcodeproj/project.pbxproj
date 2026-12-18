@@ -10,6 +10,7 @@
 		02006F6D9B126DC8AE02427E /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07D43761EFBEEECEA6E58CF /* PlanView.swift */; };
 		14C6DD2862A414DACA82B7E9 /* MyMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8A00EC5C5A32A53FD3153F2 /* MyMacView.swift */; };
 		1FC35F9B1372CFA5DA9E854B /* CheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A042EC837954DD2FAF7FDB91 /* CheckView.swift */; };
+		2D9C390FD3A9CBF93B890363 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 138DB7AD7BFAB5EF521F481E /* InfoPlist.xcstrings */; };
 		3F8A7A5D17AE24CF28E1F7C5 /* lists in Resources */ = {isa = PBXBuildFile; fileRef = 4FD30CCB0CE4192C32811243 /* lists */; };
 		4212DD57C34ADEF614917915 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDADA8030B7675B9BD093E08 /* Theme.swift */; };
 		4F9BD963A6F3477B60A18475 /* ArkFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0771C5102B0C820D4BB474 /* ArkFiles.swift */; };
@@ -52,6 +53,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		138DB7AD7BFAB5EF521F481E /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		1C8E1D70EF44FB5E2D3C8911 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		22EE670FD3DE9FEF64C8EFB1 /* PlanMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanMarkdown.swift; sourceTree = "<group>"; };
 		3693F2D846005D3C7EA664FD /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -111,6 +113,7 @@
 				F52B0712569258B5D82C714E /* CheckYourselfView.swift */,
 				610B059AEBBBA4BDF51BB1F5 /* DownloadQueue.swift */,
 				E141BA3CC01E2BFA686191CD /* DownloadsView.swift */,
+				138DB7AD7BFAB5EF521F481E /* InfoPlist.xcstrings */,
 				989024CFF2BBDAA26573C483 /* KeysMap.swift */,
 				A0F6CEE6010177EA85CA24A4 /* KeysView.swift */,
 				AAF847F95E879F754705E0EA /* ListsView.swift */,
@@ -271,6 +274,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				99A09F15DA1BB7BB2CDE6497 /* Assets.xcassets in Resources */,
+				2D9C390FD3A9CBF93B890363 /* InfoPlist.xcstrings in Resources */,
 				B1C686030C734BFFC24D648D /* Localizable.xcstrings in Resources */,
 				DBE457F496BEE99C907E783E /* PrivacyInfo.xcprivacy in Resources */,
 				E67CBBA1AC1B16019468C5A8 /* catalog.json in Resources */,
@@ -344,8 +348,9 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.offlinekit;
-				PRODUCT_NAME = OfflineKit;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.digitalark;
+				PRODUCT_MODULE_NAME = OfflineKit;
+				PRODUCT_NAME = "Digital Ark";
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -361,9 +366,9 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.offlinekit.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.digitalark.tests;
 				SDKROOT = macosx;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OfflineKit.app/Contents/MacOS/OfflineKit";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Digital Ark.app/Contents/MacOS/Digital Ark";
 			};
 			name = Release;
 		};
@@ -378,9 +383,9 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.offlinekit.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.digitalark.tests;
 				SDKROOT = macosx;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OfflineKit.app/Contents/MacOS/OfflineKit";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Digital Ark.app/Contents/MacOS/Digital Ark";
 			};
 			name = Debug;
 		};
@@ -537,8 +542,9 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.offlinekit;
-				PRODUCT_NAME = OfflineKit;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dikairos.digitalark;
+				PRODUCT_MODULE_NAME = OfflineKit;
+				PRODUCT_NAME = "Digital Ark";
 				SDKROOT = macosx;
 			};
 			name = Debug;

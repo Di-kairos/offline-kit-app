@@ -127,7 +127,7 @@ private struct Footer: View {
     let section: Text?, number: Int, of: Int
     var body: some View {
         HStack {
-            if let section { Text("Digital Ark") + Text(" · ") + section } else { Text("Digital Ark") }
+            if let section { Text("Your Collection") + Text(" · ") + section } else { Text("Your Collection") }
             Spacer()
             Text(verbatim: "\(number) / \(of)").monospacedDigit()
         }
@@ -155,7 +155,7 @@ private struct Cover: View {
         VStack(alignment: .leading, spacing: 0) {
             Spacer().frame(height: 120)   // титул — в верхней трети (Чичольд)
             VStack(alignment: .center, spacing: 12) {
-                Text("Digital Ark").font(serif(40))
+                Text("Your Collection").font(serif(40))
                 Rule(width: 60)
                 Text("A hundred works in each section").font(serif(14)).italic()
             }

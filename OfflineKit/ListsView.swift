@@ -363,12 +363,12 @@ struct ListsView: View {
                 HStack(spacing: 12) {
                     ArkEmblem(size: 34)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Digital Ark").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
+                        Text("Your Collection").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
                         Text("A hundred works in each section").font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
                     }
                 }
                 // Не «готовый канон», а предложение: как отбирали и что ковчег — ваш (D-007, D-008).
-                Text("We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your ark becomes your legacy.")
+                Text("We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your collection becomes your legacy.")
                     .font(Theme.Font.body).foregroundStyle(Theme.textSecondary).lineSpacing(3)
                     .frame(maxWidth: 640, alignment: .leading).fixedSize(horizontal: false, vertical: true)
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
@@ -437,14 +437,14 @@ struct ListsView: View {
                 }
                 Divider().overlay(Theme.strokeHairline)
                 HStack {
-                    Text("The whole Ark on paper or as a table.").foregroundStyle(Theme.textSecondary)
+                    Text("The whole collection on paper or as a table.").foregroundStyle(Theme.textSecondary)
                     Spacer()
                     Button("Save as Table…") {
                         file = ExportFile(data: ArkState().csv, type: .commaSeparatedText)
                         exporting = true
                     }
                     .help("A CSV file for Google Sheets, Numbers or Excel")
-                    Button("Save Ark as PDF…") {
+                    Button("Save Collection as PDF…") {
                         file = ExportFile(data: ArkState().pdf(date: .now), type: .pdf)
                         exporting = true
                     }
@@ -474,7 +474,7 @@ struct ListsView: View {
             .frame(maxWidth: .infinity)
         }
         .background(Theme.bgBase)
-        .navigationTitle("Digital Ark")
+        .navigationTitle("Your Collection")
         .onChange(of: selection) { showHidden = false }
         .onChange(of: showHidden) {   // «Показати приховані» раскрывает жанры со скрытыми — иначе их не найти
             guard showHidden, let l = MediaList(rawValue: selection) else { return }
@@ -494,7 +494,7 @@ struct ListsView: View {
         }
         .fileExporter(isPresented: $exporting, document: file, contentType: file.type,
                       defaultFilename: file.type == .json ? String(localized: "Digital Ark collection")
-                                                          : String(localized: "Digital Ark")) { result in
+                                                          : String(localized: "Your Collection")) { result in
             if case .failure = result { show(String(localized: "Couldn't save the file. Try another folder.")) }
         }
         .confirmationDialog(String(localized: "Delete “\(deleting?.title.current ?? "")”?"),

@@ -30,7 +30,7 @@ struct CheckYourselfView: View {
     // ASSUMPTION: в MAS-копии имя бандла = PRODUCT_NAME (OfflineKit). OID 1.2.840.113635.100.6.1.9 — сертификат
     // Mac App Store Application (Apple TN3127, сверено Antigravity 2026-12-15). Сверить путь на первой магазинной сборке.
     static let verifyCommand = """
-        A=/Applications/OfflineKit.app; codesign --verify --strict -R='anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists and identifier "com.dikairos.offlinekit"' "$A" && echo "signature: Mac App Store, com.dikairos.offlinekit" && plutil -extract CFBundleShortVersionString raw "$A/Contents/Info.plist" && plutil -extract CFBundleVersion raw "$A/Contents/Info.plist"
+        A="/Applications/Digital Ark.app"; codesign --verify --strict -R='anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists and identifier "com.dikairos.digitalark"' "$A" && echo "signature: Mac App Store, com.dikairos.digitalark" && plutil -extract CFBundleShortVersionString raw "$A/Contents/Info.plist" && plutil -extract CFBundleVersion raw "$A/Contents/Info.plist"
         """
 
     var body: some View {
@@ -57,7 +57,7 @@ struct CheckYourselfView: View {
                 } label: { Text("How to check an archive yourself").font(Theme.Font.body) }
             }
             PageSection("2 · Where the app goes online") {
-                Note("Only in three cases. Nothing about your Mac, your Ark or your keys is sent. Each server sees your IP address, as any website does.")
+                Note("Only in three cases. Nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does.")
                 ForEach(Array(Self.connections.enumerated()), id: \.offset) { connection($0.element) }
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Links open in your browser only when you click them:").font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
@@ -71,10 +71,10 @@ struct CheckYourselfView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     bullet("We don't check what the archives say. Their authors are responsible for the content.")
                     bullet("The AI model makes mistakes and makes things up. Check anything important.")
-                    bullet("We don't make backups. If the disk breaks, download the archives again and restore the Ark from your export.")
+                    bullet("We don't make backups. If the disk breaks, download the archives again and restore the collection from your export.")
                     bullet("The Keys map lives only on this Mac and doesn't sync. Anyone who knows this Mac's login password can see it.")
                     bullet("We don't promise that an archive you need will still be on the Kiwix servers tomorrow.")
-                    bullet("The Ark is a list of what's worth having. The app doesn't download music, films or books.")
+                    bullet("The collection is a list of what's worth having. The app doesn't download music, films or books.")
                 }
             }
             PageSection("4 · Who signed the app") {

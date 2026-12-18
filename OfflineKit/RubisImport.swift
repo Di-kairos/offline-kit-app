@@ -83,7 +83,7 @@ enum RubisImport {
         guard case .invalid(let e) = f else { return String(localized: "Couldn't open the file. Choose it again.") }
         return switch e {
         case .tooLarge: String(localized: "This file is too large (over 8 MB) — it doesn't look like an album list. Choose the file saved from Rubis.")
-        case .tooManyAlbums: String(localized: "The file has more than 20,000 albums — the Ark doesn't accept it.")
+        case .tooManyAlbums: String(localized: "The file has more than 20,000 albums — the app doesn't accept it.")
         default: String(localized: "This isn't a list from Rubis. Open Rubis, click File → Export Albums for Ark… in the menu bar at the top of the screen, save the file and choose it here.")
         }
     }
@@ -119,7 +119,7 @@ struct RubisImportSheet: View {
                 Text("Albums from Rubis").font(Theme.Font.title).foregroundStyle(Theme.textPrimary)
                 if done {
                     Text(preview.outcome.found.isEmpty && preview.outcome.choices.isEmpty
-                         ? "No matches found in the Ark list." : "All found albums are already marked.")
+                         ? "No matches found in the collection." : "All found albums are already marked.")
                         .foregroundStyle(Theme.textPrimary)
                 } else {
                     Text("This only adds “I have it” checkmarks — your recordings stay in Rubis. Nothing changes until you press Mark Selected, and you can uncheck any album later in the list.")
@@ -127,7 +127,7 @@ struct RubisImportSheet: View {
                 }
                 if !choices.isEmpty {
                     group("Choose the matching album: \(choices.count)") {
-                        Text("The Ark list has several similar titles. Pick yours, or leave “Skip this album” if you're not sure.")
+                        Text("The collection has several similar titles. Pick yours, or leave “Skip this album” if you're not sure.")
                             .foregroundStyle(Theme.textSecondary)
                         ForEach(Array(choices.enumerated()), id: \.offset) { n, c in
                             Divider().overlay(Theme.strokeHairline)
@@ -145,7 +145,7 @@ struct RubisImportSheet: View {
                     }
                 }
                 if !fresh.isEmpty {
-                    group("Matched in the Ark list: \(fresh.count)") {
+                    group("Matched in the collection: \(fresh.count)") {
                         Text("Already checked as “I have this album”. Uncheck any you don't want marked.").foregroundStyle(Theme.textSecondary)
                         ForEach(fresh, id: \.self) { toggle($0) }
                     }
@@ -164,7 +164,7 @@ struct RubisImportSheet: View {
                     }
                 }
                 if !missing.isEmpty {
-                    Text("The Ark holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical.")
+                    Text("The collection holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical.")
                         .foregroundStyle(Theme.textSecondary)
                     DisclosureGroup {
                         LazyVStack(alignment: .leading, spacing: 4) {
@@ -174,12 +174,12 @@ struct RubisImportSheet: View {
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
                     } label: {
-                        Text("Not part of the Ark list: \(missing.count)").font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
+                        Text("Not in the collection: \(missing.count)").font(Theme.Font.headline).foregroundStyle(Theme.textPrimary)
                             .accessibilityAddTraits(.isHeader)
                     }
                 }
                 if preview.unreadable > 0 {
-                    Text("Skipped \(preview.unreadable) entries the Ark couldn't read — the rest of the file was checked.").foregroundStyle(Theme.textSecondary)
+                    Text("Skipped \(preview.unreadable) entries the app couldn't read — the rest of the file was checked.").foregroundStyle(Theme.textSecondary)
                 }
             }
             .padding(24)

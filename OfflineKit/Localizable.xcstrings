@@ -1912,13 +1912,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Цифровой ковчег"
+            "value" : "Ковчег"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Цифровий ковчег"
+            "value" : "Ковчег"
           }
         }
       }
@@ -1928,13 +1928,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Коллекция «Цифрового ковчега»"
+            "value" : "Коллекция Ковчега"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Колекція «Цифрового ковчега»"
+            "value" : "Колекція Ковчега"
           }
         }
       }
@@ -3148,22 +3148,6 @@
         }
       }
     },
-    "Matched in the Ark list: %lld" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Совпали со списком ковчега: %lld"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Збіглися зі списком ковчега: %lld"
-          }
-        }
-      }
-    },
     "Memory" : {
       "localizations" : {
         "ru" : {
@@ -3324,22 +3308,6 @@
         }
       }
     },
-    "No matches found in the Ark list." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "В списке ковчега совпадений не найдено."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У списку ковчега збігів не знайдено."
-          }
-        }
-      }
-    },
     "No model fits the space you set aside. Give it more space on This Mac." : {
       "localizations" : {
         "ru" : {
@@ -3484,22 +3452,6 @@
         }
       }
     },
-    "Not part of the Ark list: %lld" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Этих альбомов нет в списке ковчега: %lld"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Цих альбомів немає у списку ковчега: %lld"
-          }
-        }
-      }
-    },
     "Nothing downloaded yet" : {
       "localizations" : {
         "ru" : {
@@ -3564,22 +3516,6 @@
         }
       }
     },
-    "Offline Kit" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Офлайн-набор"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Офлайн-набір"
-          }
-        }
-      }
-    },
     "Offline kit summary" : {
       "localizations" : {
         "ru" : {
@@ -3592,22 +3528,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Опис офлайн-набору"
-          }
-        }
-      }
-    },
-    "OfflineKit" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OfflineKit"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OfflineKit"
           }
         }
       }
@@ -3660,22 +3580,6 @@
         }
       }
     },
-    "Only in three cases. Nothing about your Mac, your Ark or your keys is sent. Each server sees your IP address, as any website does." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Только в трёх случаях. Данные о вашем Mac, ковчеге и ключах никуда не отправляются. Каждый сервер видит ваш IP-адрес, как и любой сайт."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тільки в трьох випадках. Дані про ваш Mac, ковчег і ключі нікуди не надсилаються. Кожен сервер бачить вашу IP-адресу, як і будь-який сайт."
-          }
-        }
-      }
-    },
     "Open" : {
       "localizations" : {
         "ru" : {
@@ -3704,22 +3608,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Відкрити знову"
-          }
-        }
-      }
-    },
-    "Open Digital Ark" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть Цифровой ковчег"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Відкрити Цифровий ковчег"
           }
         }
       }
@@ -4188,22 +4076,6 @@
         }
       }
     },
-    "Save Ark as PDF…" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сохранить ковчег в PDF…"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Зберегти ковчег у PDF…"
-          }
-        }
-      }
-    },
     "Save Kit Summary…" : {
       "localizations" : {
         "ru" : {
@@ -4314,22 +4186,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пропустити цей альбом"
-          }
-        }
-      }
-    },
-    "Skipped %lld entries the Ark couldn't read — the rest of the file was checked." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пропущено строк с непонятными данными: %lld — остальная часть файла проверена."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пропущено рядків із незрозумілими даними: %lld — решту файлу перевірено."
           }
         }
       }
@@ -4500,54 +4356,6 @@
         }
       }
     },
-    "The Ark holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "В ковчеге только избранные произведения, поэтому большинства ваших альбомов здесь и не должно быть — это нормально. Классика записана по имени композитора, а не исполнителя: её можно отметить вручную в разделе «Классика»."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У ковчезі лише вибрані твори, тож більшості ваших альбомів тут і не має бути — це нормально. Класику записано за іменем композитора, а не виконавця: її можна позначити вручну в розділі «Класика»."
-          }
-        }
-      }
-    },
-    "The Ark is a list of what's worth having. The app doesn't download music, films or books." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ковчег — это список того, что стоит иметь. Музыку, фильмы и книги приложение не загружает."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ковчег — це список того, що варто мати. Музику, фільми й книжки застосунок не завантажує."
-          }
-        }
-      }
-    },
-    "The Ark list has several similar titles. Pick yours, or leave “Skip this album” if you're not sure." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "В списке ковчега есть несколько похожих названий. Выберите нужное — или оставьте «Пропустить этот альбом», если не уверены."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У списку ковчега є кілька схожих назв. Виберіть потрібну — або залиште «Пропустити цей альбом», якщо не впевнені."
-          }
-        }
-      }
-    },
     "The Keys map lives only on this Mac and doesn't sync. Anyone who knows this Mac's login password can see it." : {
       "localizations" : {
         "ru" : {
@@ -4708,22 +4516,6 @@
         }
       }
     },
-    "The file has more than 20,000 albums — the Ark doesn't accept it." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "В файле больше 20 000 альбомов — ковчег его не принимает."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У файлі понад 20 000 альбомів — ковчег його не приймає."
-          }
-        }
-      }
-    },
     "The file is too big for this disk's format (FAT32). Choose another disk." : {
       "localizations" : {
         "ru" : {
@@ -4826,22 +4618,6 @@
         }
       }
     },
-    "The whole Ark on paper or as a table." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Весь ковчег на бумаге или таблицей."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Увесь ковчег на папері або таблицею."
-          }
-        }
-      }
-    },
     "There's no tested recommendation for this Mac. The kit goes without an AI model." : {
       "localizations" : {
         "ru" : {
@@ -4927,13 +4703,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Это не файл коллекции «Цифрового ковчега». Выберите файл, сохранённый кнопкой «Экспорт коллекции…»."
+            "value" : "Это не файл коллекции Ковчега. Выберите файл, сохранённый кнопкой «Экспорт коллекции…»."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Це не файл колекції «Цифрового ковчега». Виберіть файл, збережений кнопкою «Експорт колекції…»."
+            "value" : "Це не файл колекції Ковчега. Виберіть файл, збережений кнопкою «Експорт колекції…»."
           }
         }
       }
@@ -5178,22 +4954,6 @@
         }
       }
     },
-    "We don't make backups. If the disk breaks, download the archives again and restore the Ark from your export." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Мы не делаем резервных копий. Если диск сломается, архивы придётся загрузить заново, а ковчег восстановить из вашего экспорта."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ми не робимо резервних копій. Якщо диск зламається, архіви доведеться завантажити знову, а ковчег відновити з вашого експорту."
-          }
-        }
-      }
-    },
     "We don't promise that an archive you need will still be on the Kiwix servers tomorrow." : {
       "localizations" : {
         "ru" : {
@@ -5206,22 +4966,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ми не обіцяємо, що завтра потрібний архів ще буде на серверах Kiwix."
-          }
-        }
-      }
-    },
-    "We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your ark becomes your legacy." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Предлагаем по 100 произведений в каждом разделе: все эпохи и континенты, одно произведение от автора, от самых древних до сегодняшних. Отбирали по одному вопросу: будут ли это помнить через 500 лет? Это не рейтинг и не окончательный список. Отмечайте, что у вас уже есть, скрывайте лишнее, добавляйте своё и создавайте свои разделы — ваш ковчег станет вашим наследием."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пропонуємо по 100 творів у кожному розділі: усі епохи й континенти, один твір від автора, від найдавніших до сьогодні. Відбирали за одним питанням: чи пам’ятатимуть це через 500 років? Це не рейтинг і не остаточний список. Відмічайте, що вже маєте, приховуйте зайве, додавайте своє й створюйте власні розділи — ваш ковчег стане вашою спадщиною."
           }
         }
       }
@@ -5498,22 +5242,6 @@
         }
       }
     },
-    "Your Offline Kit" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваш офлайн-набор"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваш офлайн-набір"
-          }
-        }
-      }
-    },
     "Your chapters, titles and checkmarks as a file: move them to another Mac or share them." : {
       "localizations" : {
         "ru" : {
@@ -5542,22 +5270,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ваш файл у теці «Digital Ark»"
-          }
-        }
-      }
-    },
-    "Your offline kit, step by step" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваш офлайн-набор шаг за шагом"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ваш офлайн-набір крок за кроком"
           }
         }
       }
@@ -6252,6 +5964,278 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Як перевірити підпис застосунку"
+          }
+        }
+      }
+    },
+    "Your Collection" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Твоя коллекция"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Твоя колекція"
+          }
+        }
+      }
+    },
+    "Open Collection" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть коллекцию"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відкрити колекцію"
+          }
+        }
+      }
+    },
+    "Your Digital Ark" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваш ковчег"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваш ковчег"
+          }
+        }
+      }
+    },
+    "Your Digital Ark, step by step" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваш ковчег шаг за шагом"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваш ковчег крок за кроком"
+          }
+        }
+      }
+    },
+    "Matched in the collection: %lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Совпали с коллекцией: %lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Збіглися з колекцією: %lld"
+          }
+        }
+      }
+    },
+    "No matches found in the collection." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В коллекции совпадений не найдено."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У колекції збігів не знайдено."
+          }
+        }
+      }
+    },
+    "Not in the collection: %lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этих альбомов нет в коллекции: %lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цих альбомів немає в колекції: %lld"
+          }
+        }
+      }
+    },
+    "Skipped %lld entries the app couldn't read — the rest of the file was checked." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропущено строк с непонятными данными: %lld — остальная часть файла проверена."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропущено рядків із незрозумілими даними: %lld — решту файлу перевірено."
+          }
+        }
+      }
+    },
+    "The file has more than 20,000 albums — the app doesn't accept it." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В файле больше 20 000 альбомов — приложение его не принимает."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У файлі понад 20 000 альбомів — застосунок його не приймає."
+          }
+        }
+      }
+    },
+    "The collection has several similar titles. Pick yours, or leave “Skip this album” if you're not sure." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В коллекции есть несколько похожих названий. Выберите нужное — или оставьте «Пропустить этот альбом», если не уверены."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У колекції є кілька схожих назв. Виберіть потрібну — або залиште «Пропустити цей альбом», якщо не впевнені."
+          }
+        }
+      }
+    },
+    "The collection holds only selected works, so most of your albums won't be here — that's normal. Classical works are listed under the composer, not the performer: you can mark them yourself in Classical." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В коллекции только избранные произведения, поэтому большинства ваших альбомов здесь и не должно быть — это нормально. Классика записана по имени композитора, а не исполнителя: её можно отметить вручную в разделе «Классика»."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У колекції лише вибрані твори, тож більшості ваших альбомів тут і не має бути — це нормально. Класику записано за іменем композитора, а не виконавця: її можна позначити вручну в розділі «Класика»."
+          }
+        }
+      }
+    },
+    "The collection is a list of what's worth having. The app doesn't download music, films or books." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коллекция — это список того, что стоит иметь. Музыку, фильмы и книги приложение не загружает."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Колекція — це список того, що варто мати. Музику, фільми й книжки застосунок не завантажує."
+          }
+        }
+      }
+    },
+    "The whole collection on paper or as a table." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вся коллекция на бумаге или таблицей."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уся колекція на папері або таблицею."
+          }
+        }
+      }
+    },
+    "Save Collection as PDF…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить коллекцию в PDF…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберегти колекцію в PDF…"
+          }
+        }
+      }
+    },
+    "Only in three cases. Nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Только в трёх случаях. Данные о вашем Mac, коллекции и ключах никуда не отправляются. Каждый сервер видит ваш IP-адрес, как и любой сайт."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тільки в трьох випадках. Дані про ваш Mac, колекцію і ключі нікуди не надсилаються. Кожен сервер бачить вашу IP-адресу, як і будь-який сайт."
+          }
+        }
+      }
+    },
+    "We don't make backups. If the disk breaks, download the archives again and restore the collection from your export." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мы не делаем резервных копий. Если диск сломается, архивы придётся загрузить заново, а коллекцию восстановить из вашего экспорта."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ми не робимо резервних копій. Якщо диск зламається, архіви доведеться завантажити знову, а колекцію відновити з вашого експорту."
+          }
+        }
+      }
+    },
+    "We suggest 100 works in each section: every era and continent, one work per author, from the oldest to today. One question guided the choice: will people still remember it in 500 years? It is not a ranking and not a final list. Mark what you have, hide what you don't need, add your own and create your own sections — your collection becomes your legacy." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предлагаем по 100 произведений в каждом разделе: все эпохи и континенты, одно произведение от автора, от самых древних до сегодняшних. Отбирали по одному вопросу: будут ли это помнить через 500 лет? Это не рейтинг и не окончательный список. Отмечайте, что у вас уже есть, скрывайте лишнее, добавляйте своё и создавайте свои разделы — ваша коллекция станет вашим наследием."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропонуємо по 100 творів у кожному розділі: усі епохи й континенти, один твір від автора, від найдавніших до сьогодні. Відбирали за одним питанням: чи пам’ятатимуть це через 500 років? Це не рейтинг і не остаточний список. Відмічайте, що вже маєте, приховуйте зайве, додавайте своє й створюйте власні розділи — ваша колекція стане вашою спадщиною."
           }
         }
       }

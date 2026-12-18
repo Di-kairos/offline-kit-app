@@ -55,8 +55,9 @@ targets:
     info:
       path: OfflineKit/Info.plist
       properties:
-        CFBundleDisplayName: OfflineKit
-        CFBundleName: OfflineKit
+        CFBundleDisplayName: Digital Ark
+        LSHasLocalizedDisplayName: true
+        CFBundleName: Digital Ark
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleDevelopmentRegion: uk
@@ -76,11 +77,12 @@ targets:
         com.apple.security.print: true
         # «Ключі» (D-020): data protection keychain, WhenUnlockedThisDeviceOnly — без группы Keychain недоступен (-34018)
         keychain-access-groups:
-          - $(AppIdentifierPrefix)com.dikairos.offlinekit
+          - $(AppIdentifierPrefix)com.dikairos.digitalark
     settings:
       base:
-        PRODUCT_NAME: OfflineKit
-        PRODUCT_BUNDLE_IDENTIFIER: com.dikairos.offlinekit
+        PRODUCT_NAME: Digital Ark
+        PRODUCT_MODULE_NAME: OfflineKit
+        PRODUCT_BUNDLE_IDENTIFIER: com.dikairos.digitalark
         ENABLE_HARDENED_RUNTIME: YES
   OfflineKitTests:
     type: bundle.unit-test
@@ -92,6 +94,6 @@ targets:
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
-        PRODUCT_BUNDLE_IDENTIFIER: com.dikairos.offlinekit.tests
-        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/OfflineKit.app/Contents/MacOS/OfflineKit"
+        PRODUCT_BUNDLE_IDENTIFIER: com.dikairos.digitalark.tests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Digital Ark.app/Contents/MacOS/Digital Ark"
         BUNDLE_LOADER: "$(TEST_HOST)"

@@ -27,7 +27,7 @@ struct OverviewView: View {
                 HStack(spacing: 14) {
                     ArkEmblem(size: 34)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Your Offline Kit").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
+                        Text("Your Digital Ark").font(Theme.Font.display).tracking(-0.4).foregroundStyle(Theme.textPrimary)
                         Text("AI, knowledge and culture that stay with you when the internet is gone.")
                             .font(Theme.Font.displayItalic).foregroundStyle(Theme.accent)
                     }
@@ -42,7 +42,7 @@ struct OverviewView: View {
                 VStack(spacing: 0) {
                     ForEach(Array(steps.enumerated()), id: \.element.id) { n, step in stepRow(step, number: n + 1) }
                 }
-                Button(next == nil ? "Open Digital Ark" : "Continue") { selection = next ?? .ark }
+                Button(next == nil ? "Open Collection" : "Continue") { selection = next ?? .ark }
                     .buttonStyle(OutlineButtonStyle())
                     .keyboardShortcut(.defaultAction)
                 // Три комнаты ковчега (ark-hub D-002): знания, культура, ключи. Ключи — без данных: они только за Touch ID.
@@ -52,7 +52,7 @@ struct OverviewView: View {
                     roomRow("Knowledge", detail: Text("AI model and knowledge archives for your disk"),
                             status: next == nil ? Text("done") : archivesOnDisk.map { Text("archives: \($0.done) of \($0.total)") } ?? Text(verbatim: "—"),
                             done: next == nil) { selection = next ?? .kit }
-                    roomRow("Digital Ark", detail: Text("Music, films and books worth keeping"),
+                    roomRow("Your Collection", detail: Text("Music, films and books worth keeping"),
                             status: Text("you have \(haveCount)"), done: false) { selection = .ark }
                     // Заранее говорим, чем открывается: чтобы запрос пароля Mac не стал неожиданностью.
                     roomRow("Keys", detail: Text("Where the things you can't lose are kept") + Text(verbatim: " · ")

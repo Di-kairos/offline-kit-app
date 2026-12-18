@@ -6,7 +6,7 @@ struct OfflineKitApp: App {
     @State private var model = AppModel()
 
     var body: some Scene {
-        Window("OfflineKit", id: "main") {
+        Window("Digital Ark", id: "main") {
             RootView()
                 .environment(model)
                 .task {
