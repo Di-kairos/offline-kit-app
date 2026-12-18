@@ -334,6 +334,21 @@
  },
  {
   "creator": {
+   "en": "The Ranch Boys",
+   "ru": "The Ranch Boys",
+   "uk": "The Ranch Boys"
+  },
+  "genre": "country",
+  "id": "ark:favorite-cowboy-songs",
+  "title": {
+   "en": "Favorite Cowboy Songs",
+   "ru": "Favorite Cowboy Songs",
+   "uk": "Favorite Cowboy Songs"
+  },
+  "year": 1939
+ },
+ {
+  "creator": {
    "en": "Duke Ellington",
    "ru": "Дюк Эллингтон",
    "uk": "Дюк Еллінгтон"
@@ -469,6 +484,36 @@
  },
  {
   "creator": {
+   "en": "Roy Acuff & His Smoky Mountain Boys",
+   "ru": "Рой Экафф и His Smoky Mountain Boys",
+   "uk": "Рой Екафф і His Smoky Mountain Boys"
+  },
+  "genre": "country",
+  "id": "ark:songs-of-the-smoky-mountains",
+  "title": {
+   "en": "Songs of the Smoky Mountains",
+   "ru": "Songs of the Smoky Mountains",
+   "uk": "Songs of the Smoky Mountains"
+  },
+  "year": 1947
+ },
+ {
+  "creator": {
+   "en": "Ernest Tubb",
+   "ru": "Эрнест Табб",
+   "uk": "Ернест Табб"
+  },
+  "genre": "country",
+  "id": "ark:souvenir-album",
+  "title": {
+   "en": "Souvenir Album",
+   "ru": "Souvenir Album",
+   "uk": "Souvenir Album"
+  },
+  "year": 1947
+ },
+ {
+  "creator": {
    "en": "Various artists (comp. Quantic)",
    "ru": "Разные исполнители (сост. Quantic)",
    "uk": "Різні виконавці (упор. Quantic)"
@@ -560,6 +605,21 @@
    "en": "Anthology of American Folk Music",
    "ru": "Антология американской народной музыки",
    "uk": "Антологія американської народної музики"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Hank Williams",
+   "ru": "Хэнк Уильямс",
+   "uk": "Генк Вільямс"
+  },
+  "genre": "country",
+  "id": "Q20714733",
+  "title": {
+   "en": "Moanin' the Blues",
+   "ru": "Moanin' the Blues",
+   "uk": "Moanin' the Blues"
   },
   "year": 1952
  },
@@ -680,6 +740,21 @@
    "en": "Tape Recorder Music",
    "ru": "Tape Recorder Music",
    "uk": "Tape Recorder Music"
+  },
+  "year": 1955
+ },
+ {
+  "creator": {
+   "en": "Brute Force Steel Band",
+   "ru": "Brute Force Steel Band",
+   "uk": "Brute Force Steel Band"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:brute-force-steel-bands-of-antigua-b-w-i",
+  "title": {
+   "en": "Brute Force Steel Bands of Antigua, B.W.I.",
+   "ru": "Brute Force Steel Bands of Antigua, B.W.I.",
+   "uk": "Brute Force Steel Bands of Antigua, B.W.I."
   },
   "year": 1955
  },
@@ -955,6 +1030,21 @@
  },
  {
   "creator": {
+   "en": "Lord Flea & His Calypsonians",
+   "ru": "Лорд Фли и His Calypsonians",
+   "uk": "Лорд Флі і His Calypsonians"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:swingin-calypsos",
+  "title": {
+   "en": "Swingin' Calypsos",
+   "ru": "Swingin' Calypsos",
+   "uk": "Swingin' Calypsos"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
    "en": "Count Basie",
    "ru": "Каунт Бейси",
    "uk": "Каунт Бейсі"
@@ -1115,6 +1205,36 @@
    "en": "King Kwela",
    "ru": "King Kwela",
    "uk": "King Kwela"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Bill Monroe & His Blue Grass Boys",
+   "ru": "Билл Монро и His Blue Grass Boys",
+   "uk": "Білл Монро і His Blue Grass Boys"
+  },
+  "genre": "country",
+  "id": "Q133321949",
+  "title": {
+   "en": "Knee Deep in Blue Grass",
+   "ru": "Knee Deep in Blue Grass",
+   "uk": "Knee Deep in Blue Grass"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Jimmie Rodgers",
+   "ru": "Джимми Роджерс",
+   "uk": "Джиммі Роджерс"
+  },
+  "genre": "country",
+  "id": "ark:train-whistle-blues",
+  "title": {
+   "en": "Train Whistle Blues",
+   "ru": "Train Whistle Blues",
+   "uk": "Train Whistle Blues"
   },
   "year": 1958
  },
@@ -1310,6 +1430,36 @@
    "en": "Moanin' in the Moonlight",
    "ru": "Moanin' in the Moonlight",
    "uk": "Moanin' in the Moonlight"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Mighty Sparrow",
+   "ru": "Майти Спэрроу",
+   "uk": "Майті Сперроу"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:king-sparrow-s-calypso-carnival",
+  "title": {
+   "en": "King Sparrow's Calypso Carnival",
+   "ru": "King Sparrow's Calypso Carnival",
+   "uk": "King Sparrow's Calypso Carnival"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Marty Robbins",
+   "ru": "Марти Роббинс",
+   "uk": "Марті Роббінс"
+  },
+  "genre": "country",
+  "id": "Q1028780",
+  "title": {
+   "en": "Gunfighter Ballads and Trail Songs",
+   "ru": "Gunfighter Ballads and Trail Songs",
+   "uk": "Gunfighter Ballads and Trail Songs"
   },
   "year": 1959
  },
@@ -1525,6 +1675,51 @@
  },
  {
   "creator": {
+   "en": "Flatt & Scruggs",
+   "ru": "Флэтт и Скраггс",
+   "uk": "Флетт і Скраґґс"
+  },
+  "genre": "country",
+  "id": "Q106629316",
+  "title": {
+   "en": "Foggy Mountain Banjo",
+   "ru": "Foggy Mountain Banjo",
+   "uk": "Foggy Mountain Banjo"
+  },
+  "year": 1961
+ },
+ {
+  "creator": {
+   "en": "Patsy Cline",
+   "ru": "Пэтси Клайн",
+   "uk": "Петсі Клайн"
+  },
+  "genre": "country",
+  "id": "Q7148238",
+  "title": {
+   "en": "Showcase",
+   "ru": "Showcase",
+   "uk": "Showcase"
+  },
+  "year": 1961
+ },
+ {
+  "creator": {
+   "en": "The Carter Family",
+   "ru": "The Carter Family",
+   "uk": "The Carter Family"
+  },
+  "genre": "country",
+  "id": "ark:the-original-and-great-carter-family",
+  "title": {
+   "en": "The Original and Great Carter Family",
+   "ru": "The Original and Great Carter Family",
+   "uk": "The Original and Great Carter Family"
+  },
+  "year": 1961
+ },
+ {
+  "creator": {
    "en": "Amália Rodrigues",
    "ru": "Амалия Родригеш",
    "uk": "Амалія Родріґеш"
@@ -1704,6 +1899,36 @@
   "year": 1963
  },
  {
+  "creator": {
+   "en": "Prince Buster",
+   "ru": "Принс Бастер",
+   "uk": "Прінс Бастер"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q5977155",
+  "title": {
+   "en": "I Feel the Spirit",
+   "ru": "I Feel the Spirit",
+   "uk": "I Feel the Spirit"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Ray Price",
+   "ru": "Рэй Прайс",
+   "uk": "Рей Прайс"
+  },
+  "genre": "country",
+  "id": "Q1217957",
+  "title": {
+   "en": "Night Life",
+   "ru": "Night Life",
+   "uk": "Night Life"
+  },
+  "year": 1963
+ },
+ {
   "aliases": [
    {
     "artist": "Stan Getz",
@@ -1876,6 +2101,21 @@
    "en": "Les Parapluies de Cherbourg",
    "ru": "Les Parapluies de Cherbourg",
    "uk": "Les Parapluies de Cherbourg"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Millie Small",
+   "ru": "Милли Смолл",
+   "uk": "Міллі Смолл"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q1549643",
+  "title": {
+   "en": "My Boy Lollipop",
+   "ru": "My Boy Lollipop",
+   "uk": "My Boy Lollipop"
   },
   "year": 1964
  },
@@ -2097,6 +2337,36 @@
  },
  {
   "creator": {
+   "en": "Slim Dusty",
+   "ru": "Слим Дасти",
+   "uk": "Слім Дасті"
+  },
+  "genre": "country",
+  "id": "ark:australian-bush-ballads-and-old-time-songs",
+  "title": {
+   "en": "Australian Bush Ballads and Old Time Songs",
+   "ru": "Australian Bush Ballads and Old Time Songs",
+   "uk": "Australian Bush Ballads and Old Time Songs"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Buck Owens & His Buckaroos",
+   "ru": "Бак Оуэнс и His Buckaroos",
+   "uk": "Бак Овенс і His Buckaroos"
+  },
+  "genre": "country",
+  "id": "ark:i-ve-got-a-tiger-by-the-tail",
+  "title": {
+   "en": "I've Got a Tiger by the Tail",
+   "ru": "I've Got a Tiger by the Tail",
+   "uk": "I've Got a Tiger by the Tail"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
    "en": "Krzysztof Komeda",
    "ru": "Кшиштоф Комеда",
    "uk": "Кшиштоф Комеда"
@@ -2277,6 +2547,21 @@
  },
  {
   "creator": {
+   "en": "Ensemble Nemours Jean-Baptiste",
+   "ru": "Ensemble Nemours Jean-Baptiste",
+   "uk": "Ensemble Nemours Jean-Baptiste"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:ti-carole-compas-direct",
+  "title": {
+   "en": "Ti Carole / Compas Direct",
+   "ru": "Ti Carole / Compas Direct",
+   "uk": "Ti Carole / Compas Direct"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
    "en": "The Jimi Hendrix Experience",
    "ru": "The Jimi Hendrix Experience",
    "uk": "The Jimi Hendrix Experience"
@@ -2442,6 +2727,66 @@
  },
  {
   "creator": {
+   "en": "Desmond Dekker & The Aces",
+   "ru": "Десмонд Деккер и The Aces",
+   "uk": "Десмонд Деккер і The Aces"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:007-shanty-town",
+  "title": {
+   "en": "007 Shanty Town",
+   "ru": "007 Shanty Town",
+   "uk": "007 Shanty Town"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "The Paragons",
+   "ru": "The Paragons",
+   "uk": "The Paragons"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:on-the-beach-with-the-paragons",
+  "title": {
+   "en": "On the Beach With the Paragons",
+   "ru": "On the Beach With the Paragons",
+   "uk": "On the Beach With the Paragons"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Alton Ellis",
+   "ru": "Элтон Эллис",
+   "uk": "Елтон Елліс"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:sings-rock-and-soul",
+  "title": {
+   "en": "Sings Rock and Soul",
+   "ru": "Sings Rock and Soul",
+   "uk": "Sings Rock and Soul"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "The Skatalites",
+   "ru": "The Skatalites",
+   "uk": "The Skatalites"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:ska-authentic-vol-1",
+  "title": {
+   "en": "Ska Authentic, Vol. 1",
+   "ru": "Ska Authentic, Vol. 1",
+   "uk": "Ska Authentic, Vol. 1"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
    "en": "Johnny Cash",
    "ru": "Джонни Кэш",
    "uk": "Джонні Кеш"
@@ -2597,6 +2942,36 @@
    "en": "Hair",
    "ru": "Hair",
    "uk": "Hair"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
+   "en": "Merle Haggard & The Strangers",
+   "ru": "Мерл Хаггард и The Strangers",
+   "uk": "Мерл Гаґґард і The Strangers"
+  },
+  "genre": "country",
+  "id": "Q3284790",
+  "title": {
+   "en": "Mama Tried",
+   "ru": "Mama Tried",
+   "uk": "Mama Tried"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
+   "en": "The Byrds",
+   "ru": "The Byrds",
+   "uk": "The Byrds"
+  },
+  "genre": "country",
+  "id": "Q928243",
+  "title": {
+   "en": "Sweetheart of the Rodeo",
+   "ru": "Sweetheart of the Rodeo",
+   "uk": "Sweetheart of the Rodeo"
   },
   "year": 1968
  },
@@ -2857,6 +3232,96 @@
  },
  {
   "creator": {
+   "en": "Jimmy Cliff",
+   "ru": "Джимми Клифф",
+   "uk": "Джиммі Кліфф"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q6199840",
+  "title": {
+   "en": "Jimmy Cliff",
+   "ru": "Jimmy Cliff",
+   "uk": "Jimmy Cliff"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Sundar Popo",
+   "ru": "Сундар Попо",
+   "uk": "Сундар Попо"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:nana-nani",
+  "title": {
+   "en": "Nana & Nani",
+   "ru": "Nana & Nani",
+   "uk": "Nana & Nani"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "The Maytals",
+   "ru": "The Maytals",
+   "uk": "The Maytals"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q16611666",
+  "title": {
+   "en": "Sweet and Dandy",
+   "ru": "Sweet and Dandy",
+   "uk": "Sweet and Dandy"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Charley Pride",
+   "ru": "Чарли Прайд",
+   "uk": "Чарлі Прайд"
+  },
+  "genre": "country",
+  "id": "Q104881131",
+  "title": {
+   "en": "Charley Pride in Person",
+   "ru": "Charley Pride in Person",
+   "uk": "Charley Pride in Person"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Tammy Wynette",
+   "ru": "Тэмми Уайнетт",
+   "uk": "Теммі Вінетт"
+  },
+  "genre": "country",
+  "id": "Q39074740",
+  "title": {
+   "en": "Stand by Your Man",
+   "ru": "Stand by Your Man",
+   "uk": "Stand by Your Man"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Townes Van Zandt",
+   "ru": "Таунс Ван Зандт",
+   "uk": "Таунс Ван Зандт"
+  },
+  "genre": "country",
+  "id": "Q7830112",
+  "title": {
+   "en": "Townes Van Zandt",
+   "ru": "Townes Van Zandt",
+   "uk": "Townes Van Zandt"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
    "en": "Simon & Garfunkel",
    "ru": "Simon & Garfunkel",
    "uk": "Simon & Garfunkel"
@@ -2972,6 +3437,21 @@
    "en": "Regard sur le passé",
    "ru": "Regard sur le passé",
    "uk": "Regard sur le passé"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Exuma",
+   "ru": "Эксума",
+   "uk": "Ексума"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q104842694",
+  "title": {
+   "en": "Exuma",
+   "ru": "Exuma",
+   "uk": "Exuma"
   },
   "year": 1970
  },
@@ -3358,6 +3838,96 @@
  },
  {
   "creator": {
+   "en": "Jackie Mittoo",
+   "ru": "Джеки Митту",
+   "uk": "Джекі Мітту"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:wishbone",
+  "title": {
+   "en": "Wishbone",
+   "ru": "Wishbone",
+   "uk": "Wishbone"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Bluegrass 45",
+   "ru": "Bluegrass 45",
+   "uk": "Bluegrass 45"
+  },
+  "genre": "country",
+  "id": "ark:bluegrass-45",
+  "title": {
+   "en": "Bluegrass 45",
+   "ru": "Bluegrass 45",
+   "uk": "Bluegrass 45"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Loretta Lynn",
+   "ru": "Лоретта Линн",
+   "uk": "Лоретта Лінн"
+  },
+  "genre": "country",
+  "id": "Q5137747",
+  "title": {
+   "en": "Coal Miner's Daughter",
+   "ru": "Coal Miner's Daughter",
+   "uk": "Coal Miner's Daughter"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Dolly Parton",
+   "ru": "Долли Партон",
+   "uk": "Доллі Партон"
+  },
+  "genre": "country",
+  "id": "Q868099",
+  "title": {
+   "en": "Coat of Many Colors",
+   "ru": "Coat of Many Colors",
+   "uk": "Coat of Many Colors"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Greenhorns",
+   "ru": "Greenhorns",
+   "uk": "Greenhorns"
+  },
+  "genre": "country",
+  "id": "ark:greenhorns-71",
+  "title": {
+   "en": "Greenhorns '71",
+   "ru": "Greenhorns '71",
+   "uk": "Greenhorns '71"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "John Prine",
+   "ru": "Джон Прайн",
+   "uk": "Джон Прайн"
+  },
+  "genre": "country",
+  "id": "Q1101326",
+  "title": {
+   "en": "John Prine",
+   "ru": "John Prine",
+   "uk": "John Prine"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
    "en": "David Bowie",
    "ru": "Дэвид Боуи",
    "uk": "Девід Бові"
@@ -3619,6 +4189,36 @@
  },
  {
   "creator": {
+   "en": "Big Youth",
+   "ru": "Биг Ют",
+   "uk": "Біґ Ют"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q7438941",
+  "title": {
+   "en": "Screaming Target",
+   "ru": "Screaming Target",
+   "uk": "Screaming Target"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Nitty Gritty Dirt Band",
+   "ru": "Nitty Gritty Dirt Band",
+   "uk": "Nitty Gritty Dirt Band"
+  },
+  "genre": "country",
+  "id": "Q1412538",
+  "title": {
+   "en": "Will the Circle Be Unbroken",
+   "ru": "Will the Circle Be Unbroken",
+   "uk": "Will the Circle Be Unbroken"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
    "en": "Paco de Lucía",
    "ru": "Пако де Лусия",
    "uk": "Пако де Лусія"
@@ -3719,6 +4319,21 @@
    "en": "Nass El Ghiwane",
    "ru": "Nass El Ghiwane",
    "uk": "Nass El Ghiwane"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Waylon Jennings",
+   "ru": "Уэйлон Дженнингс",
+   "uk": "Вейлон Дженнінгс"
+  },
+  "genre": "country",
+  "id": "Q756386",
+  "title": {
+   "en": "Honky Tonk Heroes",
+   "ru": "Honky Tonk Heroes",
+   "uk": "Honky Tonk Heroes"
   },
   "year": 1973
  },
@@ -3964,6 +4579,81 @@
  },
  {
   "creator": {
+   "en": "Tabou Combo",
+   "ru": "Tabou Combo",
+   "uk": "Tabou Combo"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:8th-sacrement",
+  "title": {
+   "en": "8th Sacrement",
+   "ru": "8th Sacrement",
+   "uk": "8th Sacrement"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Lord Shorty",
+   "ru": "Лорд Шорти",
+   "uk": "Лорд Шорті"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:endless-vibrations",
+  "title": {
+   "en": "Endless Vibrations",
+   "ru": "Endless Vibrations",
+   "uk": "Endless Vibrations"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Exile One",
+   "ru": "Exile One",
+   "uk": "Exile One"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:exile-one",
+  "title": {
+   "en": "Exile One",
+   "ru": "Exile One",
+   "uk": "Exile One"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Lieve Hugo",
+   "ru": "Ливе Хюго",
+   "uk": "Ліве Гюґо"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:king-of-kaseko",
+  "title": {
+   "en": "King of Kaseko",
+   "ru": "King of Kaseko",
+   "uk": "King of Kaseko"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Gram Parsons",
+   "ru": "Грэм Парсонс",
+   "uk": "Ґрем Парсонс"
+  },
+  "genre": "country",
+  "id": "Q573404",
+  "title": {
+   "en": "Grievous Angel",
+   "ru": "Grievous Angel",
+   "uk": "Grievous Angel"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
    "en": "Queen",
    "ru": "Queen",
    "uk": "Queen"
@@ -4139,6 +4829,51 @@
    "en": "Sholay",
    "ru": "Sholay",
    "uk": "Sholay"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Burning Spear",
+   "ru": "Burning Spear",
+   "uk": "Burning Spear"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q1164988",
+  "title": {
+   "en": "Marcus Garvey",
+   "ru": "Marcus Garvey",
+   "uk": "Marcus Garvey"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Emmylou Harris",
+   "ru": "Эммилу Харрис",
+   "uk": "Еммілу Гарріс"
+  },
+  "genre": "country",
+  "id": "ark:pieces-of-the-sky",
+  "title": {
+   "en": "Pieces of the Sky",
+   "ru": "Pieces of the Sky",
+   "uk": "Pieces of the Sky"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Willie Nelson",
+   "ru": "Вилли Нельсон",
+   "uk": "Віллі Нельсон"
+  },
+  "genre": "country",
+  "id": "Q755963",
+  "title": {
+   "en": "Red Headed Stranger",
+   "ru": "Red Headed Stranger",
+   "uk": "Red Headed Stranger"
   },
   "year": 1975
  },
@@ -4345,6 +5080,51 @@
  },
  {
   "creator": {
+   "en": "Augustus Pablo",
+   "ru": "Огастус Пабло",
+   "uk": "Огастус Пабло"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q610662",
+  "title": {
+   "en": "King Tubbys Meets Rockers Uptown",
+   "ru": "King Tubbys Meets Rockers Uptown",
+   "uk": "King Tubbys Meets Rockers Uptown"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Peter Tosh",
+   "ru": "Питер Тош",
+   "uk": "Пітер Тош"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q179912",
+  "title": {
+   "en": "Legalize It",
+   "ru": "Legalize It",
+   "uk": "Legalize It"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "The Upsetters",
+   "ru": "The Upsetters",
+   "uk": "The Upsetters"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q719189",
+  "title": {
+   "en": "Super Ape",
+   "ru": "Super Ape",
+   "uk": "Super Ape"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "Kraftwerk",
    "ru": "Kraftwerk",
    "uk": "Kraftwerk"
@@ -4540,6 +5320,36 @@
  },
  {
   "creator": {
+   "en": "The Congos",
+   "ru": "The Congos",
+   "uk": "The Congos"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q1643080",
+  "title": {
+   "en": "Heart of the Congos",
+   "ru": "Heart of the Congos",
+   "uk": "Heart of the Congos"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Culture",
+   "ru": "Culture",
+   "uk": "Culture"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q1763258",
+  "title": {
+   "en": "Two Sevens Clash",
+   "ru": "Two Sevens Clash",
+   "uk": "Two Sevens Clash"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
    "en": "Brian Eno",
    "ru": "Брайан Ино",
    "uk": "Браян Іно"
@@ -4660,6 +5470,21 @@
  },
  {
   "creator": {
+   "en": "Steel Pulse",
+   "ru": "Steel Pulse",
+   "uk": "Steel Pulse"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q2068725",
+  "title": {
+   "en": "Handsworth Revolution",
+   "ru": "Handsworth Revolution",
+   "uk": "Handsworth Revolution"
+  },
+  "year": 1978
+ },
+ {
+  "creator": {
    "en": "The Clash",
    "ru": "The Clash",
    "uk": "The Clash"
@@ -4730,6 +5555,51 @@
    "en": "Aiye",
    "ru": "Aiye",
    "uk": "Aiye"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Linton Kwesi Johnson",
+   "ru": "Линтон Квеси Джонсон",
+   "uk": "Лінтон Квесі Джонсон"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q5467562",
+  "title": {
+   "en": "Forces of Victory",
+   "ru": "Forces of Victory",
+   "uk": "Forces of Victory"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Kassav'",
+   "ru": "Kassav'",
+   "uk": "Kassav'"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q3264237",
+  "title": {
+   "en": "Love and Ka Dance",
+   "ru": "Love and Ka Dance",
+   "uk": "Love and Ka Dance"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "The Specials",
+   "ru": "The Specials",
+   "uk": "The Specials"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q1090708",
+  "title": {
+   "en": "The Specials",
+   "ru": "The Specials",
+   "uk": "The Specials"
   },
   "year": 1979
  },
@@ -4820,6 +5690,21 @@
    "en": "Mouhamadou Bamba",
    "ru": "Mouhamadou Bamba",
    "uk": "Mouhamadou Bamba"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
+   "en": "George Jones",
+   "ru": "Джордж Джонс",
+   "uk": "Джордж Джонс"
+  },
+  "genre": "country",
+  "id": "Q3147044",
+  "title": {
+   "en": "I Am What I Am",
+   "ru": "I Am What I Am",
+   "uk": "I Am What I Am"
   },
   "year": 1980
  },
@@ -4960,6 +5845,51 @@
  },
  {
   "creator": {
+   "en": "Black Uhuru",
+   "ru": "Black Uhuru",
+   "uk": "Black Uhuru"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q9305047",
+  "title": {
+   "en": "Red",
+   "ru": "Red",
+   "uk": "Red"
+  },
+  "year": 1981
+ },
+ {
+  "creator": {
+   "en": "Scientist",
+   "ru": "Сайентист",
+   "uk": "Саєнтист"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q17031240",
+  "title": {
+   "en": "Scientist Rids the World of the Evil Curse of the Vampires",
+   "ru": "Scientist Rids the World of the Evil Curse of the Vampires",
+   "uk": "Scientist Rids the World of the Evil Curse of the Vampires"
+  },
+  "year": 1981
+ },
+ {
+  "creator": {
+   "en": "George Strait",
+   "ru": "Джордж Стрейт",
+   "uk": "Джордж Стрейт"
+  },
+  "genre": "country",
+  "id": "Q7621135",
+  "title": {
+   "en": "Strait Country",
+   "ru": "Strait Country",
+   "uk": "Strait Country"
+  },
+  "year": 1981
+ },
+ {
+  "creator": {
    "en": "Grandmaster Flash and the Furious Five",
    "ru": "Grandmaster Flash and the Furious Five",
    "uk": "Grandmaster Flash and the Furious Five"
@@ -5075,6 +6005,81 @@
    "en": "Juju Music",
    "ru": "Juju Music",
    "uk": "Juju Music"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Arrow",
+   "ru": "Эрроу",
+   "uk": "Ерроу"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q3084047",
+  "title": {
+   "en": "Hot Hot Hot",
+   "ru": "Hot Hot Hot",
+   "uk": "Hot Hot Hot"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Alpha Blondy & The Natty Rebels",
+   "ru": "Альфа Блонди и The Natty Rebels",
+   "uk": "Альфа Блонді і The Natty Rebels"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:jah-glory",
+  "title": {
+   "en": "Jah Glory!",
+   "ru": "Jah Glory!",
+   "uk": "Jah Glory!"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Yellowman",
+   "ru": "Йеллоумэн",
+   "uk": "Єллоумен"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q85785940",
+  "title": {
+   "en": "Mister Yellowman",
+   "ru": "Mister Yellowman",
+   "uk": "Mister Yellowman"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Chitãozinho & Xororó",
+   "ru": "Шитанзинью и Шороро",
+   "uk": "Шитанзінью і Шороро"
+  },
+  "genre": "country",
+  "id": "ark:somos-apaixonados",
+  "title": {
+   "en": "Somos Apaixonados",
+   "ru": "Somos Apaixonados",
+   "uk": "Somos Apaixonados"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Bob Wills & His Texas Playboys",
+   "ru": "Боб Уиллс и His Texas Playboys",
+   "uk": "Боб Віллс і His Texas Playboys"
+  },
+  "genre": "country",
+  "id": "ark:the-tiffany-transcriptions-vol-1",
+  "title": {
+   "en": "The Tiffany Transcriptions, Vol. 1",
+   "ru": "The Tiffany Transcriptions, Vol. 1",
+   "uk": "The Tiffany Transcriptions, Vol. 1"
   },
   "year": 1982
  },
@@ -5456,6 +6461,21 @@
  },
  {
   "creator": {
+   "en": "Jess Sah Bi & Peter One",
+   "ru": "Джесс Са Би и Питер Уан",
+   "uk": "Джесс Са Бі та Пітер Ван"
+  },
+  "genre": "country",
+  "id": "Q120648228",
+  "title": {
+   "en": "Our Garden Needs Its Flowers",
+   "ru": "Our Garden Needs Its Flowers",
+   "uk": "Our Garden Needs Its Flowers"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
    "en": "The Smiths",
    "ru": "The Smiths",
    "uk": "The Smiths"
@@ -5631,6 +6651,66 @@
    "en": "Erè Mèla Mèla",
    "ru": "Erè Mèla Mèla",
    "uk": "Erè Mèla Mèla"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Jocelyne Béroard",
+   "ru": "Жослин Бероар",
+   "uk": "Жослін Бероар"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:siwo",
+  "title": {
+   "en": "Siwo",
+   "ru": "Siwo",
+   "uk": "Siwo"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Steve Earle",
+   "ru": "Стив Эрл",
+   "uk": "Стів Ерл"
+  },
+  "genre": "country",
+  "id": "Q846802",
+  "title": {
+   "en": "Guitar Town",
+   "ru": "Guitar Town",
+   "uk": "Guitar Town"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Dwight Yoakam",
+   "ru": "Дуайт Йокам",
+   "uk": "Двайт Йокам"
+  },
+  "genre": "country",
+  "id": "Q5616887",
+  "title": {
+   "en": "Guitars, Cadillacs, Etc., Etc.",
+   "ru": "Guitars, Cadillacs, Etc., Etc.",
+   "uk": "Guitars, Cadillacs, Etc., Etc."
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Randy Travis",
+   "ru": "Рэнди Трэвис",
+   "uk": "Ренді Тревіс"
+  },
+  "genre": "country",
+  "id": "Q7620266",
+  "title": {
+   "en": "Storms of Life",
+   "ru": "Storms of Life",
+   "uk": "Storms of Life"
   },
   "year": 1986
  },
@@ -6047,6 +7127,21 @@
  },
  {
   "creator": {
+   "en": "Doble R SSS",
+   "ru": "Doble R SSS",
+   "uk": "Doble R SSS"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:curacao-the-island-of-rhythms-welcome-you",
+  "title": {
+   "en": "Curaçao The Island Of Rhythms Welcome You!!",
+   "ru": "Curaçao The Island Of Rhythms Welcome You!!",
+   "uk": "Curaçao The Island Of Rhythms Welcome You!!"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
    "en": "Pixies",
    "ru": "Pixies",
    "uk": "Pixies"
@@ -6317,6 +7412,36 @@
  },
  {
   "creator": {
+   "en": "The Jolly Boys",
+   "ru": "The Jolly Boys",
+   "uk": "The Jolly Boys"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q116894158",
+  "title": {
+   "en": "Pop 'n' Mento",
+   "ru": "Pop 'n' Mento",
+   "uk": "Pop 'n' Mento"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
+   "en": "k.d. lang and the Reclines",
+   "ru": "Кей Ди Лэнг и the Reclines",
+   "uk": "Кей Ді Ленґ і the Reclines"
+  },
+  "genre": "country",
+  "id": "Q3603828",
+  "title": {
+   "en": "Absolute Torch and Twang",
+   "ru": "Absolute Torch and Twang",
+   "uk": "Absolute Torch and Twang"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
    "en": "Soda Stereo",
    "ru": "Soda Stereo",
    "uk": "Soda Stereo"
@@ -6483,6 +7608,21 @@
    "en": "Seggae Nu Lamizik",
    "ru": "Seggae Nu Lamizik",
    "uk": "Seggae Nu Lamizik"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
+   "en": "Uncle Tupelo",
+   "ru": "Uncle Tupelo",
+   "uk": "Uncle Tupelo"
+  },
+  "genre": "country",
+  "id": "Q3124500",
+  "title": {
+   "en": "No Depression",
+   "ru": "No Depression",
+   "uk": "No Depression"
   },
   "year": 1990
  },
@@ -6693,6 +7833,36 @@
    "en": "The Merdoum Kings Play Songs of Love",
    "ru": "The Merdoum Kings Play Songs of Love",
    "uk": "The Merdoum Kings Play Songs of Love"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Shabba Ranks",
+   "ru": "Шабба Рэнкс",
+   "uk": "Шабба Ренкс"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:as-raw-as-ever",
+  "title": {
+   "en": "As Raw as Ever",
+   "ru": "As Raw as Ever",
+   "uk": "As Raw as Ever"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Boukman Eksperyans",
+   "ru": "Boukman Eksperyans",
+   "uk": "Boukman Eksperyans"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q7939343",
+  "title": {
+   "en": "Vodou Adjae",
+   "ru": "Vodou Adjae",
+   "uk": "Vodou Adjae"
   },
   "year": 1991
  },
@@ -7597,6 +8767,21 @@
   "year": 1995
  },
  {
+  "creator": {
+   "en": "Buju Banton",
+   "ru": "Буджу Бантон",
+   "uk": "Буджу Бантон"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q4540548",
+  "title": {
+   "en": "'Til Shiloh",
+   "ru": "'Til Shiloh",
+   "uk": "'Til Shiloh"
+  },
+  "year": 1995
+ },
+ {
   "aliases": [
    {
     "artist": "Faye Wong",
@@ -7833,6 +9018,21 @@
  },
  {
   "creator": {
+   "en": "Titiman Flores",
+   "ru": "Титиман Флорес",
+   "uk": "Тітіман Флорес"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:belizean-punta-rockers-series-vol-1",
+  "title": {
+   "en": "Belizean Punta Rockers Series Vol. 1",
+   "ru": "Belizean Punta Rockers Series Vol. 1",
+   "uk": "Belizean Punta Rockers Series Vol. 1"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
    "en": "Radiohead",
    "ru": "Radiohead",
    "uk": "Radiohead"
@@ -8028,6 +9228,21 @@
  },
  {
   "creator": {
+   "en": "Shania Twain",
+   "ru": "Шанайя Твейн",
+   "uk": "Шаная Твейн"
+  },
+  "genre": "country",
+  "id": "Q1944486",
+  "title": {
+   "en": "Come On Over",
+   "ru": "Come On Over",
+   "uk": "Come On Over"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
    "en": "Lauryn Hill",
    "ru": "Лорин Хилл",
    "uk": "Лорін Гілл"
@@ -8148,6 +9363,36 @@
  },
  {
   "creator": {
+   "en": "Dry & Heavy",
+   "ru": "Dry & Heavy",
+   "uk": "Dry & Heavy"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:one-punch",
+  "title": {
+   "en": "One Punch",
+   "ru": "One Punch",
+   "uk": "One Punch"
+  },
+  "year": 1998
+ },
+ {
+  "creator": {
+   "en": "Lucinda Williams",
+   "ru": "Лусинда Уильямс",
+   "uk": "Лусінда Вільямс"
+  },
+  "genre": "country",
+  "id": "Q858302",
+  "title": {
+   "en": "Car Wheels on a Gravel Road",
+   "ru": "Car Wheels on a Gravel Road",
+   "uk": "Car Wheels on a Gravel Road"
+  },
+  "year": 1998
+ },
+ {
+  "creator": {
    "en": "Hikaru Utada",
    "ru": "Хикару Утада",
    "uk": "Хікару Утада"
@@ -8248,6 +9493,36 @@
    "en": "1er Gaou",
    "ru": "1er Gaou",
    "uk": "1er Gaou"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
+   "en": "Dixie Chicks",
+   "ru": "Dixie Chicks",
+   "uk": "Dixie Chicks"
+  },
+  "genre": "country",
+  "id": "Q3286786",
+  "title": {
+   "en": "Fly",
+   "ru": "Fly",
+   "uk": "Fly"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
+   "en": "Kasey Chambers",
+   "ru": "Кейси Чемберс",
+   "uk": "Кейсі Чемберс"
+  },
+  "genre": "country",
+  "id": "Q7721280",
+  "title": {
+   "en": "The Captain",
+   "ru": "The Captain",
+   "uk": "The Captain"
   },
   "year": 1999
  },
@@ -8545,6 +9820,21 @@
    "en": "Akata Meso",
    "ru": "Akata Meso",
    "uk": "Akata Meso"
+  },
+  "year": 2002
+ },
+ {
+  "creator": {
+   "en": "Sean Paul",
+   "ru": "Шон Пол",
+   "uk": "Шон Пол"
+  },
+  "genre": "reggae-caribbean",
+  "id": "ark:dutty-rock",
+  "title": {
+   "en": "Dutty Rock",
+   "ru": "Dutty Rock",
+   "uk": "Dutty Rock"
   },
   "year": 2002
  },
@@ -8928,6 +10218,21 @@
  },
  {
   "creator": {
+   "en": "Fat Freddy's Drop",
+   "ru": "Fat Freddy's Drop",
+   "uk": "Fat Freddy's Drop"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q4866632",
+  "title": {
+   "en": "Based on a True Story",
+   "ru": "Based on a True Story",
+   "uk": "Based on a True Story"
+  },
+  "year": 2005
+ },
+ {
+  "creator": {
    "en": "Amy Winehouse",
    "ru": "Эми Уайнхаус",
    "uk": "Емі Вайнгауз"
@@ -9043,6 +10348,36 @@
    "en": "Untrue",
    "ru": "Untrue",
    "uk": "Untrue"
+  },
+  "year": 2007
+ },
+ {
+  "creator": {
+   "en": "Alison Hinds",
+   "ru": "Элисон Хайндс",
+   "uk": "Елісон Гайндс"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q7550261",
+  "title": {
+   "en": "Soca Queen",
+   "ru": "Soca Queen",
+   "uk": "Soca Queen"
+  },
+  "year": 2007
+ },
+ {
+  "creator": {
+   "en": "Miranda Lambert",
+   "ru": "Миранда Ламберт",
+   "uk": "Міранда Ламберт"
+  },
+  "genre": "country",
+  "id": "Q3696754",
+  "title": {
+   "en": "Crazy Ex-Girlfriend",
+   "ru": "Crazy Ex-Girlfriend",
+   "uk": "Crazy Ex-Girlfriend"
   },
   "year": 2007
  },
@@ -9184,6 +10519,21 @@
    "en": "El secreto de sus ojos",
    "ru": "El secreto de sus ojos",
    "uk": "El secreto de sus ojos"
+  },
+  "year": 2010
+ },
+ {
+  "creator": {
+   "en": "Carolina Chocolate Drops",
+   "ru": "Carolina Chocolate Drops",
+   "uk": "Carolina Chocolate Drops"
+  },
+  "genre": "country",
+  "id": "Q5533815",
+  "title": {
+   "en": "Genuine Negro Jig",
+   "ru": "Genuine Negro Jig",
+   "uk": "Genuine Negro Jig"
   },
   "year": 2010
  },
@@ -9360,6 +10710,21 @@
  },
  {
   "creator": {
+   "en": "Jason Isbell",
+   "ru": "Джейсон Исбелл",
+   "uk": "Джейсон Ізбелл"
+  },
+  "genre": "country",
+  "id": "Q17062011",
+  "title": {
+   "en": "Southeastern",
+   "ru": "Southeastern",
+   "uk": "Southeastern"
+  },
+  "year": 2013
+ },
+ {
+  "creator": {
    "en": "Taylor Swift",
    "ru": "Тейлор Свифт",
    "uk": "Тейлор Свіфт"
@@ -9400,6 +10765,36 @@
    "en": "ONUKA",
    "ru": "ONUKA",
    "uk": "ONUKA"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "Tami Neilson",
+   "ru": "Тэми Нилсон",
+   "uk": "Темі Нілсон"
+  },
+  "genre": "country",
+  "id": "ark:dynamite",
+  "title": {
+   "en": "Dynamite!",
+   "ru": "Dynamite!",
+   "uk": "Dynamite!"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "Sturgill Simpson",
+   "ru": "Стёрджилл Симпсон",
+   "uk": "Стерджілл Сімпсон"
+  },
+  "genre": "country",
+  "id": "Q18713724",
+  "title": {
+   "en": "Metamodern Sounds in Country Music",
+   "ru": "Metamodern Sounds in Country Music",
+   "uk": "Metamodern Sounds in Country Music"
   },
   "year": 2014
  },
@@ -9655,6 +11050,21 @@
  },
  {
   "creator": {
+   "en": "Chronixx",
+   "ru": "Хроникс",
+   "uk": "Хронікс"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q55607593",
+  "title": {
+   "en": "Chronology",
+   "ru": "Chronology",
+   "uk": "Chronology"
+  },
+  "year": 2017
+ },
+ {
+  "creator": {
    "en": "SOPHIE",
    "ru": "Софи",
    "uk": "Софі"
@@ -9701,6 +11111,21 @@
    "en": "Capharnaüm",
    "ru": "Capharnaüm",
    "uk": "Capharnaüm"
+  },
+  "year": 2018
+ },
+ {
+  "creator": {
+   "en": "Kacey Musgraves",
+   "ru": "Кейси Масгрейвс",
+   "uk": "Кейсі Масґрейвс"
+  },
+  "genre": "country",
+  "id": "Q51155613",
+  "title": {
+   "en": "Golden Hour",
+   "ru": "Golden Hour",
+   "uk": "Golden Hour"
   },
   "year": 2018
  },
@@ -9883,6 +11308,21 @@
  },
  {
   "creator": {
+   "en": "Billy Strings",
+   "ru": "Билли Стрингс",
+   "uk": "Біллі Стрінґз"
+  },
+  "genre": "country",
+  "id": "Q109297568",
+  "title": {
+   "en": "Renewal",
+   "ru": "Renewal",
+   "uk": "Renewal"
+  },
+  "year": 2021
+ },
+ {
+  "creator": {
    "en": "DJ Lag",
    "ru": "DJ Lag",
    "uk": "DJ Lag"
@@ -9938,6 +11378,21 @@
    "en": "Severance: Season 1",
    "ru": "Severance: Season 1",
    "uk": "Severance: Season 1"
+  },
+  "year": 2022
+ },
+ {
+  "creator": {
+   "en": "Koffee",
+   "ru": "Кофи",
+   "uk": "Кофі"
+  },
+  "genre": "reggae-caribbean",
+  "id": "Q113012615",
+  "title": {
+   "en": "Gifted",
+   "ru": "Gifted",
+   "uk": "Gifted"
   },
   "year": 2022
  },
