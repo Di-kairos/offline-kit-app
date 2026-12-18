@@ -122,6 +122,7 @@ struct DownloadKitButton: View {
 private struct DownloadRow: View {
     @Environment(AppModel.self) private var model
     let item: QueueItem
+    @State private var askingCancel = false
 
     var body: some View {
         let phase = model.downloads.phases[item.id]
@@ -130,9 +131,9 @@ private struct DownloadRow: View {
                 Text(item.title.current).font(Theme.Font.headline)
                 DottedLeader().frame(minWidth: 16)
                 Text(formatBytes(item.release.sizeBytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
-                controls(phase)
             }
             status(phase)
+            HStack(spacing: 8) { controls(phase) }   // кнопки со словами, не голые значки (юзабилити S08)
         }
         .padding(.vertical, 6)
     }
@@ -164,8 +165,9 @@ private struct DownloadRow: View {
             if model.downloads.rechecking.contains(item.id) {
                 Text("Checking the file…").font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
             } else if item.failedCheck {
-                Label("The file didn't pass the check. To download it again: delete the file on the disk, remove the archive from Downloads (✕), then add it again from My Kit.", systemImage: "exclamationmark.triangle.fill")
+                Label("The file didn't pass the check: it is damaged or was replaced. Don't open it.", systemImage: "exclamationmark.triangle.fill")
                     .font(Theme.Font.body.weight(.semibold))
+                DamagedFileActions(item: item)
             } else if case .unavailable(let reason)? = item.checked?.outcome {
                 // тот же текст, что на «Перевір сам»: один статус на всех экранах
                 Label { Text("Couldn't check (\(item.checked!.date, format: .dateTime.day().month(.wide).year())): \(reason.text)") }
@@ -189,20 +191,25 @@ private struct DownloadRow: View {
         } else {
             switch phase {
             case .downloading, .queued, .verifying:
-                Button { queue.pause(item) } label: { Image(systemName: "pause.circle") }
-                    .buttonStyle(.borderless).accessibilityLabel("Pause").help("Pause")
+                Button("Pause", systemImage: "pause.circle") { queue.pause(item) }.buttonStyle(OutlineButtonStyle())
             case .paused, .failed(.folderAccessLost), .failed(.allMirrorsFailed), .failed(.foreignFileExists),
                  .failed(.cannotPublishSafely), nil:
-                Button { queue.resume(item) } label: { Image(systemName: "play.circle") }
-                    .buttonStyle(.borderless).accessibilityLabel("Resume").help("Resume")
+                Button("Resume", systemImage: "play.circle") { queue.resume(item) }.buttonStyle(OutlineButtonStyle())
             default:
                 EmptyView()
             }
         }
         // Готовый файл остаётся на диске — убираем только строку; недокачанный удаляется вместе с частью файла.
         let removeHelp: LocalizedStringKey = item.finished == nil ? "Cancel the download. The partly downloaded file may be deleted." : "Remove from the list. The file stays on the disk."
-        Button { queue.remove(item) } label: { Image(systemName: "xmark.circle") }
-            .buttonStyle(.borderless).accessibilityLabel(removeHelp).help(removeHelp)
+        Button(item.finished == nil ? "Cancel" : "Remove", systemImage: "xmark.circle") {
+            if item.finished == nil { askingCancel = true } else { queue.remove(item) }
+        }
+        .buttonStyle(OutlineButtonStyle()).help(removeHelp)
+        .confirmationDialog(Text("Cancel the download of “\(item.title.current)”? The part already downloaded will be lost."),
+                            isPresented: $askingCancel) {
+            Button("Cancel Download", role: .destructive) { queue.remove(item) }
+            Button("Don't Cancel", role: .cancel) {}
+        }
     }
 
     private func eta(_ left: Bytes, _ speed: Double) -> String {
@@ -232,6 +239,28 @@ private struct DownloadRow: View {
         case .foreignFileExists(let name): "A different file named \(name) is already in the folder. Move it away and try again."
         case .folderAccessLost: "Lost access to the folder. Connect the disk and resume."
         case .invalidRelease, .cannotPublishSafely: "This file can't be saved safely on this disk. Choose another disk."
+        }
+    }
+}
+
+/// Файл не прошёл проверку: загрузить заново одной кнопкой (после вопроса) и показать, где он лежит.
+struct DamagedFileActions: View {
+    @Environment(AppModel.self) private var model
+    let item: QueueItem
+    @State private var asking = false
+
+    var body: some View {
+        let entry = model.catalog?.kiwix.first { $0.id == item.entryID }
+        HStack(spacing: 8) {
+            if entry != nil { Button("Download Again…") { asking = true }.buttonStyle(OutlineButtonStyle()) }
+            if let url = item.finished {
+                Button("Show in Finder") { NSWorkspace.shared.activateFileViewerSelecting([url]) }.buttonStyle(OutlineButtonStyle())
+            }
+        }
+        .confirmationDialog(Text("Delete the damaged file “\(item.release.fileName)” and download it again?"), isPresented: $asking) {
+            Button("Delete and Download Again", role: .destructive) {
+                if let entry { Task { await model.downloads.redownload(item, entry: entry) } }
+            }
         }
     }
 }

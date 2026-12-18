@@ -120,11 +120,19 @@ final class AppModel {
         var freeGB = 200
     }
 
-    /// Ручной ввод нужен, если скан не удался или выбран другой компьютер.
-    var isManual: Bool { planForOther || scanned == nil }
+    /// Набор для другого компьютера: свой объём вместо диска, загрузки отсюда не идут.
+    var isManual: Bool { planForOther }
+    /// Характеристики вводятся руками: другой компьютер или скан этого Mac не удался (загрузки тогда всё равно сюда).
+    var needsSpecs: Bool { planForOther || scanned == nil }
+
+    /// «Визначити ще раз» после неудачного скана.
+    func rescan() {
+        do { scanned = try scanner.scanHardware() } catch { scanned = nil }
+        resetBudget()
+    }
 
     var hardware: HardwareProfile {
-        if !isManual, let scanned { return scanned }
+        if !needsSpecs, let scanned { return scanned }
         // Память в ГиБ — как отдаёт hw.memsize у настоящего Mac.
         return HardwareProfile(memoryBytes: Bytes(manual.memoryGB) << 30, arch: manual.arch, isManual: true)
     }

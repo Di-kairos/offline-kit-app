@@ -11,9 +11,12 @@ struct MyMacView: View {
             PageSection("Mac") {
                 LeaderRow(title: Text("Mac")) { Text(chipLine) }
                 LeaderRow(title: Text("Memory")) { Text(memoryLine) }
-                if model.scanned == nil { Note("Couldn't read this Mac's specs. Enter them below.") }
+                if model.scanned == nil {
+                    Note("Couldn't read this Mac's specs. Enter them below — the downloads still go to this Mac.")
+                    Button("Detect Again") { model.rescan() }.buttonStyle(OutlineButtonStyle())
+                }
                 Toggle("Kit for another computer", isOn: $model.planForOther).toggleStyle(.switch)
-                if model.isManual {
+                if model.needsSpecs {
                     Picker("Memory", selection: $model.manual.memoryGB) {
                         ForEach(Self.memorySizes, id: \.self) { Text("\($0) GB").tag($0) }
                     }
@@ -23,6 +26,8 @@ struct MyMacView: View {
                         Text("Intel").tag(CPUArch.x86_64)
                     }
                     .fixedSize()
+                }
+                if model.isManual {   // свободное место другого компьютера; у этого Mac — с выбранного диска
                     LabeledContent("Free space, GB") {
                         TextField("Free space, GB", value: $model.manual.freeGB, format: .number)
                             .labelsHidden().frame(width: 90)
@@ -53,7 +58,7 @@ struct MyMacView: View {
     }
 
     private var chipLine: String {
-        switch (model.isManual, model.hardware.chipName) {
+        switch (model.needsSpecs, model.hardware.chipName) {
         case (false, let chip?): chip
         case _ where model.hardware.arch == .x86_64: String(localized: "Intel")
         default: String(localized: "Apple silicon")

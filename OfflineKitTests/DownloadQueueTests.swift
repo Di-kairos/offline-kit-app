@@ -469,3 +469,27 @@ private final class DeniedFolders: FolderAccessStoring, @unchecked Sendable {
     #expect(m.diskProblem == nil)
     #expect(await d.enqueued == [first.items[0].id])
 }
+
+@MainActor @Test func downloadAgainDeletesOnlyTheDamagedFileAndQueuesTheArchive() async throws {
+    let (q, item, _, dir) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA)
+    let neighbour = dir.appendingPathComponent("other.zim")
+    try Data("x".utf8).write(to: neighbour)
+    let medicine = try await medicineEntry()
+    await q.redownload(item, entry: medicine)
+    #expect(q.items.count == 1)                            // совпадения не было — ничего не делаем
+    await q.recheck(item)                                  // не совпало
+    await q.redownload(try #require(q.items.first), entry: medicine)
+    #expect(!FileManager.default.fileExists(atPath: dir.appendingPathComponent("check.zim").path))
+    #expect(FileManager.default.fileExists(atPath: neighbour.path))
+    #expect(q.items.map(\.entryID) == [medicine.id] && q.items.first?.finished == nil)
+}
+
+@MainActor @Test func downloadAgainLeavesAFileOutsideTheKitFolder() async throws {
+    let elsewhere = FileManager.default.temporaryDirectory.appendingPathComponent("else-\(UUID().uuidString)")
+    try FileManager.default.createDirectory(at: elsewhere, withIntermediateDirectories: true)
+    let (q, item, _, _) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, fileIn: elsewhere)
+    var bad = item; bad.verified = false                   // несовпадение из прошлой папки
+    await q.redownload(bad, entry: try await medicineEntry())
+    #expect(FileManager.default.fileExists(atPath: elsewhere.appendingPathComponent("check.zim").path))
+    #expect(q.items.count == 1 && q.problem != nil)
+}

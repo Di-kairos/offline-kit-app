@@ -37,12 +37,14 @@ struct NoFolders: FolderAccessStoring {
 @MainActor @Test func failedScanFallsBackToManualInput() {
     let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders())
     m.load()
-    #expect(m.isManual)
+    #expect(m.needsSpecs && !m.isManual)   // характеристики руками, а загрузки — на этот Mac (юзабилити S08)
+    #expect(m.archiveVolume?.name == "Macintosh HD")
     m.manual = .init(memoryGB: 32, arch: .arm64, freeGB: 300)
-    m.resetBudget()
     #expect(m.hardware.memoryBytes == 32 << 30)
     #expect(m.hardware.isManual)
-    #expect(m.budget == 250 * .gigabyte)   // 300 − 50
+    m.planForOther = true
+    m.resetBudget()
+    #expect(m.budget == 250 * .gigabyte)   // другой компьютер: 300 − 50
 }
 
 /// Каталог из бандла приложения; сеть в тестах не трогаем.

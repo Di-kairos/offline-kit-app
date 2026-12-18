@@ -207,6 +207,29 @@ final class DownloadQueue {
         save()
     }
 
+    /// «Завантажити заново…» после несовпадения: удалить повреждённый файл этой записи и поставить архив заново.
+    /// Удаляем только внутри выбранной папки и на диске записи — чужое не трогаем.
+    func redownload(_ item: QueueItem, entry: KiwixEntry) async {
+        guard item.failedCheck, let url = item.finished, !rechecking.contains(item.id) else { return }
+        do {
+            let folder = try folders.open()
+            defer { folder.close() }
+            guard item.isOn(volume: folder.volumeUUID),
+                  url.standardizedFileURL.path.hasPrefix(folder.url.standardizedFileURL.path + "/") else {
+                problem = String(localized: "This file isn't in the kit folder, so the app won't delete it. Delete it in Finder.")
+                return
+            }
+            // ponytail: удаление на главном потоке, как open() здесь же; на зависшем диске — в фон вместе с open()
+            do { try FileManager.default.removeItem(at: url) }
+            catch let e as CocoaError where e.code == .fileNoSuchFile {}
+        } catch {
+            problem = String(localized: "Couldn't delete the damaged file. Connect the kit disk and try again.")
+            return
+        }
+        remove(item)
+        await add([entry])
+    }
+
     /// «Перевірити ще раз»: пересчитать SHA-256 готового файла и сверить с суммой из `.meta4` Kiwix.
     func recheck(_ item: QueueItem, hash: @escaping @Sendable (URL) async throws -> String = Downloader.sha256(of:)) async {
         guard let url = item.finished, !rechecking.contains(item.id),
