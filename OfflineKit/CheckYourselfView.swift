@@ -133,7 +133,7 @@ private struct ArchiveCheckRow: View {
                 }
                 Spacer()
                 Button("Check Again") { Task { await queue.recheck(item) } }
-                    .disabled(queue.rechecking.contains(item.id))
+                    .disabled(queue.rechecking.contains(item.id) || queue.redownloading.contains(item.id))
             }
             status(queue.rechecking.contains(item.id))
             DisclosureGroup {

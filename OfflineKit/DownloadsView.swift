@@ -254,10 +254,13 @@ struct DamagedFileActions: View {
     @State private var asking = false
 
     var body: some View {
-        let entry = model.catalog?.kiwix.first { $0.id == item.entryID }
-        let busy = model.downloads.redownloading.contains(item.id) || model.downloads.rechecking.contains(item.id)
+        // только архив из текущего набора и при посчитанном бюджете; набор для другого компьютера отсюда не качается
+        let entry = model.archivesToDownload.first { $0.id == item.entryID }
+        let limit = entry.flatMap { model.downloadLimit(for: [$0], replacing: item.id) }
+        let q = model.downloads
+        let busy = !q.redownloading.isEmpty || q.isAdding || q.rechecking.contains(item.id)   // по одной: бюджет не делится дважды
         HStack(spacing: 8) {
-            if entry != nil, !model.isManual {   // набор для другого компьютера отсюда не качается
+            if entry != nil, limit != nil, !model.isManual {
                 Button("Download Again…") { asking = true }.buttonStyle(OutlineButtonStyle()).disabled(busy)
             }
             // только на известном диске записи: не чужой файл под тем же путём
@@ -267,7 +270,9 @@ struct DamagedFileActions: View {
         }
         .confirmationDialog(Text("Move the damaged file “\(item.release.fileName)” to the Trash and download it again?"), isPresented: $asking) {
             Button("Move to Trash and Download Again", role: .destructive) {
-                if let entry { Task { await model.downloads.redownload(item, entry: entry, limit: model.downloadLimit(for: [entry])) } }
+                if let entry, let limit = model.downloadLimit(for: [entry], replacing: item.id) {
+                    Task { await model.downloads.redownload(item, entry: entry, limit: limit) }
+                }
             }
         }
     }

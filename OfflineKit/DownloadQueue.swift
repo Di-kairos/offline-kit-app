@@ -216,7 +216,7 @@ final class DownloadQueue {
     func redownload(_ item: QueueItem, entry: KiwixEntry, limit: Bytes? = nil) async {
         guard entry.id == item.entryID, let cur = items.first(where: { $0.id == item.id }), cur.failedCheck,
               let url = cur.finished, let want = cur.volumeUUID,
-              !rechecking.contains(item.id), !redownloading.contains(item.id) else { return }
+              !rechecking.contains(item.id), redownloading.isEmpty, !isAdding else { return }   // по одной: общий бюджет
         redownloading.insert(item.id)   // до первого await: второй запуск, пересчёт и смена диска ждут
         defer { redownloading.remove(item.id) }
         let folders = self.folders, name = cur.release.fileName

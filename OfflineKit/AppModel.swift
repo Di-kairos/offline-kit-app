@@ -89,12 +89,13 @@ final class AppModel {
 
     /// Сколько места бюджета есть под эти архивы: их размеры по снимку + свободный остаток бюджета (без запаса).
     /// Закреплённые выпуски больше — очередь их не ставит (выпуски растут между снимками каталога).
-    func downloadLimit(for entries: [KiwixEntry]) -> Bytes? {
+    /// `replacing` — запись, которую заменяет «Завантажити заново…»: её рост не считаем дважды.
+    func downloadLimit(for entries: [KiwixEntry], replacing: TaskID? = nil) -> Bytes? {
         guard case .success(let plan)? = plan, let uuid = archiveVolume?.uuid, let budget = plan.budgetBytes[uuid] else { return nil }
         // Уже закреплённые задачи плана занимают свой настоящий размер, а не размер из снимка.
         let snapshot = Dictionary(plan.archives.map { ($0.entry.id, $0.sizeBytes) }, uniquingKeysWith: { a, _ in a })
         let grown = downloads.items.reduce(Bytes(0)) { sum, i in
-            guard let s = snapshot[i.entryID] else { return sum }
+            guard i.id != replacing, let s = snapshot[i.entryID] else { return sum }
             return sum + max(i.release.sizeBytes - s, 0)
         }
         let slack = budget - (plan.usedBytes[uuid] ?? 0) - (plan.reserveBytes[uuid] ?? 0) - grown
