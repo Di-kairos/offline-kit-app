@@ -14,7 +14,6 @@ struct OverviewView: View {
     /// Где установлен Rubis (комната «Музика»); nil — не установлен. Ищет LaunchServices, без сети.
     @State private var rubis: URL?
     static let rubisID = "com.dikairos.escapement"
-    static let rubisDownload = URL(string: "https://github.com/Di-kairos/rubis-releases/releases/latest")!
 
     private struct Step: Identifiable {
         let section: AppSection, detail: Text, status: Text, done: Bool
@@ -57,11 +56,15 @@ struct OverviewView: View {
                             status: next == nil ? Text("done") : archivesOnDisk.map { Text("archives: \($0.done) of \($0.total)") } ?? Text(verbatim: "—"),
                             done: next == nil) { selection = next ?? .kit }
                     // Музика — отдельное приложение Rubis: открыть его или страницу загрузки (браузер, только по нажатию).
-                    roomRow("Music", detail: Text("Rubis — a player that plays music exactly as it was recorded") + Text(verbatim: " · ")
+                    roomRow("Music", spokenTitle: rubis == nil ? Text("Music — open the Rubis download page") : Text("Music — open Rubis"), detail: Text("Rubis — a player that plays music exactly as it was recorded") + Text(verbatim: " · ")
                                 + (rubis == nil ? Text("the download page opens in your browser") : Text("opens Rubis")),
                             status: rubis == nil ? Text("not installed") : Text("installed"), done: rubis != nil) {
-                        if let rubis { NSWorkspace.shared.openApplication(at: rubis, configuration: .init()) }
-                        else { NSWorkspace.shared.open(Self.rubisDownload) }
+                        // Rubis не запустился (удалён, повреждён) — показываем «не встановлено», следующее нажатие ведёт на загрузку.
+                        if let rubis {
+                            NSWorkspace.shared.openApplication(at: rubis, configuration: .init()) { _, error in
+                                if error != nil { Task { @MainActor in self.rubis = nil } }
+                            }
+                        } else { NSWorkspace.shared.open(Links.rubisDownload) }
                     }
                     roomRow("Your Collection", detail: Text("Music, films and books worth keeping"),
                             status: Text("you have \(haveCount)"), done: false) { selection = .ark }
@@ -108,7 +111,7 @@ struct OverviewView: View {
     }
 
     /// Строка комнаты: название и пояснение · лидер · состояние; без номера — комнаты не шаги.
-    private func roomRow(_ title: LocalizedStringKey, detail: Text, status: Text, spoken: Text? = nil, done: Bool,
+    private func roomRow(_ title: LocalizedStringKey, spokenTitle: Text? = nil, detail: Text, status: Text, spoken: Text? = nil, done: Bool,
                          action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 3) {
@@ -122,7 +125,7 @@ struct OverviewView: View {
             .padding(.vertical, 10)
         }
         .buttonStyle(RowButtonStyle())
-        .accessibilityLabel(Text(title))
+        .accessibilityLabel(spokenTitle ?? Text(title))
         .accessibilityValue(spoken ?? status)   // без значка замка: VoiceOver не читает его дважды
         .accessibilityHint(detail)
     }

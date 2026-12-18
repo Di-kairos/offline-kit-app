@@ -6351,6 +6351,38 @@
           }
         }
       }
+    },
+    "Music — open the Rubis download page" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музыка — открыть страницу загрузки Rubis"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музика — відкрити сторінку завантаження Rubis"
+          }
+        }
+      }
+    },
+    "Music — open Rubis" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музыка — открыть Rubis"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музика — відкрити Rubis"
+          }
+        }
+      }
     }
   },
   "version" : "1.3"

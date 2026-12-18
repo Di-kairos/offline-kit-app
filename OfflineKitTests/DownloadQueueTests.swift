@@ -431,7 +431,7 @@ private final class ScriptedFolders: FolderAccessStoring, @unchecked Sendable {
     #expect(NetworkPolicy.metadataHosts.isSubset(of: shown))
     #expect(NetworkPolicy.userLinkHosts.isSubset(of: Set(CheckYourselfView.linkHosts)))
     // фиксированные ссылки приложения, включая «Ключі» (github.com)
-    let fixed = [Links.lmStudio, Links.organicMaps, Links.kiwixIOS, Links.paranoidVault, Links.paranoidDrill]
+    let fixed = [Links.lmStudio, Links.organicMaps, Links.kiwixIOS, Links.paranoidVault, Links.paranoidDrill, Links.rubisDownload]
     #expect(Set(fixed.compactMap(\.host)).isSubset(of: Set(CheckYourselfView.linkHosts)))
 }
 

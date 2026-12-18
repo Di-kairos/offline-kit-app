@@ -258,6 +258,7 @@ private struct InstallSteps: View {
 
 enum Links {
     static let lmStudio = URL(string: "https://lmstudio.ai")!
+    static let rubisDownload = URL(string: "https://github.com/Di-kairos/rubis-releases/releases/latest")!
     static let organicMaps = URL(string: "https://apps.apple.com/app/id1567437057")!
     static let kiwixIOS = URL(string: "https://apps.apple.com/app/id997079563")!
 
