@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 7084883
+head: c19c6cc
 tests: KitCore 117/117, OfflineKit 80/80
 last_session: 10
 last_reviewed: 2026-12-16
