@@ -255,15 +255,19 @@ struct DamagedFileActions: View {
 
     var body: some View {
         let entry = model.catalog?.kiwix.first { $0.id == item.entryID }
+        let busy = model.downloads.redownloading.contains(item.id) || model.downloads.rechecking.contains(item.id)
         HStack(spacing: 8) {
-            if entry != nil { Button("Download Again…") { asking = true }.buttonStyle(OutlineButtonStyle()) }
-            if let url = item.finished, item.isOn(volume: model.chosenVolume?.uuid) {   // не чужой файл с другого диска
+            if entry != nil, !model.isManual {   // набор для другого компьютера отсюда не качается
+                Button("Download Again…") { asking = true }.buttonStyle(OutlineButtonStyle()).disabled(busy)
+            }
+            // только на известном диске записи: не чужой файл под тем же путём
+            if let url = item.finished, let v = item.volumeUUID, v == model.chosenVolume?.uuid {
                 Button("Show in Finder") { NSWorkspace.shared.activateFileViewerSelecting([url]) }.buttonStyle(OutlineButtonStyle())
             }
         }
         .confirmationDialog(Text("Move the damaged file “\(item.release.fileName)” to the Trash and download it again?"), isPresented: $asking) {
             Button("Move to Trash and Download Again", role: .destructive) {
-                if let entry { Task { await model.downloads.redownload(item, entry: entry) } }
+                if let entry { Task { await model.downloads.redownload(item, entry: entry, limit: model.downloadLimit(for: [entry])) } }
             }
         }
     }

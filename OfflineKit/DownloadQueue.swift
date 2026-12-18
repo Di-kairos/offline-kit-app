@@ -74,6 +74,8 @@ final class DownloadQueue {
     private(set) var isAdding = false
     /// Идёт пересчёт суммы этих архивов.
     private(set) var rechecking: Set<TaskID> = []
+    /// Идёт «Завантажити заново…»: файл уходит в Корзину, затем архив ставится заново.
+    private(set) var redownloading: Set<TaskID> = []
 
     private let downloader: any DownloadManaging
     private let resolver: KiwixResolving
@@ -85,7 +87,7 @@ final class DownloadQueue {
     private var notInDownloader: Set<TaskID> = []
 
     /// Есть незаконченные задачи: пока они есть, диск не меняем — их `.part` лежат в текущей папке.
-    var hasUnfinished: Bool { isAdding || items.contains { $0.finished == nil } }
+    var hasUnfinished: Bool { isAdding || !redownloading.isEmpty || items.contains { $0.finished == nil } }
 
     init(downloader: any DownloadManaging = Downloader(), resolver: KiwixResolving = OPDSClient(),
          folders: FolderAccessStoring = BookmarkFolderStore(),
@@ -209,17 +211,21 @@ final class DownloadQueue {
 
     /// «Завантажити заново…» после несовпадения: убрать повреждённый файл этой записи в Корзину и поставить архив
     /// заново. Корзина, а не удаление: файл после проверки могли заменить исправным — действие обратимо.
-    /// Только обычный файл с именем выпуска прямо в выбранной папке на диске записи; каталог, ссылку и чужое не трогаем.
-    func redownload(_ item: QueueItem, entry: KiwixEntry) async {
+    /// Только обычный файл с именем выпуска прямо в выбранной папке на известном диске записи; каталог, ссылку,
+    /// чужое и запись без диска не трогаем. `limit` — как у `add`.
+    func redownload(_ item: QueueItem, entry: KiwixEntry, limit: Bytes? = nil) async {
         guard entry.id == item.entryID, let cur = items.first(where: { $0.id == item.id }), cur.failedCheck,
-              let url = cur.finished, !rechecking.contains(item.id) else { return }
-        let folders = self.folders, name = cur.release.fileName, want = cur.volumeUUID
+              let url = cur.finished, let want = cur.volumeUUID,
+              !rechecking.contains(item.id), !redownloading.contains(item.id) else { return }
+        redownloading.insert(item.id)   // до первого await: второй запуск, пересчёт и смена диска ждут
+        defer { redownloading.remove(item.id) }
+        let folders = self.folders, name = cur.release.fileName
         // true — убран или его уже нет; false — не файл набора; nil — нет доступа к диску. Вне главного потока.
         let moved: Bool? = await Task.detached { () -> Bool? in
             guard let folder = try? folders.open() else { return nil }
             defer { folder.close() }
             let dir = folder.url.standardizedFileURL
-            guard want == nil || want == folder.volumeUUID, url.lastPathComponent == name,
+            guard want == folder.volumeUUID, url.lastPathComponent == name,
                   url.deletingLastPathComponent().standardizedFileURL.path == dir.path else { return false }
             let target = dir.appendingPathComponent(name)
             var st = stat()
@@ -229,7 +235,12 @@ final class DownloadQueue {
             return (try? FileManager.default.trashItem(at: target, resultingItemURL: nil)) != nil ? true : nil
         }.value
         switch moved {
-        case true?: remove(cur); await add([entry])
+        case true?:
+            // пока шла операция, запись могли убрать — тогда не ставим заново.
+            // ponytail: не закрепился выпуск (нет сети) — записи нет, архив снова «не в черзі» в «Мій набір»
+            guard let now = items.first(where: { $0.id == item.id }) else { return }
+            remove(now)
+            await add([entry], limit: limit)
         case false?: problem = String(localized: "This file isn't in the kit folder on the chosen disk, so the app won't touch it.")
         case nil: problem = String(localized: "Couldn't move the damaged file to the Trash. Connect the kit disk and try again.")
         }
@@ -237,7 +248,7 @@ final class DownloadQueue {
 
     /// «Перевірити ще раз»: пересчитать SHA-256 готового файла и сверить с суммой из `.meta4` Kiwix.
     func recheck(_ item: QueueItem, hash: @escaping @Sendable (URL) async throws -> String = Downloader.sha256(of:)) async {
-        guard let url = item.finished, !rechecking.contains(item.id),
+        guard let url = item.finished, !rechecking.contains(item.id), !redownloading.contains(item.id),
               let i0 = items.firstIndex(where: { $0.id == item.id }) else { return }
         // Сначала на диск «прервано»: если итог потом не сохранится (или приложение закроют), после перезапуска
         // будет «не удалось проверить», а не прежний успех. Не записалось — не проверяем.

@@ -500,12 +500,15 @@ private final class DeniedFolders: FolderAccessStoring, @unchecked Sendable {
     await q.redownload(item, entry: medicine)
     #expect(FileManager.default.fileExists(atPath: file.appendingPathComponent("inside").path))
     #expect(q.items.first?.id == item.id && q.problem != nil)
-    // файл вне выбранной папки
-    let elsewhere = FileManager.default.temporaryDirectory.appendingPathComponent("else-\(UUID().uuidString)")
-    try FileManager.default.createDirectory(at: elsewhere, withIntermediateDirectories: true)
-    let (q2, item2, _, _) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, fileIn: elsewhere, entryID: medicine.id)
-    await q2.recheck(item2)                                 // вне папки — проверить нельзя, несовпадения нет
-    #expect(q2.items.first?.failedCheck == false)
-    await q2.redownload(item2, entry: medicine)
-    #expect(FileManager.default.fileExists(atPath: elsewhere.appendingPathComponent("check.zim").path))
+    // несовпадение в прежней папке, а выбрана другая на том же диске: файл прежней папки не трогаем
+    let (q1, item1, qf, dir1) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, entryID: medicine.id)
+    await q1.recheck(item1)
+    #expect(q1.items.first?.failedCheck == true && q1.items.first?.volumeUUID == "ext")
+    let other = FileManager.default.temporaryDirectory.appendingPathComponent("else-\(UUID().uuidString)")
+    try FileManager.default.createDirectory(at: other, withIntermediateDirectories: true)
+    let q2 = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: DirFolders(dir: other), file: qf)
+    await q2.start()
+    await q2.redownload(try #require(q2.items.first), entry: medicine)
+    #expect(FileManager.default.fileExists(atPath: dir1.appendingPathComponent("check.zim").path))
+    #expect(q2.items.first?.id == item1.id && q2.problem != nil)
 }
