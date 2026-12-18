@@ -11,14 +11,18 @@ Both are free and installed separately.
 
 ## What it does
 
+- **Overview** — the rooms of the Ark in one place: Knowledge (archives on your drive), Your Collection, Music
+  (opens [Rubis](https://github.com/Di-kairos/rubis-releases/releases/latest), a separate player) and Keys
+  (locked until Touch ID; the encrypted safe is made with the separate Paranoid Tools app).
 - **My Mac** — hardware scan, or enter the numbers by hand to plan for another computer.
 - **Plan** — one AI model with the reason it was picked; offline archives by priority (medicine, Wikipedia in your
   language, home repair, dictionaries, books) with sizes, and what doesn't fit.
 - **Downloads** — archives up to 127 GB straight to the drive you chose; keeps going with the window closed, resumes
   where the server allows it, verifies every finished file.
-- **Digital Ark** — four lists of 50 works (world music, classical, films, books), titles and creators only, as a
-  checklist of what you own. Add your own titles, print the whole Ark as a PDF, save it as a table (CSV for Google
+- **Your Collection** — four lists of 50 works (world music, classical, films, books), titles and creators only, as a
+  checklist of what you own. Add your own titles, print the whole collection as a PDF, save it as a table (CSV for Google
   Sheets, Numbers or Excel), or export your collection as a file and import it on another Mac.
+  Albums from Rubis can be marked from a list saved in Rubis.
 - **Check** — turn off Wi-Fi and confirm an article opens, the model answers and maps work on your phone.
 
 Everything is free: no ads, no accounts, no in-app purchases.
@@ -50,7 +54,7 @@ The app is distributed through the Mac App Store; Apple re-signs it, so the chec
 copy. You can check Apple's signature, the identifier and the version:
 
 ```sh
-A=/Applications/OfflineKit.app; codesign --verify --strict -R='anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists and identifier "com.dikairos.offlinekit"' "$A" && echo "signature: Mac App Store, com.dikairos.offlinekit" && plutil -extract CFBundleShortVersionString raw "$A/Contents/Info.plist" && plutil -extract CFBundleVersion raw "$A/Contents/Info.plist"
+A="/Applications/Digital Ark.app"; codesign --verify --strict -R='anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] exists and identifier "com.dikairos.digitalark"' "$A" && echo "signature: Mac App Store, com.dikairos.digitalark" && plutil -extract CFBundleShortVersionString raw "$A/Contents/Info.plist" && plutil -extract CFBundleVersion raw "$A/Contents/Info.plist"
 ```
 
 If the app isn't in Applications, change the path after `A=`. A genuine copy prints the signature line, the version and
@@ -62,11 +66,11 @@ promise an exact match between your own build and the App Store version.
 
 - We don't check what the archives say. Their authors are responsible for the content.
 - The AI model makes mistakes and makes things up. Check anything important.
-- We don't make backups. If the disk breaks, download the archives again and restore the Ark from your export.
+- We don't make backups. If the disk breaks, download the archives again and restore the collection from your export.
 - The Keys map lives only on this Mac, in the Keychain, and doesn't sync. Anyone who knows this Mac's login password
   can see it.
 - We don't promise that an archive you need will still be on the Kiwix servers tomorrow.
-- The Ark is a list of what's worth having. The app doesn't download music, films or books.
+- The collection is a list of what's worth having. The app doesn't download music, films or books.
 
 ## Build from source
 
@@ -85,7 +89,7 @@ Project docs are in Russian: `docs/SPEC.md` (specification), `DECISIONS.md` (dec
 
 - Code: [MIT](LICENSE).
 - The catalog lists only archives whose licenses allow redistribution; each archive keeps its own license.
-- Digital Ark lists are built from [Wikidata](https://www.wikidata.org) and [Open Opus](https://openopus.org)
+- Collection lists are built from [Wikidata](https://www.wikidata.org) and [Open Opus](https://openopus.org)
   data (CC0). Titles and creators only — no media, no download sources.
 - Medical archives are reference content, not medical advice.
 
