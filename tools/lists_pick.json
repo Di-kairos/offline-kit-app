@@ -1026,6 +1026,21 @@
    "genre": "stage-screen"
   },
   {
+   "id": "ark:king-kwela",
+   "title": {
+    "en": "King Kwela",
+    "uk": "King Kwela",
+    "ru": "King Kwela"
+   },
+   "creator": {
+    "en": "Spokes Mashiyane",
+    "uk": "Спокс Машіяне",
+    "ru": "Спокс Машияне"
+   },
+   "year": 1958,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:ne-me-quitte-pas",
    "title": {
     "en": "Ne me quitte pas",
@@ -2058,6 +2073,36 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:meet-the-mahotella-queens",
+   "title": {
+    "en": "Meet the Mahotella Queens",
+    "uk": "Meet the Mahotella Queens",
+    "ru": "Meet the Mahotella Queens"
+   },
+   "creator": {
+    "en": "Mahotella Queens",
+    "uk": "Mahotella Queens",
+    "ru": "Mahotella Queens"
+   },
+   "year": 1966,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:nha-terra-cabo-verde",
+   "title": {
+    "en": "Nha Terra Cabo-Verde",
+    "uk": "Nha Terra Cabo-Verde",
+    "ru": "Nha Terra Cabo-Verde"
+   },
+   "creator": {
+    "en": "Bana, Luís Morais & Os Verdianos",
+    "uk": "Бана, Луїш Мораїш і Os Verdianos",
+    "ru": "Бана, Луиш Мораиш и Os Verdianos"
+   },
+   "year": 1966,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q640397",
    "title": {
     "en": "Are You Experienced",
@@ -2579,6 +2624,21 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:mensahs-african-rhythms",
+   "title": {
+    "en": "Mensah's African Rhythms",
+    "uk": "Mensah's African Rhythms",
+    "ru": "Mensah's African Rhythms"
+   },
+   "creator": {
+    "en": "E. T. Mensah & His Tempos Band",
+    "uk": "Е. Т. Менса і Tempos Band",
+    "ru": "Э. Т. Менса и Tempos Band"
+   },
+   "year": 1969,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:bridge-troubled-water",
    "title": {
     "en": "Bridge over Troubled Water",
@@ -2671,6 +2731,21 @@
    },
    "year": 1970,
    "genre": "metal"
+  },
+  {
+   "id": "ark:regard-sur-le-passe",
+   "title": {
+    "en": "Regard sur le passé",
+    "uk": "Regard sur le passé",
+    "ru": "Regard sur le passé"
+   },
+   "creator": {
+    "en": "Bembeya Jazz National",
+    "uk": "Bembeya Jazz National",
+    "ru": "Bembeya Jazz National"
+   },
+   "year": 1970,
+   "genre": "african-popular"
   },
   {
    "id": "ark:gracias-a-la-vida",
@@ -2998,6 +3073,36 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "Q7106682",
+   "title": {
+    "en": "Osibisa",
+    "uk": "Osibisa",
+    "ru": "Osibisa"
+   },
+   "creator": {
+    "en": "Osibisa",
+    "uk": "Osibisa",
+    "ru": "Osibisa"
+   },
+   "year": 1971,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:board-members",
+   "title": {
+    "en": "Board Members",
+    "uk": "Board Members",
+    "ru": "Board Members"
+   },
+   "creator": {
+    "en": "Ebenezer Obey & His International Brothers",
+    "uk": "Ебенезер Обей і International Brothers",
+    "ru": "Эбенезер Обей и International Brothers"
+   },
+   "year": 1971,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:ziggy-stardust",
    "title": {
     "en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
@@ -3212,6 +3317,36 @@
    "genre": "stage-screen"
   },
   {
+   "id": "ark:angola-72",
+   "title": {
+    "en": "Angola 72",
+    "uk": "Angola 72",
+    "ru": "Angola 72"
+   },
+   "creator": {
+    "en": "Bonga",
+    "uk": "Бонга",
+    "ru": "Бонга"
+   },
+   "year": 1972,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q85127049",
+   "title": {
+    "en": "O Boso",
+    "uk": "O Boso",
+    "ru": "O Boso"
+   },
+   "creator": {
+    "en": "Manu Dibango",
+    "uk": "Ману Дібанго",
+    "ru": "Ману Дибанго"
+   },
+   "year": 1972,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q3090545",
    "title": {
     "en": "Fuente y caudal",
@@ -3284,6 +3419,21 @@
    },
    "year": 1973,
    "genre": "stage-screen"
+  },
+  {
+   "id": "ark:nass-el-ghiwane",
+   "title": {
+    "en": "Nass El Ghiwane",
+    "uk": "Nass El Ghiwane",
+    "ru": "Nass El Ghiwane"
+   },
+   "creator": {
+    "en": "Nass El Ghiwane",
+    "uk": "Насс аль-Гіван",
+    "ru": "Насс аль-Гиван"
+   },
+   "year": 1973,
+   "genre": "african-popular"
   },
   {
    "id": "Q1518441",
@@ -3491,6 +3641,21 @@
    },
    "year": 1974,
    "genre": "electronic"
+  },
+  {
+   "id": "ark:le-sato",
+   "title": {
+    "en": "Le Sato",
+    "uk": "Le Sato",
+    "ru": "Le Sato"
+   },
+   "creator": {
+    "en": "Orchestre Poly-Rythmo de Cotonou",
+    "uk": "Orchestre Poly-Rythmo de Cotonou",
+    "ru": "Orchestre Poly-Rythmo de Cotonou"
+   },
+   "year": 1974,
+   "genre": "african-popular"
   },
   {
    "id": "Q193477",
@@ -3834,6 +3999,21 @@
    ]
   },
   {
+   "id": "ark:sweet-mother",
+   "title": {
+    "en": "Sweet Mother",
+    "uk": "Sweet Mother",
+    "ru": "Sweet Mother"
+   },
+   "creator": {
+    "en": "Prince Nico Mbarga & Rocafil Jazz",
+    "uk": "Принс Ніко Мбарга і Rocafil Jazz",
+    "ru": "Принс Нико Мбарга и Rocafil Jazz"
+   },
+   "year": 1976,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:trans-europe-express",
    "title": {
     "en": "Trans-Europe Express",
@@ -3998,6 +4178,21 @@
    "genre": "stage-screen"
   },
   {
+   "id": "ark:tche-belew",
+   "title": {
+    "en": "Tche Belew",
+    "uk": "Tche Belew",
+    "ru": "Tche Belew"
+   },
+   "creator": {
+    "en": "Hailu Mergia & The Walias",
+    "uk": "Хайлу Мергія і The Walias",
+    "ru": "Хайлу Мергия и The Walias"
+   },
+   "year": 1977,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:music-for-airports",
    "title": {
     "en": "Music for Airports",
@@ -4093,6 +4288,21 @@
    },
    "year": 1978,
    "genre": "electronic"
+  },
+  {
+   "id": "ark:hokoyo",
+   "title": {
+    "en": "Hokoyo!",
+    "uk": "Hokoyo!",
+    "ru": "Hokoyo!"
+   },
+   "creator": {
+    "en": "Thomas Mapfumo & The Acid Band",
+    "uk": "Томас Мапфумо і The Acid Band",
+    "ru": "Томас Мапфумо и The Acid Band"
+   },
+   "year": 1978,
+   "genre": "african-popular"
   },
   {
    "id": "ark:london-calling",
@@ -4227,6 +4437,21 @@
    "genre": "hip-hop"
   },
   {
+   "id": "ark:mouhamadou-bamba",
+   "title": {
+    "en": "Mouhamadou Bamba",
+    "uk": "Mouhamadou Bamba",
+    "ru": "Mouhamadou Bamba"
+   },
+   "creator": {
+    "en": "Orchestra Baobab",
+    "uk": "Orchestra Baobab",
+    "ru": "Orchestra Baobab"
+   },
+   "year": 1980,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:nazia-disco-deewane",
    "title": {
     "en": "Disco Deewane",
@@ -4337,6 +4562,21 @@
    "genre": "stage-screen"
   },
   {
+   "id": "ark:iyole-mazina",
+   "title": {
+    "en": "Iyole – Mazina",
+    "uk": "Iyole – Mazina",
+    "ru": "Iyole – Mazina"
+   },
+   "creator": {
+    "en": "Kanda Bongo Man",
+    "uk": "Канда Бонго Ман",
+    "ru": "Канда Бонго Ман"
+   },
+   "year": 1981,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:the-message",
    "title": {
     "en": "The Message",
@@ -4421,6 +4661,21 @@
    },
    "year": 1982,
    "genre": "electronic"
+  },
+  {
+   "id": "Q6305313",
+   "title": {
+    "en": "Juju Music",
+    "uk": "Juju Music",
+    "ru": "Juju Music"
+   },
+   "creator": {
+    "en": "King Sunny Adé & His African Beats",
+    "uk": "Кінг Санні Аде і African Beats",
+    "ru": "Кинг Санни Аде и African Beats"
+   },
+   "year": 1982,
+   "genre": "african-popular"
   },
   {
    "id": "ark:gasparyan-not-sad",
@@ -4513,6 +4768,21 @@
    },
    "year": 1983,
    "genre": "electronic"
+  },
+  {
+   "id": "ark:ayonha",
+   "title": {
+    "en": "Ayonha",
+    "uk": "Ayonha",
+    "ru": "Ayonha"
+   },
+   "creator": {
+    "en": "Hamid El Shaeri",
+    "uk": "Хамід аш-Шаері",
+    "ru": "Хамид аш-Шаэри"
+   },
+   "year": 1983,
+   "genre": "african-popular"
   },
   {
    "id": "ark:purple-rain",
@@ -4901,6 +5171,21 @@
    "genre": "hip-hop"
   },
   {
+   "id": "Q3057610",
+   "title": {
+    "en": "Erè Mèla Mèla",
+    "uk": "Erè Mèla Mèla",
+    "ru": "Erè Mèla Mèla"
+   },
+   "creator": {
+    "en": "Mahmoud Ahmed",
+    "uk": "Махмуд Ахмед",
+    "ru": "Махмуд Ахмед"
+   },
+   "year": 1986,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:joshua-tree",
    "title": {
     "en": "The Joshua Tree",
@@ -5017,6 +5302,36 @@
    },
    "year": 1987,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q3285675",
+   "title": {
+    "en": "Soro",
+    "uk": "Soro",
+    "ru": "Soro"
+   },
+   "creator": {
+    "en": "Salif Keïta",
+    "uk": "Саліф Кейта",
+    "ru": "Салиф Кейта"
+   },
+   "year": 1987,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:dur-dur-band-volume-2",
+   "title": {
+    "en": "Volume 2",
+    "uk": "Volume 2",
+    "ru": "Volume 2"
+   },
+   "creator": {
+    "en": "Dur-Dur Band",
+    "uk": "Dur-Dur Band",
+    "ru": "Dur-Dur Band"
+   },
+   "year": 1987,
+   "genre": "african-popular"
   },
   {
    "id": "Q2725250",
@@ -5212,6 +5527,36 @@
    },
    "year": 1988,
    "genre": "stage-screen"
+  },
+  {
+   "id": "ark:papa-wemba",
+   "title": {
+    "en": "Papa Wemba",
+    "uk": "Papa Wemba",
+    "ru": "Papa Wemba"
+   },
+   "creator": {
+    "en": "Papa Wemba",
+    "uk": "Папа Вемба",
+    "ru": "Папа Вемба"
+   },
+   "year": 1988,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q85090981",
+   "title": {
+    "en": "Independance",
+    "uk": "Independance",
+    "ru": "Independance"
+   },
+   "creator": {
+    "en": "Orchestra Marrabenta Star de Moçambique",
+    "uk": "Orchestra Marrabenta Star de Moçambique",
+    "ru": "Orchestra Marrabenta Star de Moçambique"
+   },
+   "year": 1988,
+   "genre": "african-popular"
   },
   {
    "id": "Q909006",
@@ -5441,6 +5786,21 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:benga-blast",
+   "title": {
+    "en": "Benga Blast!",
+    "uk": "Benga Blast!",
+    "ru": "Benga Blast!"
+   },
+   "creator": {
+    "en": "Daniel Owino Misiani & Shirati Band",
+    "uk": "Деніел Овіно Місіані і Shirati Band",
+    "ru": "Дэниел Овино Мисиани и Shirati Band"
+   },
+   "year": 1989,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:soda-stereo-cancion-animal",
    "title": {
     "en": "Canción Animal",
@@ -5568,6 +5928,36 @@
    },
    "year": 1990,
    "genre": "stage-screen"
+  },
+  {
+   "id": "ark:moussolou",
+   "title": {
+    "en": "Moussolou",
+    "uk": "Moussolou",
+    "ru": "Moussolou"
+   },
+   "creator": {
+    "en": "Oumou Sangaré",
+    "uk": "Уму Сангаре",
+    "ru": "Уму Сангаре"
+   },
+   "year": 1990,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:seggae-nu-lamizik",
+   "title": {
+    "en": "Seggae Nu Lamizik",
+    "uk": "Seggae Nu Lamizik",
+    "ru": "Seggae Nu Lamizik"
+   },
+   "creator": {
+    "en": "Kaya & Racinetatane",
+    "uk": "Кайя і Racinetatane",
+    "ru": "Кайя и Racinetatane"
+   },
+   "year": 1990,
+   "genre": "african-popular"
   },
   {
    "id": "Q17444",
@@ -5731,6 +6121,36 @@
    },
    "year": 1991,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q10319544",
+   "title": {
+    "en": "Logozo",
+    "uk": "Logozo",
+    "ru": "Logozo"
+   },
+   "creator": {
+    "en": "Angélique Kidjo",
+    "uk": "Анжелік Кіджо",
+    "ru": "Анжелик Киджо"
+   },
+   "year": 1991,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:the-merdoum-kings",
+   "title": {
+    "en": "The Merdoum Kings Play Songs of Love",
+    "uk": "The Merdoum Kings Play Songs of Love",
+    "ru": "The Merdoum Kings Play Songs of Love"
+   },
+   "creator": {
+    "en": "Abdel Gadir Salim All-Stars",
+    "uk": "Абдель Гадір Салім і All-Stars",
+    "ru": "Абдель Гадир Салим и All-Stars"
+   },
+   "year": 1991,
+   "genre": "african-popular"
   },
   {
    "id": "ark:didi",
@@ -6405,6 +6825,66 @@
    "genre": "stage-screen"
   },
   {
+   "id": "ark:batarsite",
+   "title": {
+    "en": "Batarsité",
+    "uk": "Batarsité",
+    "ru": "Batarsité"
+   },
+   "creator": {
+    "en": "Danyèl Waro",
+    "uk": "Даньєль Варо",
+    "ru": "Даньель Варо"
+   },
+   "year": 1994,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:sidi-mansour-rimitti",
+   "title": {
+    "en": "Sidi Mansour",
+    "uk": "Sidi Mansour",
+    "ru": "Sidi Mansour"
+   },
+   "creator": {
+    "en": "Cheikha Rimitti",
+    "uk": "Шейха Рімітті",
+    "ru": "Шейха Римитти"
+   },
+   "year": 1994,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q25411093",
+   "title": {
+    "en": "The Guide (Wommat)",
+    "uk": "The Guide (Wommat)",
+    "ru": "The Guide (Wommat)"
+   },
+   "creator": {
+    "en": "Youssou N'Dour",
+    "uk": "Юссу Н'Дур",
+    "ru": "Юссу Н'Дур"
+   },
+   "year": 1994,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q106349693",
+   "title": {
+    "en": "The Trance of Seven Colors",
+    "uk": "The Trance of Seven Colors",
+    "ru": "The Trance of Seven Colors"
+   },
+   "creator": {
+    "en": "Maleem Mahmoud Ghania with Pharoah Sanders",
+    "uk": "Маалем Махмуд Ганія і Фароа Сандерс",
+    "ru": "Маалем Махмуд Гания и Фароа Сандерс"
+   },
+   "year": 1994,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q1811946",
    "title": {
     "en": "Slaughter of the Soul",
@@ -6690,6 +7170,21 @@
    "genre": "singer-songwriter"
   },
   {
+   "id": "ark:spices-of-zanzibar",
+   "title": {
+    "en": "Spices of Zanzibar",
+    "uk": "Spices of Zanzibar",
+    "ru": "Spices of Zanzibar"
+   },
+   "creator": {
+    "en": "Culture Musical Club",
+    "uk": "Culture Musical Club",
+    "ru": "Culture Musical Club"
+   },
+   "year": 1996,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q202996",
    "title": {
     "en": "OK Computer",
@@ -6962,6 +7457,21 @@
    "genre": "stage-screen"
   },
   {
+   "id": "ark:tuku-music",
+   "title": {
+    "en": "Tuku Music",
+    "uk": "Tuku Music",
+    "ru": "Tuku Music"
+   },
+   "creator": {
+    "en": "Oliver Mtukudzi",
+    "uk": "Олівер Мтукудзі",
+    "ru": "Оливер Мтукудзи"
+   },
+   "year": 1998,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q645514",
    "title": {
     "en": "First Love",
@@ -7030,6 +7540,36 @@
    "genre": "hip-hop"
   },
   {
+   "id": "ark:urbanzulu",
+   "title": {
+    "en": "Urbanzulu",
+    "uk": "Urbanzulu",
+    "ru": "Urbanzulu"
+   },
+   "creator": {
+    "en": "Busi Mhlongo",
+    "uk": "Бусі Мхлонго",
+    "ru": "Буси Мхлонго"
+   },
+   "year": 1999,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q4596053",
+   "title": {
+    "en": "1er Gaou",
+    "uk": "1er Gaou",
+    "ru": "1er Gaou"
+   },
+   "creator": {
+    "en": "Magic System",
+    "uk": "Magic System",
+    "ru": "Magic System"
+   },
+   "year": 1999,
+   "genre": "african-popular"
+  },
+  {
    "id": "ark:guan-pinghu-qin",
    "title": {
     "en": "Ancient Qin Solos (Treasure Edition)",
@@ -7095,6 +7635,21 @@
      "title": "Треба встати і вийти"
     }
    ]
+  },
+  {
+   "id": "ark:nkalakatha",
+   "title": {
+    "en": "Nkalakatha",
+    "uk": "Nkalakatha",
+    "ru": "Nkalakatha"
+   },
+   "creator": {
+    "en": "Mandoza",
+    "uk": "Мандоза",
+    "ru": "Мандоза"
+   },
+   "year": 2000,
+   "genre": "african-popular"
   },
   {
    "id": "ark:discovery",
@@ -7273,6 +7828,21 @@
    },
    "year": 2002,
    "genre": "blues"
+  },
+  {
+   "id": "ark:akata-meso",
+   "title": {
+    "en": "Akata Meso",
+    "uk": "Akata Meso",
+    "ru": "Akata Meso"
+   },
+   "creator": {
+    "en": "D'Gary",
+    "uk": "Д'Гарі",
+    "ru": "Д'Гари"
+   },
+   "year": 2002,
+   "genre": "african-popular"
   },
   {
    "id": "Q580496",
@@ -7515,6 +8085,51 @@
    },
    "year": 2004,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q2841307",
+   "title": {
+    "en": "Amassakoul",
+    "uk": "Amassakoul",
+    "ru": "Amassakoul"
+   },
+   "creator": {
+    "en": "Tinariwen",
+    "uk": "Тінарівен",
+    "ru": "Тинаривен"
+   },
+   "year": 2004,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q5160563",
+   "title": {
+    "en": "Congotronics",
+    "uk": "Congotronics",
+    "ru": "Congotronics"
+   },
+   "creator": {
+    "en": "Konono Nº1",
+    "uk": "Konono Nº1",
+    "ru": "Konono Nº1"
+   },
+   "year": 2004,
+   "genre": "african-popular"
+  },
+  {
+   "id": "ark:selam-tsehaytu-beraki",
+   "title": {
+    "en": "Selam",
+    "uk": "Selam",
+    "ru": "Selam"
+   },
+   "creator": {
+    "en": "Tsehaytu Beraki",
+    "uk": "Цехайту Берахі",
+    "ru": "Цехайту Берахи"
+   },
+   "year": 2004,
+   "genre": "african-popular"
   },
   {
    "id": "Q3088296",
@@ -7954,6 +8569,21 @@
    ]
   },
   {
+   "id": "ark:le-grand-kalle",
+   "title": {
+    "en": "Le Grand Kallé: His Life, His Music",
+    "uk": "Le Grand Kallé: His Life, His Music",
+    "ru": "Le Grand Kallé: His Life, His Music"
+   },
+   "creator": {
+    "en": "Joseph Kabasele",
+    "uk": "Жозеф Кабаселе",
+    "ru": "Жозеф Кабаселе"
+   },
+   "year": 2013,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q17544553",
    "title": {
     "en": "1989",
@@ -8076,6 +8706,21 @@
    },
    "year": 2015,
    "genre": "stage-screen"
+  },
+  {
+   "id": "Q24521069",
+   "title": {
+    "en": "Live and Die in Afrika",
+    "uk": "Live and Die in Afrika",
+    "ru": "Live and Die in Afrika"
+   },
+   "creator": {
+    "en": "Sauti Sol",
+    "uk": "Sauti Sol",
+    "ru": "Sauti Sol"
+   },
+   "year": 2015,
+   "genre": "african-popular"
   },
   {
    "id": "Q27157287",
@@ -8328,6 +8973,21 @@
    ]
   },
   {
+   "id": "Q66005112",
+   "title": {
+    "en": "African Giant",
+    "uk": "African Giant",
+    "ru": "African Giant"
+   },
+   "creator": {
+    "en": "Burna Boy",
+    "uk": "Берна Бой",
+    "ru": "Берна Бой"
+   },
+   "year": 2019,
+   "genre": "african-popular"
+  },
+  {
    "id": "Q96054303",
    "title": {
     "en": "RTJ4",
@@ -8339,6 +8999,36 @@
    },
    "year": 2020,
    "genre": "hip-hop"
+  },
+  {
+   "id": "Q112683572",
+   "title": {
+    "en": "I Am the King of Amapiano: Sweet & Dust",
+    "uk": "I Am the King of Amapiano: Sweet & Dust",
+    "ru": "I Am the King of Amapiano: Sweet & Dust"
+   },
+   "creator": {
+    "en": "Kabza De Small",
+    "uk": "Kabza De Small",
+    "ru": "Kabza De Small"
+   },
+   "year": 2020,
+   "genre": "african-popular"
+  },
+  {
+   "id": "Q105062756",
+   "title": {
+    "en": "Made in Lagos",
+    "uk": "Made in Lagos",
+    "ru": "Made in Lagos"
+   },
+   "creator": {
+    "en": "Wizkid",
+    "uk": "Wizkid",
+    "ru": "Wizkid"
+   },
+   "year": 2020,
+   "genre": "african-popular"
   },
   {
    "id": "Q107278084",
