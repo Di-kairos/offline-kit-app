@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 1f89cc3
+head: b7944f8
 tests: KitCore 117/117, OfflineKit 82/82
 last_session: 10
 last_reviewed: 2026-12-16
@@ -110,3 +110,4 @@ ark-hub S07: ревью Codex круг 3 (потолок) — major 1–2 кру
 - ark-hub S07: русские названия в списках ковчега, 752 поля, сверка Antigravity (7084883). Тесты Keychain (9) не перепроверены: экран был заблокирован.
 S10 (2026-12-17): закрыта, отчёт — `progress-report-session10.md`; полки «Авторська пісня» и «Сцена та екран» 50/50, музыка 607 (12/15). Тесты на `c1e8946`: KitCore 117/117, OfflineKit 80/80.
 - ark-hub S08: юзабилити «понятно бабушке» — кнопки со словами, вопрос перед отменой, «Завантажити заново…», ручные характеристики без блокировки загрузки (e5c94b3); тексты — таблица у Di-kairos.
+- ark-hub S08: ревью Codex «Завантажити заново…» — 3 круга (997a1fd, 1f89cc3, b7944f8); бэклог: macDone при ручных характеристиках, VoiceOver-метки с названием архива, тесты сети/save/параллельного add и лимита replacing, разные причины отказа Корзины.
