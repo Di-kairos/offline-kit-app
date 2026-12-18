@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: c0cef3a
+head: a2bc4ed
 tests: KitCore 117/117, OfflineKit 82/82
 last_session: 10
 last_reviewed: 2026-12-16
@@ -23,7 +23,7 @@ next_actions:
   - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. (1) СДЕЛАНО ark-hub S05 33f5ae2 — единый статус QueueItem.checkedOK на «Завантаженнях»/«Огляді». (2) СДЕЛАНО b764eee — «перевірку перервано» пишется до пересчёта (новая строка uk ждёт взгляда Di-kairos). (3) СДЕЛАНО 58503ab — UUID тома в QueueItem, пересчёт на другом диске → «диск не подключён» (OfflineKit 70/70). (4) СДЕЛАНО d2908de — проба файла вне MainActor, O_NONBLOCK+fstat в пробе и хеше, FIFO → «не удалось прочитать» (OfflineKit 71/71). minor: инструкция перезагрузки и редирект вне списка зеркал — СДЕЛАНО 756601c (строки утверждены Di-kairos 2026-12-17; OfflineKit 73/73), Job token/attempt с нуля при том же TaskID — СДЕЛАНО 5a5053b (KitCore 117/117), тесты причин noDiskChosen/noFolderAccess/noFileAccess — СДЕЛАНО 66acf8b (OfflineKit 72/72). Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
   - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт готов — 496b8e9 (KitCore) + 2739756 (UI «Імпортувати з Rubis…», предпросмотр); ревью Codex 3 круга (потолок): Block/Major закрыты, последние Minor внесены без 4-го круга; юзабилити-walkthrough — Codex + Antigravity (тексты и порядок f53f5de). Осталось: ручная проверка Di-kairos (экспорт из Rubis → импорт → сколько нашлось); тексты импорта (en+uk, f53f5de) утверждены Di-kairos 2026-12-09; aliases в каталоге — 7fa309e (20 позиций, вручную в lists_pick.json; новым полкам — добавлять там же, если тег альбома не совпадает с title/creator)"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
-  - "Pack 5B (D-019): музыка 12/15 жанров по 50 (607); дальше африканская, регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
+  - "Pack 5B (D-019): музыка 13/15 жанров по 50 (653); дальше регги, кантри; потом классика, книги, фильмы; PDF/CSV по жанрам"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
@@ -114,3 +114,4 @@ S10 (2026-12-17): закрыта, отчёт — `progress-report-session10.md`;
 - ark-hub S08: тексты «понятно бабушке» (пункты 9–21) утверждены Di-kairos и внесены в uk/ru (9fa59fc); «архіви» оставлены. en не менялся.
 - ark-hub S08: приложение → «Digital Ark» / «Ковчег» (ark-hub D-009), bundle ID com.dikairos.digitalark, раздел → «Твоя колекція» (e24099e). Пакет A из трёх. Пакет B — «Огляд»: комната «Музика» (Rubis установлен → открыть, нет → страница загрузки) и строка о Paranoid Tools в «Ключах» (153bdbe); ревью Codex Needs changes → 95e8f34 (сбой запуска Rubis, VoiceOver, тест ссылок); Keychain-карта старых сборок не мигрирует — пользователей нет. Дальше C — документы и README.
 - ark-hub S09: пакет C — README (команда `codesign` под `Digital Ark.app`, «Your Collection», «Overview») (e0b5049), листинг и D-024 (c0cef3a).
+S11: «Африканська популярна музика» 50/50 (музыка 653); HEAD `a2bc4ed` feat: Ark African popular shelf filled to 50 albums. KitCore 117/117, OfflineKit 82/82.
