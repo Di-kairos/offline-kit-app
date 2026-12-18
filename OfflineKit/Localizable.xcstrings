@@ -3676,22 +3676,6 @@
         }
       }
     },
-    "Only after you click Download Archives. Unfinished downloads continue on their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Только после нажатия «Загрузить архивы». Незавершённые загрузки продолжаются сами при запуске, когда возвращается сеть и когда диск снова подключён. Сервер, с которого на самом деле идёт файл, виден в «Загрузках»."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тільки після натискання «Завантажити архіви». Незавершені завантаження продовжуються самі під час запуску, коли повертається мережа і коли знову підключено диск. Сервер, з якого реально йде файл, видно в «Завантаженнях»."
-          }
-        }
-      }
-    },
     "Only in three cases. Nothing about your Mac, your Ark or your keys is sent. Each server sees your IP address, as any website does." : {
       "localizations" : {
         "ru" : {
@@ -6080,22 +6064,6 @@
         }
       }
     },
-    "Delete and Download Again" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Удалить и загрузить заново"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Видалити й завантажити заново"
-          }
-        }
-      }
-    },
     "Detect Again" : {
       "localizations" : {
         "ru" : {
@@ -6124,22 +6092,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скасувати завантаження «%@»? Уже завантажену частину буде втрачено."
-          }
-        }
-      }
-    },
-    "Delete the damaged file “%@” and download it again?" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Удалить повреждённый файл «%@» и загрузить его заново?"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Видалити пошкоджений файл «%@» і завантажити його заново?"
           }
         }
       }
@@ -6208,34 +6160,82 @@
         }
       }
     },
-    "This file isn't in the kit folder, so the app won't delete it. Delete it in Finder." : {
+    "Move the damaged file “%@” to the Trash and download it again?" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Этот файл лежит вне папки набора, поэтому приложение его не удалит. Удалите его в Finder."
+            "value" : "Переместить повреждённый файл «%@» в Корзину и загрузить его заново?"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Цей файл лежить поза папкою набору, тому застосунок його не видалить. Видаліть його у Finder."
+            "value" : "Перемістити пошкоджений файл «%@» у Кошик і завантажити його заново?"
           }
         }
       }
     },
-    "Couldn't delete the damaged file. Connect the kit disk and try again." : {
+    "Move to Trash and Download Again" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не удалось удалить повреждённый файл. Подсоедините диск набора и попробуйте снова."
+            "value" : "Переместить в Корзину и загрузить заново"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не вдалося видалити пошкоджений файл. Під'єднайте диск набору і спробуйте знову."
+            "value" : "Перемістити в Кошик і завантажити заново"
+          }
+        }
+      }
+    },
+    "This file isn't in the kit folder on the chosen disk, so the app won't touch it." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этот файл лежит не в папке набора на выбранном диске, поэтому приложение его не тронет."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цей файл лежить не в папці набору на вибраному диску, тому застосунок його не чіпатиме."
+          }
+        }
+      }
+    },
+    "Couldn't move the damaged file to the Trash. Connect the kit disk and try again." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось переместить повреждённый файл в Корзину. Подсоедините диск набора и попробуйте снова."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося перемістити пошкоджений файл у Кошик. Під'єднайте диск набору і спробуйте знову."
+          }
+        }
+      }
+    },
+    "Only after you click Download Archives or Download Again…. Unfinished downloads continue on their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Только после нажатия «Загрузить архивы» или «Загрузить заново…». Незавершённые загрузки продолжаются сами при запуске, когда возвращается сеть и когда диск снова подключён. Сервер, с которого на самом деле идёт файл, виден в «Загрузках»."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тільки після натискання «Завантажити архіви» або «Завантажити заново…». Незавершені завантаження продовжуються самі під час запуску, коли повертається мережа і коли знову підключено диск. Сервер, з якого реально йде файл, видно в «Завантаженнях»."
           }
         }
       }

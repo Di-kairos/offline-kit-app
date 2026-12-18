@@ -207,27 +207,32 @@ final class DownloadQueue {
         save()
     }
 
-    /// «Завантажити заново…» после несовпадения: удалить повреждённый файл этой записи и поставить архив заново.
-    /// Удаляем только внутри выбранной папки и на диске записи — чужое не трогаем.
+    /// «Завантажити заново…» после несовпадения: убрать повреждённый файл этой записи в Корзину и поставить архив
+    /// заново. Корзина, а не удаление: файл после проверки могли заменить исправным — действие обратимо.
+    /// Только обычный файл с именем выпуска прямо в выбранной папке на диске записи; каталог, ссылку и чужое не трогаем.
     func redownload(_ item: QueueItem, entry: KiwixEntry) async {
-        guard item.failedCheck, let url = item.finished, !rechecking.contains(item.id) else { return }
-        do {
-            let folder = try folders.open()
+        guard entry.id == item.entryID, let cur = items.first(where: { $0.id == item.id }), cur.failedCheck,
+              let url = cur.finished, !rechecking.contains(item.id) else { return }
+        let folders = self.folders, name = cur.release.fileName, want = cur.volumeUUID
+        // true — убран или его уже нет; false — не файл набора; nil — нет доступа к диску. Вне главного потока.
+        let moved: Bool? = await Task.detached { () -> Bool? in
+            guard let folder = try? folders.open() else { return nil }
             defer { folder.close() }
-            guard item.isOn(volume: folder.volumeUUID),
-                  url.standardizedFileURL.path.hasPrefix(folder.url.standardizedFileURL.path + "/") else {
-                problem = String(localized: "This file isn't in the kit folder, so the app won't delete it. Delete it in Finder.")
-                return
-            }
-            // ponytail: удаление на главном потоке, как open() здесь же; на зависшем диске — в фон вместе с open()
-            do { try FileManager.default.removeItem(at: url) }
-            catch let e as CocoaError where e.code == .fileNoSuchFile {}
-        } catch {
-            problem = String(localized: "Couldn't delete the damaged file. Connect the kit disk and try again.")
-            return
+            let dir = folder.url.standardizedFileURL
+            guard want == nil || want == folder.volumeUUID, url.lastPathComponent == name,
+                  url.deletingLastPathComponent().standardizedFileURL.path == dir.path else { return false }
+            let target = dir.appendingPathComponent(name)
+            var st = stat()
+            if lstat(target.path, &st) != 0 { return errno == ENOENT ? true : nil }
+            guard st.st_mode & S_IFMT == S_IFREG else { return false }
+            // ponytail: между lstat и trashItem путь могут подменить — не страшно, Корзина обратима
+            return (try? FileManager.default.trashItem(at: target, resultingItemURL: nil)) != nil ? true : nil
+        }.value
+        switch moved {
+        case true?: remove(cur); await add([entry])
+        case false?: problem = String(localized: "This file isn't in the kit folder on the chosen disk, so the app won't touch it.")
+        case nil: problem = String(localized: "Couldn't move the damaged file to the Trash. Connect the kit disk and try again.")
         }
-        remove(item)
-        await add([entry])
     }
 
     /// «Перевірити ще раз»: пересчитать SHA-256 готового файла и сверить с суммой из `.meta4` Kiwix.

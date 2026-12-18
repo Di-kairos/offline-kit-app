@@ -168,14 +168,14 @@ private struct DirFolders: FolderAccessStoring {
 
 /// Очередь с одним готовым архивом `data` в папке `dir`, сумма в выпуске — `sha`. Возвращает и файл очереди.
 @MainActor private func finishedQueue(data: Data?, sha: String, folders: (any FolderAccessStoring)? = nil,
-                                      fileIn other: URL? = nil) async throws -> (DownloadQueue, QueueItem, URL, URL) {
+                                      fileIn other: URL? = nil, entryID: String = "e") async throws -> (DownloadQueue, QueueItem, URL, URL) {
     let dir = FileManager.default.temporaryDirectory.appendingPathComponent("kit-\(UUID().uuidString)")
     try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
     let file = (other ?? dir).appendingPathComponent("check.zim")
     if let data { try data.write(to: file) }
     let release = PinnedRelease(taskID: UUID(), fileName: file.lastPathComponent, sizeBytes: 3, sha256: sha,
                                 mirrors: [URL(string: "https://download.kiwix.org/x.zim")!])
-    let item = QueueItem(entryID: "e", title: Localized(en: "Test", ru: "Тест", uk: "Тест"), release: release, finished: file)
+    let item = QueueItem(entryID: entryID, title: Localized(en: "Test", ru: "Тест", uk: "Тест"), release: release, finished: file)
     let qf = tempQueueFile()
     try JSONEncoder().encode([item]).write(to: qf)
     let q = DownloadQueue(downloader: FakeDownloader(), resolver: FakeResolver(), folders: folders ?? DirFolders(dir: dir), file: qf)
@@ -470,26 +470,42 @@ private final class DeniedFolders: FolderAccessStoring, @unchecked Sendable {
     #expect(await d.enqueued == [first.items[0].id])
 }
 
-@MainActor @Test func downloadAgainDeletesOnlyTheDamagedFileAndQueuesTheArchive() async throws {
-    let (q, item, _, dir) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA)
+@MainActor @Test func downloadAgainTrashesOnlyTheDamagedFileAndQueuesTheSameArchive() async throws {
+    let medicine = try await medicineEntry()
+    let (q, item, _, dir) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, entryID: medicine.id)
     let neighbour = dir.appendingPathComponent("other.zim")
     try Data("x".utf8).write(to: neighbour)
-    let medicine = try await medicineEntry()
     await q.redownload(item, entry: medicine)
-    #expect(q.items.count == 1)                            // совпадения не было — ничего не делаем
+    #expect(q.items.first?.id == item.id)                  // несовпадения не было — ничего не делаем
     await q.recheck(item)                                  // не совпало
-    await q.redownload(try #require(q.items.first), entry: medicine)
+    let other = try #require(await AppModel.defaultCatalogStore(fetch: { _ in throw URLError(.notConnectedToInternet) })
+        .load().0.kiwix.first { $0.id != medicine.id })
+    await q.redownload(item, entry: other)                 // чужой архив по этой записи не ставим
+    #expect(q.items.first?.id == item.id)
+    await q.redownload(item, entry: medicine)
     #expect(!FileManager.default.fileExists(atPath: dir.appendingPathComponent("check.zim").path))
     #expect(FileManager.default.fileExists(atPath: neighbour.path))
-    #expect(q.items.map(\.entryID) == [medicine.id] && q.items.first?.finished == nil)
+    #expect(q.items.map(\.entryID) == [medicine.id] && q.items.first?.finished == nil && q.items.first?.id != item.id)
 }
 
-@MainActor @Test func downloadAgainLeavesAFileOutsideTheKitFolder() async throws {
+@MainActor @Test func downloadAgainLeavesADirectoryOrAFileOutsideTheKitFolder() async throws {
+    let medicine = try await medicineEntry()
+    // каталог на месте файла: рекурсивно не удаляем
+    let (q, item, _, dir) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, entryID: medicine.id)
+    await q.recheck(item)
+    let file = dir.appendingPathComponent("check.zim")
+    try FileManager.default.removeItem(at: file)
+    try FileManager.default.createDirectory(at: file, withIntermediateDirectories: false)
+    try Data("keep".utf8).write(to: file.appendingPathComponent("inside"))
+    await q.redownload(item, entry: medicine)
+    #expect(FileManager.default.fileExists(atPath: file.appendingPathComponent("inside").path))
+    #expect(q.items.first?.id == item.id && q.problem != nil)
+    // файл вне выбранной папки
     let elsewhere = FileManager.default.temporaryDirectory.appendingPathComponent("else-\(UUID().uuidString)")
     try FileManager.default.createDirectory(at: elsewhere, withIntermediateDirectories: true)
-    let (q, item, _, _) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, fileIn: elsewhere)
-    var bad = item; bad.verified = false                   // несовпадение из прошлой папки
-    await q.redownload(bad, entry: try await medicineEntry())
+    let (q2, item2, _, _) = try await finishedQueue(data: Data("abd".utf8), sha: abcSHA, fileIn: elsewhere, entryID: medicine.id)
+    await q2.recheck(item2)                                 // вне папки — проверить нельзя, несовпадения нет
+    #expect(q2.items.first?.failedCheck == false)
+    await q2.redownload(item2, entry: medicine)
     #expect(FileManager.default.fileExists(atPath: elsewhere.appendingPathComponent("check.zim").path))
-    #expect(q.items.count == 1 && q.problem != nil)
 }

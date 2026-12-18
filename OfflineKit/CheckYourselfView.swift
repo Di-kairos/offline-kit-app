@@ -22,7 +22,7 @@ struct CheckYourselfView: View {
         AppConnection(title: "Kiwix catalog", hosts: [NetworkPolicy.opdsEntriesURL.host!],
                       when: "When you add an archive; the archive's name is sent."),
         AppConnection(title: "Downloads", hosts: NetworkPolicy.meta4Hosts.sorted(), more: "and mirrors from the Kiwix list (HTTPS only)",
-                      when: "Only after you click Download Archives. Unfinished downloads continue on their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads."),
+                      when: "Only after you click Download Archives or Download Again…. Unfinished downloads continue on their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads."),
     ]
     /// Ссылки, которые открываются в браузере по нажатию. github.com — инструкции Paranoid Tools в «Ключах».
     static let linkHosts = NetworkPolicy.userLinkHosts.union(["github.com"]).sorted()

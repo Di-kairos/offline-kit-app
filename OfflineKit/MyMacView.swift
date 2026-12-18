@@ -11,7 +11,7 @@ struct MyMacView: View {
             PageSection("Mac") {
                 LeaderRow(title: Text("Mac")) { Text(chipLine) }
                 LeaderRow(title: Text("Memory")) { Text(memoryLine) }
-                if model.scanned == nil {
+                if model.scanned == nil, !model.planForOther {
                     Note("Couldn't read this Mac's specs. Enter them below — the downloads still go to this Mac.")
                     Button("Detect Again") { model.rescan() }.buttonStyle(OutlineButtonStyle())
                 }

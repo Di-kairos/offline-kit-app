@@ -135,6 +135,7 @@ private struct DownloadRow: View {
             status(phase)
             HStack(spacing: 8) { controls(phase) }   // кнопки со словами, не голые значки (юзабилити S08)
         }
+        .accessibilityElement(children: .contain)
         .padding(.vertical, 6)
     }
 
@@ -204,10 +205,13 @@ private struct DownloadRow: View {
         Button(item.finished == nil ? "Cancel" : "Remove", systemImage: "xmark.circle") {
             if item.finished == nil { askingCancel = true } else { queue.remove(item) }
         }
-        .buttonStyle(OutlineButtonStyle()).help(removeHelp)
+        .buttonStyle(OutlineButtonStyle()).help(removeHelp).accessibilityHint(removeHelp)
         .confirmationDialog(Text("Cancel the download of “\(item.title.current)”? The part already downloaded will be lost."),
                             isPresented: $askingCancel) {
-            Button("Cancel Download", role: .destructive) { queue.remove(item) }
+            Button("Cancel Download", role: .destructive) {
+                // пока диалог был открыт, загрузка могла закончиться: готовое не убираем
+                if queue.items.first(where: { $0.id == item.id })?.finished == nil { queue.remove(item) }
+            }
             Button("Don't Cancel", role: .cancel) {}
         }
     }
@@ -253,12 +257,12 @@ struct DamagedFileActions: View {
         let entry = model.catalog?.kiwix.first { $0.id == item.entryID }
         HStack(spacing: 8) {
             if entry != nil { Button("Download Again…") { asking = true }.buttonStyle(OutlineButtonStyle()) }
-            if let url = item.finished {
+            if let url = item.finished, item.isOn(volume: model.chosenVolume?.uuid) {   // не чужой файл с другого диска
                 Button("Show in Finder") { NSWorkspace.shared.activateFileViewerSelecting([url]) }.buttonStyle(OutlineButtonStyle())
             }
         }
-        .confirmationDialog(Text("Delete the damaged file “\(item.release.fileName)” and download it again?"), isPresented: $asking) {
-            Button("Delete and Download Again", role: .destructive) {
+        .confirmationDialog(Text("Move the damaged file “\(item.release.fileName)” to the Trash and download it again?"), isPresented: $asking) {
+            Button("Move to Trash and Download Again", role: .destructive) {
                 if let entry { Task { await model.downloads.redownload(item, entry: entry) } }
             }
         }
