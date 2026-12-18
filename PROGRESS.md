@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 153bdbe
+head: 95e8f34
 tests: KitCore 117/117, OfflineKit 82/82
 last_session: 10
 last_reviewed: 2026-12-16
@@ -112,4 +112,4 @@ S10 (2026-12-17): закрыта, отчёт — `progress-report-session10.md`;
 - ark-hub S08: юзабилити «понятно бабушке» — кнопки со словами, вопрос перед отменой, «Завантажити заново…», ручные характеристики без блокировки загрузки (e5c94b3); тексты — таблица у Di-kairos.
 - ark-hub S08: ревью Codex «Завантажити заново…» — 3 круга (997a1fd, 1f89cc3, b7944f8); бэклог: macDone при ручных характеристиках, VoiceOver-метки с названием архива, тесты сети/save/параллельного add и лимита replacing, разные причины отказа Корзины.
 - ark-hub S08: тексты «понятно бабушке» (пункты 9–21) утверждены Di-kairos и внесены в uk/ru (9fa59fc); «архіви» оставлены. en не менялся.
-- ark-hub S08: приложение → «Digital Ark» / «Ковчег» (ark-hub D-009), bundle ID com.dikairos.digitalark, раздел → «Твоя колекція» (e24099e). Пакет A из трёх. Пакет B — «Огляд»: комната «Музика» (Rubis установлен → открыть, нет → страница загрузки) и строка о Paranoid Tools в «Ключах» (153bdbe). Дальше C — документы и README.
+- ark-hub S08: приложение → «Digital Ark» / «Ковчег» (ark-hub D-009), bundle ID com.dikairos.digitalark, раздел → «Твоя колекція» (e24099e). Пакет A из трёх. Пакет B — «Огляд»: комната «Музика» (Rubis установлен → открыть, нет → страница загрузки) и строка о Paranoid Tools в «Ключах» (153bdbe); ревью Codex Needs changes → 95e8f34 (сбой запуска Rubis, VoiceOver, тест ссылок); Keychain-карта старых сборок не мигрирует — пользователей нет. Дальше C — документы и README.
