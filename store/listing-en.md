@@ -1,7 +1,8 @@
 # App Store listing — English (U.S.) · воронка внимания
 
 Поля для App Store Connect по этапам воронки niche-lab: показы → просмотры → загрузки. Лимиты Apple в скобках.
-Статус: **черновик v4 (S04): приложение бесплатное целиком (D-009); финал за Di-kairos.** Название — кандидат D-007.
+Статус: **черновик v4 (S04): приложение бесплатное целиком (D-009); финал за Di-kairos.** Название — «Digital Ark»
+(ark-hub D-009, S09: раздел «Твоя коллекция»; комнаты «Музыка» и «Ключи» в описании пока не упомянуты — решение Di-kairos).
 Правила: Kiwix, Wikipedia, LM Studio — только текстом в описании как совместимость; в названии, подзаголовке, keywords и
 на скриншотах их нет (Guideline 2.3.7, SPEC §9). Цену в тексты не пишем. Приватность — по SPEC §7.
 Keywords не повторяют слова из Name и Subtitle — Apple ищет и по ним.
@@ -30,7 +31,7 @@ Library and AI for no internet
 1. See what fits on your drive — «Мой Mac»: выбранный диск, бюджет, полоса места.
 2. A model sized for your Mac's memory — «План»: модель, почему она, размер; архивы «входит / не влезает».
 3. Leave the downloads running — «Загрузки»: очередь, полоса, проверка суммы.
-4. 200 works worth keeping — «Цифровой ковчег».
+4. 200 works worth keeping — «Твоя коллекция».
 5. Turn off Wi‑Fi and check — «Проверка».
 
 ## 2. Просмотр
@@ -57,7 +58,7 @@ Offline archives in order of what matters first: medicine, Wikipedia in your lan
 DOWNLOADS YOU CAN LEAVE RUNNING
 Archives up to 127 GB, one at a time, straight to the drive you chose. Close the window and they keep going. After a dropped connection or a restart, a download picks up where it stopped whenever the server allows it. Every finished archive is checked against its published checksum.
 
-THE DIGITAL ARK
+YOUR COLLECTION
 Four lists of 50 — world music, classical music, films, and books — arranged by date, from ancient to modern. Titles and creators only: a checklist of what you own, not a source of downloads.
 
 CHECK IT FOR REAL
