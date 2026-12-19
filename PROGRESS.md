@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: e689555
+head: 3af025d
 tests: KitCore 117/117, OfflineKit 82/82
 last_session: 10
 last_reviewed: 2026-12-16
@@ -116,3 +116,4 @@ S10 (2026-12-17): закрыта, отчёт — `progress-report-session10.md`;
 - ark-hub S09: пакет C — README (команда `codesign` под `Digital Ark.app`, «Your Collection», «Overview») (e0b5049), листинг и D-024 (c0cef3a).
 S11: «Африканська популярна музика» 50/50 (музыка 653); HEAD `a2bc4ed` feat: Ark African popular shelf filled to 50 albums. KitCore 117/117, OfflineKit 82/82.
 S11: «Реггі та Кариби» и «Кантрі» 50/50 — музыка заполнена, 750; HEAD `e689555` feat: Ark reggae & Caribbean and country shelves filled to 50 albums. KitCore 117/117, OfflineKit 82/82.
+S11: классика заполнена — 11 жанров × 50 = 550; HEAD `3af025d` feat: Ark classical shelves filled to 50 works each (11 genres, 550). KitCore 117/117, OfflineKit 82/82.
