@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 3af025d
+head: a65150d
 tests: KitCore 117/117, OfflineKit 82/82
 last_session: 10
 last_reviewed: 2026-12-16
@@ -23,7 +23,7 @@ next_actions:
   - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. (1) СДЕЛАНО ark-hub S05 33f5ae2 — единый статус QueueItem.checkedOK на «Завантаженнях»/«Огляді». (2) СДЕЛАНО b764eee — «перевірку перервано» пишется до пересчёта (новая строка uk ждёт взгляда Di-kairos). (3) СДЕЛАНО 58503ab — UUID тома в QueueItem, пересчёт на другом диске → «диск не подключён» (OfflineKit 70/70). (4) СДЕЛАНО d2908de — проба файла вне MainActor, O_NONBLOCK+fstat в пробе и хеше, FIFO → «не удалось прочитать» (OfflineKit 71/71). minor: инструкция перезагрузки и редирект вне списка зеркал — СДЕЛАНО 756601c (строки утверждены Di-kairos 2026-12-17; OfflineKit 73/73), Job token/attempt с нуля при том же TaskID — СДЕЛАНО 5a5053b (KitCore 117/117), тесты причин noDiskChosen/noFolderAccess/noFileAccess — СДЕЛАНО 66acf8b (OfflineKit 72/72). Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
   - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт готов — 496b8e9 (KitCore) + 2739756 (UI «Імпортувати з Rubis…», предпросмотр); ревью Codex 3 круга (потолок): Block/Major закрыты, последние Minor внесены без 4-го круга; юзабилити-walkthrough — Codex + Antigravity (тексты и порядок f53f5de). Осталось: ручная проверка Di-kairos (экспорт из Rubis → импорт → сколько нашлось); тексты импорта (en+uk, f53f5de) утверждены Di-kairos 2026-12-09; aliases в каталоге — 7fa309e (20 позиций, вручную в lists_pick.json; новым полкам — добавлять там же, если тег альбома не совпадает с title/creator)"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
-  - "Pack 5B (D-019): музыка 15/15 по 50 (750) — готово; потом классика, книги, фильмы; PDF/CSV по жанрам"
+  - "Pack 5B (D-019): музыка 750, классика 550, книги 1700 — готово; осталось: фильмы 16×100; PDF/CSV по жанрам"
   - "Pack 5A (D-011): 5A.3 поиск Apple Music/Spotify → 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
@@ -117,3 +117,4 @@ S10 (2026-12-17): закрыта, отчёт — `progress-report-session10.md`;
 S11: «Африканська популярна музика» 50/50 (музыка 653); HEAD `a2bc4ed` feat: Ark African popular shelf filled to 50 albums. KitCore 117/117, OfflineKit 82/82.
 S11: «Реггі та Кариби» и «Кантрі» 50/50 — музыка заполнена, 750; HEAD `e689555` feat: Ark reggae & Caribbean and country shelves filled to 50 albums. KitCore 117/117, OfflineKit 82/82.
 S11: классика заполнена — 11 жанров × 50 = 550; HEAD `3af025d` feat: Ark classical shelves filled to 50 works each (11 genres, 550). KitCore 117/117, OfflineKit 82/82.
+S11: книги заполнены — 17 жанров × 100 = 1700; HEAD `a65150d` feat: Ark book shelves filled to 100 works each (17 genres, 1700). KitCore 117/117; OfflineKit 68/82 — 14 падений KeysMapTests на Keychain (-25308, Mac заблокирован), перепроверить на разблокированном.
