@@ -16,6 +16,36 @@
  },
  {
   "creator": {
+   "en": "Saint Yared (attributed), Ethiopian Orthodox tradition of Aksum",
+   "ru": "Святой Яред (традиционная атрибуция), эфиопская православная традиция Аксума",
+   "uk": "Святий Яред (традиційна атрибуція), ефіопська православна традиція Аксуму"
+  },
+  "genre": "sacred",
+  "id": "ark:deggwa-ethiopian-antiphonary",
+  "title": {
+   "en": "Deggwa (Ethiopian Antiphonary)",
+   "ru": "Дэггва (эфиопский антифонарий)",
+   "uk": "Деггва (ефіопський антифонарій)"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Byzantine liturgical tradition, Constantinople",
+   "ru": "Византийская литургическая традиция, Константинополь",
+   "uk": "Візантійська літургійна традиція, Константинополь"
+  },
+  "genre": "sacred",
+  "id": "ark:akathist-hymn-to-the-mother-of-god",
+  "title": {
+   "en": "Akathist Hymn to the Mother of God",
+   "ru": "Акафист Пресвятой Богородице",
+   "uk": "Акафіст до Пресвятої Богородиці"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Japanese court music (gagaku)",
    "ru": "Японская придворная музыка (гагаку)",
    "uk": "Японська придворна музика (ґаґаку)"
@@ -26,6 +56,21 @@
    "en": "Etenraku",
    "ru": "Этэнраку",
    "uk": "Етенраку"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Japanese Buddhist shōmyō tradition",
+   "ru": "Японская буддийская традиция пения сёмё",
+   "uk": "Японська буддійська традиція співу сьомьо"
+  },
+  "genre": "sacred",
+  "id": "ark:shika-hoyo-fourfold-buddhist-service",
+  "title": {
+   "en": "Shika Hōyō (Fourfold Buddhist Service)",
+   "ru": "Сика хоё (четырёхчастная буддийская служба)",
+   "uk": "Сіка хойо (чотиричастинна буддійська служба)"
   },
   "year": null
  },
@@ -76,6 +121,66 @@
  },
  {
   "creator": {
+   "en": "Anonymous English polyphonic tradition, Reading",
+   "ru": "Анонимная английская полифоническая традиция, Рединг",
+   "uk": "Анонімна англійська поліфонічна традиція, Редінг"
+  },
+  "genre": "choral",
+  "id": "ark:sumer-is-icumen-in",
+  "title": {
+   "en": "Sumer Is Icumen In",
+   "ru": "Лето пришло",
+   "uk": "Літо настало"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Alfonso X of Castile and his court",
+   "ru": "Альфонсо X Кастильский и его двор",
+   "uk": "Альфонсо X Кастильський і його двір"
+  },
+  "genre": "song",
+  "id": "ark:cantiga-no-10-rosa-das-rosas",
+  "title": {
+   "en": "Cantiga No. 10, “Rosa das rosas”",
+   "ru": "Кантига № 10 «Роза роз»",
+   "uk": "Кантига № 10 «Троянда троянд»"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Adam de la Halle",
+   "ru": "Адам де ла Аль",
+   "uk": "Адам де ла Аль"
+  },
+  "genre": "choral",
+  "id": "ark:fi-mari-de-vostre-amour",
+  "title": {
+   "en": "Fi, mari, de vostre amour",
+   "ru": "Fi, mari, de vostre amour",
+   "uk": "Fi, mari, de vostre amour"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Anonymous (Robertsbridge Codex, England)",
+   "ru": "Аноним (Робертсбриджский кодекс, Англия)",
+   "uk": "Анонім (Робертсбриджський кодекс, Англія)"
+  },
+  "genre": "keyboard",
+  "id": "ark:estampie-retrove",
+  "title": {
+   "en": "Estampie Retrové",
+   "ru": "Эстампи «Retrové»",
+   "uk": "Естампі «Retrové»"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Guillaume de Machaut",
    "ru": "Гийом де Машо",
    "uk": "Гійом де Машо"
@@ -86,6 +191,96 @@
    "en": "Messe de Nostre Dame",
    "ru": "Месса Нотр-Дам",
    "uk": "Меса Богоматері"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Francesco Landini",
+   "ru": "Франческо Ландини",
+   "uk": "Франческо Ландіні"
+  },
+  "genre": "choral",
+  "id": "Q111135396",
+  "title": {
+   "en": "Ecco la primavera",
+   "ru": "Вот и весна",
+   "uk": "Ось і весна"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Chinese guqin tradition",
+   "ru": "Китайская традиция игры на гуцине",
+   "uk": "Китайська традиція гри на гуціні"
+  },
+  "genre": "solo",
+  "id": "ark:guangling-san",
+  "title": {
+   "en": "Guangling San",
+   "ru": "Гуанлинская мелодия",
+   "uk": "Гуанлінська мелодія"
+  },
+  "year": 1425
+ },
+ {
+  "creator": {
+   "en": "Guillaume Dufay",
+   "ru": "Гийом Дюфаи",
+   "uk": "Гійом Дюфаї"
+  },
+  "genre": "sacred",
+  "id": "Q589115",
+  "title": {
+   "en": "Nuper rosarum flores",
+   "ru": "Nuper rosarum flores",
+   "uk": "Nuper rosarum flores"
+  },
+  "year": 1436
+ },
+ {
+  "creator": {
+   "en": "Gilles Binchois",
+   "ru": "Жиль Беншуа",
+   "uk": "Жиль Беншуа"
+  },
+  "genre": "choral",
+  "id": "ark:de-plus-en-plus",
+  "title": {
+   "en": "De plus en plus",
+   "ru": "De plus en plus",
+   "uk": "De plus en plus"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Conrad Paumann",
+   "ru": "Конрад Пауман",
+   "uk": "Конрад Пауманн"
+  },
+  "genre": "keyboard",
+  "id": "ark:mit-ganczen-willen",
+  "title": {
+   "en": "Mit ganczen Willen",
+   "ru": "Всем сердцем",
+   "uk": "Усім серцем"
+  },
+  "year": 1452
+ },
+ {
+  "creator": {
+   "en": "Johannes Ockeghem",
+   "ru": "Иоганнес Окегем",
+   "uk": "Йоганнес Окегем"
+  },
+  "genre": "sacred",
+  "id": "ark:requiem-missa-pro-defunctis",
+  "title": {
+   "en": "Requiem (Missa pro defunctis)",
+   "ru": "Реквием (Missa pro defunctis)",
+   "uk": "Реквієм (Missa pro defunctis)"
   },
   "year": null
  },
@@ -103,6 +298,156 @@
    "uk": "Ave Maria … virgo serena"
   },
   "year": null
+ },
+ {
+  "creator": {
+   "en": "Bartolomeo Tromboncino",
+   "ru": "Бартоломео Тромбончино",
+   "uk": "Бартоломео Тромбончіно"
+  },
+  "genre": "song",
+  "id": "ark:ostinato-vo-seguire",
+  "title": {
+   "en": "Ostinato vo’ seguire",
+   "ru": "Ostinato vo’ seguire",
+   "uk": "Ostinato vo’ seguire"
+  },
+  "year": 1509
+ },
+ {
+  "creator": {
+   "en": "Clément Janequin",
+   "ru": "Клеман Жанекен",
+   "uk": "Клеман Жанекен"
+  },
+  "genre": "choral",
+  "id": "ark:la-guerre-the-battle-of-marignano",
+  "title": {
+   "en": "La Guerre (The Battle of Marignano)",
+   "ru": "Война (Битва при Мариньяно)",
+   "uk": "Війна (Битва при Маріньяно)"
+  },
+  "year": 1528
+ },
+ {
+  "creator": {
+   "en": "Chinese qin-song tradition",
+   "ru": "Китайская традиция пения под гуцинь",
+   "uk": "Китайська традиція співу під ґуцінь"
+  },
+  "genre": "song",
+  "id": "ark:yangguan-sandie-three-refrains-at-yang-pass",
+  "title": {
+   "en": "Yangguan Sandie (Three Refrains at Yang Pass)",
+   "ru": "Три повтора у заставы Янгуань",
+   "uk": "Три повтори біля застави Янґуань"
+  },
+  "year": 1530
+ },
+ {
+  "creator": {
+   "en": "Luis de Milán",
+   "ru": "Луис де Милан",
+   "uk": "Луїс де Мілан"
+  },
+  "genre": "solo",
+  "id": "ark:six-pavans-for-vihuela",
+  "title": {
+   "en": "Six Pavans for Vihuela",
+   "ru": "Шесть паван для виуэлы",
+   "uk": "Шість паван для віуели"
+  },
+  "year": 1536
+ },
+ {
+  "creator": {
+   "en": "Luys de Narváez",
+   "ru": "Луис де Нарваэс",
+   "uk": "Луїс де Нарваес"
+  },
+  "genre": "song",
+  "id": "ark:paseabase-el-rey-moro",
+  "title": {
+   "en": "Paseábase el rey moro",
+   "ru": "Прогуливался мавританский король",
+   "uk": "Прогулювався мавританський король"
+  },
+  "year": 1538
+ },
+ {
+  "creator": {
+   "en": "Jacques Arcadelt",
+   "ru": "Жак Аркадельт",
+   "uk": "Жак Аркадельт"
+  },
+  "genre": "choral",
+  "id": "Q116266674",
+  "title": {
+   "en": "Il bianco e dolce cigno",
+   "ru": "Белый нежный лебедь",
+   "uk": "Білий ніжний лебідь"
+  },
+  "year": 1539
+ },
+ {
+  "creator": {
+   "en": "Heinrich Isaac",
+   "ru": "Генрих Изаак",
+   "uk": "Генріх Ізаак"
+  },
+  "genre": "choral",
+  "id": "Q2780105",
+  "title": {
+   "en": "Innsbruck, ich muss dich lassen",
+   "ru": "Инсбрук, я должен тебя покинуть",
+   "uk": "Інсбруку, я мушу тебе покинути"
+  },
+  "year": 1539
+ },
+ {
+  "creator": {
+   "en": "Alonso Mudarra",
+   "ru": "Алонсо Мударра",
+   "uk": "Алонсо Мударра"
+  },
+  "genre": "solo",
+  "id": "ark:fantasia-no-10-imitating-the-harp-in-the-manner-",
+  "title": {
+   "en": "Fantasia No. 10, Imitating the Harp in the Manner of Ludovico",
+   "ru": "Фантазия № 10, подражающая игре Людовико на арфе",
+   "uk": "Фантазія № 10, що наслідує гру Людовіко на арфі"
+  },
+  "year": 1546
+ },
+ {
+  "creator": {
+   "en": "Ashkenazi Jewish liturgical tradition, Central Europe",
+   "ru": "Ашкеназская литургическая традиция, Центральная Европа",
+   "uk": "Ашкеназька літургійна традиція, Центральна Європа"
+  },
+  "genre": "sacred",
+  "id": "ark:kol-nidre",
+  "title": {
+   "en": "Kol Nidre",
+   "ru": "Коль нидрей",
+   "uk": "Кол нідрей"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Maddalena Casulana",
+   "ru": "Маддалена Казулана",
+   "uk": "Маддалена Казулана"
+  },
+  "genre": "choral",
+  "id": "ark:morir-non-puo-il-mio-cuore",
+  "title": {
+   "en": "Morir non può il mio cuore",
+   "ru": "Моё сердце не может умереть",
+   "uk": "Моє серце не може померти"
+  },
+  "year": 1566
  },
  {
   "creator": {
@@ -136,6 +481,201 @@
  },
  {
   "creator": {
+   "en": "Antonio de Cabezón",
+   "ru": "Антонио де Кабесон",
+   "uk": "Антоніо де Кабесон"
+  },
+  "genre": "keyboard",
+  "id": "ark:diferencias-sobre-el-canto-del-caballero",
+  "title": {
+   "en": "Diferencias sobre el canto del caballero",
+   "ru": "Вариации на «Песнь рыцаря»",
+   "uk": "Варіації на «Пісню лицаря»"
+  },
+  "year": 1578
+ },
+ {
+  "creator": {
+   "en": "Orlando di Lasso",
+   "ru": "Орландо ди Лассо",
+   "uk": "Орландо ді Лассо"
+  },
+  "genre": "choral",
+  "id": "ark:matona-mia-cara",
+  "title": {
+   "en": "Matona mia cara",
+   "ru": "Matona mia cara",
+   "uk": "Matona mia cara"
+  },
+  "year": 1581
+ },
+ {
+  "creator": {
+   "en": "William Byrd",
+   "ru": "Уильям Бёрд",
+   "uk": "Вільям Берд"
+  },
+  "genre": "sacred",
+  "id": "Q6784039",
+  "title": {
+   "en": "Mass for Four Voices",
+   "ru": "Месса на четыре голоса",
+   "uk": "Меса на чотири голоси"
+  },
+  "year": 1593
+ },
+ {
+  "creator": {
+   "en": "Vittoria Aleotti",
+   "ru": "Виттория Алеотти",
+   "uk": "Вітторія Алеотті"
+  },
+  "genre": "choral",
+  "id": "ark:ghirlanda-de-madrigali",
+  "title": {
+   "en": "Ghirlanda de madrigali",
+   "ru": "Венок мадригалов",
+   "uk": "Вінок мадригалів"
+  },
+  "year": 1593
+ },
+ {
+  "creator": {
+   "en": "Thomas Morley",
+   "ru": "Томас Морли",
+   "uk": "Томас Морлі"
+  },
+  "genre": "choral",
+  "id": "Q288774",
+  "title": {
+   "en": "Now Is the Month of Maying",
+   "ru": "Вот и месяц май",
+   "uk": "Ось і місяць травень"
+  },
+  "year": 1595
+ },
+ {
+  "creator": {
+   "en": "Giovanni Gabrieli",
+   "ru": "Джованни Габриели",
+   "uk": "Джованні Габріелі"
+  },
+  "genre": "chamber",
+  "id": "ark:sonata-pian-e-forte",
+  "title": {
+   "en": "Sonata pian’ e forte",
+   "ru": "Соната «Тихо и громко»",
+   "uk": "Соната «Тихо й голосно»"
+  },
+  "year": 1597
+ },
+ {
+  "creator": {
+   "en": "Luca Marenzio",
+   "ru": "Лука Маренцио",
+   "uk": "Лука Маренціо"
+  },
+  "genre": "choral",
+  "id": "ark:solo-e-pensoso",
+  "title": {
+   "en": "Solo e pensoso",
+   "ru": "Одинокий и задумчивый",
+   "uk": "Самотній і замислений"
+  },
+  "year": 1599
+ },
+ {
+  "creator": {
+   "en": "Jacopo Peri",
+   "ru": "Якопо Пери",
+   "uk": "Якопо Пері"
+  },
+  "genre": "opera",
+  "id": "Q748501",
+  "title": {
+   "en": "Euridice",
+   "ru": "Эвридика",
+   "uk": "Еврідіка"
+  },
+  "year": 1600
+ },
+ {
+  "creator": {
+   "en": "John Dowland",
+   "ru": "Джон Доуленд",
+   "uk": "Джон Доуленд"
+  },
+  "genre": "song",
+  "id": "ark:flow-my-tears",
+  "title": {
+   "en": "Flow, My Tears",
+   "ru": "Лейтесь, слёзы мои",
+   "uk": "Лийтеся, сльози мої"
+  },
+  "year": 1600
+ },
+ {
+  "creator": {
+   "en": "Thomas Weelkes",
+   "ru": "Томас Уилкс",
+   "uk": "Томас Вілкс"
+  },
+  "genre": "choral",
+  "id": "ark:as-vesta-was-from-latmos-hill-descending",
+  "title": {
+   "en": "As Vesta Was from Latmos Hill Descending",
+   "ru": "Когда Веста спускалась с горы Латмос",
+   "uk": "Коли Веста спускалася з гори Латмос"
+  },
+  "year": 1601
+ },
+ {
+  "creator": {
+   "en": "Giulio Caccini",
+   "ru": "Джулио Каччини",
+   "uk": "Джуліо Каччіні"
+  },
+  "genre": "song",
+  "id": "Q142564608",
+  "title": {
+   "en": "Amarilli, mia bella",
+   "ru": "Амарилли, красавица моя",
+   "uk": "Амаріллі, красуне моя"
+  },
+  "year": 1602
+ },
+ {
+  "creator": {
+   "en": "Giovanni Girolamo Kapsberger",
+   "ru": "Джованни Джироламо Капсбергер",
+   "uk": "Джованні Джироламо Капсбергер"
+  },
+  "genre": "solo",
+  "id": "ark:toccata-arpeggiata",
+  "title": {
+   "en": "Toccata arpeggiata",
+   "ru": "Арпеджированная токката",
+   "uk": "Арпеджована токата"
+  },
+  "year": 1604
+ },
+ {
+  "creator": {
+   "en": "Tomás Luis de Victoria",
+   "ru": "Томас Луис де Виктория",
+   "uk": "Томас Луїс де Вікторія"
+  },
+  "genre": "sacred",
+  "id": "ark:officium-defunctorum-requiem-for-six-voices",
+  "title": {
+   "en": "Officium defunctorum (Requiem for Six Voices)",
+   "ru": "Заупокойная служба (реквием на шесть голосов)",
+   "uk": "Заупокійна служба (реквієм на шість голосів)"
+  },
+  "year": 1605
+ },
+ {
+  "creator": {
    "en": "Claudio Monteverdi",
    "ru": "Клаудио Монтеверди",
    "uk": "Клаудіо Монтеверді"
@@ -148,6 +688,126 @@
    "uk": "Орфей"
   },
   "year": 1607
+ },
+ {
+  "creator": {
+   "en": "Adriano Banchieri",
+   "ru": "Адриано Банкьери",
+   "uk": "Адріано Банк’єрі"
+  },
+  "genre": "choral",
+  "id": "ark:festino-nella-sera-del-giovedi-grasso",
+  "title": {
+   "en": "Festino nella sera del giovedì grasso",
+   "ru": "Праздник в вечер Жирного четверга",
+   "uk": "Свято ввечері Жирного четверга"
+  },
+  "year": 1608
+ },
+ {
+  "creator": {
+   "en": "Jan Pieterszoon Sweelinck",
+   "ru": "Ян Питерсзон Свелинк",
+   "uk": "Ян Пітерсзон Свелінк"
+  },
+  "genre": "keyboard",
+  "id": "ark:variations-on-mein-junges-leben-hat-ein-end",
+  "title": {
+   "en": "Variations on “Mein junges Leben hat ein End”",
+   "ru": "Вариации на «Моя юная жизнь подходит к концу»",
+   "uk": "Варіації на «Моє юне життя добігає кінця»"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Carlo Gesualdo",
+   "ru": "Карло Джезуальдо",
+   "uk": "Карло Джезуальдо"
+  },
+  "genre": "choral",
+  "id": "ark:moro-lasso-al-mio-duolo",
+  "title": {
+   "en": "Moro, lasso, al mio duolo",
+   "ru": "Я умираю от горя",
+   "uk": "Я вмираю від горя"
+  },
+  "year": 1611
+ },
+ {
+  "creator": {
+   "en": "Settimia Caccini",
+   "ru": "Сеттимия Каччини",
+   "uk": "Сеттімія Каччіні"
+  },
+  "genre": "song",
+  "id": "ark:gia-sperai-non-spero-hor-piu",
+  "title": {
+   "en": "Già sperai, non spero hor più",
+   "ru": "Когда-то я надеялась, теперь уже нет",
+   "uk": "Колись я сподівалася, тепер уже ні"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Francesca Caccini",
+   "ru": "Франческа Каччини",
+   "uk": "Франческа Каччіні"
+  },
+  "genre": "opera",
+  "id": "ark:the-liberation-of-ruggiero-from-the-island-of-al",
+  "title": {
+   "en": "The Liberation of Ruggiero from the Island of Alcina",
+   "ru": "Освобождение Руджеро с острова Альчины",
+   "uk": "Визволення Руджеро з острова Альчіни"
+  },
+  "year": 1625
+ },
+ {
+  "creator": {
+   "en": "Quechua Catholic tradition, Peru",
+   "ru": "Католическая традиция кечуа, Перу",
+   "uk": "Католицька традиція кечуа, Перу"
+  },
+  "genre": "sacred",
+  "id": "ark:hanacpachap-cussicuinin",
+  "title": {
+   "en": "Hanacpachap cussicuinin",
+   "ru": "Hanacpachap cussicuinin",
+   "uk": "Hanacpachap cussicuinin"
+  },
+  "year": 1631
+ },
+ {
+  "creator": {
+   "en": "Girolamo Frescobaldi",
+   "ru": "Джироламо Фрескобальди",
+   "uk": "Джироламо Фрескобальді"
+  },
+  "genre": "keyboard",
+  "id": "Q3072749",
+  "title": {
+   "en": "Fiori musicali",
+   "ru": "Музыкальные цветы",
+   "uk": "Музичні квіти"
+  },
+  "year": 1635
+ },
+ {
+  "creator": {
+   "en": "Heinrich Schütz",
+   "ru": "Генрих Шютц",
+   "uk": "Генріх Шютц"
+  },
+  "genre": "sacred",
+  "id": "ark:musikalische-exequien-swv-279281",
+  "title": {
+   "en": "Musikalische Exequien, SWV 279–281",
+   "ru": "Музыкальные экзеквии, SWV 279–281",
+   "uk": "Музичні екзеквії, SWV 279–281"
+  },
+  "year": 1636
  },
  {
   "creator": {
@@ -166,6 +826,231 @@
  },
  {
   "creator": {
+   "en": "Jacob van Eyck",
+   "ru": "Якоб ван Эйк",
+   "uk": "Якоб ван Ейк"
+  },
+  "genre": "solo",
+  "id": "ark:the-english-nightingale",
+  "title": {
+   "en": "The English Nightingale",
+   "ru": "Английский соловей",
+   "uk": "Англійський соловей"
+  },
+  "year": 1644
+ },
+ {
+  "creator": {
+   "en": "Giacomo Carissimi",
+   "ru": "Джакомо Кариссими",
+   "uk": "Джакомо Каріссімі"
+  },
+  "genre": "sacred",
+  "id": "Q6180390",
+  "title": {
+   "en": "Jephte",
+   "ru": "Иеффай",
+   "uk": "Єфай"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Chiara Margarita Cozzolani",
+   "ru": "Кьяра Маргарита Коццолани",
+   "uk": "К’яра Маргарита Коццолані"
+  },
+  "genre": "sacred",
+  "id": "ark:magnificat-primo",
+  "title": {
+   "en": "Magnificat primo",
+   "ru": "Первый магнификат",
+   "uk": "Перший магніфікат"
+  },
+  "year": 1650
+ },
+ {
+  "creator": {
+   "en": "Francesco Cavalli",
+   "ru": "Франческо Кавалли",
+   "uk": "Франческо Каваллі"
+  },
+  "genre": "opera",
+  "id": "Q536064",
+  "title": {
+   "en": "La Calisto",
+   "ru": "Каллисто",
+   "uk": "Каллісто"
+  },
+  "year": 1651
+ },
+ {
+  "creator": {
+   "en": "Jean de Cambefort",
+   "ru": "Жан де Камбефор",
+   "uk": "Жан де Камбефор"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:ballet-royal-de-la-nuit-vocal-music",
+  "title": {
+   "en": "Ballet Royal de la Nuit (Vocal Music)",
+   "ru": "Королевский балет ночи (вокальные номера)",
+   "uk": "Королівський балет ночі (вокальні номери)"
+  },
+  "year": 1653
+ },
+ {
+  "creator": {
+   "en": "Barbara Strozzi",
+   "ru": "Барбара Строцци",
+   "uk": "Барбара Строцці"
+  },
+  "genre": "sacred",
+  "id": "ark:mater-anna-op-5",
+  "title": {
+   "en": "Mater Anna, Op. 5",
+   "ru": "Mater Anna, op. 5",
+   "uk": "Mater Anna, op. 5"
+  },
+  "year": 1655
+ },
+ {
+  "creator": {
+   "en": "Biagio Marini",
+   "ru": "Бьяджо Марини",
+   "uk": "Б’яджо Маріні"
+  },
+  "genre": "chamber",
+  "id": "ark:passacaglia-op-22",
+  "title": {
+   "en": "Passacaglia, Op. 22",
+   "ru": "Пассакалия, op. 22",
+   "uk": "Пасакалія, op. 22"
+  },
+  "year": 1655
+ },
+ {
+  "creator": {
+   "en": "Johann Jakob Froberger",
+   "ru": "Иоганн Якоб Фробергер",
+   "uk": "Йоганн Якоб Фробергер"
+  },
+  "genre": "keyboard",
+  "id": "ark:lament-on-the-death-of-ferdinand-iii-fbwv-633",
+  "title": {
+   "en": "Lament on the Death of Ferdinand III, FbWV 633",
+   "ru": "Плач на смерть Фердинанда III, FbWV 633",
+   "uk": "Плач на смерть Фердинанда III, FbWV 633"
+  },
+  "year": 1657
+ },
+ {
+  "creator": {
+   "en": "Yatsuhashi Kengyō",
+   "ru": "Яцухаси Кэнгё",
+   "uk": "Яцухасі Кенґьо"
+  },
+  "genre": "solo",
+  "id": "ark:rokudan-no-shirabe",
+  "title": {
+   "en": "Rokudan no Shirabe",
+   "ru": "Мелодия из шести частей",
+   "uk": "Мелодія із шести частин"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Dieterich Buxtehude",
+   "ru": "Дитерих Букстехуде",
+   "uk": "Дітеріх Букстегуде"
+  },
+  "genre": "sacred",
+  "id": "ark:membra-jesu-nostri-buxwv-75",
+  "title": {
+   "en": "Membra Jesu nostri, BuxWV 75",
+   "ru": "Membra Jesu nostri, BuxWV 75",
+   "uk": "Membra Jesu nostri, BuxWV 75"
+  },
+  "year": 1680
+ },
+ {
+  "creator": {
+   "en": "Heinrich Ignaz Franz Biber",
+   "ru": "Генрих Игнац Франц Бибер",
+   "uk": "Генріх Іґнац Франц Бібер"
+  },
+  "genre": "chamber",
+  "id": "ark:mensa-sonora",
+  "title": {
+   "en": "Mensa sonora",
+   "ru": "Музыкальный стол",
+   "uk": "Музичний стіл"
+  },
+  "year": 1680
+ },
+ {
+  "creator": {
+   "en": "John Blow",
+   "ru": "Джон Блоу",
+   "uk": "Джон Блоу"
+  },
+  "genre": "choral",
+  "id": "ark:great-sir-the-joy-of-all-our-hearts",
+  "title": {
+   "en": "Great Sir, the Joy of All Our Hearts",
+   "ru": "Великий государь, радость всех наших сердец",
+   "uk": "Великий володарю, радість усіх наших сердець"
+  },
+  "year": 1681
+ },
+ {
+  "creator": {
+   "en": "Jean-Baptiste Lully",
+   "ru": "Жан-Батист Люлли",
+   "uk": "Жан-Батіст Люллі"
+  },
+  "genre": "orchestral",
+  "id": "ark:overture-to-armide",
+  "title": {
+   "en": "Overture to Armide",
+   "ru": "Увертюра к «Армиде»",
+   "uk": "Увертюра до «Арміди»"
+  },
+  "year": 1686
+ },
+ {
+  "creator": {
+   "en": "Robert de Visée",
+   "ru": "Робер де Визе",
+   "uk": "Робер де Візе"
+  },
+  "genre": "solo",
+  "id": "ark:guitar-suite-no-9-in-d-minor",
+  "title": {
+   "en": "Guitar Suite No. 9 in D minor",
+   "ru": "Сюита для гитары № 9 ре минор",
+   "uk": "Сюїта для гітари № 9 ре мінор"
+  },
+  "year": 1686
+ },
+ {
+  "creator": {
+   "en": "Marc-Antoine Charpentier",
+   "ru": "Марк-Антуан Шарпантье",
+   "uk": "Марк-Антуан Шарпантьє"
+  },
+  "genre": "opera",
+  "id": "ark:david-and-jonathan",
+  "title": {
+   "en": "David and Jonathan",
+   "ru": "Давид и Ионафан",
+   "uk": "Давид і Йонатан"
+  },
+  "year": 1688
+ },
+ {
+  "creator": {
    "en": "Henry Purcell",
    "ru": "Генри Пёрселл",
    "uk": "Генрі Перселл"
@@ -176,6 +1061,21 @@
    "en": "Dido and Aeneas",
    "ru": "Дидона и Эней",
    "uk": "Дідона та Еней"
+  },
+  "year": 1689
+ },
+ {
+  "creator": {
+   "en": "Domenico Gabrielli",
+   "ru": "Доменико Габриэлли",
+   "uk": "Доменіко Габріеллі"
+  },
+  "genre": "solo",
+  "id": "ark:seven-ricercars-for-solo-cello",
+  "title": {
+   "en": "Seven Ricercars for Solo Cello",
+   "ru": "Семь ричеркаров для виолончели соло",
+   "uk": "Сім ричеркарів для віолончелі соло"
   },
   "year": 1689
  },
@@ -196,6 +1096,96 @@
  },
  {
   "creator": {
+   "en": "Johann Paul von Westhoff",
+   "ru": "Иоганн Пауль фон Вестгоф",
+   "uk": "Йоганн Пауль фон Вестгоф"
+  },
+  "genre": "solo",
+  "id": "ark:six-suites-for-solo-violin",
+  "title": {
+   "en": "Six Suites for Solo Violin",
+   "ru": "Шесть сюит для скрипки соло",
+   "uk": "Шість сюїт для скрипки соло"
+  },
+  "year": 1696
+ },
+ {
+  "creator": {
+   "en": "André Campra",
+   "ru": "Андре Кампра",
+   "uk": "Андре Кампра"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:leurope-galante",
+  "title": {
+   "en": "L’Europe galante",
+   "ru": "Галантная Европа",
+   "uk": "Галантна Європа"
+  },
+  "year": 1697
+ },
+ {
+  "creator": {
+   "en": "Buhurizade Mustafa Itri",
+   "ru": "Бухуризаде Мустафа Итри",
+   "uk": "Бухурізаде Мустафа Ітрі"
+  },
+  "genre": "sacred",
+  "id": "ark:segah-tekbir",
+  "title": {
+   "en": "Segâh Tekbir",
+   "ru": "Такбир в макаме сегях",
+   "uk": "Такбір у макамі сеґях"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Johann Kuhnau",
+   "ru": "Иоганн Кунау",
+   "uk": "Йоганн Кунау"
+  },
+  "genre": "keyboard",
+  "id": "Q3964692",
+  "title": {
+   "en": "Biblical Sonatas",
+   "ru": "Библейские сонаты",
+   "uk": "Біблійні сонати"
+  },
+  "year": 1700
+ },
+ {
+  "creator": {
+   "en": "Giuseppe Torelli",
+   "ru": "Джузеппе Торелли",
+   "uk": "Джузеппе Тореллі"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-e-minor-op-8-no-9",
+  "title": {
+   "en": "Violin Concerto in E minor, Op. 8 No. 9",
+   "ru": "Концерт для скрипки ми минор, op. 8 № 9",
+   "uk": "Концерт для скрипки мі мінор, op. 8 № 9"
+  },
+  "year": 1709
+ },
+ {
+  "creator": {
+   "en": "Louis-Nicolas Clérambault",
+   "ru": "Луи-Никола Клерамбо",
+   "uk": "Луї-Нікола Клерамбо"
+  },
+  "genre": "song",
+  "id": "Q16930565",
+  "title": {
+   "en": "Orphée",
+   "ru": "Орфей",
+   "uk": "Орфей"
+  },
+  "year": 1710
+ },
+ {
+  "creator": {
    "en": "Arcangelo Corelli",
    "ru": "Арканджело Корелли",
    "uk": "Арканджело Кореллі"
@@ -208,6 +1198,21 @@
    "uk": "Різдвяний концерт, op. 6 № 8"
   },
   "year": 1714
+ },
+ {
+  "creator": {
+   "en": "Élisabeth Jacquet de La Guerre",
+   "ru": "Элизабет Жаке де ла Герр",
+   "uk": "Елізабет Жаке де ла Герр"
+  },
+  "genre": "song",
+  "id": "ark:semele",
+  "title": {
+   "en": "Sémélé",
+   "ru": "Семела",
+   "uk": "Семела"
+  },
+  "year": 1715
  },
  {
   "creator": {
@@ -226,6 +1231,81 @@
  },
  {
   "creator": {
+   "en": "Alessandro Scarlatti",
+   "ru": "Алессандро Скарлатти",
+   "uk": "Алессандро Скарлатті"
+  },
+  "genre": "opera",
+  "id": "Q1547049",
+  "title": {
+   "en": "Griselda",
+   "ru": "Гризельда",
+   "uk": "Грізельда"
+  },
+  "year": 1721
+ },
+ {
+  "creator": {
+   "en": "Silvius Leopold Weiss",
+   "ru": "Сильвиус Леопольд Вайс",
+   "uk": "Сільвіус Леопольд Вайс"
+  },
+  "genre": "solo",
+  "id": "ark:tombeau-on-the-death-of-count-logy",
+  "title": {
+   "en": "Tombeau on the Death of Count Logy",
+   "ru": "Надгробие графа Логи",
+   "uk": "Надгробок графа Лоґі"
+  },
+  "year": 1721
+ },
+ {
+  "creator": {
+   "en": "Tomaso Albinoni",
+   "ru": "Томазо Альбинони",
+   "uk": "Томазо Альбіноні"
+  },
+  "genre": "concerto",
+  "id": "ark:oboe-concerto-in-d-minor-op-9-no-2",
+  "title": {
+   "en": "Oboe Concerto in D minor, Op. 9 No. 2",
+   "ru": "Концерт для гобоя ре минор, op. 9 № 2",
+   "uk": "Концерт для гобоя ре мінор, op. 9 № 2"
+  },
+  "year": 1722
+ },
+ {
+  "creator": {
+   "en": "Georg Philipp Telemann",
+   "ru": "Георг Филипп Телеман",
+   "uk": "Георг Філіпп Телеман"
+  },
+  "genre": "orchestral",
+  "id": "ark:water-music-hamburg-ebb-and-flow-twv-55-c3",
+  "title": {
+   "en": "Water Music (Hamburg Ebb and Flow), TWV 55:C3",
+   "ru": "Музыка на воде («Гамбургские приливы и отливы»), TWV 55:C3",
+   "uk": "Музика на воді («Гамбурзькі припливи й відпливи»), TWV 55:C3"
+  },
+  "year": 1723
+ },
+ {
+  "creator": {
+   "en": "Marin Marais",
+   "ru": "Марен Маре",
+   "uk": "Марен Маре"
+  },
+  "genre": "chamber",
+  "id": "ark:la-gamme-en-forme-de-petit-opera",
+  "title": {
+   "en": "La Gamme en forme de petit opéra",
+   "ru": "Гамма в форме маленькой оперы",
+   "uk": "Гама у формі маленької опери"
+  },
+  "year": 1723
+ },
+ {
+  "creator": {
    "en": "Antonio Vivaldi",
    "ru": "Антонио Вивальди",
    "uk": "Антоніо Вівальді"
@@ -241,6 +1321,66 @@
  },
  {
   "creator": {
+   "en": "François Couperin",
+   "ru": "Франсуа Куперен",
+   "uk": "Франсуа Куперен"
+  },
+  "genre": "chamber",
+  "id": "ark:les-nations",
+  "title": {
+   "en": "Les Nations",
+   "ru": "Нации",
+   "uk": "Нації"
+  },
+  "year": 1726
+ },
+ {
+  "creator": {
+   "en": "Johann Christoph Pepusch",
+   "ru": "Иоганн Кристоф Пепуш",
+   "uk": "Йоганн Крістоф Пепуш"
+  },
+  "genre": "opera",
+  "id": "ark:the-beggars-opera",
+  "title": {
+   "en": "The Beggar’s Opera",
+   "ru": "Опера нищих",
+   "uk": "Опера жебраків"
+  },
+  "year": 1728
+ },
+ {
+  "creator": {
+   "en": "Francesco Geminiani",
+   "ru": "Франческо Джеминиани",
+   "uk": "Франческо Джемініані"
+  },
+  "genre": "concerto",
+  "id": "ark:concerto-grosso-in-g-minor-op-3-no-2",
+  "title": {
+   "en": "Concerto Grosso in G minor, Op. 3 No. 2",
+   "ru": "Кончерто гроссо соль минор, op. 3 № 2",
+   "uk": "Кончерто гросо соль мінор, op. 3 № 2"
+  },
+  "year": 1732
+ },
+ {
+  "creator": {
+   "en": "Pietro Locatelli",
+   "ru": "Пьетро Локателли",
+   "uk": "П’єтро Локателлі"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-d-major-op-3-no-12-the-harmon",
+  "title": {
+   "en": "Violin Concerto in D major, Op. 3 No. 12, “The Harmonic Labyrinth”",
+   "ru": "Концерт для скрипки ре мажор «Гармонический лабиринт», op. 3 № 12",
+   "uk": "Концерт для скрипки ре мажор «Гармонічний лабіринт», op. 3 № 12"
+  },
+  "year": 1733
+ },
+ {
+  "creator": {
    "en": "Jean-Philippe Rameau",
    "ru": "Жан-Филипп Рамо",
    "uk": "Жан-Філіп Рамо"
@@ -251,6 +1391,21 @@
    "en": "Les Indes galantes",
    "ru": "Галантные Индии",
    "uk": "Галантні Індії"
+  },
+  "year": 1735
+ },
+ {
+  "creator": {
+   "en": "Louis-Claude Daquin",
+   "ru": "Луи-Клод Дакен",
+   "uk": "Луї-Клод Дакен"
+  },
+  "genre": "keyboard",
+  "id": "Q142362056",
+  "title": {
+   "en": "Le Coucou",
+   "ru": "Кукушка",
+   "uk": "Зозуля"
   },
   "year": 1735
  },
@@ -271,6 +1426,66 @@
  },
  {
   "creator": {
+   "en": "Jean-Marie Leclair",
+   "ru": "Жан-Мари Леклер",
+   "uk": "Жан-Марі Леклер"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-a-minor-op-7-no-5",
+  "title": {
+   "en": "Violin Concerto in A minor, Op. 7 No. 5",
+   "ru": "Концерт для скрипки ля минор, op. 7 № 5",
+   "uk": "Концерт для скрипки ля мінор, op. 7 № 5"
+  },
+  "year": 1737
+ },
+ {
+  "creator": {
+   "en": "Domenico Scarlatti",
+   "ru": "Доменико Скарлатти",
+   "uk": "Доменіко Скарлатті"
+  },
+  "genre": "keyboard",
+  "id": "ark:keyboard-sonata-in-d-minor-k-9",
+  "title": {
+   "en": "Keyboard Sonata in D minor, K. 9",
+   "ru": "Соната для клавира ре минор, K. 9",
+   "uk": "Соната для клавіру ре мінор, K. 9"
+  },
+  "year": 1738
+ },
+ {
+  "creator": {
+   "en": "Jan Dismas Zelenka",
+   "ru": "Ян Дисмас Зеленка",
+   "uk": "Ян Дісмас Зеленка"
+  },
+  "genre": "sacred",
+  "id": "ark:missa-votiva-zwv-18",
+  "title": {
+   "en": "Missa votiva, ZWV 18",
+   "ru": "Обетная месса, ZWV 18",
+   "uk": "Обітна меса, ZWV 18"
+  },
+  "year": 1739
+ },
+ {
+  "creator": {
+   "en": "Thomas Arne",
+   "ru": "Томас Арн",
+   "uk": "Томас Арн"
+  },
+  "genre": "choral",
+  "id": "Q215729",
+  "title": {
+   "en": "Rule, Britannia!",
+   "ru": "Правь, Британия!",
+   "uk": "Прав, Британіє!"
+  },
+  "year": 1740
+ },
+ {
+  "creator": {
    "en": "George Frideric Handel",
    "ru": "Георг Фридрих Гендель",
    "uk": "Георг Фрідріх Гендель"
@@ -283,6 +1498,21 @@
    "uk": "Месія, HWV 56"
   },
   "year": 1742
+ },
+ {
+  "creator": {
+   "en": "Carl Philipp Emanuel Bach",
+   "ru": "Карл Филипп Эмануэль Бах",
+   "uk": "Карл Філіпп Емануель Бах"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-in-e-minor-wq-177",
+  "title": {
+   "en": "Symphony in E minor, Wq 177",
+   "ru": "Симфония ми минор, Wq 177",
+   "uk": "Симфонія мі мінор, Wq 177"
+  },
+  "year": 1759
  },
  {
   "creator": {
@@ -301,6 +1531,66 @@
  },
  {
   "creator": {
+   "en": "Jean-Joseph Rodolphe",
+   "ru": "Жан-Жозеф Родольф",
+   "uk": "Жан-Жозеф Родольф"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q3869224",
+  "title": {
+   "en": "Médée et Jason",
+   "ru": "Ясон и Медея",
+   "uk": "Ясон і Медея"
+  },
+  "year": 1763
+ },
+ {
+  "creator": {
+   "en": "Marianna Martines",
+   "ru": "Марианна Мартинес",
+   "uk": "Маріанна Мартінес"
+  },
+  "genre": "orchestral",
+  "id": "ark:sinfonia-in-c-major",
+  "title": {
+   "en": "Sinfonia in C major",
+   "ru": "Симфония до мажор",
+   "uk": "Симфонія до мажор"
+  },
+  "year": 1770
+ },
+ {
+  "creator": {
+   "en": "Johann Christian Bach",
+   "ru": "Иоганн Кристиан Бах",
+   "uk": "Йоганн Крістіан Бах"
+  },
+  "genre": "concerto",
+  "id": "ark:keyboard-concerto-in-e-flat-major-op-7-no-5",
+  "title": {
+   "en": "Keyboard Concerto in E-flat major, Op. 7 No. 5",
+   "ru": "Концерт для клавира ми-бемоль мажор, op. 7 № 5",
+   "uk": "Концерт для клавіру мі-бемоль мажор, op. 7 № 5"
+  },
+  "year": 1770
+ },
+ {
+  "creator": {
+   "en": "Carl Friedrich Abel",
+   "ru": "Карл Фридрих Абель",
+   "uk": "Карл Фрідріх Абель"
+  },
+  "genre": "solo",
+  "id": "ark:29-pieces-for-solo-viola-da-gamba-drexel-manuscr",
+  "title": {
+   "en": "29 Pieces for Solo Viola da Gamba, Drexel Manuscript",
+   "ru": "29 пьес для виолы да гамба соло из Дрексельской рукописи",
+   "uk": "29 п’єс для віоли да гамба соло з Дрексельського рукопису"
+  },
+  "year": null
+ },
+ {
+  "creator": {
    "en": "Luigi Boccherini",
    "ru": "Луиджи Боккерини",
    "uk": "Луїджі Боккеріні"
@@ -313,6 +1603,81 @@
    "uk": "Менует, струнний квінтет op. 11 № 5"
   },
   "year": 1771
+ },
+ {
+  "creator": {
+   "en": "Michael Haydn",
+   "ru": "Михаэль Гайдн",
+   "uk": "Міхаель Гайдн"
+  },
+  "genre": "sacred",
+  "id": "ark:requiem-in-c-minor-mh-155",
+  "title": {
+   "en": "Requiem in C minor, MH 155",
+   "ru": "Реквием до минор, MH 155",
+   "uk": "Реквієм до мінор, MH 155"
+  },
+  "year": 1772
+ },
+ {
+  "creator": {
+   "en": "Joseph Bologne, Chevalier de Saint-Georges",
+   "ru": "Жозеф Болонь, шевалье де Сен-Жорж",
+   "uk": "Жозеф Болонь, шевальє де Сен-Жорж"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-a-major-op-5-no-2",
+  "title": {
+   "en": "Violin Concerto in A major, Op. 5 No. 2",
+   "ru": "Концерт для скрипки ля мажор, op. 5 № 2",
+   "uk": "Концерт для скрипки ля мажор, op. 5 № 2"
+  },
+  "year": 1775
+ },
+ {
+  "creator": {
+   "en": "Maksym Berezovsky",
+   "ru": "Максим Березовский",
+   "uk": "Максим Березовський"
+  },
+  "genre": "sacred",
+  "id": "ark:do-not-forsake-me-in-my-old-age",
+  "title": {
+   "en": "Do Not Forsake Me in My Old Age",
+   "ru": "Не отвержи мене во время старости",
+   "uk": "Не відкинь мене в час старості"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "Corona Schröter",
+   "ru": "Корона Шрётер",
+   "uk": "Корона Шретер"
+  },
+  "genre": "song",
+  "id": "ark:erlkonig",
+  "title": {
+   "en": "Erlkönig",
+   "ru": "Лесной царь",
+   "uk": "Вільшаний король"
+  },
+  "year": 1782
+ },
+ {
+  "creator": {
+   "en": "Maria Theresia von Paradis",
+   "ru": "Мария Терезия фон Парадис",
+   "uk": "Марія Терезія фон Парадіс"
+  },
+  "genre": "song",
+  "id": "ark:twelve-songs-composed-on-her-travels",
+  "title": {
+   "en": "Twelve Songs Composed on Her Travels",
+   "ru": "Двенадцать песен, написанных во время путешествий",
+   "uk": "Дванадцять пісень, написаних під час подорожей"
+  },
+  "year": 1786
  },
  {
   "creator": {
@@ -346,6 +1711,51 @@
  },
  {
   "creator": {
+   "en": "Domenico Cimarosa",
+   "ru": "Доменико Чимароза",
+   "uk": "Доменіко Чімароза"
+  },
+  "genre": "opera",
+  "id": "ark:the-secret-marriage",
+  "title": {
+   "en": "The Secret Marriage",
+   "ru": "Тайный брак",
+   "uk": "Таємний шлюб"
+  },
+  "year": 1792
+ },
+ {
+  "creator": {
+   "en": "Luigi Cherubini",
+   "ru": "Луиджи Керубини",
+   "uk": "Луїджі Керубіні"
+  },
+  "genre": "opera",
+  "id": "ark:medea",
+  "title": {
+   "en": "Medea",
+   "ru": "Медея",
+   "uk": "Медея"
+  },
+  "year": 1797
+ },
+ {
+  "creator": {
+   "en": "Muzio Clementi",
+   "ru": "Муцио Клементи",
+   "uk": "Муціо Клементі"
+  },
+  "genre": "keyboard",
+  "id": "ark:sonatina-in-c-major-op-36-no-1",
+  "title": {
+   "en": "Sonatina in C major, Op. 36 No. 1",
+   "ru": "Сонатина до мажор, op. 36 № 1",
+   "uk": "Сонатина до мажор, op. 36 № 1"
+  },
+  "year": 1797
+ },
+ {
+  "creator": {
    "en": "Joseph Haydn",
    "ru": "Йозеф Гайдн",
    "uk": "Йозеф Гайдн"
@@ -361,6 +1771,126 @@
  },
  {
   "creator": {
+   "en": "Johann Rudolf Zumsteeg",
+   "ru": "Иоганн Рудольф Цумштег",
+   "uk": "Йоганн Рудольф Цумштег"
+  },
+  "genre": "song",
+  "id": "ark:lenore",
+  "title": {
+   "en": "Lenore",
+   "ru": "Ленора",
+   "uk": "Ленора"
+  },
+  "year": 1798
+ },
+ {
+  "creator": {
+   "en": "Giuseppe Tartini",
+   "ru": "Джузеппе Тартини",
+   "uk": "Джузеппе Тартіні"
+  },
+  "genre": "chamber",
+  "id": "ark:violin-sonata-in-g-minor-devils-trill",
+  "title": {
+   "en": "Violin Sonata in G minor “Devil’s Trill”",
+   "ru": "Соната для скрипки соль минор «Дьявольская трель»",
+   "uk": "Соната для скрипки соль мінор «Диявольська трель»"
+  },
+  "year": 1798
+ },
+ {
+  "creator": {
+   "en": "Jan Ladislav Dussek",
+   "ru": "Ян Ладислав Дусик",
+   "uk": "Ян Ладислав Дусік"
+  },
+  "genre": "keyboard",
+  "id": "ark:piano-sonata-in-e-flat-major-op-44-the-farewell",
+  "title": {
+   "en": "Piano Sonata in E-flat major, Op. 44 “The Farewell”",
+   "ru": "Фортепианная соната ми-бемоль мажор, op. 44 «Прощание»",
+   "uk": "Фортепіанна соната мі-бемоль мажор, op. 44 «Прощання»"
+  },
+  "year": 1800
+ },
+ {
+  "creator": {
+   "en": "Giovanni Battista Viotti",
+   "ru": "Джованни Баттиста Виотти",
+   "uk": "Джованні Баттіста Віотті"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-no-22-in-a-minor",
+  "title": {
+   "en": "Violin Concerto No. 22 in A minor",
+   "ru": "Концерт для скрипки № 22 ля минор",
+   "uk": "Концерт для скрипки № 22 ля мінор"
+  },
+  "year": 1803
+ },
+ {
+  "creator": {
+   "en": "Johann Nepomuk Hummel",
+   "ru": "Иоганн Непомук Гуммель",
+   "uk": "Йоганн Непомук Гуммель"
+  },
+  "genre": "concerto",
+  "id": "ark:trumpet-concerto-in-e-major",
+  "title": {
+   "en": "Trumpet Concerto in E major",
+   "ru": "Концерт для трубы ми мажор",
+   "uk": "Концерт для труби мі мажор"
+  },
+  "year": 1804
+ },
+ {
+  "creator": {
+   "en": "Rodolphe Kreutzer",
+   "ru": "Родольф Крейцер",
+   "uk": "Родольф Крейцер"
+  },
+  "genre": "solo",
+  "id": "ark:40-etudes-or-caprices-for-solo-violin",
+  "title": {
+   "en": "40 Études or Caprices for Solo Violin",
+   "ru": "40 этюдов или каприсов для скрипки соло",
+   "uk": "40 етюдів або каприсів для скрипки соло"
+  },
+  "year": 1805
+ },
+ {
+  "creator": {
+   "en": "Andreas Romberg",
+   "ru": "Андреас Ромберг",
+   "uk": "Андреас Ромберг"
+  },
+  "genre": "choral",
+  "id": "ark:the-song-of-the-bell-op-25",
+  "title": {
+   "en": "The Song of the Bell, Op. 25",
+   "ru": "Песня о колоколе, op. 25",
+   "uk": "Пісня про дзвін, op. 25"
+  },
+  "year": 1809
+ },
+ {
+  "creator": {
+   "en": "John Field",
+   "ru": "Джон Филд",
+   "uk": "Джон Філд"
+  },
+  "genre": "keyboard",
+  "id": "ark:nocturne-no-1-in-e-flat-major-h-24",
+  "title": {
+   "en": "Nocturne No. 1 in E-flat major, H. 24",
+   "ru": "Ноктюрн № 1 ми-бемоль мажор, H. 24",
+   "uk": "Ноктюрн № 1 мі-бемоль мажор, H. 24"
+  },
+  "year": 1812
+ },
+ {
+  "creator": {
    "en": "Gioachino Rossini",
    "ru": "Джоаккино Россини",
    "uk": "Джоаккіно Россіні"
@@ -373,6 +1903,51 @@
    "uk": "Севільський цирульник"
   },
   "year": 1816
+ },
+ {
+  "creator": {
+   "en": "Louis Spohr",
+   "ru": "Луи Шпор",
+   "uk": "Луї Шпор"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-no-8-in-a-minor-op-47-gesangssze",
+  "title": {
+   "en": "Violin Concerto No. 8 in A minor, Op. 47, “Gesangsszene”",
+   "ru": "Концерт для скрипки № 8 ля минор «Певческая сцена», op. 47",
+   "uk": "Концерт для скрипки № 8 ля мінор «Співоча сцена», op. 47"
+  },
+  "year": 1816
+ },
+ {
+  "creator": {
+   "en": "Anton Reicha",
+   "ru": "Антон Рейха",
+   "uk": "Антон Рейха"
+  },
+  "genre": "chamber",
+  "id": "ark:wind-quintet-in-e-flat-major-op-88-no-2",
+  "title": {
+   "en": "Wind Quintet in E-flat major, Op. 88 No. 2",
+   "ru": "Духовой квинтет ми-бемоль мажор, op. 88 № 2",
+   "uk": "Духовий квінтет мі-бемоль мажор, op. 88 № 2"
+  },
+  "year": 1818
+ },
+ {
+  "creator": {
+   "en": "Pierre Rode",
+   "ru": "Пьер Роде",
+   "uk": "П’єр Роде"
+  },
+  "genre": "solo",
+  "id": "ark:24-caprices-for-solo-violin-op-22",
+  "title": {
+   "en": "24 Caprices for Solo Violin, Op. 22",
+   "ru": "24 каприса для скрипки соло, op. 22",
+   "uk": "24 каприси для скрипки соло, op. 22"
+  },
+  "year": 1819
  },
  {
   "creator": {
@@ -406,6 +1981,21 @@
  },
  {
   "creator": {
+   "en": "Fernando Sor",
+   "ru": "Фернандо Сор",
+   "uk": "Фернандо Сор"
+  },
+  "genre": "solo",
+  "id": "ark:introduction-and-variations-on-a-theme-by-mozart",
+  "title": {
+   "en": "Introduction and Variations on a Theme by Mozart, Op. 9",
+   "ru": "Интродукция и вариации на тему Моцарта, op. 9",
+   "uk": "Інтродукція та варіації на тему Моцарта, op. 9"
+  },
+  "year": 1821
+ },
+ {
+  "creator": {
    "en": "Franz Schubert",
    "ru": "Франц Шуберт",
    "uk": "Франц Шуберт"
@@ -416,6 +2006,21 @@
    "en": "Symphony No. 8 in B minor, “Unfinished”",
    "ru": "Симфония № 8 си минор «Неоконченная»",
    "uk": "Симфонія № 8 сі мінор «Незакінчена»"
+  },
+  "year": 1822
+ },
+ {
+  "creator": {
+   "en": "Mauro Giuliani",
+   "ru": "Мауро Джулиани",
+   "uk": "Мауро Джуліані"
+  },
+  "genre": "solo",
+  "id": "ark:rossiniana-no-1-op-119",
+  "title": {
+   "en": "Rossiniana No. 1, Op. 119",
+   "ru": "Россиниана № 1, op. 119",
+   "uk": "Россініана № 1, op. 119"
   },
   "year": 1822
  },
@@ -436,6 +2041,96 @@
  },
  {
   "creator": {
+   "en": "Hammamizade İsmail Dede Efendi",
+   "ru": "Хаммамизаде Исмаил Деде Эфенди",
+   "uk": "Хаммамізаде Ісмаїл Деде Ефенді"
+  },
+  "genre": "sacred",
+  "id": "ark:mevlevi-ceremony-in-makam-saba",
+  "title": {
+   "en": "Mevlevi Ceremony in Makam Sabâ",
+   "ru": "Мевлевийская церемония в макаме саба",
+   "uk": "Мевлевійська церемонія в макамі саба"
+  },
+  "year": 1824
+ },
+ {
+  "creator": {
+   "en": "Juan Crisóstomo de Arriaga",
+   "ru": "Хуан Крисостомо де Арриага",
+   "uk": "Хуан Крісостомо де Арріага"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-1-in-d-minor",
+  "title": {
+   "en": "String Quartet No. 1 in D minor",
+   "ru": "Струнный квартет № 1 ре минор",
+   "uk": "Струнний квартет № 1 ре мінор"
+  },
+  "year": 1824
+ },
+ {
+  "creator": {
+   "en": "Maria Szymanowska",
+   "ru": "Мария Шимановская",
+   "uk": "Марія Шимановська"
+  },
+  "genre": "keyboard",
+  "id": "ark:nocturne-in-a-flat-major-le-murmure",
+  "title": {
+   "en": "Nocturne in A-flat major “Le Murmure”",
+   "ru": "Ноктюрн ля-бемоль мажор «Шёпот»",
+   "uk": "Ноктюрн ля-бемоль мажор «Шепіт»"
+  },
+  "year": null
+ },
+ {
+  "creator": {
+   "en": "José Maurício Nunes Garcia",
+   "ru": "Жозе Маурисиу Нунес Гарсия",
+   "uk": "Жозе Маурісіу Нуніс Гарсія"
+  },
+  "genre": "sacred",
+  "id": "ark:mass-of-saint-cecilia",
+  "title": {
+   "en": "Mass of Saint Cecilia",
+   "ru": "Месса святой Цецилии",
+   "uk": "Меса святої Цецилії"
+  },
+  "year": 1826
+ },
+ {
+  "creator": {
+   "en": "Ferdinand Hérold",
+   "ru": "Фердинан Герольд",
+   "uk": "Фердінан Герольд"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:la-fille-mal-gardee",
+  "title": {
+   "en": "La Fille mal gardée",
+   "ru": "Тщетная предосторожность",
+   "uk": "Марна пересторога"
+  },
+  "year": 1828
+ },
+ {
+  "creator": {
+   "en": "Franz Berwald",
+   "ru": "Франц Бервальд",
+   "uk": "Франц Бервальд"
+  },
+  "genre": "chamber",
+  "id": "ark:grand-septet-in-b-flat-major",
+  "title": {
+   "en": "Grand Septet in B-flat major",
+   "ru": "Большой септет си-бемоль мажор",
+   "uk": "Великий септет сі-бемоль мажор"
+  },
+  "year": 1828
+ },
+ {
+  "creator": {
    "en": "Hector Berlioz",
    "ru": "Гектор Берлиоз",
    "uk": "Гектор Берліоз"
@@ -451,6 +2146,21 @@
  },
  {
   "creator": {
+   "en": "Vincenzo Bellini",
+   "ru": "Винченцо Беллини",
+   "uk": "Вінченцо Белліні"
+  },
+  "genre": "opera",
+  "id": "Q320353",
+  "title": {
+   "en": "Norma",
+   "ru": "Норма",
+   "uk": "Норма"
+  },
+  "year": 1831
+ },
+ {
+  "creator": {
    "en": "Frédéric Chopin",
    "ru": "Фредерик Шопен",
    "uk": "Фридерик Шопен"
@@ -463,6 +2173,96 @@
    "uk": "Ноктюрни, op. 9"
   },
   "year": 1832
+ },
+ {
+  "creator": {
+   "en": "Alexander Dargomyzhsky",
+   "ru": "Александр Даргомыжский",
+   "uk": "Олександр Даргомижський"
+  },
+  "genre": "song",
+  "id": "ark:i-loved-you",
+  "title": {
+   "en": "I Loved You",
+   "ru": "Я вас любил",
+   "uk": "Я вас кохав"
+  },
+  "year": 1832
+ },
+ {
+  "creator": {
+   "en": "Fanny Hensel",
+   "ru": "Фанни Гензель",
+   "uk": "Фанні Гензель"
+  },
+  "genre": "orchestral",
+  "id": "ark:overture-in-c-major-h-265",
+  "title": {
+   "en": "Overture in C major, H. 265",
+   "ru": "Увертюра до мажор, H. 265",
+   "uk": "Увертюра до мажор, H. 265"
+  },
+  "year": 1834
+ },
+ {
+  "creator": {
+   "en": "Gaetano Donizetti",
+   "ru": "Гаэтано Доницетти",
+   "uk": "Гаетано Доніцетті"
+  },
+  "genre": "opera",
+  "id": "Q244209",
+  "title": {
+   "en": "Lucia di Lammermoor",
+   "ru": "Лючия ди Ламмермур",
+   "uk": "Лючія ді Ламмермур"
+  },
+  "year": 1835
+ },
+ {
+  "creator": {
+   "en": "Louise Bertin",
+   "ru": "Луиза Бертен",
+   "uk": "Луїза Бертен"
+  },
+  "genre": "opera",
+  "id": "Q3208503",
+  "title": {
+   "en": "La Esmeralda",
+   "ru": "Эсмеральда",
+   "uk": "Есмеральда"
+  },
+  "year": 1836
+ },
+ {
+  "creator": {
+   "en": "Herman Severin Løvenskiold",
+   "ru": "Герман Северин Левенскьольд",
+   "uk": "Герман Северін Левенскьольд"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q12004534",
+  "title": {
+   "en": "La Sylphide",
+   "ru": "Сильфида",
+   "uk": "Сильфіда"
+  },
+  "year": 1836
+ },
+ {
+  "creator": {
+   "en": "Josephine Lang",
+   "ru": "Йозефина Ланг",
+   "uk": "Йозефіна Ланг"
+  },
+  "genre": "song",
+  "id": "ark:traumbild",
+  "title": {
+   "en": "Traumbild",
+   "ru": "Образ из сна",
+   "uk": "Образ зі сну"
+  },
+  "year": 1838
  },
  {
   "aliases": [
@@ -484,6 +2284,36 @@
    "uk": "Дитячі сцени"
   },
   "year": 1839
+ },
+ {
+  "creator": {
+   "en": "Adolphe Adam",
+   "ru": "Адольф Адан",
+   "uk": "Адольф Адан"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q827436",
+  "title": {
+   "en": "Giselle",
+   "ru": "Жизель",
+   "uk": "Жізель"
+  },
+  "year": 1841
+ },
+ {
+  "creator": {
+   "en": "Mikhail Glinka",
+   "ru": "Михаил Глинка",
+   "uk": "Михайло Глінка"
+  },
+  "genre": "opera",
+  "id": "Q522408",
+  "title": {
+   "en": "Ruslan and Lyudmila",
+   "ru": "Руслан и Людмила",
+   "uk": "Руслан і Людмила"
+  },
+  "year": 1842
  },
  {
   "creator": {
@@ -517,6 +2347,36 @@
  },
  {
   "creator": {
+   "en": "Stanisław Moniuszko",
+   "ru": "Станислав Монюшко",
+   "uk": "Станіслав Монюшко"
+  },
+  "genre": "opera",
+  "id": "Q592291",
+  "title": {
+   "en": "Halka",
+   "ru": "Галька",
+   "uk": "Галька"
+  },
+  "year": 1848
+ },
+ {
+  "creator": {
+   "en": "Louise Farrenc",
+   "ru": "Луиза Фарранк",
+   "uk": "Луїза Фарранк"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-3-in-g-minor-op-36",
+  "title": {
+   "en": "Symphony No. 3 in G minor, Op. 36",
+   "ru": "Симфония № 3 соль минор, op. 36",
+   "uk": "Симфонія № 3 соль мінор, op. 36"
+  },
+  "year": 1849
+ },
+ {
+  "creator": {
    "en": "Franz Liszt",
    "ru": "Ференц Лист",
    "uk": "Ференц Ліст"
@@ -547,6 +2407,66 @@
  },
  {
   "creator": {
+   "en": "Louis Moreau Gottschalk",
+   "ru": "Луи Моро Готшалк",
+   "uk": "Луї Моро Ґотшалк"
+  },
+  "genre": "keyboard",
+  "id": "ark:the-banjo-op-15",
+  "title": {
+   "en": "The Banjo, Op. 15",
+   "ru": "Банджо, op. 15",
+   "uk": "Банджо, op. 15"
+  },
+  "year": 1855
+ },
+ {
+  "creator": {
+   "en": "Tekla Bądarzewska-Baranowska",
+   "ru": "Текла Бондаржевская-Барановская",
+   "uk": "Текля Бондаржевська-Барановська"
+  },
+  "genre": "keyboard",
+  "id": "ark:the-maidens-prayer-op-4",
+  "title": {
+   "en": "The Maiden’s Prayer, Op. 4",
+   "ru": "Молитва девы, op. 4",
+   "uk": "Молитва діви, op. 4"
+  },
+  "year": 1856
+ },
+ {
+  "creator": {
+   "en": "George Frederick Root",
+   "ru": "Джордж Фредерик Рут",
+   "uk": "Джордж Фредерік Рут"
+  },
+  "genre": "choral",
+  "id": "ark:the-haymakers",
+  "title": {
+   "en": "The Haymakers",
+   "ru": "Косари",
+   "uk": "Косарі"
+  },
+  "year": 1857
+ },
+ {
+  "creator": {
+   "en": "Charles-Valentin Alkan",
+   "ru": "Шарль Валантен Алькан",
+   "uk": "Шарль-Валантен Алькан"
+  },
+  "genre": "keyboard",
+  "id": "ark:concerto-for-solo-piano-op-39-nos-810",
+  "title": {
+   "en": "Concerto for Solo Piano, Op. 39 Nos. 8–10",
+   "ru": "Концерт для фортепиано соло, op. 39 № 8–10",
+   "uk": "Концерт для фортепіано соло, op. 39 № 8–10"
+  },
+  "year": 1857
+ },
+ {
+  "creator": {
    "en": "Jacques Offenbach",
    "ru": "Жак Оффенбах",
    "uk": "Жак Оффенбах"
@@ -562,6 +2482,111 @@
  },
  {
   "creator": {
+   "en": "Charles Gounod",
+   "ru": "Шарль Гуно",
+   "uk": "Шарль Гуно"
+  },
+  "genre": "opera",
+  "id": "Q745951",
+  "title": {
+   "en": "Faust",
+   "ru": "Фауст",
+   "uk": "Фауст"
+  },
+  "year": 1859
+ },
+ {
+  "creator": {
+   "en": "Henryk Wieniawski",
+   "ru": "Генрик Венявский",
+   "uk": "Генрик Венявський"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-no-2-in-d-minor-op-22",
+  "title": {
+   "en": "Violin Concerto No. 2 in D minor, Op. 22",
+   "ru": "Концерт для скрипки № 2 ре минор, op. 22",
+   "uk": "Концерт для скрипки № 2 ре мінор, op. 22"
+  },
+  "year": 1862
+ },
+ {
+  "creator": {
+   "en": "Joachim Raff",
+   "ru": "Иоахим Рафф",
+   "uk": "Йоахім Рафф"
+  },
+  "genre": "chamber",
+  "id": "ark:cavatina-for-violin-and-piano-op-85-no-3",
+  "title": {
+   "en": "Cavatina for Violin and Piano, Op. 85 No. 3",
+   "ru": "Каватина для скрипки и фортепиано, op. 85 № 3",
+   "uk": "Каватина для скрипки й фортепіано, op. 85 № 3"
+  },
+  "year": 1862
+ },
+ {
+  "creator": {
+   "en": "Semen Hulak-Artemovsky",
+   "ru": "Семён Гулак-Артемовский",
+   "uk": "Семен Гулак-Артемовський"
+  },
+  "genre": "opera",
+  "id": "ark:a-zaporozhian-cossack-beyond-the-danube",
+  "title": {
+   "en": "A Zaporozhian Cossack Beyond the Danube",
+   "ru": "Запорожец за Дунаем",
+   "uk": "Запорожець за Дунаєм"
+  },
+  "year": 1863
+ },
+ {
+  "creator": {
+   "en": "Heinrich Wilhelm Ernst",
+   "ru": "Генрих Вильгельм Эрнст",
+   "uk": "Генріх Вільгельм Ернст"
+  },
+  "genre": "solo",
+  "id": "ark:six-polyphonic-etudes-for-solo-violin",
+  "title": {
+   "en": "Six Polyphonic Études for Solo Violin",
+   "ru": "Шесть полифонических этюдов для скрипки соло",
+   "uk": "Шість поліфонічних етюдів для скрипки соло"
+  },
+  "year": 1864
+ },
+ {
+  "creator": {
+   "en": "Alfredo Piatti",
+   "ru": "Альфредо Пиатти",
+   "uk": "Альфредо Піатті"
+  },
+  "genre": "solo",
+  "id": "ark:12-caprices-for-solo-cello-op-25",
+  "title": {
+   "en": "12 Caprices for Solo Cello, Op. 25",
+   "ru": "12 каприсов для виолончели соло, op. 25",
+   "uk": "12 каприсів для віолончелі соло, op. 25"
+  },
+  "year": 1865
+ },
+ {
+  "creator": {
+   "en": "Max Bruch",
+   "ru": "Макс Брух",
+   "uk": "Макс Брух"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-no-1-in-g-minor-op-26",
+  "title": {
+   "en": "Violin Concerto No. 1 in G minor, Op. 26",
+   "ru": "Концерт для скрипки № 1 соль минор, op. 26",
+   "uk": "Концерт для скрипки № 1 соль мінор, op. 26"
+  },
+  "year": 1866
+ },
+ {
+  "creator": {
    "en": "Johann Strauss II",
    "ru": "Иоганн Штраус (сын)",
    "uk": "Йоганн Штраус (син)"
@@ -572,6 +2597,21 @@
    "en": "The Blue Danube, Op. 314",
    "ru": "На прекрасном голубом Дунае, op. 314",
    "uk": "На прекрасному блакитному Дунаї, op. 314"
+  },
+  "year": 1867
+ },
+ {
+  "creator": {
+   "en": "José White Lafitte",
+   "ru": "Хосе Уайт Лафитт",
+   "uk": "Хосе Вайт Лафітт"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-f-sharp-minor",
+  "title": {
+   "en": "Violin Concerto in F-sharp minor",
+   "ru": "Концерт для скрипки фа-диез минор",
+   "uk": "Концерт для скрипки фа-дієз мінор"
   },
   "year": 1867
  },
@@ -592,6 +2632,36 @@
  },
  {
   "creator": {
+   "en": "Ludwig Minkus",
+   "ru": "Людвиг Минкус",
+   "uk": "Людвіг Мінкус"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q1239463",
+  "title": {
+   "en": "Don Quixote",
+   "ru": "Дон Кихот",
+   "uk": "Дон Кіхот"
+  },
+  "year": 1869
+ },
+ {
+  "creator": {
+   "en": "Mily Balakirev",
+   "ru": "Милий Балакирев",
+   "uk": "Мілій Балакірєв"
+  },
+  "genre": "keyboard",
+  "id": "ark:islamey-oriental-fantasy",
+  "title": {
+   "en": "Islamey: Oriental Fantasy",
+   "ru": "Исламей. Восточная фантазия",
+   "uk": "Ісламей. Східна фантазія"
+  },
+  "year": 1869
+ },
+ {
+  "creator": {
    "en": "Richard Wagner",
    "ru": "Рихард Вагнер",
    "uk": "Ріхард Вагнер"
@@ -604,6 +2674,51 @@
    "uk": "Валькірія"
   },
   "year": 1870
+ },
+ {
+  "creator": {
+   "en": "Carlos Gomes",
+   "ru": "Карлос Гомес",
+   "uk": "Карлус Гоміс"
+  },
+  "genre": "opera",
+  "id": "Q2735143",
+  "title": {
+   "en": "Il Guarany",
+   "ru": "Гуарани",
+   "uk": "Гуарані"
+  },
+  "year": 1870
+ },
+ {
+  "creator": {
+   "en": "Léo Delibes",
+   "ru": "Лео Делиб",
+   "uk": "Лео Деліб"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q831852",
+  "title": {
+   "en": "Coppélia",
+   "ru": "Коппелия",
+   "uk": "Коппелія"
+  },
+  "year": 1870
+ },
+ {
+  "creator": {
+   "en": "Henri Duparc",
+   "ru": "Анри Дюпарк",
+   "uk": "Анрі Дюпарк"
+  },
+  "genre": "song",
+  "id": "ark:linvitation-au-voyage",
+  "title": {
+   "en": "L’Invitation au voyage",
+   "ru": "Приглашение к путешествию",
+   "uk": "Запрошення до подорожі"
+  },
+  "year": 1872
  },
  {
   "creator": {
@@ -658,6 +2773,21 @@
  },
  {
   "creator": {
+   "en": "Édouard Lalo",
+   "ru": "Эдуар Лало",
+   "uk": "Едуар Лало"
+  },
+  "genre": "concerto",
+  "id": "ark:symphonie-espagnole-op-21",
+  "title": {
+   "en": "Symphonie espagnole, Op. 21",
+   "ru": "Испанская симфония для скрипки с оркестром, op. 21",
+   "uk": "Іспанська симфонія для скрипки з оркестром, op. 21"
+  },
+  "year": 1875
+ },
+ {
+  "creator": {
    "en": "Edvard Grieg",
    "ru": "Эдвард Григ",
    "uk": "Едвард Ґріґ"
@@ -685,6 +2815,111 @@
    "uk": "Лебедине озеро"
   },
   "year": 1877
+ },
+ {
+  "creator": {
+   "en": "Chiquinha Gonzaga",
+   "ru": "Шикинья Гонзага",
+   "uk": "Шикінья Гонзага"
+  },
+  "genre": "keyboard",
+  "id": "Q58239991",
+  "title": {
+   "en": "Atraente",
+   "ru": "Привлекательная",
+   "uk": "Приваблива"
+  },
+  "year": 1877
+ },
+ {
+  "creator": {
+   "en": "Charles-Marie Widor",
+   "ru": "Шарль-Мари Видор",
+   "uk": "Шарль-Марі Відор"
+  },
+  "genre": "keyboard",
+  "id": "ark:toccata-from-organ-symphony-no-5-op-42-no-1",
+  "title": {
+   "en": "Toccata from Organ Symphony No. 5, Op. 42 No. 1",
+   "ru": "Токката из Органной симфонии № 5, op. 42 № 1",
+   "uk": "Токата з Органної симфонії № 5, op. 42 № 1"
+  },
+  "year": 1879
+ },
+ {
+  "creator": {
+   "en": "Alexander Borodin",
+   "ru": "Александр Бородин",
+   "uk": "Олександр Бородін"
+  },
+  "genre": "orchestral",
+  "id": "Q1306639",
+  "title": {
+   "en": "In the Steppes of Central Asia",
+   "ru": "В Средней Азии",
+   "uk": "У Середній Азії"
+  },
+  "year": 1880
+ },
+ {
+  "creator": {
+   "en": "Rabindranath Tagore",
+   "ru": "Рабиндранат Тагор",
+   "uk": "Рабіндранат Тагор"
+  },
+  "genre": "opera",
+  "id": "ark:valmiki-pratibha",
+  "title": {
+   "en": "Valmiki Pratibha",
+   "ru": "Гений Вальмики",
+   "uk": "Геній Вальмікі"
+  },
+  "year": 1881
+ },
+ {
+  "creator": {
+   "en": "Carl Reinecke",
+   "ru": "Карл Рейнеке",
+   "uk": "Карл Райнеке"
+  },
+  "genre": "chamber",
+  "id": "ark:flute-sonata-in-e-minor-op-167-undine",
+  "title": {
+   "en": "Flute Sonata in E minor, Op. 167 “Undine”",
+   "ru": "Соната для флейты и фортепиано ми минор, op. 167 «Ундина»",
+   "uk": "Соната для флейти й фортепіано мі мінор, op. 167 «Ундіна»"
+  },
+  "year": 1882
+ },
+ {
+  "creator": {
+   "en": "Anton Bruckner",
+   "ru": "Антон Брукнер",
+   "uk": "Антон Брукнер"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-7-in-e-major",
+  "title": {
+   "en": "Symphony No. 7 in E major",
+   "ru": "Симфония № 7 ми мажор",
+   "uk": "Симфонія № 7 мі мажор"
+  },
+  "year": 1884
+ },
+ {
+  "creator": {
+   "en": "Cécile Chaminade",
+   "ru": "Сесиль Шаминад",
+   "uk": "Сесіль Шамінад"
+  },
+  "genre": "choral",
+  "id": "ark:les-amazones-op-26",
+  "title": {
+   "en": "Les Amazones, Op. 26",
+   "ru": "Амазонки, op. 26",
+   "uk": "Амазонки, op. 26"
+  },
+  "year": 1884
  },
  {
   "creator": {
@@ -748,6 +2983,21 @@
  },
  {
   "creator": {
+   "en": "Hugo Wolf",
+   "ru": "Гуго Вольф",
+   "uk": "Гуго Вольф"
+  },
+  "genre": "song",
+  "id": "ark:morike-lieder",
+  "title": {
+   "en": "Mörike-Lieder",
+   "ru": "Песни на стихи Мёрике",
+   "uk": "Пісні на вірші Меріке"
+  },
+  "year": 1888
+ },
+ {
+  "creator": {
    "en": "Mykola Lysenko",
    "ru": "Николай Лысенко",
    "uk": "Микола Лисенко"
@@ -758,6 +3008,36 @@
    "en": "Natalka Poltavka",
    "ru": "Наталка Полтавка",
    "uk": "Наталка Полтавка"
+  },
+  "year": 1889
+ },
+ {
+  "creator": {
+   "en": "César Franck",
+   "ru": "Сезар Франк",
+   "uk": "Сезар Франк"
+  },
+  "genre": "orchestral",
+  "id": "Q3051430",
+  "title": {
+   "en": "Symphony in D minor",
+   "ru": "Симфония ре минор",
+   "uk": "Симфонія ре мінор"
+  },
+  "year": 1889
+ },
+ {
+  "creator": {
+   "en": "Ignacy Jan Paderewski",
+   "ru": "Игнаций Ян Падеревский",
+   "uk": "Ігнацій Ян Падеревський"
+  },
+  "genre": "concerto",
+  "id": "ark:piano-concerto-in-a-minor-op-17",
+  "title": {
+   "en": "Piano Concerto in A minor, Op. 17",
+   "ru": "Концерт для фортепиано ля минор, op. 17",
+   "uk": "Концерт для фортепіано ля мінор, op. 17"
   },
   "year": 1889
  },
@@ -799,6 +3079,36 @@
  },
  {
   "creator": {
+   "en": "Reynaldo Hahn",
+   "ru": "Рейнальдо Ан",
+   "uk": "Рейнальдо Ан"
+  },
+  "genre": "song",
+  "id": "ark:chansons-grises",
+  "title": {
+   "en": "Chansons grises",
+   "ru": "Серые песни",
+   "uk": "Сірі пісні"
+  },
+  "year": 1893
+ },
+ {
+  "creator": {
+   "en": "Ernest Chausson",
+   "ru": "Эрнест Шоссон",
+   "uk": "Ернест Шоссон"
+  },
+  "genre": "song",
+  "id": "ark:poeme-de-lamour-et-de-la-mer-op-19",
+  "title": {
+   "en": "Poème de l’amour et de la mer, Op. 19",
+   "ru": "Поэма любви и моря, op. 19",
+   "uk": "Поема кохання і моря, op. 19"
+  },
+  "year": 1893
+ },
+ {
+  "creator": {
    "en": "Claude Debussy",
    "ru": "Клод Дебюсси",
    "uk": "Клод Дебюссі"
@@ -814,6 +3124,51 @@
  },
  {
   "creator": {
+   "en": "Anton Arensky",
+   "ru": "Антон Аренский",
+   "uk": "Антон Аренський"
+  },
+  "genre": "chamber",
+  "id": "ark:piano-trio-no-1-in-d-minor-op-32",
+  "title": {
+   "en": "Piano Trio No. 1 in D minor, Op. 32",
+   "ru": "Фортепианное трио № 1 ре минор, op. 32",
+   "uk": "Фортепіанне тріо № 1 ре мінор, op. 32"
+  },
+  "year": 1894
+ },
+ {
+  "creator": {
+   "en": "Stevan Stojanović Mokranjac",
+   "ru": "Стеван Стоянович Мокраняц",
+   "uk": "Стеван Стоянович Мокраняц"
+  },
+  "genre": "sacred",
+  "id": "ark:divine-liturgy-of-saint-john-chrysostom",
+  "title": {
+   "en": "Divine Liturgy of Saint John Chrysostom",
+   "ru": "Божественная литургия святителя Иоанна Златоуста",
+   "uk": "Божественна літургія святого Івана Золотоустого"
+  },
+  "year": 1895
+ },
+ {
+  "creator": {
+   "en": "Ernő Dohnányi",
+   "ru": "Эрнё Донаньи",
+   "uk": "Ерньо Донаньї"
+  },
+  "genre": "chamber",
+  "id": "ark:piano-quintet-no-1-in-c-minor-op-1",
+  "title": {
+   "en": "Piano Quintet No. 1 in C minor, Op. 1",
+   "ru": "Фортепианный квинтет № 1 до минор, op. 1",
+   "uk": "Фортепіанний квінтет № 1 до мінор, op. 1"
+  },
+  "year": 1895
+ },
+ {
+  "creator": {
    "en": "Richard Strauss",
    "ru": "Рихард Штраус",
    "uk": "Ріхард Штраус"
@@ -826,6 +3181,51 @@
    "uk": "Так казав Заратустра"
   },
   "year": 1896
+ },
+ {
+  "creator": {
+   "en": "Amy Beach",
+   "ru": "Эми Бич",
+   "uk": "Емі Біч"
+  },
+  "genre": "orchestral",
+  "id": "ark:gaelic-symphony-in-e-minor-op-32",
+  "title": {
+   "en": "Gaelic Symphony in E minor, Op. 32",
+   "ru": "Гэльская симфония ми минор, op. 32",
+   "uk": "Гельська симфонія мі мінор, op. 32"
+  },
+  "year": 1896
+ },
+ {
+  "creator": {
+   "en": "Alexander Scriabin",
+   "ru": "Александр Скрябин",
+   "uk": "Олександр Скрябін"
+  },
+  "genre": "concerto",
+  "id": "ark:piano-concerto-in-f-sharp-minor-op-20",
+  "title": {
+   "en": "Piano Concerto in F-sharp minor, Op. 20",
+   "ru": "Концерт для фортепиано фа-диез минор, op. 20",
+   "uk": "Концерт для фортепіано фа-дієз мінор, op. 20"
+  },
+  "year": 1897
+ },
+ {
+  "creator": {
+   "en": "Samuel Coleridge-Taylor",
+   "ru": "Сэмюэл Колридж-Тейлор",
+   "uk": "Семюел Колрідж-Тейлор"
+  },
+  "genre": "choral",
+  "id": "ark:hiawathas-wedding-feast",
+  "title": {
+   "en": "Hiawatha’s Wedding Feast",
+   "ru": "Свадебный пир Гайаваты",
+   "uk": "Весільний бенкет Гайавати"
+  },
+  "year": 1898
  },
  {
   "creator": {
@@ -859,6 +3259,36 @@
  },
  {
   "creator": {
+   "en": "Francisco Tárrega",
+   "ru": "Франсиско Таррега",
+   "uk": "Франсіско Таррега"
+  },
+  "genre": "solo",
+  "id": "Q651729",
+  "title": {
+   "en": "Recuerdos de la Alhambra",
+   "ru": "Воспоминания об Альгамбре",
+   "uk": "Спогади про Альгамбру"
+  },
+  "year": 1899
+ },
+ {
+  "creator": {
+   "en": "Max Reger",
+   "ru": "Макс Регер",
+   "uk": "Макс Регер"
+  },
+  "genre": "keyboard",
+  "id": "ark:fantasia-and-fugue-on-b-a-c-h-op-46",
+  "title": {
+   "en": "Fantasia and Fugue on B-A-C-H, Op. 46",
+   "ru": "Фантазия и фуга на тему B-A-C-H, op. 46",
+   "uk": "Фантазія і фуга на тему B-A-C-H, op. 46"
+  },
+  "year": 1900
+ },
+ {
+  "creator": {
    "en": "Sergei Rachmaninoff",
    "ru": "Сергей Рахманинов",
    "uk": "Сергій Рахманінов"
@@ -871,6 +3301,21 @@
    "uk": "Концерт для фортепіано № 2 до мінор, op. 18"
   },
   "year": 1901
+ },
+ {
+  "creator": {
+   "en": "Mel Bonis",
+   "ru": "Мель Бонис",
+   "uk": "Мель Боніс"
+  },
+  "genre": "chamber",
+  "id": "ark:suite-en-trio-op-59",
+  "title": {
+   "en": "Suite en trio, Op. 59",
+   "ru": "Сюита для флейты, скрипки и фортепиано, op. 59",
+   "uk": "Сюїта для флейти, скрипки й фортепіано, op. 59"
+  },
+  "year": 1903
  },
  {
   "creator": {
@@ -904,6 +3349,246 @@
  },
  {
   "creator": {
+   "en": "Pauline Viardot",
+   "ru": "Полина Виардо",
+   "uk": "Поліна Віардо"
+  },
+  "genre": "opera",
+  "id": "Q5058823",
+  "title": {
+   "en": "Cendrillon",
+   "ru": "Золушка",
+   "uk": "Попелюшка"
+  },
+  "year": 1904
+ },
+ {
+  "creator": {
+   "en": "Henriette Renié",
+   "ru": "Анриетта Ренье",
+   "uk": "Анрієтта Реньє"
+  },
+  "genre": "solo",
+  "id": "ark:legende-for-solo-harp",
+  "title": {
+   "en": "Légende for Solo Harp",
+   "ru": "Легенда для арфы соло",
+   "uk": "Легенда для арфи соло"
+  },
+  "year": 1904
+ },
+ {
+  "creator": {
+   "en": "Alexander Glazunov",
+   "ru": "Александр Глазунов",
+   "uk": "Олександр Глазунов"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-a-minor-op-82",
+  "title": {
+   "en": "Violin Concerto in A minor, Op. 82",
+   "ru": "Концерт для скрипки ля минор, op. 82",
+   "uk": "Концерт для скрипки ля мінор, op. 82"
+  },
+  "year": 1905
+ },
+ {
+  "creator": {
+   "en": "Franz Lehár",
+   "ru": "Франц Легар",
+   "uk": "Франц Легар"
+  },
+  "genre": "opera",
+  "id": "Q478202",
+  "title": {
+   "en": "The Merry Widow",
+   "ru": "Весёлая вдова",
+   "uk": "Весела вдова"
+  },
+  "year": 1905
+ },
+ {
+  "creator": {
+   "en": "George Enescu",
+   "ru": "Джордже Энеску",
+   "uk": "Джордже Енеску"
+  },
+  "genre": "chamber",
+  "id": "ark:string-octet-in-c-major-op-7",
+  "title": {
+   "en": "String Octet in C major, Op. 7",
+   "ru": "Струнный октет до мажор, op. 7",
+   "uk": "Струнний октет до мажор, op. 7"
+  },
+  "year": 1905
+ },
+ {
+  "creator": {
+   "en": "Frederick Delius",
+   "ru": "Фредерик Дилиус",
+   "uk": "Фредерік Діліус"
+  },
+  "genre": "choral",
+  "id": "Q2210713",
+  "title": {
+   "en": "Sea Drift",
+   "ru": "Морской прибой",
+   "uk": "Морський прибій"
+  },
+  "year": 1906
+ },
+ {
+  "creator": {
+   "en": "Yakiv Stepovyi",
+   "ru": "Яков Степовой",
+   "uk": "Яків Степовий"
+  },
+  "genre": "song",
+  "id": "ark:barvinky",
+  "title": {
+   "en": "Barvinky",
+   "ru": "Барвинки",
+   "uk": "Барвінки"
+  },
+  "year": 1907
+ },
+ {
+  "creator": {
+   "en": "Uzeyir Hajibeyli",
+   "ru": "Узеир Гаджибейли",
+   "uk": "Узеїр Гаджибейлі"
+  },
+  "genre": "opera",
+  "id": "Q1822437",
+  "title": {
+   "en": "Leyli and Majnun",
+   "ru": "Лейли и Меджнун",
+   "uk": "Лейлі і Меджнун"
+  },
+  "year": 1908
+ },
+ {
+  "creator": {
+   "en": "Nadia Boulanger and Raoul Pugno",
+   "ru": "Надя Буланже и Рауль Пюньо",
+   "uk": "Надія Буланже і Рауль Пюньйо"
+  },
+  "genre": "song",
+  "id": "Q135880675",
+  "title": {
+   "en": "Les Heures claires",
+   "ru": "Светлые часы",
+   "uk": "Світлі години"
+  },
+  "year": 1909
+ },
+ {
+  "creator": {
+   "en": "Ernesto Nazareth",
+   "ru": "Эрнесту Назарет",
+   "uk": "Ернесту Назарет"
+  },
+  "genre": "keyboard",
+  "id": "Q58310540",
+  "title": {
+   "en": "Odeon",
+   "ru": "Одеон",
+   "uk": "Одеон"
+  },
+  "year": 1909
+ },
+ {
+  "creator": {
+   "en": "Granville Bantock",
+   "ru": "Гренвилл Банток",
+   "uk": "Ґренвілл Бенток"
+  },
+  "genre": "choral",
+  "id": "Q2488107",
+  "title": {
+   "en": "Omar Khayyám",
+   "ru": "Омар Хайям",
+   "uk": "Омар Хаям"
+  },
+  "year": 1910
+ },
+ {
+  "creator": {
+   "en": "Alma Mahler",
+   "ru": "Альма Малер",
+   "uk": "Альма Малер"
+  },
+  "genre": "song",
+  "id": "ark:five-songs",
+  "title": {
+   "en": "Five Songs",
+   "ru": "Пять песен",
+   "uk": "П’ять пісень"
+  },
+  "year": 1910
+ },
+ {
+  "creator": {
+   "en": "Ferruccio Busoni",
+   "ru": "Ферруччо Бузони",
+   "uk": "Ферруччо Бузоні"
+  },
+  "genre": "keyboard",
+  "id": "ark:fantasia-contrappuntistica-bv-256",
+  "title": {
+   "en": "Fantasia contrappuntistica, BV 256",
+   "ru": "Контрапунктическая фантазия, BV 256",
+   "uk": "Контрапунктична фантазія, BV 256"
+  },
+  "year": 1910
+ },
+ {
+  "creator": {
+   "en": "Scott Joplin",
+   "ru": "Скотт Джоплин",
+   "uk": "Скотт Джоплін"
+  },
+  "genre": "opera",
+  "id": "Q775812",
+  "title": {
+   "en": "Treemonisha",
+   "ru": "Тримониша",
+   "uk": "Трімоніша"
+  },
+  "year": 1911
+ },
+ {
+  "creator": {
+   "en": "Sergei Taneyev",
+   "ru": "Сергей Танеев",
+   "uk": "Сергій Танєєв"
+  },
+  "genre": "chamber",
+  "id": "ark:piano-quintet-in-g-minor-op-30",
+  "title": {
+   "en": "Piano Quintet in G minor, Op. 30",
+   "ru": "Фортепианный квинтет соль минор, op. 30",
+   "uk": "Фортепіанний квінтет соль мінор, op. 30"
+  },
+  "year": 1911
+ },
+ {
+  "creator": {
+   "en": "Enrique Granados",
+   "ru": "Энрике Гранадос",
+   "uk": "Енріке Гранадос"
+  },
+  "genre": "keyboard",
+  "id": "ark:goyescas-book-i",
+  "title": {
+   "en": "Goyescas, Book I",
+   "ru": "Гойески. Первая тетрадь",
+   "uk": "Гойєски. Перша книга"
+  },
+  "year": 1911
+ },
+ {
+  "creator": {
    "en": "Arnold Schoenberg",
    "ru": "Арнольд Шёнберг",
    "uk": "Арнольд Шенберг"
@@ -914,6 +3599,36 @@
    "en": "Pierrot lunaire",
    "ru": "Лунный Пьеро",
    "uk": "Місячний П'єро"
+  },
+  "year": 1912
+ },
+ {
+  "creator": {
+   "en": "Paul Dukas",
+   "ru": "Поль Дюка",
+   "uk": "Поль Дюка"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q3212076",
+  "title": {
+   "en": "La Péri",
+   "ru": "Пери",
+   "uk": "Пері"
+  },
+  "year": 1912
+ },
+ {
+  "creator": {
+   "en": "Pavel Chesnokov",
+   "ru": "Павел Чесноков",
+   "uk": "Павло Чесноков"
+  },
+  "genre": "sacred",
+  "id": "ark:salvation-is-created-op-25-no-5",
+  "title": {
+   "en": "Salvation Is Created, Op. 25 No. 5",
+   "ru": "Спасение соделал, op. 25 № 5",
+   "uk": "Спасіння вчинив єси, op. 25 № 5"
   },
   "year": 1912
  },
@@ -931,6 +3646,66 @@
    "uk": "Весна священна"
   },
   "year": 1913
+ },
+ {
+  "creator": {
+   "en": "Alexander Zemlinsky",
+   "ru": "Александр Цемлинский",
+   "uk": "Александр Цемлінський"
+  },
+  "genre": "song",
+  "id": "ark:six-songs-after-maeterlinck-op-13",
+  "title": {
+   "en": "Six Songs after Maeterlinck, Op. 13",
+   "ru": "Шесть песен на стихи Метерлинка, op. 13",
+   "uk": "Шість пісень на вірші Метерлінка, op. 13"
+  },
+  "year": 1913
+ },
+ {
+  "creator": {
+   "en": "Marcel Duchamp",
+   "ru": "Марсель Дюшан",
+   "uk": "Марсель Дюшан"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:erratum-musical",
+  "title": {
+   "en": "Erratum musical",
+   "ru": "Музыкальная ошибка",
+   "uk": "Музична помилка"
+  },
+  "year": 1913
+ },
+ {
+  "creator": {
+   "en": "Stanislav Liudkevych",
+   "ru": "Станислав Людкевич",
+   "uk": "Станіслав Людкевич"
+  },
+  "genre": "choral",
+  "id": "ark:the-caucasus",
+  "title": {
+   "en": "The Caucasus",
+   "ru": "Кавказ",
+   "uk": "Кавказ"
+  },
+  "year": 1914
+ },
+ {
+  "creator": {
+   "en": "Josef Suk",
+   "ru": "Йозеф Сук",
+   "uk": "Йозеф Сук"
+  },
+  "genre": "chamber",
+  "id": "ark:meditation-on-the-old-czech-hymn-st-wenceslas-op",
+  "title": {
+   "en": "Meditation on the Old Czech Hymn “St. Wenceslas”, Op. 35a",
+   "ru": "Медитация на старинный чешский хорал «Святой Вацлав», op. 35a",
+   "uk": "Медитація на старовинний чеський хорал «Святий Вацлав», op. 35a"
+  },
+  "year": 1914
  },
  {
   "creator": {
@@ -974,6 +3749,36 @@
  },
  {
   "creator": {
+   "en": "Harry T. Burleigh",
+   "ru": "Гарри Т. Бёрли",
+   "uk": "Гаррі Т. Берлі"
+  },
+  "genre": "song",
+  "id": "ark:deep-river",
+  "title": {
+   "en": "Deep River",
+   "ru": "Глубокая река",
+   "uk": "Глибока річка"
+  },
+  "year": 1916
+ },
+ {
+  "creator": {
+   "en": "Vasyl Barvinsky",
+   "ru": "Василий Барвинский",
+   "uk": "Василь Барвінський"
+  },
+  "genre": "chamber",
+  "id": "ark:piano-sextet",
+  "title": {
+   "en": "Piano Sextet",
+   "ru": "Фортепианный секстет",
+   "uk": "Фортепіанний секстет"
+  },
+  "year": 1916
+ },
+ {
+  "creator": {
    "en": "Gustav Holst",
    "ru": "Густав Холст",
    "uk": "Густав Голст"
@@ -986,6 +3791,36 @@
    "uk": "Планети"
   },
   "year": 1918
+ },
+ {
+  "creator": {
+   "en": "Zoltán Kodály",
+   "ru": "Золтан Кодай",
+   "uk": "Золтан Кодай"
+  },
+  "genre": "solo",
+  "id": "ark:sonata-for-solo-cello-in-b-minor-op-8",
+  "title": {
+   "en": "Sonata for Solo Cello in B minor, Op. 8",
+   "ru": "Соната для виолончели соло си минор, op. 8",
+   "uk": "Соната для віолончелі соло сі мінор, op. 8"
+  },
+  "year": 1918
+ },
+ {
+  "creator": {
+   "en": "Māori waiata tradition, New Zealand",
+   "ru": "Песенная традиция ваиата народа маори, Новая Зеландия",
+   "uk": "Пісенна традиція ваіата народу маорі, Нова Зеландія"
+  },
+  "genre": "choral",
+  "id": "ark:pokarekare-ana",
+  "title": {
+   "en": "Pōkarekare Ana",
+   "ru": "Pōkarekare Ana",
+   "uk": "Pōkarekare Ana"
+  },
+  "year": 1919
  },
  {
   "creator": {
@@ -1004,6 +3839,126 @@
  },
  {
   "creator": {
+   "en": "Karol Szymanowski",
+   "ru": "Кароль Шимановский",
+   "uk": "Кароль Шимановський"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-3-op-27-song-of-the-night",
+  "title": {
+   "en": "Symphony No. 3, Op. 27, “Song of the Night”",
+   "ru": "Симфония № 3 «Песнь ночи», op. 27",
+   "uk": "Симфонія № 3 «Пісня ночі», op. 27"
+  },
+  "year": 1921
+ },
+ {
+  "creator": {
+   "en": "Lili Boulanger",
+   "ru": "Лили Буланже",
+   "uk": "Лілі Буланже"
+  },
+  "genre": "orchestral",
+  "id": "ark:dun-matin-de-printemps-of-a-spring-morning",
+  "title": {
+   "en": "D’un matin de printemps (Of a Spring Morning)",
+   "ru": "Весенним утром",
+   "uk": "Весняного ранку"
+  },
+  "year": 1921
+ },
+ {
+  "creator": {
+   "en": "Arthur Honegger",
+   "ru": "Артур Онеггер",
+   "uk": "Артур Онеґґер"
+  },
+  "genre": "solo",
+  "id": "Q529681",
+  "title": {
+   "en": "Danse de la chèvre",
+   "ru": "Танец козы",
+   "uk": "Танець кози"
+  },
+  "year": 1921
+ },
+ {
+  "creator": {
+   "en": "Charles Ives",
+   "ru": "Чарлз Айвз",
+   "uk": "Чарлз Айвз"
+  },
+  "genre": "song",
+  "id": "ark:the-things-our-fathers-loved",
+  "title": {
+   "en": "The Things Our Fathers Loved",
+   "ru": "То, что любили наши отцы",
+   "uk": "Те, що любили наші батьки"
+  },
+  "year": 1922
+ },
+ {
+  "creator": {
+   "en": "Rebecca Clarke",
+   "ru": "Ребекка Кларк",
+   "uk": "Ребекка Кларк"
+  },
+  "genre": "song",
+  "id": "ark:the-seal-man",
+  "title": {
+   "en": "The Seal Man",
+   "ru": "Человек-тюлень",
+   "uk": "Людина-тюлень"
+  },
+  "year": 1922
+ },
+ {
+  "creator": {
+   "en": "Carl Nielsen",
+   "ru": "Карл Нильсен",
+   "uk": "Карл Нільсен"
+  },
+  "genre": "chamber",
+  "id": "ark:wind-quintet-op-43",
+  "title": {
+   "en": "Wind Quintet, Op. 43",
+   "ru": "Духовой квинтет, op. 43",
+   "uk": "Духовий квінтет, op. 43"
+  },
+  "year": 1922
+ },
+ {
+  "creator": {
+   "en": "Darius Milhaud",
+   "ru": "Дариюс Мийо",
+   "uk": "Даріус Мійо"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q377294",
+  "title": {
+   "en": "La création du monde",
+   "ru": "Сотворение мира",
+   "uk": "Створення світу"
+  },
+  "year": 1923
+ },
+ {
+  "creator": {
+   "en": "Germaine Tailleferre",
+   "ru": "Жермена Тайфер",
+   "uk": "Жермен Тайфер"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:le-marchand-doiseaux",
+  "title": {
+   "en": "Le Marchand d’oiseaux",
+   "ru": "Продавец птиц",
+   "uk": "Продавець птахів"
+  },
+  "year": 1923
+ },
+ {
+  "creator": {
    "en": "George Gershwin",
    "ru": "Джордж Гершвин",
    "uk": "Джордж Ґершвін"
@@ -1016,6 +3971,81 @@
    "uk": "Рапсодія в стилі блюз"
   },
   "year": 1924
+ },
+ {
+  "creator": {
+   "en": "Anton Webern",
+   "ru": "Антон Веберн",
+   "uk": "Антон Веберн"
+  },
+  "genre": "chamber",
+  "id": "ark:six-bagatelles-for-string-quartet-op-9",
+  "title": {
+   "en": "Six Bagatelles for String Quartet, Op. 9",
+   "ru": "Шесть багателей для струнного квартета, op. 9",
+   "uk": "Шість багателей для струнного квартету, op. 9"
+  },
+  "year": 1924
+ },
+ {
+  "creator": {
+   "en": "Eugène Ysaÿe",
+   "ru": "Эжен Изаи",
+   "uk": "Ежен Ізаї"
+  },
+  "genre": "solo",
+  "id": "ark:six-sonatas-for-solo-violin-op-27",
+  "title": {
+   "en": "Six Sonatas for Solo Violin, Op. 27",
+   "ru": "Шесть сонат для скрипки соло, op. 27",
+   "uk": "Шість сонат для скрипки соло, op. 27"
+  },
+  "year": 1924
+ },
+ {
+  "creator": {
+   "en": "Alban Berg",
+   "ru": "Альбан Берг",
+   "uk": "Альбан Берг"
+  },
+  "genre": "opera",
+  "id": "Q45784",
+  "title": {
+   "en": "Wozzeck",
+   "ru": "Воццек",
+   "uk": "Воццек"
+  },
+  "year": 1925
+ },
+ {
+  "creator": {
+   "en": "Kōsaku Yamada",
+   "ru": "Косаку Ямада",
+   "uk": "Косаку Ямада"
+  },
+  "genre": "song",
+  "id": "ark:karatachi-no-hana",
+  "title": {
+   "en": "Karatachi no hana",
+   "ru": "Цветы дикого лимона",
+   "uk": "Квіти дикого лимона"
+  },
+  "year": 1925
+ },
+ {
+  "creator": {
+   "en": "Henry Cowell",
+   "ru": "Генри Кауэлл",
+   "uk": "Генрі Коуелл"
+  },
+  "genre": "keyboard",
+  "id": "Q60792082",
+  "title": {
+   "en": "The Banshee",
+   "ru": "Банши",
+   "uk": "Банші"
+  },
+  "year": 1925
  },
  {
   "creator": {
@@ -1034,6 +4064,96 @@
  },
  {
   "creator": {
+   "en": "María Grever",
+   "ru": "Мария Гревер",
+   "uk": "Марія Ґревер"
+  },
+  "genre": "song",
+  "id": "Q5957351",
+  "title": {
+   "en": "Júrame",
+   "ru": "Поклянись мне",
+   "uk": "Поклянися мені"
+  },
+  "year": 1926
+ },
+ {
+  "creator": {
+   "en": "Cemal Reşit Rey",
+   "ru": "Джемаль Решит Рей",
+   "uk": "Джемаль Решіт Рей"
+  },
+  "genre": "song",
+  "id": "ark:twelve-anatolian-songs",
+  "title": {
+   "en": "Twelve Anatolian Songs",
+   "ru": "Двенадцать анатолийских песен",
+   "uk": "Дванадцять анатолійських пісень"
+  },
+  "year": 1926
+ },
+ {
+  "creator": {
+   "en": "Gaspar Cassadó",
+   "ru": "Гаспар Кассадо",
+   "uk": "Гаспар Кассадо"
+  },
+  "genre": "solo",
+  "id": "ark:suite-for-solo-cello",
+  "title": {
+   "en": "Suite for Solo Cello",
+   "ru": "Сюита для виолончели соло",
+   "uk": "Сюїта для віолончелі соло"
+  },
+  "year": 1926
+ },
+ {
+  "creator": {
+   "en": "Ethel Smyth",
+   "ru": "Этель Смит",
+   "uk": "Етель Сміт"
+  },
+  "genre": "concerto",
+  "id": "ark:concerto-for-violin-and-horn",
+  "title": {
+   "en": "Concerto for Violin and Horn",
+   "ru": "Концерт для скрипки и валторны",
+   "uk": "Концерт для скрипки й валторни"
+  },
+  "year": 1927
+ },
+ {
+  "creator": {
+   "en": "Gottfried Huppertz",
+   "ru": "Готфрид Хупперц",
+   "uk": "Готфрід Гупперц"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:metropolis-gottfried-huppertz",
+  "title": {
+   "en": "Metropolis",
+   "ru": "Метрополис",
+   "uk": "Метрополіс"
+  },
+  "year": 1927
+ },
+ {
+  "creator": {
+   "en": "Louis Vierne",
+   "ru": "Луи Вьерн",
+   "uk": "Луї В’єрн"
+  },
+  "genre": "keyboard",
+  "id": "ark:carillon-de-westminster-op-54-no-6",
+  "title": {
+   "en": "Carillon de Westminster, Op. 54 No. 6",
+   "ru": "Вестминстерский карильон, op. 54 № 6",
+   "uk": "Вестмінстерський карильйон, op. 54 № 6"
+  },
+  "year": 1927
+ },
+ {
+  "creator": {
    "en": "Maurice Ravel",
    "ru": "Морис Равель",
    "uk": "Моріс Равель"
@@ -1046,6 +4166,306 @@
    "uk": "Болеро"
   },
   "year": 1928
+ },
+ {
+  "creator": {
+   "en": "Amadeo Roldán",
+   "ru": "Амадео Рольдан",
+   "uk": "Амадео Рольдан"
+  },
+  "genre": "orchestral",
+  "id": "ark:la-rebambaramba-suite",
+  "title": {
+   "en": "La Rebambaramba Suite",
+   "ru": "Сюита из балета «Ребамбарамба»",
+   "uk": "Сюїта з балету «Ребамбарамба»"
+  },
+  "year": 1928
+ },
+ {
+  "creator": {
+   "en": "Kurt Weill",
+   "ru": "Курт Вайль",
+   "uk": "Курт Вайль"
+  },
+  "genre": "opera",
+  "id": "Q212495",
+  "title": {
+   "en": "The Threepenny Opera",
+   "ru": "Трёхгрошовая опера",
+   "uk": "Тригрошова опера"
+  },
+  "year": 1928
+ },
+ {
+  "creator": {
+   "en": "Ernesto Lecuona",
+   "ru": "Эрнесто Лекуона",
+   "uk": "Ернесто Лекуона"
+  },
+  "genre": "keyboard",
+  "id": "Q6741063",
+  "title": {
+   "en": "Malagueña",
+   "ru": "Малагенья",
+   "uk": "Малагенья"
+  },
+  "year": 1928
+ },
+ {
+  "creator": {
+   "en": "William Walton",
+   "ru": "Уильям Уолтон",
+   "uk": "Вільям Волтон"
+  },
+  "genre": "concerto",
+  "id": "Q2074151",
+  "title": {
+   "en": "Viola Concerto",
+   "ru": "Концерт для альта",
+   "uk": "Концерт для альта"
+  },
+  "year": 1929
+ },
+ {
+  "creator": {
+   "en": "Felipe Boero",
+   "ru": "Фелипе Боэро",
+   "uk": "Феліпе Боеро"
+  },
+  "genre": "opera",
+  "id": "ark:el-matrero",
+  "title": {
+   "en": "El matrero",
+   "ru": "Эль матреро",
+   "uk": "Ель матреро"
+  },
+  "year": 1929
+ },
+ {
+  "creator": {
+   "en": "Ephraim Amu",
+   "ru": "Эфраим Аму",
+   "uk": "Ефраїм Аму"
+  },
+  "genre": "choral",
+  "id": "ark:this-is-our-own-land-yn-ara-asaase-ni",
+  "title": {
+   "en": "This Is Our Own Land (Yɛn Ara Asaase Ni)",
+   "ru": "Это наша земля",
+   "uk": "Це наша земля"
+  },
+  "year": 1929
+ },
+ {
+  "creator": {
+   "en": "Oscar Lorenzo Fernández",
+   "ru": "Оскар Лоренсо Фернандес",
+   "uk": "Оскар Лоренсо Фернандес"
+  },
+  "genre": "orchestral",
+  "id": "ark:reisado-do-pastoreio",
+  "title": {
+   "en": "Reisado do Pastoreio",
+   "ru": "Reisado do Pastoreio",
+   "uk": "Reisado do Pastoreio"
+  },
+  "year": 1930
+ },
+ {
+  "creator": {
+   "en": "Reuben Tholakele Caluza",
+   "ru": "Рубен Толакеле Калуза",
+   "uk": "Рубен Толакеле Калуза"
+  },
+  "genre": "choral",
+  "id": "ark:umteto-we-land-act",
+  "title": {
+   "en": "Umteto we Land Act",
+   "ru": "Закон о земле",
+   "uk": "Закон про землю"
+  },
+  "year": 1930
+ },
+ {
+  "creator": {
+   "en": "Viktor Kosenko",
+   "ru": "Виктор Косенко",
+   "uk": "Віктор Косенко"
+  },
+  "genre": "keyboard",
+  "id": "ark:eleven-etudes-in-the-form-of-old-dances-op-19",
+  "title": {
+   "en": "Eleven Études in the Form of Old Dances, Op. 19",
+   "ru": "Одиннадцать этюдов в форме старинных танцев, op. 19",
+   "uk": "Одинадцять етюдів у формі старовинних танців, op. 19"
+  },
+  "year": 1930
+ },
+ {
+  "creator": {
+   "en": "Kaikhosru Shapurji Sorabji",
+   "ru": "Кайхосру Шапурджи Сорабджи",
+   "uk": "Кайхосру Шапурджі Сорабджі"
+  },
+  "genre": "keyboard",
+  "id": "Q693162",
+  "title": {
+   "en": "Opus clavicembalisticum",
+   "ru": "Opus clavicembalisticum",
+   "uk": "Opus clavicembalisticum"
+  },
+  "year": 1930
+ },
+ {
+  "creator": {
+   "en": "Huang Tzu",
+   "ru": "Хуан Цзы",
+   "uk": "Хуан Цзи"
+  },
+  "genre": "song",
+  "id": "ark:three-wishes-of-a-rose",
+  "title": {
+   "en": "Three Wishes of a Rose",
+   "ru": "Три желания розы",
+   "uk": "Три бажання троянди"
+  },
+  "year": 1932
+ },
+ {
+  "creator": {
+   "en": "Yusef Greiss",
+   "ru": "Юсеф Грейс",
+   "uk": "Юсеф Грейс"
+  },
+  "genre": "solo",
+  "id": "ark:the-egyptian-village",
+  "title": {
+   "en": "The Egyptian Village",
+   "ru": "Египетская деревня",
+   "uk": "Єгипетське село"
+  },
+  "year": 1932
+ },
+ {
+  "creator": {
+   "en": "Florence Price",
+   "ru": "Флоренс Прайс",
+   "uk": "Флоренс Прайс"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-1-in-e-minor",
+  "title": {
+   "en": "Symphony No. 1 in E minor",
+   "ru": "Симфония № 1 ми минор",
+   "uk": "Симфонія № 1 мі мінор"
+  },
+  "year": 1933
+ },
+ {
+  "creator": {
+   "en": "Komitas",
+   "ru": "Комитас",
+   "uk": "Комітас"
+  },
+  "genre": "sacred",
+  "id": "ark:patarag-divine-liturgy",
+  "title": {
+   "en": "Patarag (Divine Liturgy)",
+   "ru": "Патараг (Божественная литургия)",
+   "uk": "Патараг (Божественна літургія)"
+  },
+  "year": 1933
+ },
+ {
+  "creator": {
+   "en": "Ruth Crawford Seeger",
+   "ru": "Рут Кроуфорд Сигер",
+   "uk": "Рут Кроуфорд Сігер"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-1931",
+  "title": {
+   "en": "String Quartet 1931",
+   "ru": "Струнный квартет 1931 года",
+   "uk": "Струнний квартет 1931 року"
+  },
+  "year": 1933
+ },
+ {
+  "creator": {
+   "en": "Ernest Bloch",
+   "ru": "Эрнест Блох",
+   "uk": "Ернест Блох"
+  },
+  "genre": "sacred",
+  "id": "ark:sacred-service-avodath-hakodesh",
+  "title": {
+   "en": "Sacred Service (Avodath Hakodesh)",
+   "ru": "Священная служба (Аводат ха-кодеш)",
+   "uk": "Священна служба (Аводат га-кодеш)"
+  },
+  "year": 1934
+ },
+ {
+  "creator": {
+   "en": "Waldemar Henrique",
+   "ru": "Валдемар Энрике",
+   "uk": "Валдемар Енріке"
+  },
+  "genre": "song",
+  "id": "ark:foi-boto-sinha",
+  "title": {
+   "en": "Foi Bôto, Sinhá!",
+   "ru": "Это был речной дельфин, госпожа!",
+   "uk": "Це був річковий дельфін, пані!"
+  },
+  "year": 1934
+ },
+ {
+  "creator": {
+   "en": "Jean Françaix",
+   "ru": "Жан Франсе",
+   "uk": "Жан Франсе"
+  },
+  "genre": "chamber",
+  "id": "Q141181222",
+  "title": {
+   "en": "String Trio",
+   "ru": "Струнное трио",
+   "uk": "Струнне тріо"
+  },
+  "year": 1934
+ },
+ {
+  "creator": {
+   "en": "He Luting",
+   "ru": "Хэ Лутин",
+   "uk": "Хе Лутін"
+  },
+  "genre": "keyboard",
+  "id": "ark:the-cowherds-flute",
+  "title": {
+   "en": "The Cowherd’s Flute",
+   "ru": "Флейта пастушка",
+   "uk": "Флейта пастушка"
+  },
+  "year": 1934
+ },
+ {
+  "creator": {
+   "en": "Paul Hindemith",
+   "ru": "Пауль Хиндемит",
+   "uk": "Пауль Гіндеміт"
+  },
+  "genre": "concerto",
+  "id": "ark:der-schwanendreher-concerto-for-viola-and-small-",
+  "title": {
+   "en": "Der Schwanendreher, Concerto for Viola and Small Orchestra",
+   "ru": "Концерт для альта и малого оркестра «Шванендреер»",
+   "uk": "Концерт для альта й малого оркестру «Шванендреєр»"
+  },
+  "year": 1935
  },
  {
   "creator": {
@@ -1079,6 +4499,51 @@
  },
  {
   "creator": {
+   "en": "Carlos Chávez",
+   "ru": "Карлос Чавес",
+   "uk": "Карлос Чавес"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-2-sinfonia-india",
+  "title": {
+   "en": "Symphony No. 2, “Sinfonía india”",
+   "ru": "Симфония № 2 «Индейская»",
+   "uk": "Симфонія № 2 «Індіанська»"
+  },
+  "year": 1936
+ },
+ {
+  "creator": {
+   "en": "Levko Revutsky",
+   "ru": "Левко Ревуцкий",
+   "uk": "Левко Ревуцький"
+  },
+  "genre": "concerto",
+  "id": "ark:piano-concerto-no-2-in-f-major-op-18",
+  "title": {
+   "en": "Piano Concerto No. 2 in F major, Op. 18",
+   "ru": "Концерт для фортепиано № 2 фа мажор, op. 18",
+   "uk": "Концерт для фортепіано № 2 фа мажор, op. 18"
+  },
+  "year": 1936
+ },
+ {
+  "creator": {
+   "en": "Edgard Varèse",
+   "ru": "Эдгар Варез",
+   "uk": "Едгар Варез"
+  },
+  "genre": "solo",
+  "id": "Q1189814",
+  "title": {
+   "en": "Density 21.5",
+   "ru": "Плотность 21,5",
+   "uk": "Щільність 21,5"
+  },
+  "year": 1936
+ },
+ {
+  "creator": {
    "en": "Carl Orff",
    "ru": "Карл Орф",
    "uk": "Карл Орф"
@@ -1089,6 +4554,36 @@
    "en": "Carmina Burana",
    "ru": "Carmina Burana",
    "uk": "Carmina Burana"
+  },
+  "year": 1937
+ },
+ {
+  "creator": {
+   "en": "Arthur Bliss",
+   "ru": "Артур Блисс",
+   "uk": "Артур Блісс"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q1610339",
+  "title": {
+   "en": "Checkmate",
+   "ru": "Шах и мат",
+   "uk": "Шах і мат"
+  },
+  "year": 1937
+ },
+ {
+  "creator": {
+   "en": "André Jolivet",
+   "ru": "Андре Жоливе",
+   "uk": "Андре Жоліве"
+  },
+  "genre": "solo",
+  "id": "ark:five-incantations-for-solo-flute",
+  "title": {
+   "en": "Five Incantations for Solo Flute",
+   "ru": "Пять заклинаний для флейты соло",
+   "uk": "П’ять заклинань для флейти соло"
   },
   "year": 1937
  },
@@ -1124,6 +4619,81 @@
  },
  {
   "creator": {
+   "en": "Reinhold Glière",
+   "ru": "Рейнгольд Глиэр",
+   "uk": "Рейнгольд Глієр"
+  },
+  "genre": "concerto",
+  "id": "ark:harp-concerto-in-e-flat-major-op-74",
+  "title": {
+   "en": "Harp Concerto in E-flat major, Op. 74",
+   "ru": "Концерт для арфы ми-бемоль мажор, op. 74",
+   "uk": "Концерт для арфи мі-бемоль мажор, op. 74"
+  },
+  "year": 1938
+ },
+ {
+  "creator": {
+   "en": "Francis Poulenc",
+   "ru": "Франсис Пуленк",
+   "uk": "Франсіс Пуленк"
+  },
+  "genre": "concerto",
+  "id": "ark:organ-concerto-in-g-minor-fp-93",
+  "title": {
+   "en": "Organ Concerto in G minor, FP 93",
+   "ru": "Концерт для органа соль минор, FP 93",
+   "uk": "Концерт для органа соль мінор, FP 93"
+  },
+  "year": 1938
+ },
+ {
+  "creator": {
+   "en": "Jehan Alain",
+   "ru": "Жан Ален",
+   "uk": "Жан Ален"
+  },
+  "genre": "keyboard",
+  "id": "Q1864966",
+  "title": {
+   "en": "Litanies",
+   "ru": "Литании",
+   "uk": "Літанії"
+  },
+  "year": 1938
+ },
+ {
+  "creator": {
+   "en": "Max Steiner",
+   "ru": "Макс Стайнер",
+   "uk": "Макс Штайнер"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:gone-with-the-wind",
+  "title": {
+   "en": "Gone with the Wind",
+   "ru": "Унесённые ветром",
+   "uk": "Звіяні вітром"
+  },
+  "year": 1939
+ },
+ {
+  "creator": {
+   "en": "Xian Xinghai",
+   "ru": "Сянь Синхай",
+   "uk": "Сянь Сінхай"
+  },
+  "genre": "choral",
+  "id": "Q672904",
+  "title": {
+   "en": "Yellow River Cantata",
+   "ru": "Кантата «Хуанхэ»",
+   "uk": "Кантата «Хуанхе»"
+  },
+  "year": 1939
+ },
+ {
+  "creator": {
    "en": "Joaquín Rodrigo",
    "ru": "Хоакин Родриго",
    "uk": "Хоакін Родріго"
@@ -1134,6 +4704,36 @@
    "en": "Concierto de Aranjuez",
    "ru": "Аранхуэсский концерт",
    "uk": "Аранхуеський концерт"
+  },
+  "year": 1940
+ },
+ {
+  "creator": {
+   "en": "Douglas Lilburn",
+   "ru": "Дуглас Лилберн",
+   "uk": "Дуглас Лілберн"
+  },
+  "genre": "orchestral",
+  "id": "ark:aotearoa-overture",
+  "title": {
+   "en": "Aotearoa Overture",
+   "ru": "Увертюра «Аотеароа»",
+   "uk": "Увертюра «Аотеароа»"
+  },
+  "year": 1940
+ },
+ {
+  "creator": {
+   "en": "Antonio Lauro",
+   "ru": "Антонио Лауро",
+   "uk": "Антоніо Лауро"
+  },
+  "genre": "solo",
+  "id": "ark:venezuelan-waltz-no-3-natalia",
+  "title": {
+   "en": "Venezuelan Waltz No. 3 “Natalia”",
+   "ru": "Венесуэльский вальс № 3 «Наталия»",
+   "uk": "Венесуельський вальс № 3 «Наталія»"
   },
   "year": 1940
  },
@@ -1169,6 +4769,21 @@
  },
  {
   "creator": {
+   "en": "Manuel Ponce",
+   "ru": "Мануэль Понсе",
+   "uk": "Мануель Понсе"
+  },
+  "genre": "concerto",
+  "id": "Q16543595",
+  "title": {
+   "en": "Concierto del Sur",
+   "ru": "Южный концерт для гитары с оркестром",
+   "uk": "Південний концерт для гітари з оркестром"
+  },
+  "year": 1941
+ },
+ {
+  "creator": {
    "en": "Aram Khachaturian",
    "ru": "Арам Хачатурян",
    "uk": "Арам Хачатурян"
@@ -1184,6 +4799,36 @@
  },
  {
   "creator": {
+   "en": "Ruth Gipps",
+   "ru": "Рут Гиппс",
+   "uk": "Рут Ґіппс"
+  },
+  "genre": "concerto",
+  "id": "ark:oboe-concerto-in-d-minor-op-20",
+  "title": {
+   "en": "Oboe Concerto in D minor, Op. 20",
+   "ru": "Концерт для гобоя ре минор, op. 20",
+   "uk": "Концерт для гобоя ре мінор, op. 20"
+  },
+  "year": 1942
+ },
+ {
+  "creator": {
+   "en": "Gerald Finzi",
+   "ru": "Джеральд Финци",
+   "uk": "Джеральд Фінці"
+  },
+  "genre": "song",
+  "id": "ark:let-us-garlands-bring-op-18",
+  "title": {
+   "en": "Let Us Garlands Bring, Op. 18",
+   "ru": "Принесём венки, op. 18",
+   "uk": "Принесімо вінки, op. 18"
+  },
+  "year": 1942
+ },
+ {
+  "creator": {
    "en": "Alberto Ginastera",
    "ru": "Альберто Хинастера",
    "uk": "Альберто Хінастера"
@@ -1194,6 +4839,36 @@
    "en": "Estancia",
    "ru": "Эстансия",
    "uk": "Естансія"
+  },
+  "year": 1943
+ },
+ {
+  "creator": {
+   "en": "Ulvi Cemal Erkin",
+   "ru": "Ульви Джемаль Эркин",
+   "uk": "Ульві Джемаль Еркін"
+  },
+  "genre": "concerto",
+  "id": "ark:piano-concerto",
+  "title": {
+   "en": "Piano Concerto",
+   "ru": "Концерт для фортепиано",
+   "uk": "Концерт для фортепіано"
+  },
+  "year": 1943
+ },
+ {
+  "creator": {
+   "en": "William Schuman",
+   "ru": "Уильям Шуман",
+   "uk": "Вільям Шуман"
+  },
+  "genre": "choral",
+  "id": "ark:a-free-song",
+  "title": {
+   "en": "A Free Song",
+   "ru": "Свободная песня",
+   "uk": "Вільна пісня"
   },
   "year": 1943
  },
@@ -1229,6 +4904,66 @@
  },
  {
   "creator": {
+   "en": "Fela Sowande",
+   "ru": "Фела Сованде",
+   "uk": "Фела Сованде"
+  },
+  "genre": "orchestral",
+  "id": "ark:african-suite",
+  "title": {
+   "en": "African Suite",
+   "ru": "Африканская сюита",
+   "uk": "Африканська сюїта"
+  },
+  "year": 1944
+ },
+ {
+  "creator": {
+   "en": "Mieczysław Weinberg",
+   "ru": "Мечислав Вайнберг",
+   "uk": "Мечислав Вайнберг"
+  },
+  "genre": "song",
+  "id": "ark:jewish-songs-op-17",
+  "title": {
+   "en": "Jewish Songs, Op. 17",
+   "ru": "Еврейские песни, op. 17",
+   "uk": "Єврейські пісні, op. 17"
+  },
+  "year": 1944
+ },
+ {
+  "creator": {
+   "en": "Camargo Guarnieri",
+   "ru": "Камаргу Гуарньери",
+   "uk": "Камаргу Ґуарнієрі"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-2",
+  "title": {
+   "en": "String Quartet No. 2",
+   "ru": "Струнный квартет № 2",
+   "uk": "Струнний квартет № 2"
+  },
+  "year": 1944
+ },
+ {
+  "creator": {
+   "en": "Agustín Barrios Mangoré",
+   "ru": "Агустин Барриос Мангоре",
+   "uk": "Агустін Барріос Мангоре"
+  },
+  "genre": "solo",
+  "id": "ark:una-limosna-por-el-amor-de-dios",
+  "title": {
+   "en": "Una limosna por el amor de Dios",
+   "ru": "Милостыня ради Бога",
+   "uk": "Милостиня заради Бога"
+  },
+  "year": 1944
+ },
+ {
+  "creator": {
    "en": "Benjamin Britten",
    "ru": "Бенджамин Бриттен",
    "uk": "Бенджамін Бріттен"
@@ -1241,6 +4976,201 @@
    "uk": "Путівник оркестром для юних слухачів"
   },
   "year": 1946
+ },
+ {
+  "creator": {
+   "en": "Mykhailo Skorulsky",
+   "ru": "Михаил Скорульский",
+   "uk": "Михайло Скорульський"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-forest-song",
+  "title": {
+   "en": "The Forest Song",
+   "ru": "Лесная песня",
+   "uk": "Лісова пісня"
+  },
+  "year": 1946
+ },
+ {
+  "creator": {
+   "en": "Erich Wolfgang Korngold",
+   "ru": "Эрих Вольфганг Корнгольд",
+   "uk": "Еріх Вольфганг Корнгольд"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-in-d-major-op-35",
+  "title": {
+   "en": "Violin Concerto in D major, Op. 35",
+   "ru": "Концерт для скрипки ре мажор, op. 35",
+   "uk": "Концерт для скрипки ре мажор, op. 35"
+  },
+  "year": 1947
+ },
+ {
+  "creator": {
+   "en": "Maurice Duruflé",
+   "ru": "Морис Дюруфле",
+   "uk": "Моріс Дюрюфле"
+  },
+  "genre": "sacred",
+  "id": "ark:requiem-op-9",
+  "title": {
+   "en": "Requiem, Op. 9",
+   "ru": "Реквием, op. 9",
+   "uk": "Реквієм, op. 9"
+  },
+  "year": 1947
+ },
+ {
+  "creator": {
+   "en": "Fikret Amirov",
+   "ru": "Фикрет Амиров",
+   "uk": "Фікрет Аміров"
+  },
+  "genre": "orchestral",
+  "id": "ark:shur-symphonic-mugham",
+  "title": {
+   "en": "Shur, Symphonic Mugham",
+   "ru": "Симфонический мугам «Шур»",
+   "uk": "Симфонічний мугам «Шур»"
+  },
+  "year": 1948
+ },
+ {
+  "creator": {
+   "en": "Brian Easdale",
+   "ru": "Брайан Издейл",
+   "uk": "Браян Іздейл"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-red-shoes",
+  "title": {
+   "en": "The Red Shoes",
+   "ru": "Красные башмачки",
+   "uk": "Червоні черевички"
+  },
+  "year": 1948
+ },
+ {
+  "creator": {
+   "en": "Pierre Schaeffer",
+   "ru": "Пьер Шеффер",
+   "uk": "П’єр Шеффер"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:etude-aux-chemins-de-fer",
+  "title": {
+   "en": "Étude aux chemins de fer",
+   "ru": "Железнодорожный этюд",
+   "uk": "Залізничний етюд"
+  },
+  "year": 1948
+ },
+ {
+  "creator": {
+   "en": "William Grant Still",
+   "ru": "Уильям Грант Стилл",
+   "uk": "Вільям Ґрант Стілл"
+  },
+  "genre": "song",
+  "id": "ark:songs-of-separation",
+  "title": {
+   "en": "Songs of Separation",
+   "ru": "Песни разлуки",
+   "uk": "Пісні розлуки"
+  },
+  "year": 1949
+ },
+ {
+  "creator": {
+   "en": "Alexander Arutiunian",
+   "ru": "Александр Арутюнян",
+   "uk": "Олександр Арутюнян"
+  },
+  "genre": "concerto",
+  "id": "ark:trumpet-concerto-in-a-flat-major",
+  "title": {
+   "en": "Trumpet Concerto in A-flat major",
+   "ru": "Концерт для трубы ля-бемоль мажор",
+   "uk": "Концерт для труби ля-бемоль мажор"
+  },
+  "year": 1950
+ },
+ {
+  "creator": {
+   "en": "Abing",
+   "ru": "Абин",
+   "uk": "Абін"
+  },
+  "genre": "solo",
+  "id": "ark:the-moon-reflected-in-the-second-spring",
+  "title": {
+   "en": "The Moon Reflected in the Second Spring",
+   "ru": "Отражение луны во Втором источнике",
+   "uk": "Відображення місяця у Другому джерелі"
+  },
+  "year": 1950
+ },
+ {
+  "creator": {
+   "en": "Morton Feldman",
+   "ru": "Мортон Фелдман",
+   "uk": "Мортон Фелдман"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:projection-1",
+  "title": {
+   "en": "Projection 1",
+   "ru": "Проекция № 1",
+   "uk": "Проєкція № 1"
+  },
+  "year": 1950
+ },
+ {
+  "creator": {
+   "en": "Borys Lyatoshynsky",
+   "ru": "Борис Лятошинский",
+   "uk": "Борис Лятошинський"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-3-in-b-minor-op-50",
+  "title": {
+   "en": "Symphony No. 3 in B minor, Op. 50",
+   "ru": "Симфония № 3 си минор, op. 50",
+   "uk": "Симфонія № 3 сі мінор, op. 50"
+  },
+  "year": 1951
+ },
+ {
+  "creator": {
+   "en": "Halim El-Dabh",
+   "ru": "Халим Эль-Дабх",
+   "uk": "Халім Ель-Дабх"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-1-metamorphosis-and-fugue-on-e",
+  "title": {
+   "en": "String Quartet No. 1 “Metamorphosis and Fugue on Egyptian Folklore”",
+   "ru": "Струнный квартет № 1 «Метаморфоза и фуга на темы египетского фольклора»",
+   "uk": "Струнний квартет № 1 «Метаморфоза і фуга на теми єгипетського фольклору»"
+  },
+  "year": 1951
+ },
+ {
+  "creator": {
+   "en": "Grażyna Bacewicz",
+   "ru": "Гражина Бацевич",
+   "uk": "Ґражина Бацевич"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-4",
+  "title": {
+   "en": "String Quartet No. 4",
+   "ru": "Струнный квартет № 4",
+   "uk": "Струнний квартет № 4"
+  },
+  "year": 1951
  },
  {
   "creator": {
@@ -1259,6 +5189,171 @@
  },
  {
   "creator": {
+   "en": "Ikuma Dan",
+   "ru": "Икума Дан",
+   "uk": "Ікума Дан"
+  },
+  "genre": "opera",
+  "id": "ark:yuzuru-twilight-crane",
+  "title": {
+   "en": "Yūzuru (Twilight Crane)",
+   "ru": "Вечерний журавль",
+   "uk": "Вечірній журавель"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Gara Garayev",
+   "ru": "Кара Караев",
+   "uk": "Кара Караєв"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q6543240",
+  "title": {
+   "en": "Seven Beauties",
+   "ru": "Семь красавиц",
+   "uk": "Сім красунь"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Paul Ben-Haim",
+   "ru": "Пауль Бен-Хаим",
+   "uk": "Пауль Бен-Хаїм"
+  },
+  "genre": "song",
+  "id": "ark:three-songs-without-words",
+  "title": {
+   "en": "Three Songs Without Words",
+   "ru": "Три песни без слов",
+   "uk": "Три пісні без слів"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Earle Brown",
+   "ru": "Эрл Браун",
+   "uk": "Ерл Браун"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:december-1952",
+  "title": {
+   "en": "December 1952",
+   "ru": "Декабрь 1952 года",
+   "uk": "Грудень 1952 року"
+  },
+  "year": 1952
+ },
+ {
+  "creator": {
+   "en": "Ahmed Adnan Saygun",
+   "ru": "Ахмед Аднан Сайгун",
+   "uk": "Ахмед Аднан Сайгун"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-1-op-29",
+  "title": {
+   "en": "Symphony No. 1, Op. 29",
+   "ru": "Симфония № 1, op. 29",
+   "uk": "Симфонія № 1, op. 29"
+  },
+  "year": 1953
+ },
+ {
+  "creator": {
+   "en": "Arnold van Wyk",
+   "ru": "Арнольд ван Вейк",
+   "uk": "Арнольд ван Вейк"
+  },
+  "genre": "song",
+  "id": "ark:of-love-and-loss",
+  "title": {
+   "en": "Of Love and Loss",
+   "ru": "О любви и утрате",
+   "uk": "Про любов і втрату"
+  },
+  "year": 1953
+ },
+ {
+  "creator": {
+   "en": "Peggy Glanville-Hicks",
+   "ru": "Пегги Гленвилл-Хикс",
+   "uk": "Пеггі Гленвілл-Гікс"
+  },
+  "genre": "opera",
+  "id": "Q55635588",
+  "title": {
+   "en": "The Transposed Heads",
+   "ru": "Перепутанные головы",
+   "uk": "Поміняні голови"
+  },
+  "year": 1954
+ },
+ {
+  "creator": {
+   "en": "Akira Ifukube",
+   "ru": "Акира Ифукубэ",
+   "uk": "Акіра Іфукубе"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:godzilla",
+  "title": {
+   "en": "Godzilla",
+   "ru": "Годзилла",
+   "uk": "Ґодзілла"
+  },
+  "year": 1954
+ },
+ {
+  "creator": {
+   "en": "Margaret Bonds",
+   "ru": "Маргарет Бондс",
+   "uk": "Маргарет Бондс"
+  },
+  "genre": "sacred",
+  "id": "Q23640811",
+  "title": {
+   "en": "The Ballad of the Brown King",
+   "ru": "Баллада о темнокожем царе",
+   "uk": "Балада про темношкірого царя"
+  },
+  "year": 1954
+ },
+ {
+  "creator": {
+   "en": "Bohuslav Martinů",
+   "ru": "Богуслав Мартину",
+   "uk": "Богуслав Мартіну"
+  },
+  "genre": "concerto",
+  "id": "ark:oboe-concerto-h-353",
+  "title": {
+   "en": "Oboe Concerto, H. 353",
+   "ru": "Концерт для гобоя, H. 353",
+   "uk": "Концерт для гобоя, H. 353"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
+   "en": "Karlheinz Stockhausen",
+   "ru": "Карлхайнц Штокхаузен",
+   "uk": "Карлгайнц Штокгаузен"
+  },
+  "genre": "electroacoustic",
+  "id": "Q1129735",
+  "title": {
+   "en": "Gesang der Jünglinge",
+   "ru": "Пение отроков",
+   "uk": "Спів отроків"
+  },
+  "year": 1956
+ },
+ {
+  "creator": {
    "en": "Leonard Bernstein",
    "ru": "Леонард Бернстайн",
    "uk": "Леонард Бернстайн"
@@ -1271,6 +5366,276 @@
    "uk": "Вестсайдська історія"
   },
   "year": 1957
+ },
+ {
+  "creator": {
+   "en": "Juan Amenábar",
+   "ru": "Хуан Аменабар",
+   "uk": "Хуан Аменабар"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:los-peces",
+  "title": {
+   "en": "Los peces",
+   "ru": "Рыбы",
+   "uk": "Риби"
+  },
+  "year": 1957
+ },
+ {
+  "creator": {
+   "en": "Abu Bakr Khairat",
+   "ru": "Абу Бакр Хайрат",
+   "uk": "Абу Бакр Хайрат"
+  },
+  "genre": "orchestral",
+  "id": "ark:symphony-no-3-in-c-major-op-23",
+  "title": {
+   "en": "Symphony No. 3 in C major, Op. 23",
+   "ru": "Симфония № 3 до мажор, op. 23",
+   "uk": "Симфонія № 3 до мажор, op. 23"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Francisco Mignone",
+   "ru": "Франсиску Миньоне",
+   "uk": "Франсіску Міньйоне"
+  },
+  "genre": "concerto",
+  "id": "Q1746013",
+  "title": {
+   "en": "Piano Concerto",
+   "ru": "Концерт для фортепиано",
+   "uk": "Концерт для фортепіано"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Vilayat Khan",
+   "ru": "Вилаят Хан",
+   "uk": "Вілаят Хан"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-music-room",
+  "title": {
+   "en": "The Music Room",
+   "ru": "Музыкальная комната",
+   "uk": "Музична кімната"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Guido Haazen and the Congolese Catholic tradition",
+   "ru": "Гвидо Хазен и конголезская католическая традиция",
+   "uk": "Гвідо Газен і конголезька католицька традиція"
+  },
+  "genre": "sacred",
+  "id": "Q1938972",
+  "title": {
+   "en": "Missa Luba",
+   "ru": "Месса луба",
+   "uk": "Меса луба"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Toshirō Mayuzumi",
+   "ru": "Тосиро Маюдзуми",
+   "uk": "Тошіро Маюдзумі"
+  },
+  "genre": "sacred",
+  "id": "ark:nirvana-symphony-buddhist-cantata",
+  "title": {
+   "en": "Nirvana Symphony (Buddhist Cantata)",
+   "ru": "Симфония «Нирвана» (буддийская кантата)",
+   "uk": "Симфонія «Нірвана» (буддійська кантата)"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Petr Eben",
+   "ru": "Петр Эбен",
+   "uk": "Петр Ебен"
+  },
+  "genre": "choral",
+  "id": "ark:love-and-death",
+  "title": {
+   "en": "Love and Death",
+   "ru": "Любовь и смерть",
+   "uk": "Любов і смерть"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "Luciano Berio",
+   "ru": "Лучано Берио",
+   "uk": "Лучано Беріо"
+  },
+  "genre": "solo",
+  "id": "ark:sequenza-i-for-solo-flute",
+  "title": {
+   "en": "Sequenza I for Solo Flute",
+   "ru": "Секвенция I для флейты соло",
+   "uk": "Секвенція I для флейти соло"
+  },
+  "year": 1958
+ },
+ {
+  "creator": {
+   "en": "He Zhanhao and Chen Gang",
+   "ru": "Хэ Чжаньхао и Чэнь Ган",
+   "uk": "Хе Чжаньхао і Чень Ґан"
+  },
+  "genre": "concerto",
+  "id": "ark:butterfly-lovers-violin-concerto",
+  "title": {
+   "en": "Butterfly Lovers Violin Concerto",
+   "ru": "Концерт для скрипки «Влюблённые бабочки»",
+   "uk": "Концерт для скрипки «Закохані метелики»"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Randall Thompson",
+   "ru": "Рэндалл Томпсон",
+   "uk": "Рендалл Томпсон"
+  },
+  "genre": "choral",
+  "id": "ark:frostiana-seven-country-songs",
+  "title": {
+   "en": "Frostiana: Seven Country Songs",
+   "ru": "Фростиана: семь сельских песен",
+   "uk": "Фростіана: сім сільських пісень"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Ayo Bankole",
+   "ru": "Айо Банколе",
+   "uk": "Айо Банколе"
+  },
+  "genre": "keyboard",
+  "id": "ark:piano-sonata-no-2-the-passion",
+  "title": {
+   "en": "Piano Sonata No. 2 “The Passion”",
+   "ru": "Фортепианная соната № 2 «Страсти»",
+   "uk": "Фортепіанна соната № 2 «Страсті»"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Else Marie Pade",
+   "ru": "Эльсе Мари Паде",
+   "uk": "Ельсе Марі Паде"
+  },
+  "genre": "electroacoustic",
+  "id": "Q2449741",
+  "title": {
+   "en": "Symphonie magnétophonique",
+   "ru": "Магнитофонная симфония",
+   "uk": "Магнітофонна симфонія"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Włodzimierz Kotoński",
+   "ru": "Влодзимеж Котоньский",
+   "uk": "Влодзімеж Котонський"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:study-on-one-cymbal-stroke",
+  "title": {
+   "en": "Study on One Cymbal Stroke",
+   "ru": "Этюд на один удар по тарелке",
+   "uk": "Етюд на один удар по тарілці"
+  },
+  "year": 1959
+ },
+ {
+  "creator": {
+   "en": "Yuzo Toyama",
+   "ru": "Юдзо Тояма",
+   "uk": "Юдзо Тояма"
+  },
+  "genre": "orchestral",
+  "id": "Q11603251",
+  "title": {
+   "en": "Rhapsody for Orchestra",
+   "ru": "Рапсодия для оркестра",
+   "uk": "Рапсодія для оркестру"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Raúl Lavista",
+   "ru": "Рауль Лависта",
+   "uk": "Рауль Лавіста"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:macario",
+  "title": {
+   "en": "Macario",
+   "ru": "Макарио",
+   "uk": "Макаріо"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Elliott Carter",
+   "ru": "Эллиотт Картер",
+   "uk": "Елліотт Картер"
+  },
+  "genre": "chamber",
+  "id": "Q3267659",
+  "title": {
+   "en": "String Quartet No. 2",
+   "ru": "Струнный квартет № 2",
+   "uk": "Струнний квартет № 2"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "La Monte Young",
+   "ru": "Ла Монте Янг",
+   "uk": "Ла Монте Янг"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:composition-1960-no-7",
+  "title": {
+   "en": "Composition 1960 No. 7",
+   "ru": "Композиция 1960 года № 7",
+   "uk": "Композиція 1960 року № 7"
+  },
+  "year": 1960
+ },
+ {
+  "creator": {
+   "en": "Toshi Ichiyanagi",
+   "ru": "Тоси Итиянаги",
+   "uk": "Тосі Ітіянаґі"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:music-for-electric-metronome",
+  "title": {
+   "en": "Music for Electric Metronome",
+   "ru": "Музыка для электрического метронома",
+   "uk": "Музика для електричного метронома"
+  },
+  "year": 1960
  },
  {
   "creator": {
@@ -1289,6 +5654,336 @@
  },
  {
   "creator": {
+   "en": "Aziz El-Shawan",
+   "ru": "Азиз аш-Шавван",
+   "uk": "Азіз аш-Шавван"
+  },
+  "genre": "concerto",
+  "id": "ark:piano-concerto-in-b-flat-minor",
+  "title": {
+   "en": "Piano Concerto in B-flat minor",
+   "ru": "Концерт для фортепиано си-бемоль минор",
+   "uk": "Концерт для фортепіано сі-бемоль мінор"
+  },
+  "year": 1962
+ },
+ {
+  "creator": {
+   "en": "Shin Satō",
+   "ru": "Син Сато",
+   "uk": "Шін Сато"
+  },
+  "genre": "choral",
+  "id": "ark:songs-of-the-earth",
+  "title": {
+   "en": "Songs of the Earth",
+   "ru": "Песни земли",
+   "uk": "Пісні землі"
+  },
+  "year": 1962
+ },
+ {
+  "creator": {
+   "en": "Kazuo Fukushima",
+   "ru": "Кадзуо Фукусима",
+   "uk": "Кадзуо Фукусіма"
+  },
+  "genre": "solo",
+  "id": "ark:mei-for-solo-flute",
+  "title": {
+   "en": "Mei for Solo Flute",
+   "ru": "Мэй для флейты соло",
+   "uk": "Мей для флейти соло"
+  },
+  "year": 1962
+ },
+ {
+  "creator": {
+   "en": "Frank Martin",
+   "ru": "Франк Мартен",
+   "uk": "Франк Мартен"
+  },
+  "genre": "sacred",
+  "id": "ark:mass-for-double-choir",
+  "title": {
+   "en": "Mass for Double Choir",
+   "ru": "Месса для двойного хора",
+   "uk": "Меса для подвійного хору"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Emahoy Tsegué-Maryam Guèbrou",
+   "ru": "Эмахой Цеге-Марьям Гебру",
+   "uk": "Емахой Цеге-Мар’ям Гебру"
+  },
+  "genre": "keyboard",
+  "id": "ark:the-homeless-wanderer",
+  "title": {
+   "en": "The Homeless Wanderer",
+   "ru": "Бездомный странник",
+   "uk": "Бездомний мандрівник"
+  },
+  "year": 1963
+ },
+ {
+  "creator": {
+   "en": "Carlos Fariñas",
+   "ru": "Карлос Фариньяс",
+   "uk": "Карлос Фаріньяс"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:i-am-cuba",
+  "title": {
+   "en": "I Am Cuba",
+   "ru": "Я — Куба",
+   "uk": "Я — Куба"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Malcolm Williamson",
+   "ru": "Малкольм Уильямсон",
+   "uk": "Малкольм Вільямсон"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-display",
+  "title": {
+   "en": "The Display",
+   "ru": "Демонстрация",
+   "uk": "Демонстрація"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Wu Zuqiang, Du Mingxin, Dai Hongwei, Shi Wanchun and Wang Yanqiao",
+   "ru": "У Цзуцян, Ду Минсинь, Дай Хунвэй, Ши Ваньчунь и Ван Яньцяо",
+   "uk": "У Цзуцян, Ду Мінсінь, Дай Хунвей, Ши Ваньчунь і Ван Яньцяо"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-red-detachment-of-women",
+  "title": {
+   "en": "The Red Detachment of Women",
+   "ru": "Красный женский отряд",
+   "uk": "Червоний жіночий загін"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Ariel Ramírez",
+   "ru": "Ариэль Рамирес",
+   "uk": "Аріель Рамірес"
+  },
+  "genre": "sacred",
+  "id": "ark:misa-criolla",
+  "title": {
+   "en": "Misa Criolla",
+   "ru": "Креольская месса",
+   "uk": "Креольська меса"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Veljo Tormis",
+   "ru": "Вельо Тормис",
+   "uk": "Вельйо Торміс"
+  },
+  "genre": "choral",
+  "id": "ark:autumn-landscapes",
+  "title": {
+   "en": "Autumn Landscapes",
+   "ru": "Осенние пейзажи",
+   "uk": "Осінні пейзажі"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Terry Riley",
+   "ru": "Терри Райли",
+   "uk": "Террі Райлі"
+  },
+  "genre": "electroacoustic",
+  "id": "Q1500990",
+  "title": {
+   "en": "In C",
+   "ru": "В тональности до",
+   "uk": "У тональності до"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Milton Babbitt",
+   "ru": "Милтон Бэббитт",
+   "uk": "Мілтон Беббітт"
+  },
+  "genre": "electroacoustic",
+  "id": "Q7186114",
+  "title": {
+   "en": "Philomel",
+   "ru": "Филомела",
+   "uk": "Філомела"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Luigi Nono",
+   "ru": "Луиджи Ноно",
+   "uk": "Луїджі Ноно"
+  },
+  "genre": "electroacoustic",
+  "id": "Q24879163",
+  "title": {
+   "en": "La fabbrica illuminata",
+   "ru": "Освещённая фабрика",
+   "uk": "Освітлена фабрика"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "César Bolaños",
+   "ru": "Сесар Боланьос",
+   "uk": "Сесар Боланьйос"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:intensidad-y-altura",
+  "title": {
+   "en": "Intensidad y altura",
+   "ru": "Интенсивность и высота",
+   "uk": "Інтенсивність і висота"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Vitalii Hodziatskyi",
+   "ru": "Виталий Годзяцкий",
+   "uk": "Віталій Годзяцький"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:four-etudes-for-tape-recorder",
+  "title": {
+   "en": "Four Études for Tape Recorder",
+   "ru": "Четыре этюда для магнитофона",
+   "uk": "Чотири етюди для магнітофона"
+  },
+  "year": 1964
+ },
+ {
+  "creator": {
+   "en": "Mauricio Kagel",
+   "ru": "Маурисио Кагель",
+   "uk": "Маурісіо Кагель"
+  },
+  "genre": "chamber",
+  "id": "ark:match",
+  "title": {
+   "en": "Match",
+   "ru": "Матч",
+   "uk": "Матч"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Arno Babajanian",
+   "ru": "Арно Бабаджанян",
+   "uk": "Арно Бабаджанян"
+  },
+  "genre": "keyboard",
+  "id": "ark:six-pictures",
+  "title": {
+   "en": "Six Pictures",
+   "ru": "Шесть картин",
+   "uk": "Шість картин"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Pierre Boulez",
+   "ru": "Пьер Булез",
+   "uk": "П’єр Булез"
+  },
+  "genre": "electroacoustic",
+  "id": "Q131298814",
+  "title": {
+   "en": "Éclat",
+   "ru": "Вспышка",
+   "uk": "Спалах"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Pauline Oliveros",
+   "ru": "Полин Оливерос",
+   "uk": "Полін Оліверос"
+  },
+  "genre": "electroacoustic",
+  "id": "Q29033231",
+  "title": {
+   "en": "Bye Bye Butterfly",
+   "ru": "Прощай, Баттерфляй",
+   "uk": "Прощавай, Баттерфляй"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "İlhan Mimaroğlu",
+   "ru": "Ильхан Мимароглу",
+   "uk": "Ільхан Мімароглу"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:agony",
+  "title": {
+   "en": "Agony",
+   "ru": "Агония",
+   "uk": "Агонія"
+  },
+  "year": 1965
+ },
+ {
+  "creator": {
+   "en": "Isang Yun",
+   "ru": "Юн Исан",
+   "uk": "Юн Ісан"
+  },
+  "genre": "orchestral",
+  "id": "ark:reak",
+  "title": {
+   "en": "Réak",
+   "ru": "Реак",
+   "uk": "Реак"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
+   "en": "Krzysztof Penderecki",
+   "ru": "Кшиштоф Пендерецкий",
+   "uk": "Кшиштоф Пендерецький"
+  },
+  "genre": "sacred",
+  "id": "ark:st-luke-passion",
+  "title": {
+   "en": "St Luke Passion",
+   "ru": "Страсти по Луке",
+   "uk": "Страсті за Лукою"
+  },
+  "year": 1966
+ },
+ {
+  "creator": {
    "en": "Tōru Takemitsu",
    "ru": "Тору Такэмицу",
    "uk": "Тору Такеміцу"
@@ -1301,6 +5996,456 @@
    "uk": "November Steps"
   },
   "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Ahmad Pejman",
+   "ru": "Ахмад Пежман",
+   "uk": "Ахмад Пежман"
+  },
+  "genre": "opera",
+  "id": "ark:the-peasant-festival",
+  "title": {
+   "en": "The Peasant Festival",
+   "ru": "Крестьянский праздник",
+   "uk": "Селянське свято"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Carlos Guastavino",
+   "ru": "Карлос Гуаставино",
+   "uk": "Карлос Ґуаставіно"
+  },
+  "genre": "choral",
+  "id": "ark:indianas-no-1",
+  "title": {
+   "en": "Indianas No. 1",
+   "ru": "Indianas № 1",
+   "uk": "Indianas № 1"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Margaret Sutherland",
+   "ru": "Маргарет Сазерленд",
+   "uk": "Маргарет Сазерленд"
+  },
+  "genre": "song",
+  "id": "ark:six-songs-to-poems-by-judith-wright",
+  "title": {
+   "en": "Six Songs to Poems by Judith Wright",
+   "ru": "Шесть песен на стихи Джудит Райт",
+   "uk": "Шість пісень на вірші Джудіт Райт"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Cornelius Cardew",
+   "ru": "Корнелиус Кардью",
+   "uk": "Корнеліус Кардью"
+  },
+  "genre": "electroacoustic",
+  "id": "Q17035486",
+  "title": {
+   "en": "Treatise",
+   "ru": "Трактат",
+   "uk": "Трактат"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Morton Subotnick",
+   "ru": "Мортон Суботник",
+   "uk": "Мортон Суботнік"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:silver-apples-of-the-moon",
+  "title": {
+   "en": "Silver Apples of the Moon",
+   "ru": "Серебряные яблоки Луны",
+   "uk": "Срібні яблука Місяця"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Jōji Yuasa",
+   "ru": "Дзёдзи Юаса",
+   "uk": "Дзьодзі Юаса"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:icon-on-the-source-of-white-noise",
+  "title": {
+   "en": "Icon on the Source of White Noise",
+   "ru": "Икона на основе белого шума",
+   "uk": "Ікона на основі білого шуму"
+  },
+  "year": 1967
+ },
+ {
+  "creator": {
+   "en": "Alireza Mashayekhi",
+   "ru": "Алиреза Машайехи",
+   "uk": "Аліреза Машаяхі"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:shur",
+  "title": {
+   "en": "Shur",
+   "ru": "Шур",
+   "uk": "Шур"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
+   "en": "Annea Lockwood",
+   "ru": "Аннеа Локвуд",
+   "uk": "Аннеа Локвуд"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:piano-burning",
+  "title": {
+   "en": "Piano Burning",
+   "ru": "Сожжение фортепиано",
+   "uk": "Спалення фортепіано"
+  },
+  "year": 1968
+ },
+ {
+  "creator": {
+   "en": "Malcolm Arnold",
+   "ru": "Малкольм Арнольд",
+   "uk": "Малколм Арнольд"
+  },
+  "genre": "solo",
+  "id": "ark:fantasy-for-trumpet-op-100",
+  "title": {
+   "en": "Fantasy for Trumpet, Op. 100",
+   "ru": "Фантазия для трубы, op. 100",
+   "uk": "Фантазія для труби, op. 100"
+  },
+  "year": 1969
+ },
+ {
+  "creator": {
+   "en": "Akin Euba",
+   "ru": "Акин Эуба",
+   "uk": "Акін Еуба"
+  },
+  "genre": "opera",
+  "id": "ark:chaka",
+  "title": {
+   "en": "Chaka",
+   "ru": "Чака",
+   "uk": "Чака"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Luis Advis",
+   "ru": "Луис Адвис",
+   "uk": "Луїс Адвіс"
+  },
+  "genre": "choral",
+  "id": "ark:cantata-santa-maria-de-iquique",
+  "title": {
+   "en": "Cantata Santa María de Iquique",
+   "ru": "Кантата «Санта-Мария-де-Икике»",
+   "uk": "Кантата «Санта-Марія-де-Ікіке»"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "George Crumb",
+   "ru": "Джордж Крам",
+   "uk": "Джордж Крам"
+  },
+  "genre": "chamber",
+  "id": "Q963793",
+  "title": {
+   "en": "Black Angels",
+   "ru": "Чёрные ангелы",
+   "uk": "Чорні ангели"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Alvin Lucier",
+   "ru": "Элвин Люсье",
+   "uk": "Елвін Люсьє"
+  },
+  "genre": "electroacoustic",
+  "id": "Q5976062",
+  "title": {
+   "en": "I Am Sitting in a Room",
+   "ru": "Я сижу в комнате",
+   "uk": "Я сиджу в кімнаті"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Luc Ferrari",
+   "ru": "Люк Феррари",
+   "uk": "Люк Феррарі"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:almost-nothing-no-1-or-daybreak-at-the-seashore",
+  "title": {
+   "en": "Almost Nothing No. 1, or Daybreak at the Seashore",
+   "ru": "Почти ничего № 1, или Рассвет на берегу моря",
+   "uk": "Майже нічого № 1, або Світанок на березі моря"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Mario Davidovsky",
+   "ru": "Марио Давидовский",
+   "uk": "Маріо Давидовський"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:synchronisms-no-6-for-piano-and-electronic-sound",
+  "title": {
+   "en": "Synchronisms No. 6 for Piano and Electronic Sound",
+   "ru": "Синхронизмы № 6 для фортепиано и электронного звука",
+   "uk": "Синхронізми № 6 для фортепіано та електронного звуку"
+  },
+  "year": 1970
+ },
+ {
+  "creator": {
+   "en": "Mesías Maiguashca",
+   "ru": "Месиас Майгуашка",
+   "uk": "Месіас Майгуашка"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:ayayayayay",
+  "title": {
+   "en": "Ayayayayay",
+   "ru": "Ай-яй-яй-яй-яй",
+   "uk": "Ай-яй-яй-яй-яй"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Gavin Bryars",
+   "ru": "Гэвин Брайерс",
+   "uk": "Гевін Браєрс"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:jesus-blood-never-failed-me-yet",
+  "title": {
+   "en": "Jesus’ Blood Never Failed Me Yet",
+   "ru": "Кровь Иисуса ещё никогда меня не подводила",
+   "uk": "Кров Ісуса ще ніколи мене не підводила"
+  },
+  "year": 1971
+ },
+ {
+  "creator": {
+   "en": "Rodion Shchedrin",
+   "ru": "Родион Щедрин",
+   "uk": "Родіон Щедрін"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "Q4066527",
+  "title": {
+   "en": "Anna Karenina",
+   "ru": "Анна Каренина",
+   "uk": "Анна Кареніна"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Yevhen Stankovych",
+   "ru": "Евгений Станкович",
+   "uk": "Євген Станкович"
+  },
+  "genre": "chamber",
+  "id": "ark:on-the-highland-triptych-for-violin-and-piano",
+  "title": {
+   "en": "On the Highland, Triptych for Violin and Piano",
+   "ru": "На Верховине. Триптих для скрипки и фортепиано",
+   "uk": "На Верховині. Триптих для скрипки й фортепіано"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Federico Mompou",
+   "ru": "Федерико Момпоу",
+   "uk": "Федеріко Момпоу"
+  },
+  "genre": "keyboard",
+  "id": "ark:musica-callada-book-iv",
+  "title": {
+   "en": "Música callada, Book IV",
+   "ru": "Молчаливая музыка. Четвёртая тетрадь",
+   "uk": "Мовчазна музика. Четверта книга"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Coleridge-Taylor Perkinson",
+   "ru": "Кольридж-Тейлор Перкинсон",
+   "uk": "Колрідж-Тейлор Перкінсон"
+  },
+  "genre": "solo",
+  "id": "ark:blue-s-forms-for-solo-violin",
+  "title": {
+   "en": "Blue/s Forms for Solo Violin",
+   "ru": "Блюзовые формы для скрипки соло",
+   "uk": "Блюзові форми для скрипки соло"
+  },
+  "year": 1972
+ },
+ {
+  "creator": {
+   "en": "Lesia Dychko",
+   "ru": "Леся Дычко",
+   "uk": "Леся Дичко"
+  },
+  "genre": "choral",
+  "id": "ark:the-four-seasons",
+  "title": {
+   "en": "The Four Seasons",
+   "ru": "Четыре времени года",
+   "uk": "Чотири пори року"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Einojuhani Rautavaara",
+   "ru": "Эйноюхани Раутаваара",
+   "uk": "Ейноюгані Раутаваара"
+  },
+  "genre": "choral",
+  "id": "ark:suite-de-lorca",
+  "title": {
+   "en": "Suite de Lorca",
+   "ru": "Сюита на стихи Лорки",
+   "uk": "Сюїта на вірші Лорки"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Joshua Uzoigwe",
+   "ru": "Джошуа Узоигве",
+   "uk": "Джошуа Узоїґве"
+  },
+  "genre": "song",
+  "id": "ark:four-igbo-songs",
+  "title": {
+   "en": "Four Igbo Songs",
+   "ru": "Четыре песни игбо",
+   "uk": "Чотири пісні ігбо"
+  },
+  "year": 1973
+ },
+ {
+  "creator": {
+   "en": "Ivan Karabyts",
+   "ru": "Иван Карабиц",
+   "uk": "Іван Карабиць"
+  },
+  "genre": "solo",
+  "id": "ark:muzyka-the-musician",
+  "title": {
+   "en": "Muzyka (The Musician)",
+   "ru": "Музыкант",
+   "uk": "Музика"
+  },
+  "year": 1974
+ },
+ {
+  "creator": {
+   "en": "Carlos Mejía Godoy",
+   "ru": "Карлос Мехия Годой",
+   "uk": "Карлос Мехія Годой"
+  },
+  "genre": "sacred",
+  "id": "ark:misa-campesina-nicaraguense",
+  "title": {
+   "en": "Misa campesina nicaragüense",
+   "ru": "Никарагуанская крестьянская месса",
+   "uk": "Нікарагуанська селянська меса"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Dominick Argento",
+   "ru": "Доминик Ардженто",
+   "uk": "Домінік Ардженто"
+  },
+  "genre": "song",
+  "id": "Q23301473",
+  "title": {
+   "en": "From the Diary of Virginia Woolf",
+   "ru": "Из дневника Вирджинии Вулф",
+   "uk": "Зі щоденника Вірджинії Вулф"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Miriam Hyde",
+   "ru": "Мириам Хайд",
+   "uk": "Міріам Гайд"
+  },
+  "genre": "keyboard",
+  "id": "ark:valley-of-rocks",
+  "title": {
+   "en": "Valley of Rocks",
+   "ru": "Долина скал",
+   "uk": "Долина скель"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Ryo Noda",
+   "ru": "Рё Нода",
+   "uk": "Рьо Нода"
+  },
+  "genre": "solo",
+  "id": "ark:mai-for-solo-alto-saxophone",
+  "title": {
+   "en": "Maï for Solo Alto Saxophone",
+   "ru": "Танец для альт-саксофона соло",
+   "uk": "Танець для альт-саксофона соло"
+  },
+  "year": 1975
+ },
+ {
+  "creator": {
+   "en": "Bernard Parmegiani",
+   "ru": "Бернар Пармеджани",
+   "uk": "Бернар Пармеджані"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:de-natura-sonorum",
+  "title": {
+   "en": "De natura sonorum",
+   "ru": "О природе звуков",
+   "uk": "Про природу звуків"
+  },
+  "year": 1975
  },
  {
   "creator": {
@@ -1334,6 +6479,36 @@
  },
  {
   "creator": {
+   "en": "Frederic Rzewski",
+   "ru": "Фредерик Ржевский",
+   "uk": "Фредерік Ржевський"
+  },
+  "genre": "keyboard",
+  "id": "Q622289",
+  "title": {
+   "en": "The People United Will Never Be Defeated!",
+   "ru": "Единый народ непобедим!",
+   "uk": "Єдиний народ непереможний!"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
+   "en": "Louis Andriessen",
+   "ru": "Луи Андриссен",
+   "uk": "Луї Андріссен"
+  },
+  "genre": "electroacoustic",
+  "id": "Q2170898",
+  "title": {
+   "en": "De Staat",
+   "ru": "Государство",
+   "uk": "Держава"
+  },
+  "year": 1976
+ },
+ {
+  "creator": {
    "en": "Valentyn Silvestrov",
    "ru": "Валентин Сильвестров",
    "uk": "Валентин Сильвестров"
@@ -1344,6 +6519,51 @@
    "en": "Silent Songs",
    "ru": "Тихие песни",
    "uk": "Тихі пісні"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Alfred Schnittke",
+   "ru": "Альфред Шнитке",
+   "uk": "Альфред Шнітке"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-ascent",
+  "title": {
+   "en": "The Ascent",
+   "ru": "Восхождение",
+   "uk": "Сходження"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "Johanna Beyer",
+   "ru": "Иоганна Байер",
+   "uk": "Йоганна Баєр"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:music-of-the-spheres",
+  "title": {
+   "en": "Music of the Spheres",
+   "ru": "Музыка сфер",
+   "uk": "Музика сфер"
+  },
+  "year": 1977
+ },
+ {
+  "creator": {
+   "en": "John Chowning",
+   "ru": "Джон Чаунинг",
+   "uk": "Джон Чаунінг"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:stria",
+  "title": {
+   "en": "Stria",
+   "ru": "Борозда",
+   "uk": "Борозна"
   },
   "year": 1977
  },
@@ -1361,6 +6581,141 @@
    "uk": "Spiegel im Spiegel (Дзеркало в дзеркалі)"
   },
   "year": 1978
+ },
+ {
+  "creator": {
+   "en": "Beatriz Ferreyra",
+   "ru": "Беатрис Феррейра",
+   "uk": "Беатріс Феррейра"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:echos",
+  "title": {
+   "en": "Échos",
+   "ru": "Отголоски",
+   "uk": "Відлуння"
+  },
+  "year": 1978
+ },
+ {
+  "creator": {
+   "en": "Stephen Sondheim",
+   "ru": "Стивен Сондхайм",
+   "uk": "Стівен Сондгайм"
+  },
+  "genre": "opera",
+  "id": "Q1326940",
+  "title": {
+   "en": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "ru": "Суини Тодд: демон-парикмахер с Флит-стрит",
+   "uk": "Свіні Тодд: демон-перукар із Фліт-стріт"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Georgy Sviridov",
+   "ru": "Георгий Свиридов",
+   "uk": "Георгій Свиридов"
+  },
+  "genre": "choral",
+  "id": "ark:pushkins-garland",
+  "title": {
+   "en": "Pushkin’s Garland",
+   "ru": "Пушкинский венок",
+   "uk": "Пушкінський вінок"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Simeon ten Holt",
+   "ru": "Симеон тен Хольт",
+   "uk": "Сімеон тен Голт"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:canto-ostinato",
+  "title": {
+   "en": "Canto ostinato",
+   "ru": "Остинатное пение",
+   "uk": "Остинатний спів"
+  },
+  "year": 1979
+ },
+ {
+  "creator": {
+   "en": "Anne Boyd",
+   "ru": "Энн Бойд",
+   "uk": "Енн Бойд"
+  },
+  "genre": "chamber",
+  "id": "ark:goldfish-through-summer-rain",
+  "title": {
+   "en": "Goldfish through Summer Rain",
+   "ru": "Золотые рыбки сквозь летний дождь",
+   "uk": "Золоті рибки крізь літній дощ"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
+   "en": "Somei Satoh",
+   "ru": "Сомэй Сато",
+   "uk": "Сомей Сато"
+  },
+  "genre": "chamber",
+  "id": "ark:birds-in-warped-time-ii",
+  "title": {
+   "en": "Birds in Warped Time II",
+   "ru": "Птицы в искривлённом времени II",
+   "uk": "Птахи у викривленому часі II"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
+   "en": "Laurie Spiegel",
+   "ru": "Лори Шпигель",
+   "uk": "Лорі Шпігель"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:the-expanding-universe",
+  "title": {
+   "en": "The Expanding Universe",
+   "ru": "Расширяющаяся Вселенная",
+   "uk": "Всесвіт, що розширюється"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
+   "en": "Julius Eastman",
+   "ru": "Джулиус Истмен",
+   "uk": "Джуліус Істмен"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:gay-guerrilla",
+  "title": {
+   "en": "Gay Guerrilla",
+   "ru": "Гей-партизан",
+   "uk": "Гей-партизан"
+  },
+  "year": 1980
+ },
+ {
+  "creator": {
+   "en": "Jonathan Harvey",
+   "ru": "Джонатан Харви",
+   "uk": "Джонатан Гарві"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:mortuos-plango-vivos-voco",
+  "title": {
+   "en": "Mortuos plango, vivos voco",
+   "ru": "Мёртвых оплакиваю, живых созываю",
+   "uk": "Мертвих оплакую, живих скликаю"
+  },
+  "year": 1980
  },
  {
   "creator": {
@@ -1394,6 +6749,36 @@
  },
  {
   "creator": {
+   "en": "Trevor Jones",
+   "ru": "Тревор Джонс",
+   "uk": "Тревор Джонс"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-dark-crystal",
+  "title": {
+   "en": "The Dark Crystal",
+   "ru": "Тёмный кристалл",
+   "uk": "Темний кристал"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
+   "en": "Kevin Volans",
+   "ru": "Кевин Воланс",
+   "uk": "Кевін Воланс"
+  },
+  "genre": "chamber",
+  "id": "ark:white-man-sleeps",
+  "title": {
+   "en": "White Man Sleeps",
+   "ru": "Белый человек спит",
+   "uk": "Білий чоловік спить"
+  },
+  "year": 1982
+ },
+ {
+  "creator": {
    "en": "Ryuichi Sakamoto",
    "ru": "Рюити Сакамото",
    "uk": "Рюїті Сакамото"
@@ -1406,6 +6791,171 @@
    "uk": "Щасливого Різдва, містере Лоуренс"
   },
   "year": 1983
+ },
+ {
+  "creator": {
+   "en": "Younghi Pagh-Paan",
+   "ru": "Пак Ёнхи",
+   "uk": "Пак Йонхі"
+  },
+  "genre": "song",
+  "id": "ark:flammenzeichen",
+  "title": {
+   "en": "Flammenzeichen",
+   "ru": "Знак пламени",
+   "uk": "Знак полум’я"
+  },
+  "year": 1983
+ },
+ {
+  "creator": {
+   "en": "Sofia Gubaidulina",
+   "ru": "София Губайдулина",
+   "uk": "Софія Губайдуліна"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:scarecrow",
+  "title": {
+   "en": "Scarecrow",
+   "ru": "Чучело",
+   "uk": "Опудало"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Omar Khairat",
+   "ru": "Омар Хайрат",
+   "uk": "Омар Хайрат"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-night-fatma-was-arrested",
+  "title": {
+   "en": "The Night Fatma Was Arrested",
+   "ru": "Ночь ареста Фатмы",
+   "uk": "Ніч арешту Фатми"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Tigran Mansurian",
+   "ru": "Тигран Мансурян",
+   "uk": "Тигран Мансурян"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-2-tigran-mansurian",
+  "title": {
+   "en": "String Quartet No. 2",
+   "ru": "Струнный квартет № 2",
+   "uk": "Струнний квартет № 2"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Mario Lavista",
+   "ru": "Марио Лависта",
+   "uk": "Маріо Лавіста"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-2-reflejos-de-la-noche",
+  "title": {
+   "en": "String Quartet No. 2 “Reflejos de la noche”",
+   "ru": "Струнный квартет № 2 «Отблески ночи»",
+   "uk": "Струнний квартет № 2 «Відблиски ночі»"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Nikolai Kapustin",
+   "ru": "Николай Капустин",
+   "uk": "Микола Капустін"
+  },
+  "genre": "keyboard",
+  "id": "ark:eight-concert-etudes-op-40",
+  "title": {
+   "en": "Eight Concert Études, Op. 40",
+   "ru": "Восемь концертных этюдов, op. 40",
+   "uk": "Вісім концертних етюдів, op. 40"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Keiko Abe",
+   "ru": "Кэйко Абэ",
+   "uk": "Кейко Абе"
+  },
+  "genre": "solo",
+  "id": "ark:dream-of-the-cherry-blossoms",
+  "title": {
+   "en": "Dream of the Cherry Blossoms",
+   "ru": "Сон о цветении сакуры",
+   "uk": "Сон про цвітіння сакури"
+  },
+  "year": 1984
+ },
+ {
+  "creator": {
+   "en": "Peter Klatzow",
+   "ru": "Питер Клацов",
+   "uk": "Пітер Клацов"
+  },
+  "genre": "concerto",
+  "id": "ark:concerto-for-marimba-and-string-orchestra",
+  "title": {
+   "en": "Concerto for Marimba and String Orchestra",
+   "ru": "Концерт для маримбы и струнного оркестра",
+   "uk": "Концерт для маримби й струнного оркестру"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "Roland Dyens",
+   "ru": "Ролан Дьенс",
+   "uk": "Ролан Дьєнс"
+  },
+  "genre": "solo",
+  "id": "ark:tango-en-skai",
+  "title": {
+   "en": "Tango en skaï",
+   "ru": "Танго из искусственной кожи",
+   "uk": "Танго зі штучної шкіри"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "Carlo Domeniconi",
+   "ru": "Карло Доменикони",
+   "uk": "Карло Доменіконі"
+  },
+  "genre": "solo",
+  "id": "ark:koyunbaba-op-19",
+  "title": {
+   "en": "Koyunbaba, Op. 19",
+   "ru": "Коюнбаба, op. 19",
+   "uk": "Коюнбаба, op. 19"
+  },
+  "year": 1985
+ },
+ {
+  "creator": {
+   "en": "Jean-Claude Risset",
+   "ru": "Жан-Клод Риссе",
+   "uk": "Жан-Клод Ріссе"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:sud",
+  "title": {
+   "en": "Sud",
+   "ru": "Юг",
+   "uk": "Південь"
+  },
+  "year": 1985
  },
  {
   "creator": {
@@ -1424,6 +6974,261 @@
  },
  {
   "creator": {
+   "en": "Ellen Taaffe Zwilich",
+   "ru": "Эллен Тааффе Цвилих",
+   "uk": "Еллен Тааффе Цвіліх"
+  },
+  "genre": "concerto",
+  "id": "ark:piano-concerto-ellen-taaffe-zwilich",
+  "title": {
+   "en": "Piano Concerto",
+   "ru": "Концерт для фортепиано",
+   "uk": "Концерт для фортепіано"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Yehezkel Braun",
+   "ru": "Йехезкель Браун",
+   "uk": "Єхезкель Браун"
+  },
+  "genre": "choral",
+  "id": "ark:three-folk-songs",
+  "title": {
+   "en": "Three Folk Songs",
+   "ru": "Три народные песни",
+   "uk": "Три народні пісні"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Jaime León",
+   "ru": "Хайме Леон",
+   "uk": "Хайме Леон"
+  },
+  "genre": "song",
+  "id": "ark:pequena-pequenita",
+  "title": {
+   "en": "Pequeña, pequeñita",
+   "ru": "Маленькая, совсем маленькая",
+   "uk": "Маленька, зовсім маленька"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Tania León",
+   "ru": "Таня Леон",
+   "uk": "Таня Леон"
+  },
+  "genre": "chamber",
+  "id": "ark:a-la-par",
+  "title": {
+   "en": "A la Par",
+   "ru": "Бок о бок",
+   "uk": "Пліч-о-пліч"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "Sérgio Assad",
+   "ru": "Сержиу Ассад",
+   "uk": "Сержіу Ассад"
+  },
+  "genre": "solo",
+  "id": "ark:aquarelle",
+  "title": {
+   "en": "Aquarelle",
+   "ru": "Акварель",
+   "uk": "Акварель"
+  },
+  "year": 1986
+ },
+ {
+  "creator": {
+   "en": "John Adams",
+   "ru": "Джон Адамс",
+   "uk": "Джон Адамс"
+  },
+  "genre": "opera",
+  "id": "Q1146706",
+  "title": {
+   "en": "Nixon in China",
+   "ru": "Никсон в Китае",
+   "uk": "Ніксон у Китаї"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Trevor Wishart",
+   "ru": "Тревор Уишарт",
+   "uk": "Тревор Вішарт"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:vox-5",
+  "title": {
+   "en": "Vox 5",
+   "ru": "Vox 5",
+   "uk": "Vox 5"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Denis Smalley",
+   "ru": "Денис Смолли",
+   "uk": "Деніс Смоллі"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:wind-chimes",
+  "title": {
+   "en": "Wind Chimes",
+   "ru": "Ветряные колокольчики",
+   "uk": "Вітряні дзвіночки"
+  },
+  "year": 1987
+ },
+ {
+  "creator": {
+   "en": "Peter Sculthorpe",
+   "ru": "Питер Скалторп",
+   "uk": "Пітер Скалторп"
+  },
+  "genre": "orchestral",
+  "id": "Q16851375",
+  "title": {
+   "en": "Kakadu",
+   "ru": "Какаду",
+   "uk": "Какаду"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Avril Kinsey",
+   "ru": "Эйврил Кинси",
+   "uk": "Ейвріл Кінсі"
+  },
+  "genre": "solo",
+  "id": "ark:mokoro-song-of-the-water",
+  "title": {
+   "en": "Mokoro (Song of the Water)",
+   "ru": "Мокоро (Песня воды)",
+   "uk": "Мокоро (Пісня води)"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Iannis Xenakis",
+   "ru": "Янис Ксенакис",
+   "uk": "Яніс Ксенакіс"
+  },
+  "genre": "solo",
+  "id": "Q18393720",
+  "title": {
+   "en": "Rebonds",
+   "ru": "Отскоки",
+   "uk": "Відскоки"
+  },
+  "year": 1988
+ },
+ {
+  "creator": {
+   "en": "Hildegard Westerkamp",
+   "ru": "Хильдегард Вестеркамп",
+   "uk": "Гільдегард Вестеркамп"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:kits-beach-soundwalk",
+  "title": {
+   "en": "Kits Beach Soundwalk",
+   "ru": "Звуковая прогулка по пляжу Китс",
+   "uk": "Звукова прогулянка пляжем Кітс"
+  },
+  "year": 1989
+ },
+ {
+  "creator": {
+   "en": "Bright Sheng",
+   "ru": "Шэн Цзунлян",
+   "uk": "Шен Цзунлян"
+  },
+  "genre": "chamber",
+  "id": "ark:four-movements-for-piano-trio",
+  "title": {
+   "en": "Four Movements for Piano Trio",
+   "ru": "Четыре части для фортепианного трио",
+   "uk": "Чотири частини для фортепіанного тріо"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
+   "en": "Phillip Houghton",
+   "ru": "Филип Хоутон",
+   "uk": "Філіп Гоутон"
+  },
+  "genre": "solo",
+  "id": "ark:stele",
+  "title": {
+   "en": "Stele",
+   "ru": "Стела",
+   "uk": "Стела"
+  },
+  "year": 1990
+ },
+ {
+  "creator": {
+   "en": "Sarah Hopkins",
+   "ru": "Сара Хопкинс",
+   "uk": "Сара Гопкінс"
+  },
+  "genre": "choral",
+  "id": "ark:past-life-melodies",
+  "title": {
+   "en": "Past Life Melodies",
+   "ru": "Мелодии прошлой жизни",
+   "uk": "Мелодії минулого життя"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Witold Lutosławski",
+   "ru": "Витольд Лютославский",
+   "uk": "Вітольд Лютославський"
+  },
+  "genre": "song",
+  "id": "Q28403813",
+  "title": {
+   "en": "Chantefleurs et Chantefables",
+   "ru": "Песни о цветах и басни",
+   "uk": "Пісні про квіти й байки"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
+   "en": "Naseer Shamma",
+   "ru": "Насир Шамма",
+   "uk": "Насір Шамма"
+  },
+  "genre": "solo",
+  "id": "ark:what-happened-at-al-amiriyah",
+  "title": {
+   "en": "What Happened at Al-Amiriyah",
+   "ru": "Что произошло в Аль-Амирии",
+   "uk": "Що сталося в Аль-Амірії"
+  },
+  "year": 1991
+ },
+ {
+  "creator": {
    "en": "John Williams",
    "ru": "Джон Уильямс",
    "uk": "Джон Вільямс"
@@ -1436,6 +7241,261 @@
    "uk": "Тема зі «Списку Шиндлера»"
   },
   "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Michael Nyman",
+   "ru": "Майкл Найман",
+   "uk": "Майкл Найман"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-piano-michael-nyman",
+  "title": {
+   "en": "The Piano",
+   "ru": "Пианино",
+   "uk": "Піаніно"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Naji Hakim",
+   "ru": "Наджи Хаким",
+   "uk": "Наджі Хакім"
+  },
+  "genre": "keyboard",
+  "id": "ark:mariales",
+  "title": {
+   "en": "Mariales",
+   "ru": "Пьесы в честь Девы Марии",
+   "uk": "П’єси на честь Діви Марії"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Éliane Radigue",
+   "ru": "Элиан Радиг",
+   "uk": "Еліан Радіг"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:trilogie-de-la-mort",
+  "title": {
+   "en": "Trilogie de la mort",
+   "ru": "Трилогия смерти",
+   "uk": "Трилогія смерті"
+  },
+  "year": 1993
+ },
+ {
+  "creator": {
+   "en": "Takashi Yoshimatsu",
+   "ru": "Такаси Ёсимацу",
+   "uk": "Такаші Йошімацу"
+  },
+  "genre": "concerto",
+  "id": "ark:cyber-bird-concerto-op-59",
+  "title": {
+   "en": "Cyber Bird Concerto, Op. 59",
+   "ru": "Концерт для саксофона «Киберптица», op. 59",
+   "uk": "Концерт для саксофона «Кіберптах», op. 59"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "James MacMillan",
+   "ru": "Джеймс Макмиллан",
+   "uk": "Джеймс Макміллан"
+  },
+  "genre": "sacred",
+  "id": "ark:seven-last-words-from-the-cross",
+  "title": {
+   "en": "Seven Last Words from the Cross",
+   "ru": "Семь последних слов на кресте",
+   "uk": "Сім останніх слів на хресті"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Chen Yi",
+   "ru": "Чэнь И",
+   "uk": "Чень Ї"
+  },
+  "genre": "choral",
+  "id": "ark:a-set-of-chinese-folk-songs",
+  "title": {
+   "en": "A Set of Chinese Folk Songs",
+   "ru": "Цикл китайских народных песен",
+   "uk": "Цикл китайських народних пісень"
+  },
+  "year": 1994
+ },
+ {
+  "creator": {
+   "en": "Peter Louis van Dijk",
+   "ru": "Питер Луи ван Дейк",
+   "uk": "Пітер Луї ван Дейк"
+  },
+  "genre": "choral",
+  "id": "ark:horizons",
+  "title": {
+   "en": "Horizons",
+   "ru": "Горизонты",
+   "uk": "Горизонти"
+  },
+  "year": 1995
+ },
+ {
+  "creator": {
+   "en": "Daniel Catán",
+   "ru": "Даниэль Катан",
+   "uk": "Даніель Катан"
+  },
+  "genre": "opera",
+  "id": "Q5460844",
+  "title": {
+   "en": "Florencia en el Amazonas",
+   "ru": "Флоренсия на Амазонке",
+   "uk": "Флоренсія на Амазонці"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Rachel Portman",
+   "ru": "Рэйчел Портман",
+   "uk": "Рейчел Портман"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:emma",
+  "title": {
+   "en": "Emma",
+   "ru": "Эмма",
+   "uk": "Емма"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Hossein Alizadeh",
+   "ru": "Хосейн Ализаде",
+   "uk": "Хосейн Алізаде"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:gabbeh",
+  "title": {
+   "en": "Gabbeh",
+   "ru": "Габбех",
+   "uk": "Габбе"
+  },
+  "year": 1996
+ },
+ {
+  "creator": {
+   "en": "Carl Vine",
+   "ru": "Карл Вайн",
+   "uk": "Карл Вайн"
+  },
+  "genre": "concerto",
+  "id": "Q11331308",
+  "title": {
+   "en": "Piano Concerto No. 1",
+   "ru": "Концерт для фортепиано № 1",
+   "uk": "Концерт для фортепіано № 1"
+  },
+  "year": 1997
+ },
+ {
+  "creator": {
+   "en": "Ned Rorem",
+   "ru": "Нед Рорем",
+   "uk": "Нед Рорем"
+  },
+  "genre": "song",
+  "id": "ark:evidence-of-things-not-seen",
+  "title": {
+   "en": "Evidence of Things Not Seen",
+   "ru": "Свидетельство о невидимом",
+   "uk": "Свідчення про невидиме"
+  },
+  "year": 1998
+ },
+ {
+  "creator": {
+   "en": "Joan Tower",
+   "ru": "Джоан Тауэр",
+   "uk": "Джоан Тауер"
+  },
+  "genre": "solo",
+  "id": "Q4699874",
+  "title": {
+   "en": "Wild Purple",
+   "ru": "Дикий пурпур",
+   "uk": "Дикий пурпур"
+  },
+  "year": 1998
+ },
+ {
+  "creator": {
+   "en": "Qigang Chen",
+   "ru": "Чэнь Циган",
+   "uk": "Чень Ціґан"
+  },
+  "genre": "orchestral",
+  "id": "ark:wu-xing-the-five-elements",
+  "title": {
+   "en": "Wu Xing (The Five Elements)",
+   "ru": "У-син («Пять стихий»)",
+   "uk": "Усін («П’ять стихій»)"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
+   "en": "John Psathas",
+   "ru": "Джон Псатас",
+   "uk": "Джон Псатас"
+  },
+  "genre": "keyboard",
+  "id": "ark:jettatura",
+  "title": {
+   "en": "Jettatura",
+   "ru": "Сглаз",
+   "uk": "Пристріт"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
+   "en": "John Corigliano",
+   "ru": "Джон Корильяно",
+   "uk": "Джон Корільяно"
+  },
+  "genre": "solo",
+  "id": "ark:the-red-violin-caprices",
+  "title": {
+   "en": "The Red Violin Caprices",
+   "ru": "Каприсы «Красной скрипки»",
+   "uk": "Каприси «Червоної скрипки»"
+  },
+  "year": 1999
+ },
+ {
+  "creator": {
+   "en": "Maryanne Amacher",
+   "ru": "Мэриэнн Амакер",
+   "uk": "Меріенн Амакер"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:sound-characters-making-the-third-ear",
+  "title": {
+   "en": "Sound Characters (Making the Third Ear)",
+   "ru": "Звуковые персонажи (Создавая третье ухо)",
+   "uk": "Звукові персонажі (Створюючи третє вухо)"
+  },
+  "year": 1999
  },
  {
   "creator": {
@@ -1481,6 +7541,141 @@
    "uk": "Далека любов"
   },
   "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Jonathan Dove",
+   "ru": "Джонатан Дав",
+   "uk": "Джонатан Дав"
+  },
+  "genre": "choral",
+  "id": "ark:the-passing-of-the-year",
+  "title": {
+   "en": "The Passing of the Year",
+   "ru": "Круговорот года",
+   "uk": "Плин року"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Libby Larsen",
+   "ru": "Либби Ларсен",
+   "uk": "Ліббі Ларсен"
+  },
+  "genre": "song",
+  "id": "ark:try-me-good-king-last-words-of-the-wives-of-henr",
+  "title": {
+   "en": "Try Me, Good King: Last Words of the Wives of Henry VIII",
+   "ru": "Суди меня, добрый король: последние слова жён Генриха VIII",
+   "uk": "Суди мене, добрий королю: останні слова дружин Генріха VIII"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Karen Tanaka",
+   "ru": "Карэн Танака",
+   "uk": "Карен Танака"
+  },
+  "genre": "keyboard",
+  "id": "ark:techno-etudes",
+  "title": {
+   "en": "Techno Études",
+   "ru": "Техноэтюды",
+   "uk": "Техноетюди"
+  },
+  "year": 2000
+ },
+ {
+  "creator": {
+   "en": "Howard Shore",
+   "ru": "Говард Шор",
+   "uk": "Говард Шор"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-lord-of-the-rings-the-fellowship-of-the-ring",
+  "title": {
+   "en": "The Lord of the Rings: The Fellowship of the Ring",
+   "ru": "Властелин колец: Братство кольца",
+   "uk": "Володар перснів: Братерство персня"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Yiruma",
+   "ru": "Ирума",
+   "uk": "Їрума"
+  },
+  "genre": "keyboard",
+  "id": "ark:river-flows-in-you",
+  "title": {
+   "en": "River Flows in You",
+   "ru": "Река течёт в тебе",
+   "uk": "Річка тече в тобі"
+  },
+  "year": 2001
+ },
+ {
+  "creator": {
+   "en": "Mzilikazi Khumalo",
+   "ru": "Мзиликази Хумало",
+   "uk": "Мзіліказі Хумало"
+  },
+  "genre": "opera",
+  "id": "ark:princess-magogo-kadinuzulu",
+  "title": {
+   "en": "Princess Magogo kaDinuzulu",
+   "ru": "Принцесса Магого каДинузулу",
+   "uk": "Принцеса Маґоґо каДінузулу"
+  },
+  "year": 2002
+ },
+ {
+  "creator": {
+   "en": "Reza Vali",
+   "ru": "Реза Вали",
+   "uk": "Реза Валі"
+  },
+  "genre": "chamber",
+  "id": "ark:calligraphy-no-4-for-persian-santur-and-string-q",
+  "title": {
+   "en": "Calligraphy No. 4 for Persian Santur and String Quartet",
+   "ru": "Каллиграфия № 4 для персидского сантура и струнного квартета",
+   "uk": "Каліграфія № 4 для перського сантура і струнного квартету"
+  },
+  "year": 2002
+ },
+ {
+  "creator": {
+   "en": "Behzad Ranjbaran",
+   "ru": "Бехзад Ранджбаран",
+   "uk": "Бехзад Ранджбаран"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto",
+  "title": {
+   "en": "Violin Concerto",
+   "ru": "Концерт для скрипки",
+   "uk": "Концерт для скрипки"
+  },
+  "year": 2003
+ },
+ {
+  "creator": {
+   "en": "Judith Weir",
+   "ru": "Джудит Уир",
+   "uk": "Джудіт Вір"
+  },
+  "genre": "song",
+  "id": "ark:the-voice-of-desire",
+  "title": {
+   "en": "The Voice of Desire",
+   "ru": "Голос желания",
+   "uk": "Голос бажання"
+  },
+  "year": 2003
  },
  {
   "creator": {
@@ -1532,5 +7727,560 @@
    "uk": "Nuvole bianche"
   },
   "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Gabriela Lena Frank",
+   "ru": "Габриэла Лена Франк",
+   "uk": "Ґабріела Лена Франк"
+  },
+  "genre": "song",
+  "id": "ark:songs-of-cifar-and-the-sweet-sea",
+  "title": {
+   "en": "Songs of Cifar and the Sweet Sea",
+   "ru": "Песни Сифара и пресного моря",
+   "uk": "Пісні Сіфара і прісного моря"
+  },
+  "year": 2004
+ },
+ {
+  "creator": {
+   "en": "Hyo-Won Woo",
+   "ru": "У Хё Вон",
+   "uk": "У Хьо Вон"
+  },
+  "genre": "choral",
+  "id": "ark:me-na-ri",
+  "title": {
+   "en": "Me-Na-Ri",
+   "ru": "Менари",
+   "uk": "Менарі"
+  },
+  "year": 2005
+ },
+ {
+  "creator": {
+   "en": "Franghiz Ali-Zadeh",
+   "ru": "Франгиз Ализаде",
+   "uk": "Франгіз Алізаде"
+  },
+  "genre": "solo",
+  "id": "ark:oyan-awaken",
+  "title": {
+   "en": "Oyan! (Awaken!)",
+   "ru": "Проснись!",
+   "uk": "Прокинься!"
+  },
+  "year": 2005
+ },
+ {
+  "creator": {
+   "en": "Jessie Montgomery",
+   "ru": "Джесси Монтгомери",
+   "uk": "Джессі Монтгомері"
+  },
+  "genre": "chamber",
+  "id": "ark:strum",
+  "title": {
+   "en": "Strum",
+   "ru": "Strum",
+   "uk": "Strum"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "John Luther Adams",
+   "ru": "Джон Лютер Адамс",
+   "uk": "Джон Лютер Адамс"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:the-place-where-you-go-to-listen",
+  "title": {
+   "en": "The Place Where You Go to Listen",
+   "ru": "Место, куда приходят слушать",
+   "uk": "Місце, куди приходять слухати"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Dimitri Voudouris",
+   "ru": "Димитри Вудурис",
+   "uk": "Дімітрі Вудуріс"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:npfai-1-new-possibilities-for-african-instrument",
+  "title": {
+   "en": "NPFAI.1 (New Possibilities for African Instruments)",
+   "ru": "NPFAI.1 (Новые возможности африканских инструментов)",
+   "uk": "NPFAI.1 (Нові можливості африканських інструментів)"
+  },
+  "year": 2006
+ },
+ {
+  "creator": {
+   "en": "Valerie Coleman",
+   "ru": "Валери Коулмен",
+   "uk": "Валері Коулмен"
+  },
+  "genre": "solo",
+  "id": "ark:danza-de-la-mariposa",
+  "title": {
+   "en": "Danza de la Mariposa",
+   "ru": "Танец бабочки",
+   "uk": "Танець метелика"
+  },
+  "year": 2008
+ },
+ {
+  "creator": {
+   "en": "Ryoji Ikeda",
+   "ru": "Рёдзи Икэда",
+   "uk": "Рьодзі Ікеда"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:test-pattern-no-1",
+  "title": {
+   "en": "test pattern [no. 1]",
+   "ru": "Испытательная таблица № 1",
+   "uk": "Тестова таблиця № 1"
+  },
+  "year": 2008
+ },
+ {
+  "creator": {
+   "en": "Jennifer Higdon",
+   "ru": "Дженнифер Хигдон",
+   "uk": "Дженніфер Гіґдон"
+  },
+  "genre": "concerto",
+  "id": "ark:violin-concerto-jennifer-higdon",
+  "title": {
+   "en": "Violin Concerto",
+   "ru": "Концерт для скрипки",
+   "uk": "Концерт для скрипки"
+  },
+  "year": 2009
+ },
+ {
+  "creator": {
+   "en": "Ross Edwards",
+   "ru": "Росс Эдвардс",
+   "uk": "Росс Едвардс"
+  },
+  "genre": "sacred",
+  "id": "ark:missa-alchera-mass-of-the-dreaming",
+  "title": {
+   "en": "Missa Alchera (Mass of the Dreaming)",
+   "ru": "Missa Alchera (Месса Времени сновидений)",
+   "uk": "Missa Alchera (Меса Часу сновидінь)"
+  },
+  "year": 2009
+ },
+ {
+  "creator": {
+   "en": "Liza Lim",
+   "ru": "Лиза Лим",
+   "uk": "Ліза Лім"
+  },
+  "genre": "solo",
+  "id": "ark:invisibility",
+  "title": {
+   "en": "Invisibility",
+   "ru": "Невидимость",
+   "uk": "Невидимість"
+  },
+  "year": 2009
+ },
+ {
+  "creator": {
+   "en": "Zhou Long",
+   "ru": "Чжоу Лун",
+   "uk": "Чжоу Лун"
+  },
+  "genre": "opera",
+  "id": "ark:madame-white-snake",
+  "title": {
+   "en": "Madame White Snake",
+   "ru": "Госпожа Белая Змея",
+   "uk": "Пані Біла Змія"
+  },
+  "year": 2010
+ },
+ {
+  "creator": {
+   "en": "Missy Mazzoli",
+   "ru": "Мисси Маццоли",
+   "uk": "Міссі Маццолі"
+  },
+  "genre": "chamber",
+  "id": "ark:death-valley-junction",
+  "title": {
+   "en": "Death Valley Junction",
+   "ru": "Дет-Вэлли-Джанкшен",
+   "uk": "Дет-Веллі-Джанкшен"
+  },
+  "year": 2010
+ },
+ {
+  "creator": {
+   "en": "Nicole Lizée",
+   "ru": "Николь Лизе",
+   "uk": "Ніколь Лізе"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:hitchcock-etudes",
+  "title": {
+   "en": "Hitchcock Études",
+   "ru": "Этюды по Хичкоку",
+   "uk": "Етюди за Гічкоком"
+  },
+  "year": 2010
+ },
+ {
+  "creator": {
+   "en": "Toshio Hosokawa",
+   "ru": "Тосио Хосокава",
+   "uk": "Тошіо Хосокава"
+  },
+  "genre": "concerto",
+  "id": "ark:horn-concerto-moment-of-blossoming",
+  "title": {
+   "en": "Horn Concerto, “Moment of Blossoming”",
+   "ru": "Концерт для валторны «Мгновение цветения»",
+   "uk": "Концерт для валторни «Мить цвітіння»"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Joby Talbot",
+   "ru": "Джоби Тэлбот",
+   "uk": "Джобі Телбот"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:alices-adventures-in-wonderland",
+  "title": {
+   "en": "Alice’s Adventures in Wonderland",
+   "ru": "Приключения Алисы в Стране чудес",
+   "uk": "Пригоди Аліси в Дивокраї"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Ēriks Ešenvalds",
+   "ru": "Эрикс Эшенвалдс",
+   "uk": "Ерікс Ешенвалдс"
+  },
+  "genre": "choral",
+  "id": "ark:stars",
+  "title": {
+   "en": "Stars",
+   "ru": "Звёзды",
+   "uk": "Зірки"
+  },
+  "year": 2011
+ },
+ {
+  "creator": {
+   "en": "Mohammed Fairouz",
+   "ru": "Мохаммед Файруз",
+   "uk": "Мохаммед Файруз"
+  },
+  "genre": "song",
+  "id": "ark:audenesque",
+  "title": {
+   "en": "Audenesque",
+   "ru": "Audenesque",
+   "uk": "Audenesque"
+  },
+  "year": 2012
+ },
+ {
+  "creator": {
+   "en": "Fazıl Say",
+   "ru": "Фазыл Сай",
+   "uk": "Фазил Сай"
+  },
+  "genre": "chamber",
+  "id": "ark:four-cities-op-41",
+  "title": {
+   "en": "Four Cities, Op. 41",
+   "ru": "Четыре города, op. 41",
+   "uk": "Чотири міста, op. 41"
+  },
+  "year": 2012
+ },
+ {
+  "creator": {
+   "en": "Mica Levi",
+   "ru": "Мика Леви",
+   "uk": "Міка Леві"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:under-the-skin",
+  "title": {
+   "en": "Under the Skin",
+   "ru": "Побудь в моей шкуре",
+   "uk": "Під шкірою"
+  },
+  "year": 2013
+ },
+ {
+  "creator": {
+   "en": "Shulamit Ran",
+   "ru": "Шуламит Ран",
+   "uk": "Шуламіт Ран"
+  },
+  "genre": "chamber",
+  "id": "ark:string-quartet-no-3-glitter-doom-shards-memory",
+  "title": {
+   "en": "String Quartet No. 3 “Glitter, Doom, Shards, Memory”",
+   "ru": "Струнный квартет № 3 «Блеск, обречённость, осколки, память»",
+   "uk": "Струнний квартет № 3 «Блиск, приреченість, уламки, пам’ять»"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "David Lang",
+   "ru": "Дэвид Лэнг",
+   "uk": "Девід Ленг"
+  },
+  "genre": "solo",
+  "id": "ark:mystery-sonatas",
+  "title": {
+   "en": "Mystery Sonatas",
+   "ru": "Сонаты таинств",
+   "uk": "Сонати таїнств"
+  },
+  "year": 2014
+ },
+ {
+  "creator": {
+   "en": "Anna Clyne",
+   "ru": "Анна Клайн",
+   "uk": "Анна Клайн"
+  },
+  "genre": "orchestral",
+  "id": "Q97574326",
+  "title": {
+   "en": "This Midnight Hour",
+   "ru": "В этот полуночный час",
+   "uk": "Цієї опівнічної години"
+  },
+  "year": 2015
+ },
+ {
+  "creator": {
+   "en": "Caroline Shaw",
+   "ru": "Кэролайн Шоу",
+   "uk": "Керолайн Шоу"
+  },
+  "genre": "sacred",
+  "id": "Q120998904",
+  "title": {
+   "en": "To the Hands",
+   "ru": "К рукам",
+   "uk": "До рук"
+  },
+  "year": 2016
+ },
+ {
+  "creator": {
+   "en": "Reena Esmail",
+   "ru": "Рина Эсмаил",
+   "uk": "Ріна Есмаїл"
+  },
+  "genre": "choral",
+  "id": "ark:tarekita",
+  "title": {
+   "en": "TaReKiTa",
+   "ru": "TaReKiTa",
+   "uk": "TaReKiTa"
+  },
+  "year": 2016
+ },
+ {
+  "creator": {
+   "en": "Gareth Farr",
+   "ru": "Гарет Фарр",
+   "uk": "Ґарет Фарр"
+  },
+  "genre": "concerto",
+  "id": "ark:cello-concerto-chemin-des-dames",
+  "title": {
+   "en": "Cello Concerto, “Chemin des Dames”",
+   "ru": "Концерт для виолончели «Шмен-де-Дам»",
+   "uk": "Концерт для віолончелі «Шмен-де-Дам»"
+  },
+  "year": 2017
+ },
+ {
+  "creator": {
+   "en": "Brett Dean",
+   "ru": "Бретт Дин",
+   "uk": "Бретт Дін"
+  },
+  "genre": "opera",
+  "id": "Q42306683",
+  "title": {
+   "en": "Hamlet",
+   "ru": "Гамлет",
+   "uk": "Гамлет"
+  },
+  "year": 2017
+ },
+ {
+  "creator": {
+   "en": "Philip Miller and Thuthuka Sibisi",
+   "ru": "Филип Миллер и Тутука Сибиси",
+   "uk": "Філіп Міллер і Тутука Сібісі"
+  },
+  "genre": "ballet-stage-screen",
+  "id": "ark:the-head-the-load",
+  "title": {
+   "en": "The Head & the Load",
+   "ru": "Голова и ноша",
+   "uk": "Голова і ноша"
+  },
+  "year": 2018
+ },
+ {
+  "creator": {
+   "en": "Sarah Kirkland Snider",
+   "ru": "Сара Киркленд Снайдер",
+   "uk": "Сара Кіркленд Снайдер"
+  },
+  "genre": "sacred",
+  "id": "ark:mass-for-the-endangered",
+  "title": {
+   "en": "Mass for the Endangered",
+   "ru": "Месса по исчезающим видам",
+   "uk": "Меса за види під загрозою зникнення"
+  },
+  "year": 2018
+ },
+ {
+  "creator": {
+   "en": "Jocelyn Hagen",
+   "ru": "Джослин Хейген",
+   "uk": "Джослін Гейґен"
+  },
+  "genre": "choral",
+  "id": "ark:the-notebooks-of-leonardo-da-vinci",
+  "title": {
+   "en": "The Notebooks of Leonardo da Vinci",
+   "ru": "Записные книжки Леонардо да Винчи",
+   "uk": "Записники Леонардо да Вінчі"
+  },
+  "year": 2019
+ },
+ {
+  "creator": {
+   "en": "Hania Rani",
+   "ru": "Ханя Рани",
+   "uk": "Ханья Рані"
+  },
+  "genre": "keyboard",
+  "id": "ark:glass",
+  "title": {
+   "en": "Glass",
+   "ru": "Стекло",
+   "uk": "Скло"
+  },
+  "year": 2019
+ },
+ {
+  "creator": {
+   "en": "Unsuk Chin",
+   "ru": "Чин Ынсук",
+   "uk": "Чін Инсук"
+  },
+  "genre": "orchestral",
+  "id": "ark:subito-con-forza",
+  "title": {
+   "en": "subito con forza",
+   "ru": "subito con forza",
+   "uk": "subito con forza"
+  },
+  "year": 2020
+ },
+ {
+  "creator": {
+   "en": "Joseph Kamaru (KMRU)",
+   "ru": "Джозеф Камару (KMRU)",
+   "uk": "Джозеф Камару (KMRU)"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:peel",
+  "title": {
+   "en": "Peel",
+   "ru": "Peel",
+   "uk": "Peel"
+  },
+  "year": 2020
+ },
+ {
+  "creator": {
+   "en": "Raven Chacon",
+   "ru": "Рейвен Чакон",
+   "uk": "Рейвен Чакон"
+  },
+  "genre": "electroacoustic",
+  "id": "ark:for-zitkala-sa",
+  "title": {
+   "en": "For Zitkála-Šá",
+   "ru": "Для Зиткалы-Ша",
+   "uk": "Для Зіткали-Ша"
+  },
+  "year": 2020
+ },
+ {
+  "creator": {
+   "en": "Thomas Adès",
+   "ru": "Томас Адес",
+   "uk": "Томас Адес"
+  },
+  "genre": "chamber",
+  "id": "Q141777048",
+  "title": {
+   "en": "Märchentänze",
+   "ru": "Сказочные танцы",
+   "uk": "Казкові танці"
+  },
+  "year": 2021
+ },
+ {
+  "creator": {
+   "en": "Svyatoslav Lunyov",
+   "ru": "Святослав Лунёв",
+   "uk": "Святослав Луньов"
+  },
+  "genre": "keyboard",
+  "id": "ark:painkiller-studies",
+  "title": {
+   "en": "Painkiller Studies",
+   "ru": "Обезболивающие этюды",
+   "uk": "Знеболювальні етюди"
+  },
+  "year": 2022
+ },
+ {
+  "creator": {
+   "en": "Victoria Vita Polevá",
+   "ru": "Виктория Полевая",
+   "uk": "Вікторія Польова"
+  },
+  "genre": "concerto",
+  "id": "ark:cello-concerto-the-bell",
+  "title": {
+   "en": "Cello Concerto, “The Bell”",
+   "ru": "Концерт для виолончели «Колокол»",
+   "uk": "Концерт для віолончелі «Дзвін»"
+  },
+  "year": 2023
  }
 ]
