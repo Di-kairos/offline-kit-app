@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: afa25da
-tests: KitCore 121/121, OfflineKit 84/84
+head: 756528e
+tests: KitCore 131/131, OfflineKit 87/87
 last_session: 11
 last_reviewed: 2026-12-21
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -20,12 +20,13 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "ark-hub S11 (2026-12-21, Mac Mini): Pack 5A.4 готов — 756528e feat: choose the AI model (радио-группа «Автоподбор» / «Выбрать модель и версию» / «Без модели ИИ» в блоке модели на «Моём наборе»; причины ModelBlocker отдаёт планировщик — ручной выбор на Intel, ниже 16 ГБ, сверх предела ФС или места виден, но не «подходит», «Как поставить» только у подходящей; выбор хранится в UserDefaults отдельно для «этого Mac» и «другого компьютера»; Lighter/Stronger теперь тоже запоминаются). Ревью Codex gpt-6.2-sol medium три прохода: Block → Needs changes → Approve. Живьём на Debug через дерево доступности: три режима переключаются, причины показываются. Принятый предел: пустой каталог молча возвращает автоподбор. Не проверено: вид глазами, клавиатура, VoiceOver на слух, юзабилити с персоной 70 лет. Тексты 5A.4 (en/uk/ru) ждут Di-kairos. Дальше 5A.5: живая проверка — папку ковчега на другой Mac без сети"
   - "ark-hub S11 (2026-12-21, Mac Mini): Pack 5A.3 готов — 2350a31 feat: Find in Apple Music / Spotify for music items (меню «Найти онлайн» в строке и в контекстном меню, только music и classical; MusicSearch в KitCore + 4 теста; «Перевір сам» и README называют, что уходит в ссылку; ревью Codex gpt-6.2-sol medium три прохода: Needs changes → Needs changes → Approve). afa25da fix: карточки разделов не нажимались через VoiceOver (children: .ignore снимал действие) — найдено проходом экрана через дерево доступности. Живьём на Debug: меню открывается, Spotify открылся в браузере, у книг кнопки нет. Не проверено: качество выдачи с локализованным именем исполнителя, вид строки в узком окне. Тексты ноты (en/uk/ru) и правка фразы «Только в трёх случаях. В них…» ждут Di-kairos. Дальше 5A.4"
   - "ark-hub S04, контракт честности Pack 1 (ark-hub D-008): экран «Перевір сам» готов — fb12bc5 (тексты uk/en утверждены Di-kairos 2026-12-15; SHA-256 + дата + «Перевірити ще раз», хост зеркала в «Завантаженнях», список соединений из NetworkPolicy, README). Ревью Codex 3 круга (потолок): Block закрыт, Needs changes. (1) СДЕЛАНО ark-hub S05 33f5ae2 — единый статус QueueItem.checkedOK на «Завантаженнях»/«Огляді». (2) СДЕЛАНО b764eee — «перевірку перервано» пишется до пересчёта (новая строка uk ждёт взгляда Di-kairos). (3) СДЕЛАНО 58503ab — UUID тома в QueueItem, пересчёт на другом диске → «диск не подключён» (OfflineKit 70/70). (4) СДЕЛАНО d2908de — проба файла вне MainActor, O_NONBLOCK+fstat в пробе и хеше, FIFO → «не удалось прочитать» (OfflineKit 71/71). minor: инструкция перезагрузки и редирект вне списка зеркал — СДЕЛАНО 756601c (строки утверждены Di-kairos 2026-12-17; OfflineKit 73/73), Job token/attempt с нуля при том же TaskID — СДЕЛАНО 5a5053b (KitCore 117/117), тесты причин noDiskChosen/noFolderAccess/noFileAccess — СДЕЛАНО 66acf8b (OfflineKit 72/72). Дальше — ru-локаль всего приложения (D-007), юзабилити-проход «для бабушки» по итоговому экрану, правки текста после ревью ждут взгляда Di-kairos"
   - "Связка 2 Rubis → ковчег (ark-hub D-006): импорт готов — 496b8e9 (KitCore) + 2739756 (UI «Імпортувати з Rubis…», предпросмотр); ревью Codex 3 круга (потолок): Block/Major закрыты, последние Minor внесены без 4-го круга; юзабилити-walkthrough — Codex + Antigravity (тексты и порядок f53f5de). Осталось: ручная проверка Di-kairos (экспорт из Rubis → импорт → сколько нашлось); тексты импорта (en+uk, f53f5de) утверждены Di-kairos 2026-12-09; aliases в каталоге — 7fa309e (20 позиций, вручную в lists_pick.json; новым полкам — добавлять там же, если тег альбома не совпадает с title/creator)"
   - "Экосистема «Ковчег»: хаб — ../ark-hub (docs/ECOSYSTEM.md); первая связка «Ключі»: Pack 1 (модель + Keychain, D-020) Pack 1.1–1.3 (ревью Codex) и Pack 2A/2B/2.1–2.4 (UI за Touch ID, печать, ревью Codex, редизайн строки, юзабилити) готовы; дальше — повторное ревью Codex и ручная проверка Touch ID/печати"
   - "Pack 5B закрыт: полки заполнены (4600), PDF и CSV по жанрам — 85e0753 (D-025). Ждёт Di-kairos: подзаголовок обложки PDF «По сто произведений в каждом разделе», выбор объёма печати (160 страниц), строка «Каждый жанр идёт…»"
-  - "Pack 5A (D-011): 5A.4 выбор модели → 5A.5 ревью и перенос без сети"
+  - "Pack 5A (D-011): 5A.5 перенос папки ковчега на другой Mac без сети (нужен второй Mac)"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
   - "Pack 6 (сайт каталога — сейчас 404, privacy URL) — только по «публикуй»"
