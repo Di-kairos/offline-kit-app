@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: 85e0753
+head: 201002a
 tests: KitCore 117/117, OfflineKit 84/84
 last_session: 11
 last_reviewed: 2026-12-21
@@ -121,3 +121,4 @@ S11: книги заполнены — 17 жанров × 100 = 1700; HEAD `a651
 S11: фильмы заполнены — 16 жанров × 100 = 1600; HEAD `990d41e` feat: Ark film shelves filled to 100 films each (16 genres, 1600). KitCore 117/117; OfflineKit 68/82 — те же 14 падений KeysMapTests на Keychain (-25308, Mac заблокирован).
 S11 закрыта (2026-12-21): ковчег заполнен — 4600 позиций; код `990d41e`. KitCore 117/117, OfflineKit 82/82 (перепрогон на разблокированном Mac). Отчёт — `progress-report-session11.md`, старт S12 — `docs/sessions/SESSION_12_KICKOFF.md`.
 S12: PDF и CSV ковчега по жанрам (D-025); HEAD `85e0753` feat: Ark PDF and CSV grouped by genre, with a genre contents page (D-025). Ревью Codex Approve (2 круга). KitCore 117/117, OfflineKit 84/84.
+S12: полная сверка книг и фильмов с Wikidata (D-026); HEAD `201002a` fix: Ark films and books checked against Wikidata — 4 wrong film ids, 13 titles, 6 years (D-026). KitCore 117/117, OfflineKit 84/84.
