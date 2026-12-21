@@ -7,14 +7,14 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: d2a3930
 tests: KitCore 131/131, OfflineKit 88/88
-last_session: 11
+last_session: 12
 last_reviewed: 2026-12-21
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_12_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_13_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
@@ -125,3 +125,4 @@ S11: фильмы заполнены — 16 жанров × 100 = 1600; HEAD `99
 S11 закрыта (2026-12-21): ковчег заполнен — 4600 позиций; код `990d41e`. KitCore 117/117, OfflineKit 82/82 (перепрогон на разблокированном Mac). Отчёт — `progress-report-session11.md`, старт S12 — `docs/sessions/SESSION_12_KICKOFF.md`.
 S12: PDF и CSV ковчега по жанрам (D-025); HEAD `85e0753` feat: Ark PDF and CSV grouped by genre, with a genre contents page (D-025). Ревью Codex Approve (2 круга). KitCore 117/117, OfflineKit 84/84.
 S12: полная сверка книг и фильмов с Wikidata (D-026); HEAD `201002a` fix: Ark films and books checked against Wikidata — 4 wrong film ids, 13 titles, 6 years (D-026). KitCore 117/117, OfflineKit 84/84.
+S12 закрыта (2026-12-21): PDF и CSV по жанрам (D-025), сверка книг и фильмов с Wikidata (D-026); код `d2a3930` (Pack 5A.5 из параллельной сессии ark-hub S11). KitCore 131/131, OfflineKit 88/88. Отчёт — `progress-report-session12.md`, старт S13 — `docs/sessions/SESSION_13_KICKOFF.md`.
