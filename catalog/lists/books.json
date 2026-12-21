@@ -2431,6 +2431,21 @@
  },
  {
   "creator": {
+   "en": "Don Juan Manuel",
+   "ru": "Дон Хуан Мануэль",
+   "uk": "Дон Хуан Мануель"
+  },
+  "genre": "satire",
+  "id": "ark:count-lucanor",
+  "title": {
+   "en": "Count Lucanor",
+   "ru": "Граф Луканор",
+   "uk": "Граф Луканор"
+  },
+  "year": 1335
+ },
+ {
+  "creator": {
    "en": "Giovanni Boccaccio",
    "ru": "Джованни Боккаччо",
    "uk": "Джованні Боккаччо"
@@ -2443,6 +2458,21 @@
    "uk": "Декамерон"
   },
   "year": 1353
+ },
+ {
+  "creator": {
+   "en": "Marco Polo",
+   "ru": "Марко Поло",
+   "uk": "Марко Поло"
+  },
+  "genre": "memoir",
+  "id": "Q654562",
+  "title": {
+   "en": "The Travels of Marco Polo",
+   "ru": "Книга чудес света",
+   "uk": "Книга чудес світу"
+  },
+  "year": 1298
  },
  {
   "creator": {
@@ -2626,36 +2656,6 @@
  },
  {
   "creator": {
-   "en": "Petrarch",
-   "ru": "Франческо Петрарка",
-   "uk": "Франческо Петрарка"
-  },
-  "genre": "poetry",
-  "id": "ark:canzoniere",
-  "title": {
-   "en": "Canzoniere",
-   "ru": "Книга песен",
-   "uk": "Книга пісень"
-  },
-  "year": 1470
- },
- {
-  "creator": {
-   "en": "Marco Polo",
-   "ru": "Марко Поло",
-   "uk": "Марко Поло"
-  },
-  "genre": "memoir",
-  "id": "Q654562",
-  "title": {
-   "en": "The Travels of Marco Polo",
-   "ru": "Книга чудес света",
-   "uk": "Книга чудес світу"
-  },
-  "year": 1477
- },
- {
-  "creator": {
    "en": "Jami",
    "ru": "Джами",
    "uk": "Джамі"
@@ -2683,6 +2683,21 @@
    "uk": "Смерть Артура"
   },
   "year": 1485
+ },
+ {
+  "creator": {
+   "en": "Petrarch",
+   "ru": "Франческо Петрарка",
+   "uk": "Франческо Петрарка"
+  },
+  "genre": "poetry",
+  "id": "ark:canzoniere",
+  "title": {
+   "en": "Canzoniere",
+   "ru": "Книга песен",
+   "uk": "Книга пісень"
+  },
+  "year": 1374
  },
  {
   "creator": {
@@ -2896,6 +2911,21 @@
  },
  {
   "creator": {
+   "en": "Babur",
+   "ru": "Захир ад-Дин Бабур",
+   "uk": "Захір ад-Дін Бабур"
+  },
+  "genre": "memoir",
+  "id": "Q1906014",
+  "title": {
+   "en": "Baburnama",
+   "ru": "Бабур-наме",
+   "uk": "Бабур-наме"
+  },
+  "year": 1530
+ },
+ {
+  "creator": {
    "en": "Álvar Núñez Cabeza de Vaca",
    "ru": "Альвар Нуньес Кабеса де Вака",
    "uk": "Альвар Нуньєс Кабеса де Вака"
@@ -3058,21 +3088,6 @@
    "uk": "Лузіади"
   },
   "year": 1572
- },
- {
-  "creator": {
-   "en": "Don Juan Manuel",
-   "ru": "Дон Хуан Мануэль",
-   "uk": "Дон Хуан Мануель"
-  },
-  "genre": "satire",
-  "id": "ark:count-lucanor",
-  "title": {
-   "en": "Count Lucanor",
-   "ru": "Граф Луканор",
-   "uk": "Граф Луканор"
-  },
-  "year": 1575
  },
  {
   "creator": {
@@ -3373,6 +3388,21 @@
    "uk": "Поезії"
   },
   "year": 1633
+ },
+ {
+  "creator": {
+   "en": "Quechua tradition, Peru",
+   "ru": "Традиция кечуа, Перу",
+   "uk": "Традиція кечуа, Перу"
+  },
+  "genre": "epic",
+  "id": "ark:the-huarochiri-manuscript",
+  "title": {
+   "en": "The Huarochirí Manuscript",
+   "ru": "Рукопись Уарочири",
+   "uk": "Рукопис Уарочірі"
+  },
+  "year": 1608
  },
  {
   "creator": {
@@ -5216,21 +5246,6 @@
    "en": "The Last of the Mohicans",
    "ru": "Последний из могикан",
    "uk": "Останній із могікан"
-  },
-  "year": 1826
- },
- {
-  "creator": {
-   "en": "Babur",
-   "ru": "Захир ад-Дин Бабур",
-   "uk": "Захір ад-Дін Бабур"
-  },
-  "genre": "memoir",
-  "id": "Q1906014",
-  "title": {
-   "en": "Baburnama",
-   "ru": "Бабур-наме",
-   "uk": "Бабур-наме"
   },
   "year": 1826
  },
@@ -8532,7 +8547,7 @@
    "ru": "Сон Султаны",
    "uk": "Сон Султани"
   },
-  "year": 1908
+  "year": 1905
  },
  {
   "creator": {
@@ -11578,21 +11593,6 @@
    "uk": "Чорні якобінці"
   },
   "year": 1938
- },
- {
-  "creator": {
-   "en": "Quechua tradition, Peru",
-   "ru": "Традиция кечуа, Перу",
-   "uk": "Традиція кечуа, Перу"
-  },
-  "genre": "epic",
-  "id": "ark:the-huarochiri-manuscript",
-  "title": {
-   "en": "The Huarochirí Manuscript",
-   "ru": "Рукопись Уарочири",
-   "uk": "Рукопис Уарочірі"
-  },
-  "year": 1939
  },
  {
   "creator": {

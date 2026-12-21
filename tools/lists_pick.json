@@ -19493,7 +19493,7 @@
    "id": "Q778755",
    "title": {
     "en": "Safety Last!",
-    "uk": "Безпека поза все!",
+    "uk": "Безпека в останню чергу!",
     "ru": "Наконец в безопасности!"
    },
    "creator": {
@@ -20259,7 +20259,7 @@
    "title": {
     "en": "Congress Dances",
     "uk": "Конгрес танцює",
-    "ru": "Весёлый конгресс"
+    "ru": "Конгресс танцует"
    },
    "creator": {
     "en": "Erik Charell",
@@ -22888,7 +22888,7 @@
    "genre": "fantasy"
   },
   {
-   "id": "Q1217715",
+   "id": "Q746733",
    "title": {
     "en": "The Ten Commandments",
     "uk": "Десять заповідей",
@@ -25014,7 +25014,7 @@
    "id": "Q228937",
    "title": {
     "en": "Au Hasard Balthazar",
-    "uk": "Таке життя, Бальтазар",
+    "uk": "Навмання, Бальтазаре",
     "ru": "Наудачу, Бальтазар"
    },
    "creator": {
@@ -27392,8 +27392,8 @@
    "id": "ark:godspell",
    "title": {
     "en": "Godspell",
-    "uk": "Божественний ступор",
-    "ru": "Божественный ступор"
+    "uk": "Годспелл",
+    "ru": "Годспелл"
    },
    "creator": {
     "en": "David Greene",
@@ -28822,7 +28822,7 @@
    "title": {
     "en": "Breaker Morant",
     "uk": "Порушник Морант",
-    "ru": "Правонарушитель Морант"
+    "ru": "Объездчик Морант"
    },
    "creator": {
     "en": "Bruce Beresford",
@@ -30783,7 +30783,7 @@
    "genre": "action"
   },
   {
-   "id": "Q616301",
+   "id": "Q1895379",
    "title": {
     "en": "The Vanishing",
     "uk": "Зникнення",
@@ -33551,7 +33551,7 @@
    "title": {
     "en": "Kirikou and the Sorceress",
     "uk": "Кіріку і чаклунка",
-    "ru": "Кирик и колдунья"
+    "ru": "Кирику и колдунья"
    },
    "creator": {
     "en": "Michel Ocelot",
@@ -35984,7 +35984,7 @@
    "id": "Q137754",
    "title": {
     "en": "Once",
-    "uk": "Одного дня",
+    "uk": "Одного разу",
     "ru": "Однажды"
    },
    "creator": {
@@ -37395,7 +37395,7 @@
    "title": {
     "en": "Of Gods and Men",
     "uk": "Про людей і богів",
-    "ru": "О людях и богах"
+    "ru": "Люди и боги"
    },
    "creator": {
     "en": "Xavier Beauvois",
@@ -37511,7 +37511,7 @@
    "genre": "documentary"
   },
   {
-   "id": "Q118904382",
+   "id": "Q373096",
    "title": {
     "en": "How to Train Your Dragon",
     "uk": "Як приборкати дракона",
@@ -38729,7 +38729,7 @@
    "id": "Q20422190",
    "title": {
     "en": "Theeb",
-    "uk": "Гордість",
+    "uk": "Тіб",
     "ru": "Гордость"
    },
    "creator": {
@@ -40034,7 +40034,7 @@
    "id": "Q41850450",
    "title": {
     "en": "Satan's Slaves",
-    "uk": "Слуга сатани",
+    "uk": "Раби Сатани",
     "ru": "Слуги Сатаны"
    },
    "creator": {
@@ -40076,7 +40076,7 @@
    "genre": "historical"
   },
   {
-   "id": "Q3220822",
+   "id": "Q36998754",
    "title": {
     "en": "The Captain",
     "uk": "Капітан",
@@ -40094,7 +40094,7 @@
    "id": "Q19862858",
    "title": {
     "en": "The Breadwinner",
-    "uk": "Хлібодавець",
+    "uk": "Годувальниця",
     "ru": "Добытчица"
    },
    "creator": {
@@ -42014,7 +42014,7 @@
    "id": "Q110158599",
    "title": {
     "en": "Corsage",
-    "uk": "Корсет",
+    "uk": "Корсаж",
     "ru": "Корсаж"
    },
    "creator": {
@@ -45283,6 +45283,21 @@
    "genre": "epic"
   },
   {
+   "id": "ark:count-lucanor",
+   "title": {
+    "en": "Count Lucanor",
+    "uk": "Граф Луканор",
+    "ru": "Граф Луканор"
+   },
+   "creator": {
+    "en": "Don Juan Manuel",
+    "uk": "Дон Хуан Мануель",
+    "ru": "Дон Хуан Мануэль"
+   },
+   "year": 1335,
+   "genre": "satire"
+  },
+  {
    "id": "ark:decameron",
    "title": {
     "en": "The Decameron",
@@ -45296,6 +45311,21 @@
    },
    "year": 1353,
    "genre": "satire"
+  },
+  {
+   "id": "Q654562",
+   "title": {
+    "en": "The Travels of Marco Polo",
+    "uk": "Книга чудес світу",
+    "ru": "Книга чудес света"
+   },
+   "creator": {
+    "en": "Marco Polo",
+    "uk": "Марко Поло",
+    "ru": "Марко Поло"
+   },
+   "year": 1298,
+   "genre": "memoir"
   },
   {
    "id": "ark:the-travels-of-ibn-battuta",
@@ -45478,36 +45508,6 @@
    "genre": "philosophy"
   },
   {
-   "id": "ark:canzoniere",
-   "title": {
-    "en": "Canzoniere",
-    "uk": "Книга пісень",
-    "ru": "Книга песен"
-   },
-   "creator": {
-    "en": "Petrarch",
-    "uk": "Франческо Петрарка",
-    "ru": "Франческо Петрарка"
-   },
-   "year": 1470,
-   "genre": "poetry"
-  },
-  {
-   "id": "Q654562",
-   "title": {
-    "en": "The Travels of Marco Polo",
-    "uk": "Книга чудес світу",
-    "ru": "Книга чудес света"
-   },
-   "creator": {
-    "en": "Marco Polo",
-    "uk": "Марко Поло",
-    "ru": "Марко Поло"
-   },
-   "year": 1477,
-   "genre": "memoir"
-  },
-  {
    "id": "Q3350827",
    "title": {
     "en": "Yusuf and Zulaikha",
@@ -45536,6 +45536,21 @@
    },
    "year": 1485,
    "genre": "epic"
+  },
+  {
+   "id": "ark:canzoniere",
+   "title": {
+    "en": "Canzoniere",
+    "uk": "Книга пісень",
+    "ru": "Книга песен"
+   },
+   "creator": {
+    "en": "Petrarch",
+    "uk": "Франческо Петрарка",
+    "ru": "Франческо Петрарка"
+   },
+   "year": 1374,
+   "genre": "poetry"
   },
   {
    "id": "ark:the-great-testament",
@@ -45748,6 +45763,21 @@
    "genre": "romance"
   },
   {
+   "id": "Q1906014",
+   "title": {
+    "en": "Baburnama",
+    "uk": "Бабур-наме",
+    "ru": "Бабур-наме"
+   },
+   "creator": {
+    "en": "Babur",
+    "uk": "Захір ад-Дін Бабур",
+    "ru": "Захир ад-Дин Бабур"
+   },
+   "year": 1530,
+   "genre": "memoir"
+  },
+  {
    "id": "ark:the-account",
    "title": {
     "en": "The Account",
@@ -45911,21 +45941,6 @@
    },
    "year": 1572,
    "genre": "epic"
-  },
-  {
-   "id": "ark:count-lucanor",
-   "title": {
-    "en": "Count Lucanor",
-    "uk": "Граф Луканор",
-    "ru": "Граф Луканор"
-   },
-   "creator": {
-    "en": "Don Juan Manuel",
-    "uk": "Дон Хуан Мануель",
-    "ru": "Дон Хуан Мануэль"
-   },
-   "year": 1575,
-   "genre": "satire"
   },
   {
    "id": "ark:montaigne-essays",
@@ -46204,6 +46219,21 @@
    },
    "year": 1633,
    "genre": "poetry"
+  },
+  {
+   "id": "ark:the-huarochiri-manuscript",
+   "title": {
+    "en": "The Huarochirí Manuscript",
+    "uk": "Рукопис Уарочірі",
+    "ru": "Рукопись Уарочири"
+   },
+   "creator": {
+    "en": "Quechua tradition, Peru",
+    "uk": "Традиція кечуа, Перу",
+    "ru": "Традиция кечуа, Перу"
+   },
+   "year": 1608,
+   "genre": "epic"
   },
   {
    "id": "Q140800917",
@@ -48027,21 +48057,6 @@
    },
    "year": 1826,
    "genre": "historical"
-  },
-  {
-   "id": "Q1906014",
-   "title": {
-    "en": "Baburnama",
-    "uk": "Бабур-наме",
-    "ru": "Бабур-наме"
-   },
-   "creator": {
-    "en": "Babur",
-    "uk": "Захір ад-Дін Бабур",
-    "ru": "Захир ад-Дин Бабур"
-   },
-   "year": 1826,
-   "genre": "memoir"
   },
   {
    "id": "Q24052907",
@@ -51285,7 +51300,7 @@
     "uk": "Рокея Сахават Хоссейн",
     "ru": "Рокея Сахават Хоссейн"
    },
-   "year": 1908,
+   "year": 1905,
    "genre": "sci-fi"
   },
   {
@@ -54332,21 +54347,6 @@
    },
    "year": 1938,
    "genre": "nonfiction"
-  },
-  {
-   "id": "ark:the-huarochiri-manuscript",
-   "title": {
-    "en": "The Huarochirí Manuscript",
-    "uk": "Рукопис Уарочірі",
-    "ru": "Рукопись Уарочири"
-   },
-   "creator": {
-    "en": "Quechua tradition, Peru",
-    "uk": "Традиція кечуа, Перу",
-    "ru": "Традиция кечуа, Перу"
-   },
-   "year": 1939,
-   "genre": "epic"
   },
   {
    "id": "ark:notebook-of-a-return-to-the-native-land",
