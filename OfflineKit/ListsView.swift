@@ -581,6 +581,7 @@ struct ListsView: View {
     /// Строка: номер, галочка «есть», название и автор; свои — со значком, скрытые — бледнее.
     private func row(_ item: MediaItem, number: Int, have: Set<String>, hidden: Set<String>) -> some View {
         let isHidden = hidden.contains(item.id)
+        let isMusic = [MediaList.music.rawValue, MediaList.classical.rawValue].contains(selection)
         return HStack(alignment: .firstTextBaseline, spacing: 10) {
             Text(verbatim: String(format: "%02d", number)).font(Theme.Font.numeric)
                 .foregroundStyle(Theme.textMuted).frame(width: 26, alignment: .trailing)
@@ -616,10 +617,19 @@ struct ListsView: View {
             } else {
                 Spacer(minLength: 0)
             }
+            if isMusic, !isHidden {
+                Menu("Find Online") { findButtons(item) }
+                    .menuStyle(.borderlessButton).fixedSize()
+                    .accessibilityLabel(Text("Find \(item.title.current) online"))
+            }
         }
         .padding(.vertical, 8).padding(.horizontal, 4)
         .contentShape(Rectangle())
         .contextMenu {
+            if isMusic {
+                findButtons(item)
+                Divider()
+            }
             if let file = item.file {
                 Button("Open") { reveal(file, select: false) }
                 Button("Show in Finder") { reveal(file, select: true) }
@@ -634,6 +644,16 @@ struct ListsView: View {
                 Button("Hide") { hiddenRaw = toggled(item.id, true, hidden) }
             }
         }
+    }
+
+    /// D-011: только ссылка на поиск в браузере по умолчанию; отметку «есть» нажатие не ставит.
+    @ViewBuilder private func findButtons(_ item: MediaItem) -> some View {
+        Button("Find in Apple Music") { find(.appleMusic, item) }
+        Button("Find in Spotify") { find(.spotify, item) }
+    }
+
+    private func find(_ service: MusicSearch.Service, _ item: MediaItem) {
+        if let url = MusicSearch.url(service, title: item.title.current, creator: item.creator?.current) { NSWorkspace.shared.open(url) }
     }
 
     private func allSections(_ chapters: [ArkChapter]) -> [ArkSection] {

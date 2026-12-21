@@ -39,7 +39,8 @@ connects only to:
   their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads.
 
 Links open in your browser only when you click them: `apps.apple.com`, `browse.library.kiwix.org`, `github.com`,
-`huggingface.co`, `kiwix.org`, `library.kiwix.org`, `lmstudio.ai`, `organicmaps.app`. Every server sees your IP address
+`huggingface.co`, `kiwix.org`, `library.kiwix.org`, `lmstudio.ai`, `music.apple.com`, `open.spotify.com`, `organicmaps.app`. "Find in Apple Music" and "Find in Spotify" in the music lists put the title and artist of the item you clicked into the link
+(`music.apple.com`, `open.spotify.com`) — for an item you added yourself, its name, which can be a file name. This is the only time anything from your collection leaves the Mac; the app sends nothing itself and marks nothing as yours. Every server sees your IP address
 and what you request. These connections have no switch in the app: to stay offline, disconnect the Mac from the network (Wi‑Fi and cable). The same list is
 in the app under **Check It Yourself**.
 

@@ -25,7 +25,7 @@ struct CheckYourselfView: View {
                       when: "Only after you click Download Archives or Download Again…. Unfinished downloads continue on their own at launch, when the network returns and when the disk is connected again. The server actually sending the file is shown in Downloads."),
     ]
     /// Ссылки, которые открываются в браузере по нажатию. github.com — инструкции Paranoid Tools в «Ключах».
-    static let linkHosts = NetworkPolicy.userLinkHosts.union(["github.com"]).sorted()
+    static let linkHosts = NetworkPolicy.userLinkHosts.union(["github.com"]).union(MusicSearch.hosts).sorted()
 
     // ASSUMPTION: в MAS-копии имя бандла = PRODUCT_NAME (Digital Ark). OID 1.2.840.113635.100.6.1.9 — сертификат
     // Mac App Store Application (Apple TN3127, сверено Antigravity 2026-12-15). Сверить путь на первой магазинной сборке.
@@ -57,7 +57,7 @@ struct CheckYourselfView: View {
                 } label: { Text("How to check an archive yourself").font(Theme.Font.body) }
             }
             PageSection("2 · Where the app goes online") {
-                Note("Only in three cases. Nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does.")
+                Note("Only in three cases. In them, nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does.")
                 ForEach(Array(Self.connections.enumerated()), id: \.offset) { connection($0.element) }
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Links open in your browser only when you click them:").font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
@@ -65,6 +65,7 @@ struct CheckYourselfView: View {
                         .textSelection(.enabled)
                 }
                 .padding(.top, 6)
+                Note("“Find in Apple Music” and “Find in Spotify” in the music lists open a search page in your browser, only when you click. The title and artist of the item you clicked go in the link to music.apple.com or open.spotify.com — for an item you added yourself, that is its name, which can be a file name. This is the only time anything from your collection leaves the Mac. The app sends nothing itself and doesn't mark the item as yours.")
                 Note("The app keeps no log of connections. These connections have no switch in the app: to stay offline, disconnect the Mac from the network (Wi‑Fi and cable). Everything already on your disk opens as usual.")
             }
             PageSection("3 · What we don't promise") {

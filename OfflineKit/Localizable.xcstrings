@@ -2297,6 +2297,70 @@
         }
       }
     },
+    "Find %@ online" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найти «%@» онлайн"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знайти «%@» онлайн"
+          }
+        }
+      }
+    },
+    "Find in Apple Music" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найти в Apple Music"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знайти в Apple Music"
+          }
+        }
+      }
+    },
+    "Find in Spotify" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найти в Spotify"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знайти в Spotify"
+          }
+        }
+      }
+    },
+    "Find Online" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найти онлайн"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знайти онлайн"
+          }
+        }
+      }
+    },
     "Fingerprint (Touch ID) or this computer's password" : {
       "localizations" : {
         "ru" : {
@@ -6192,18 +6256,18 @@
         }
       }
     },
-    "Only in three cases. Nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does." : {
+    "Only in three cases. In them, nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does." : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Только в трёх случаях. Данные о вашем Mac, коллекции и ключах никуда не отправляются. Каждый сервер видит ваш IP-адрес, как и любой сайт."
+            "value" : "Только в трёх случаях. В них данные о вашем Mac, коллекции и ключах не отправляются. Каждый сервер видит ваш IP-адрес, как и любой сайт."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Тільки в трьох випадках. Дані про ваш Mac, колекцію і ключі нікуди не надсилаються. Кожен сервер бачить вашу IP-адресу, як і будь-який сайт."
+            "value" : "Тільки в трьох випадках. У них дані про ваш Mac, колекцію і ключі не надсилаються. Кожен сервер бачить вашу IP-адресу, як і будь-який сайт."
           }
         }
       }
@@ -6380,6 +6444,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Музика — відкрити Rubis"
+          }
+        }
+      }
+    },
+    "“Find in Apple Music” and “Find in Spotify” in the music lists open a search page in your browser, only when you click. The title and artist of the item you clicked go in the link to music.apple.com or open.spotify.com — for an item you added yourself, that is its name, which can be a file name. This is the only time anything from your collection leaves the Mac. The app sends nothing itself and doesn't mark the item as yours." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«Найти в Apple Music» и «Найти в Spotify» в музыкальных списках открывают страницу поиска в браузере, только когда вы нажимаете. Название и исполнитель позиции, на которой вы нажали, попадают в ссылку на music.apple.com или open.spotify.com — для позиции, которую вы добавили сами, это её название, которым может быть имя файла. Это единственный случай, когда что-то из вашей коллекции покидает Mac. Само приложение ничего не отправляет и не отмечает позицию как вашу."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«Знайти в Apple Music» і «Знайти в Spotify» у музичних списках відкривають сторінку пошуку в браузері, тільки коли ви натискаєте. Назва й виконавець позиції, на якій ви натиснули, потрапляють у посилання на music.apple.com або open.spotify.com — для позиції, яку ви додали самі, це її назва, якою може бути ім’я файлу. Це єдиний випадок, коли щось із вашої колекції залишає Mac. Сам застосунок нічого не надсилає і не позначає позицію як вашу."
           }
         }
       }
