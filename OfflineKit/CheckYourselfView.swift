@@ -57,7 +57,7 @@ struct CheckYourselfView: View {
                 } label: { Text("How to check an archive yourself").font(Theme.Font.body) }
             }
             PageSection("2 · Where the app goes online") {
-                Note("Only in three cases. In them, nothing about your Mac, your collection or your keys is sent. Each server sees your IP address, as any website does.")
+                Note("Only in three cases. In none of them is anything about your Mac, your collection or your keys sent. Each server sees your IP address, as any website does.")
                 ForEach(Array(Self.connections.enumerated()), id: \.offset) { connection($0.element) }
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Links open in your browser only when you click them:").font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
@@ -72,7 +72,7 @@ struct CheckYourselfView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     bullet("We don't check what the archives say. Their authors are responsible for the content.")
                     bullet("The AI model makes mistakes and makes things up. Check anything important.")
-                    bullet("We don't make backups. If the disk breaks, download the archives again and restore the collection from your export.")
+                    bullet("We don't make backups. If the disk breaks, download the archives again and restore the collection from your export file, if you saved one.")
                     bullet("The Keys map lives only on this Mac and doesn't sync. Anyone who knows this Mac's login password can see it.")
                     bullet("We don't promise that an archive you need will still be on the Kiwix servers tomorrow.")
                     bullet("The collection is a list of what's worth having. The app doesn't download music, films or books.")
@@ -84,7 +84,7 @@ struct CheckYourselfView: View {
                 DisclosureGroup {
                     VStack(alignment: .leading, spacing: 6) {
                         command(Self.verifyCommand)
-                        Note("If the app isn't in Applications, change the path after A=. If the copy is genuine, Terminal prints the signature line, the version and the build number. “No such file” means the app wasn't found, not that it's fake; any other error means the check failed.")
+                        Note("If the app isn't in Applications, change the path after A=. If the copy is genuine, Terminal prints the signature line, the version and the build number. “No such file” means the app wasn't found, so nothing was checked; that is not a good result, but it doesn't mean the app is fake; any other error means the check failed.")
                         CopyButton(title: "Copy Check Command", value: Self.verifyCommand)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -166,7 +166,7 @@ private struct ArchiveCheckRow: View {
                 Label { Text("Couldn't check (\(item.checked!.date, format: day)): \(reason.text)") } icon: { Image(systemName: "questionmark.square") }
                     .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
                 if item.failedCheck {
-                    mismatchWarning(Text("The last completed check didn't match: the file is damaged or was replaced. Don't open it."))
+                    mismatchWarning(Text("The checksums didn't match in the last completed check: the file may be damaged or may have been replaced. Don't open it."))
                     DamagedFileActions(item: item)
                 }
             case .mismatch?:
