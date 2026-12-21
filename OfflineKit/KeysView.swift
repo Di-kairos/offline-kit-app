@@ -243,7 +243,9 @@ final class KeysModel {
     }
 
     /// Раскрыть строку для правки: черновик — текущее «де»; nil — ни одна строка не раскрыта.
+    /// Раскрытие снимает прежнее «Збережено» (иначе оно горит рядом с новой ошибкой); сворачивание после сохранения — нет.
     func beginEditing(_ id: String?) {
+        if id != nil { saved.cancel() }
         draft = id.flatMap { id in map?.entry(id).map { Draft(id: id, text: $0.location) } }
     }
 
@@ -254,9 +256,16 @@ final class KeysModel {
         guard let d = draft else { return .failed }
         guard d.text.count <= KeysMap.maxLength else { return .tooLong }
         guard edit({ $0.update(d.id) { $0.location = d.text } }) else { return .failed }
+        failure = nil   // на экране то же, что в Keychain: прежняя ошибка не висит рядом с «Збережено»
         draft = nil
         saved.show(d.id)
         return .saved
+    }
+
+    /// Своя позиция: id — только если вопрос не пустой и запись удалась; иначе nil, раскрытая строка и черновик целы.
+    func addOwn(question: String, group: KeysGroup) -> String? {
+        var id: String?
+        return edit { id = $0.addOwn(question: question, group: group) } ? id : nil
     }
 
     /// Правка открытой карты: сначала Keychain, потом экран — на экране только то, что сохранено.
@@ -359,6 +368,8 @@ struct KeysView: View {
     @State private var deleting: String?
     @State private var adding: KeysGroup?
     @State private var newQuestion = ""
+    /// Группа, где свой вопрос не приняли из-за длины: причина — у её кнопки, сам вопрос остаётся для правки.
+    @State private var addTooLong: KeysGroup?
     @State private var printing: KeysPrintMode?
     @State private var whoCanOpen = false
 
@@ -379,12 +390,12 @@ struct KeysView: View {
         .onChange(of: keys.map == nil) { _, closed in
             guard closed else { return }
             // Закрыли — ни черновиков, ни открытых диалогов, ни поля в редактировании.
-            expanded = nil; adding = nil; deleting = nil; printing = nil; newQuestion = ""; showHidden = false
+            expanded = nil; adding = nil; deleting = nil; printing = nil; newQuestion = ""; addTooLong = nil; showHidden = false
         }
         .confirmationDialog(deleteTitle, isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
             Button(deleting.map(KeysTemplate.ids.contains) == true ? String(localized: "Clear Answer") : String(localized: "Delete Entry"),
                    role: .destructive) {
-                if let id = deleting { keys.edit { $0.delete(id) }; if expanded == id { expanded = nil } }
+                if let id = deleting, keys.edit({ $0.delete(id) }), expanded == id { expanded = nil }
                 deleting = nil
             }
         } message: {
@@ -403,10 +414,15 @@ struct KeysView: View {
         .alert("New entry", isPresented: Binding(get: { adding != nil }, set: { if !$0 { adding = nil } })) {
             TextField("Where is …?", text: $newQuestion)
             Button("Add") {
-                if let group = adding { var id: String?; keys.edit { id = $0.addOwn(question: newQuestion, group: group) }; expanded = id }
+                // Не добавилось (длина, сбой записи) — вопрос остаётся в поле до следующей попытки, молча не обрезаем.
+                if let group = adding {
+                    let long = newQuestion.trimmingCharacters(in: .whitespacesAndNewlines).count > KeysMap.maxLength
+                    addTooLong = long ? group : nil
+                    if let id = keys.addOwn(question: newQuestion, group: group) { expanded = id; newQuestion = "" }
+                }
                 adding = nil
             }
-            Button("Cancel", role: .cancel) { adding = nil }
+            Button("Cancel", role: .cancel) { adding = nil; newQuestion = ""; addTooLong = nil }
         } message: {
             Text("Ask “where?”, not what the secret is: for example, “Where is the spare key to the cottage?”")
         }
@@ -463,8 +479,13 @@ struct KeysView: View {
         ForEach(KeysGroup.allCases, id: \.self) { group in
             PageSection(verbatimLabel: Text(group.title)) {
                 ForEach(rows(group, map), id: \.id) { r in row(r.id, r.question, map) }
-                Button { newQuestion = ""; adding = group } label: { Label("Add Entry…", systemImage: "plus") }
+                Button { adding = group } label: { Label("Add Entry…", systemImage: "plus") }
                     .buttonStyle(.plain).foregroundStyle(Theme.accent).padding(.top, 2)
+                    .disabled(!map.canAddOwn)
+                if addTooLong == group {
+                    Label(String(localized: "Too long: up to \(KeysMap.maxLength) characters"), systemImage: "exclamationmark.triangle")
+                        .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
+                }
             }
         }
         printButtons(filled)
@@ -487,7 +508,7 @@ struct KeysView: View {
 
     private func row(_ id: String, _ question: String, _ map: KeysMap) -> some View {
         KeysRow(question: question, entry: map.entry(id) ?? KeyEntry(id: id), hidden: map.hidden.contains(id),
-                own: !KeysTemplate.ids.contains(id), open: expanded == id, saved: keys.saved.id == id,
+                own: !KeysTemplate.ids.contains(id), open: expanded == id, saved: keys.saved.id == id, failure: keys.failure,
                 draft: Binding(get: { keys.draft?.id == id ? keys.draft?.text ?? "" : "" }, set: { keys.setDraft($0) }),
                 inVault: field(id, \.inVault, false), split: field(id, \.split, false),
                 vaultChecked: check(id, .vault), drillChecked: check(id, .drill),
@@ -499,8 +520,7 @@ struct KeysView: View {
                 },
                 onHide: {
                     let hidden = map.hidden.contains(id)
-                    keys.edit { $0.setHidden(id, !hidden) }
-                    if !hidden && !showHidden && expanded == id { expanded = nil }
+                    if keys.edit({ $0.setHidden(id, !hidden) }), !hidden && !showHidden && expanded == id { expanded = nil }
                 },
                 onDelete: { deleting = id })
             .id(id)
@@ -529,6 +549,8 @@ struct KeysRow: View {
     let open: Bool
     /// Показать «Збережено» — флаг из `SavedIndicator` модели; таймера в строке нет.
     let saved: Bool
+    /// Ошибка записи модели (флажки, «Сховати», удаление): в раскрытой строке показывается у поля.
+    let failure: String?
     /// Черновик «де» живёт в модели сеанса, строка только показывает его.
     @Binding var draft: String
     @Binding var inVault: Bool
@@ -548,12 +570,13 @@ struct KeysRow: View {
     /// «Для досвідчених» раскрыто, если хоть один флажок уже включён.
     @State private var more: Bool
 
-    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, saved: Bool = false, draft: Binding<String>,
+    init(question: String, entry: KeyEntry, hidden: Bool, own: Bool, open: Bool, saved: Bool = false, failure: String? = nil,
+         draft: Binding<String>,
          inVault: Binding<Bool>, split: Binding<Bool>, vaultChecked: Binding<Bool>, drillChecked: Binding<Bool>,
          onToggle: @escaping () -> Void, onSave: @escaping () -> KeysModel.SaveResult, onHide: @escaping () -> Void,
          onDelete: @escaping () -> Void) {
         self.question = question; self.entry = entry; self.hidden = hidden; self.own = own; self.open = open
-        self.saved = saved
+        self.saved = saved; self.failure = failure
         _draft = draft; _inVault = inVault; _split = split; _vaultChecked = vaultChecked; _drillChecked = drillChecked
         self.onToggle = onToggle; self.onSave = onSave; self.onHide = onHide; self.onDelete = onDelete
         _more = State(initialValue: entry.inVault || entry.split)
@@ -623,6 +646,11 @@ struct KeysRow: View {
                 Label(problem == .tooLong ? String(localized: "Too long: up to \(KeysMap.maxLength) characters")
                                           : String(localized: "Couldn't save. Try again."),
                       systemImage: "exclamationmark.triangle")
+                    .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
+            }
+            // Ошибка записи флажка видна и рядом с «слишком длинно»; при `.failed` не дублируем.
+            if let failure, problem != .failed {
+                Label(failure, systemImage: "exclamationmark.triangle")
                     .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
             }
             Button { more.toggle() } label: {

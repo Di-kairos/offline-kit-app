@@ -201,12 +201,15 @@ struct KeysMap: Codable, Equatable {
         if let i = entries.firstIndex(where: { $0.id == e.id }) { entries[i] = e } else { entries.append(e) }
     }
 
-    /// Своя позиция; nil — пустой вопрос или предел.
+    /// Можно ли добавить ещё свою позицию (предел `maxOwn`).
+    var canAddOwn: Bool { entries.filter { $0.question != nil }.count < Self.maxOwn }
+
+    /// Своя позиция; nil — пустой вопрос, вопрос длиннее `maxLength` (молча не обрезаем) или предел числа позиций.
     @discardableResult
     mutating func addOwn(question: String, group: KeysGroup) -> String? {
         let q = question.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !q.isEmpty, entries.filter({ $0.question != nil }).count < Self.maxOwn else { return nil }
-        let e = KeyEntry(id: "keys.own." + UUID().uuidString, question: String(q.prefix(Self.maxLength)), group: group)
+        guard !q.isEmpty, q.count <= Self.maxLength, canAddOwn else { return nil }
+        let e = KeyEntry(id: "keys.own." + UUID().uuidString, question: q, group: group)
         entries.append(e)
         return e.id
     }

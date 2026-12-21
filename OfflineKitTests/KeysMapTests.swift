@@ -641,3 +641,105 @@ private struct FailingStore: KeysStore {
     indicator.cancel()
     #expect(indicator.id == nil)
 }
+
+// MARK: - Ревью: запись, индикатор, свои позиции
+
+/// Хранилище-проба: `onSave` видит модель в момент записи; false — запись не удалась.
+private struct ProbeStore: KeysStore {
+    let onSave: @MainActor (KeysMap) -> Bool
+    func load() throws(KeysVault.Failure) -> KeysMap { KeysMap() }
+    func save(_ map: KeysMap) throws(KeysVault.Failure) {
+        guard MainActor.assumeIsolated({ onSave(map) }) else { throw KeysVault.Failure(status: errSecIO) }
+    }
+}
+
+@MainActor private final class Box<T> { var value: T; init(_ value: T) { self.value = value } }
+
+/// Порядок: во время записи в Keychain на экране ещё прежнее, новое — только после успешной записи.
+@MainActor @Test func editShowsNewValueOnlyAfterStoreSaved() async throws {
+    let model = Box<KeysModel?>(nil)
+    let during = Box<String?>(nil)
+    let keys = KeysModel(vault: ProbeStore { next in
+        during.value = model.value?.map?.entry("keys.car")?.location
+        #expect(next.entry("keys.car")?.location == "бардачок")
+        return true
+    }, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    model.value = keys
+    defer { model.value = nil }   // без цикла Box → модель → хранилище → Box
+    await keys.unlock()
+    #expect(keys.edit { $0.update("keys.car") { $0.location = "бардачок" } })
+    #expect(during.value == "")   // в момент записи — прежнее (пустое)
+    #expect(keys.map?.entry("keys.car")?.location == "бардачок")
+}
+
+/// Успех → строку раскрыли снова → запись упала: прежнее «Збережено» не горит рядом с ошибкой, черновик цел.
+/// Сворачивание после успеха (`beginEditing(nil)`) индикатор не гасит.
+@MainActor @Test func reopeningRowClearsStaleSavedIndicator() async throws {
+    let fail = Box(false)
+    let keys = KeysModel(vault: ProbeStore { _ in !fail.value }, authenticate: { _ in true }, canShow: { _ in true },
+                         sources: localSources().1)
+    await keys.unlock()
+    keys.beginEditing("keys.car")
+    keys.setDraft("гараж")
+    #expect(keys.saveDraft() == .saved)
+    keys.beginEditing(nil)   // вью сворачивает строку после успеха
+    #expect(keys.saved.id == "keys.car")
+    keys.beginEditing("keys.car")
+    #expect(keys.saved.id == nil)   // гаснет уже при раскрытии
+    fail.value = true
+    keys.setDraft("підвал")
+    #expect(keys.saveDraft() == .failed)
+    #expect(keys.saved.id == nil && keys.draft?.text == "підвал")
+}
+
+/// Ошибка записи флажка, затем «Зберегти» без изменений — «Збережено» без висящей ошибки.
+@MainActor @Test func savedClearsEarlierWriteFailure() async throws {
+    let fail = Box(false)
+    let keys = KeysModel(vault: ProbeStore { _ in !fail.value }, authenticate: { _ in true }, canShow: { _ in true },
+                         sources: localSources().1)
+    await keys.unlock()
+    #expect(keys.edit { $0.update("keys.car") { $0.location = "гараж" } })
+    fail.value = true
+    keys.beginEditing("keys.car")
+    #expect(!keys.edit { $0.update("keys.car") { $0.inVault = true } })
+    #expect(keys.failure != nil)
+    #expect(keys.saveDraft() == .saved)
+    #expect(keys.failure == nil)
+}
+
+/// Вопрос ровно `maxLength` — целиком; при `maxOwn` своих позиций новая не добавляется и карта не меняется.
+@Test func ownQuestionAtMaxLengthIsKeptAndLimitStopsAdding() throws {
+    var map = KeysMap()
+    let full = String(repeating: "д", count: KeysMap.maxLength)
+    let added = map.addOwn(question: full, group: .family)
+    let id = try #require(added)
+    #expect(map.entry(id)?.question == full)
+    #expect(map.addOwn(question: full + "д", group: .family) == nil)   // на символ длиннее — не обрезаем, не берём
+    #expect(map.addOwn(question: "  " + full + "  ", group: .family) != nil)   // пробелы по краям в длину не идут
+    for _ in 2..<KeysMap.maxOwn { #expect(map.addOwn(question: "Де?", group: .money) != nil) }
+    #expect(map.entries.filter { $0.question != nil }.count == KeysMap.maxOwn)
+    #expect(!map.canAddOwn)
+    let before = map
+    #expect(map.addOwn(question: "Де ще?", group: .money) == nil)
+    #expect(map == before)
+}
+
+/// Своя позиция через модель: запись упала — id нет (строку не раскрываем), раскрытая строка и черновик целы.
+@MainActor @Test func failedAddOwnKeepsOpenRowAndDraft() async throws {
+    let keys = KeysModel(vault: FailingStore(), authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    await keys.unlock()
+    keys.beginEditing("keys.car")
+    keys.setDraft("гараж")
+    #expect(keys.addOwn(question: "Де ключ від дачі?", group: .family) == nil)
+    #expect(keys.failure != nil)   // запись пробовали, а не отказали заранее
+    #expect(keys.draft == KeysModel.Draft(id: "keys.car", text: "гараж") && keys.map == KeysMap())
+
+    let vault = testVault()
+    defer { eraseAndCheck(vault) }
+    let ok = KeysModel(vault: vault, authenticate: { _ in true }, canShow: { _ in true }, sources: localSources().1)
+    await ok.unlock()
+    ok.beginEditing("keys.car")   // при раскрытой строке добавление работает
+    let id = try #require(ok.addOwn(question: "Де ключ від дачі?", group: .family))
+    #expect(ok.addOwn(question: "   ", group: .family) == nil)
+    #expect(try vault.load().entry(id)?.question == "Де ключ від дачі?")
+}
