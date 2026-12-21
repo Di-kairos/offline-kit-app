@@ -827,6 +827,7 @@ private struct SectionCard: View {
         .accessibilityLabel(section.title)
         .accessibilityValue(Text("Have \(done) of \(total)"))
         .accessibilityAddTraits(selected ? [.isButton, .isSelected] : .isButton)
+        .accessibilityAction { action() }   // children: .ignore снимает с кнопки нажатие — VoiceOver не мог выбрать раздел
     }
 }
 
