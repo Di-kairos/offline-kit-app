@@ -43,15 +43,57 @@ func bundledListHasUniqueRowsWithCreatorsWithinGenreQuota(_ list: MediaList) thr
     #expect(undated.creator == nil)
 }
 
-@MainActor @Test func arkPDFPaginatesEveryRowOnceWithCoverAndAdditionsPage() throws {
+@MainActor @Test func arkPDFPaginatesEveryRowOnceByGenreWithCoverContentsAndAdditionsPage() throws {
     let sections = MediaList.allCases.map { (ArkSection.list($0), $0.load()) }
-    let chunks = sections.map { ArkPDF.chunks($0.1) }
+    let chunks = sections.map { ArkPDF.chunks(ArkPDF.rows($0.0, $0.1, have: [])) }
+    var headers = 0, starts: [(String, Int)] = [], body = 0   // жанр → страница от начала разделов
     for (s, c) in zip(sections, chunks) {
-        #expect(c.flatMap(\.items).map(\.id) == s.1.map(\.id))   // ни одна строка не потеряна и не повторена
-        #expect(c.map(\.start) == c.indices.map { i in 1 + c[..<i].reduce(0) { $0 + $1.items.count } })
+        guard case .list(let list) = s.0 else { continue }
+        let groups = GenreGroup.grouped(s.1, genres: list.genres())
+        var ids: [String] = [], numbers: [[Int]] = [], open: ArkPDF.Shelf?
+        for (n, chunk) in c.enumerated() {
+            if case .item = chunk.rows[0] { #expect(chunk.continued == open) } else { #expect(chunk.continued == nil) }
+            for row in chunk.rows {
+                switch row {
+                case .header(let shelf):
+                    numbers.append([]); open = shelf
+                    starts.append((ArkPDF.groupTitleString(shelf), body + n))
+                case .item(let item, let number): ids.append(item.id); numbers[numbers.count - 1].append(number)
+                }
+            }
+            if case .header = chunk.rows.last { Issue.record("genre heading left alone at the bottom of a page") }
+            #expect(chunk.rows.map(ArkPDF.height).reduce(0, +)
+                    <= ArkPDF.contentHeight - (n == 0 ? ArkPDF.headerHeight : ArkPDF.continuedHeight))
+        }
+        #expect(ids == groups.flatMap { $0.items.map(\.id) })   // ни одна строка не потеряна и не повторена
+        #expect(numbers == groups.map { Array(1...$0.items.count) })   // номера от 1 в каждом жанре, как на экране
+        headers += groups.count
+        body += c.count
     }
     let doc = try #require(PDFDocument(data: ArkPDF.render(sections, have: [], date: .now)))
-    #expect(doc.pageCount == 2 + chunks.reduce(0) { $0 + $1.count })
+    let front = 1 + ArkPDF.contentsPages(lines: sections.count + headers + 1)
+    #expect(doc.pageCount == front + chunks.reduce(0) { $0 + $1.count } + 1)
+    // Подзаголовок каждого жанра стоит на странице, которую считает раскладка…
+    #expect(starts.count == 59)
+    let pages = starts.map { front + $0.1 + 1 }
+    for (title, page) in zip(starts.map(\.0), pages) { #expect(doc.page(at: page - 1)?.string?.contains(title) == true) }
+    // …и содержание печатает именно эти номера: жанры, первая страница каждого раздела, «Наши дополнения».
+    // PDFKit склеивает строки содержания как придётся, поэтому сверяем набор номеров, а не пары «название — номер».
+    let toc = (1..<front).compactMap { doc.page(at: $0)?.string }.joined(separator: "\n").components(separatedBy: "\n")
+    let printed = toc.filter { !$0.contains(" / ") }.compactMap { $0.split(separator: " ").last.flatMap { Int($0) } }
+    var first: [Int] = [], offset = 0
+    for c in chunks { first.append(front + offset + 1); offset += c.count }
+    #expect(printed.sorted() == (pages + first + [doc.pageCount]).sorted())
+}
+
+@MainActor @Test func arkPDFKeepsAChapterFlatAndSurvivesAnEmptyOne() throws {
+    let chapter = ArkSection.chapter(ArkChapter.make("Family"))
+    let items = (1...3).map { OwnItems.make(id: "own:\($0)", title: "T\($0)", creator: "", year: nil) }
+    let rows = ArkPDF.rows(chapter, items, have: [])
+    #expect(rows.count == 3)   // без подзаголовков
+    #expect(ArkPDF.chunks(rows).count == 1 && ArkPDF.chunks([]).count == 1)
+    let doc = try #require(PDFDocument(data: ArkPDF.render([(chapter, [])], have: [], date: .now)))
+    #expect(doc.pageCount == 4)   // обложка, содержание, пустая глава, «Наши дополнения»
 }
 
 @Test func collectionRoundTripsAndImportAddsWithoutErasing() throws {
@@ -83,15 +125,27 @@ func bundledListHasUniqueRowsWithCreatorsWithinGenreQuota(_ list: MediaList) thr
     #expect(data.prefix(3) == Data([0xEF, 0xBB, 0xBF]))
     let text = try #require(String(data: data.dropFirst(3), encoding: .utf8))
     let lines = text.components(separatedBy: "\r\n")
-    #expect(lines[0] == #""List","Title","Creator","Year","Have","Added by me""#)
-    #expect(lines[1] == #""books","Say ""Hi"", Bob","",1900,"yes","""#)
-    #expect(lines[2] == #""books","Mine","Me","","","yes""#)
+    #expect(lines[0] == #""List","Genre","Title","Creator","Year","Have","Added by me""#)
+    #expect(lines[1] == #""books","","Say ""Hi"", Bob","",1900,"yes","""#)
+    #expect(lines[2] == #""books","","Mine","Me","","","yes""#)
+}
+
+@Test func arkCSVNamesTheGenreAndFollowsGenreOrder() throws {
+    let items = MediaList.music.load()
+    let text = try #require(String(data: ArkCSV.render([(.list(.music), items)], have: []).dropFirst(3), encoding: .utf8))
+    let rows = text.components(separatedBy: "\r\n").dropFirst().filter { !$0.isEmpty }
+    let groups = GenreGroup.grouped(items, genres: MediaList.music.genres())
+    #expect(rows.count == items.count)
+    let expected = groups.flatMap { g in
+        g.items.map { "\"music\",\"" + (g.genre?.title.current ?? "") + "\",\"" + $0.title.current.replacingOccurrences(of: "\"", with: "\"\"") + "\"," }
+    }
+    #expect(zip(rows, expected).allSatisfy { $0.hasPrefix($1) })
 }
 
 @Test func arkCSVNeutralizesFormulas() throws {
     let formula = OwnItems.make(id: "own:2", title: "=HYPERLINK(\"x\")", creator: "@me", year: nil)
     let text = try #require(String(data: ArkCSV.render([(.list(.books), [formula])], have: []).dropFirst(3), encoding: .utf8))
-    #expect(text.components(separatedBy: "\r\n")[1] == #""books","'=HYPERLINK(""x"")","'@me","","","yes""#)
+    #expect(text.components(separatedBy: "\r\n")[1] == #""books","","'=HYPERLINK(""x"")","'@me","","","yes""#)
 }
 
 @Test func collectionV2CarriesChaptersAndHiddenAndStillReadsV1() throws {

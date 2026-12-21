@@ -2201,18 +2201,18 @@
         }
       }
     },
-    "Each list runs from the oldest work to the newest." : {
+    "Each genre runs from the oldest work to the newest." : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каждый список идёт от самого древнего произведения к самому новому."
+            "value" : "Каждый жанр идёт от самого древнего произведения к самому новому."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кожен список іде від найдавнішого твору до найновішого."
+            "value" : "Кожен жанр іде від найдавнішого твору до найновішого."
           }
         }
       }

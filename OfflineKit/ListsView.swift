@@ -304,12 +304,17 @@ enum ArkCSV {
             return "\"" + safe.replacingOccurrences(of: "\"", with: "\"\"") + "\""
         }
         func number(_ n: Int?) -> String { n.map(String.init) ?? "\"\"" }   // год — проверенное число, без защиты
-        var lines = [["List", "Title", "Creator", "Year", "Have", "Added by me"].map(cell).joined(separator: ",")]
+        var lines = [["List", "Genre", "Title", "Creator", "Year", "Have", "Added by me"].map(cell).joined(separator: ",")]
         for (section, items) in sections {
-            for i in items {
-                lines.append([cell(section.csvName), cell(i.title.current), cell(i.creator?.current ?? ""), number(i.year),
-                              cell(have.contains(i.id) ? "yes" : ""), cell(i.id.hasPrefix("own:") ? "yes" : "")]
-                    .joined(separator: ","))
+            // Порядок и жанр — как на экране (D-018); у своих позиций и глав жанра нет.
+            let genres = if case .list(let l) = section { l.genres() } else { [ArkGenre]() }
+            for g in GenreGroup.grouped(items, genres: genres) {
+                for i in g.items {
+                    lines.append([cell(section.csvName), cell(g.genre?.title.current ?? ""), cell(i.title.current),
+                                  cell(i.creator?.current ?? ""), number(i.year),
+                                  cell(have.contains(i.id) ? "yes" : ""), cell(i.id.hasPrefix("own:") ? "yes" : "")]
+                        .joined(separator: ","))
+                }
             }
         }
         // BOM — чтобы Excel узнал UTF-8 (кириллица); Sheets и Numbers его пропускают.

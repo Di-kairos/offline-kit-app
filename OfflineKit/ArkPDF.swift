@@ -26,52 +26,95 @@ enum ArkPDF {
         return parts.isEmpty ? nil : parts.joined(separator: " · ")
     }
 
-    /// Страница раздела: строки и номер первой из них.
-    struct Chunk { var items: [MediaItem], start: Int }
+    /// Жанр в разделе (D-018): подзаголовок и счётчик, как на экране; `genre == nil` — «добавлено вами».
+    struct Shelf: Equatable { var genre: ArkGenre?; var have: Int; var total: Int }
+    enum Row { case header(Shelf), item(MediaItem, number: Int) }
+    static let groupHeight: CGFloat = 30
+    static let contentsLineHeight: CGFloat = 16
 
-    /// Одна колонка сверху вниз: 50 строк в удобном кегле — две страницы (ревью: не ужимать ради одного листа).
-    /// Сколько страниц нужно, решает жадная раскладка; строки делятся между ними поровну, если так помещается.
-    static func chunks(_ items: [MediaItem]) -> [Chunk] {
-        let greedy = fill(items)
-        let per = (items.count + greedy.count - 1) / max(greedy.count, 1)
-        let even = stride(from: 0, to: items.count, by: max(per, 1)).map {
-            Chunk(items: Array(items[$0..<min($0 + per, items.count)]), start: $0 + 1)
-        }
-        let fits = even.enumerated().allSatisfy { i, c in
-            c.items.map(rowHeight).reduce(0, +) <= contentHeight - (i == 0 ? headerHeight : continuedHeight)
-        }
-        return fits && even.count == greedy.count ? even : greedy
+    static func height(_ row: Row) -> CGFloat {
+        switch row { case .header: groupHeight; case .item(let item, _): rowHeight(item) }
     }
 
-    private static func fill(_ items: [MediaItem]) -> [Chunk] {
-        var out: [Chunk] = [], i = 0
+    /// Строки раздела: у встроенного — жанры по порядку, номера от 1 в каждом; своя глава — один список.
+    static func rows(_ section: ArkSection, _ items: [MediaItem], have: Set<String>) -> [Row] {
+        guard case .list(let list) = section else { return items.enumerated().map { .item($1, number: $0 + 1) } }
+        return GenreGroup.grouped(items, genres: list.genres()).flatMap { g in
+            [.header(Shelf(genre: g.genre, have: g.items.filter { have.contains($0.id) }.count, total: g.items.count))]
+                + g.items.enumerated().map { .item($1, number: $0 + 1) }
+        }
+    }
+
+    /// Страница раздела: строки и жанр, который продолжается с прошлой страницы.
+    struct Chunk { var rows: [Row], continued: Shelf? }
+
+    /// Одна колонка сверху вниз, жанры подряд (ревью Codex + Antigravity 2026-12-21: с новой страницы — +28 листов).
+    /// Подзаголовок не остаётся внизу один: берёт с собой до трёх строк, иначе уходит на следующую страницу.
+    static func chunks(_ rows: [Row]) -> [Chunk] {
+        var out: [Chunk] = [], i = 0, current: Shelf?
         repeat {
             let cap = contentHeight - (out.isEmpty ? headerHeight : continuedHeight)
+            var continued: Shelf?
+            if i < rows.count, case .item = rows[i] { continued = current }
             var used: CGFloat = 0, j = i
-            while j < items.count, used + rowHeight(items[j]) <= cap { used += rowHeight(items[j]); j += 1 }
-            out.append(Chunk(items: Array(items[i..<max(j, i + 1)]), start: i + 1))
-            i = max(j, i + 1)
-        } while i < items.count
+            while j < rows.count {
+                var need = height(rows[j])
+                if case .header = rows[j] {
+                    var k = j + 1
+                    while k < rows.count, k <= j + 3, case .item = rows[k] { need += height(rows[k]); k += 1 }
+                }
+                if used + need > cap, j > i { break }
+                if case .header(let g) = rows[j] { current = g }
+                used += height(rows[j]); j += 1
+                if used > cap { break }   // одна строка выше страницы — не бывает, но цикл обязан двигаться
+            }
+            out.append(Chunk(rows: Array(rows[i..<j]), continued: continued))
+            i = j
+        } while i < rows.count
         return out
+    }
+
+    /// Сколько страниц займёт содержание по жанрам.
+    static func contentsPages(lines: Int) -> Int {
+        let per = Int((contentHeight - headerHeight) / contentsLineHeight)
+        return max(1, (lines + per - 1) / per)
     }
 
     @MainActor
     static func render(_ sections: [(ArkSection, [MediaItem])], have: Set<String>, date: Date) -> Data {
-        // Сначала раскладка — чтобы на обложке были номера страниц разделов.
+        // Сначала раскладка — чтобы в содержании были номера страниц разделов и жанров.
+        let layout = sections.map { ($0.0, $0.1, chunks(rows($0.0, $0.1, have: have))) }
+        let lines = layout.reduce(1) { n, l in   // раздел + его жанры; +1 — «Наши дополнения»
+            n + 1 + l.2.reduce(0) { $0 + $1.rows.filter { if case .header = $0 { true } else { false } }.count }
+        }
+        let front = 1 + contentsPages(lines: lines)   // обложка + содержание по жанрам
         var plan: [(ArkSection, [MediaItem], Chunk, Bool)] = []
         var contents: [Contents] = []
-        for (list, items) in sections {
-            let cs = chunks(items)
+        for (list, items, cs) in layout {
+            var genres: [(Shelf, Int)] = []
+            for (n, c) in cs.enumerated() {
+                for case .header(let g) in c.rows { genres.append((g, front + plan.count + n + 1)) }
+            }
             contents.append(Contents(list: list, have: items.filter { have.contains($0.id) }.count,
-                                     total: items.count, page: plan.count + 2))
+                                     total: items.count, page: front + plan.count + 1, genres: genres))
             plan += cs.enumerated().map { (list, items, $1, $0 == 0) }
         }
-        let totalPages = plan.count + 2   // обложка + разделы + «Наши дополнения»
+        let totalPages = front + plan.count + 1   // + «Наши дополнения»
         var pages: [AnyView] = [AnyView(Cover(date: date, contents: contents, additionsPage: totalPages))]
+        var toc: [ContentsLine] = contents.flatMap { c in
+            [ContentsLine(title: c.list.title, have: c.have, total: c.total, page: c.page, genre: false)]
+                + c.genres.map { ContentsLine(title: groupTitle($0.0), have: $0.0.have, total: $0.0.total, page: $0.1, genre: true) }
+        }
+        toc.append(ContentsLine(title: Text("Our Additions"), have: nil, total: nil, page: totalPages, genre: false))
+        let per = Int((contentHeight - headerHeight) / contentsLineHeight)
+        for (n, start) in stride(from: 0, to: toc.count, by: per).enumerated() {
+            pages.append(AnyView(ContentsPage(lines: Array(toc[start..<min(start + per, toc.count)]),
+                                              number: n + 2, of: totalPages)))
+        }
         for (n, p) in plan.enumerated() {
             pages.append(AnyView(SectionPage(list: p.0, count: p.1.filter { have.contains($0.id) }.count,
                                              total: p.1.count, chunk: p.2, first: p.3, have: have,
-                                             number: n + 2, of: totalPages)))
+                                             number: front + n + 1, of: totalPages)))
         }
         pages.append(AnyView(AdditionsPage(number: totalPages, of: totalPages)))
 
@@ -92,7 +135,14 @@ enum ArkPDF {
         return data as Data
     }
 
-    struct Contents { var list: ArkSection, have: Int, total: Int, page: Int }
+    struct Contents { var list: ArkSection, have: Int, total: Int, page: Int, genres: [(Shelf, Int)] }
+    struct ContentsLine { var title: Text, have: Int?, total: Int?, page: Int, genre: Bool }
+
+    static func groupTitle(_ g: Shelf) -> Text {
+        g.genre.map { Text(verbatim: $0.title.current) } ?? Text("Added by you")
+    }
+    /// Название жанра строкой — для тестов (в бандле у каждой позиции жанр есть).
+    static func groupTitleString(_ g: Shelf) -> String { g.genre?.title.current ?? "" }
 }
 
 private let secondary = Color(white: 0.25)
@@ -181,7 +231,7 @@ private struct Cover: View {
                 Box(checked: true); Text("in the collection on the print date").font(serif(9.5))
                 Box(checked: false).padding(.leading, 12); Text("not yet — tick it by hand later").font(serif(9.5))
             }
-            Text("Each list runs from the oldest work to the newest.").font(serif(9.5)).padding(.top, 6)
+            Text("Each genre runs from the oldest work to the newest.").font(serif(9.5)).padding(.top, 6)
             Spacer()
             WriteIn(label: "Kept at:")
             WriteIn(label: "Device and power to play it:")
@@ -203,36 +253,77 @@ private struct SectionPage: View {
                     list.title.font(serif(first ? 24 : 14))
                     Spacer()
                     if first { Text("\(count) of \(total)").font(serif(11)).monospacedDigit() }
+                    else if let g = chunk.continued { ArkPDF.groupTitle(g).font(serif(11)).italic().lineLimit(1) }
                 }
                 if first, let blurb = list.blurb { blurb.font(serif(10.5)) }
                 Rule().padding(.top, 4)
             }
             .frame(height: (first ? ArkPDF.headerHeight : ArkPDF.continuedHeight) - 10, alignment: .top)
             .padding(.bottom, 10)
-            column(chunk.items, start: chunk.start)
+            column(chunk.rows)
             Spacer(minLength: 0)
             Footer(section: list.title, number: number, of: of)
         }
     }
 
-    private func column(_ rows: [MediaItem], start: Int) -> some View {
+    private func column(_ rows: [ArkPDF.Row]) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            ForEach(Array(rows.enumerated()), id: \.element.id) { i, item in
-                HStack(alignment: .firstTextBaseline, spacing: 0) {
-                    Text(verbatim: "\(start + i)").font(serif(7.5)).monospacedDigit().foregroundStyle(secondary)
-                        .frame(width: 14, alignment: .trailing).padding(.trailing, 4)
-                    Box(checked: have.contains(item.id)).alignmentGuide(.firstTextBaseline) { $0.height - 1.5 }
-                        .padding(.trailing, 7)
-                    Text(item.title.current).font(serif(10)).lineLimit(2).layoutPriority(1)
-                    Spacer(minLength: 14)
-                    if let sub = ArkPDF.subtitle(item) {
-                        Text(sub).font(serif(9)).foregroundStyle(secondary).lineLimit(1)
+            ForEach(Array(rows.enumerated()), id: \.offset) { _, row in
+                switch row {
+                case .header(let g):
+                    VStack(spacing: 3) {
+                        HStack(alignment: .firstTextBaseline) {
+                            ArkPDF.groupTitle(g).font(serif(12)).bold().lineLimit(1)
+                            Spacer(minLength: 14)
+                            Text("\(g.have) of \(g.total)").font(serif(9)).monospacedDigit().foregroundStyle(secondary)
+                        }
+                        Rectangle().fill(.black).frame(height: 0.5)
                     }
+                    .frame(height: ArkPDF.groupHeight - 6, alignment: .bottom).padding(.bottom, 6)
+                case .item(let item, let number):
+                    HStack(alignment: .firstTextBaseline, spacing: 0) {
+                        // 18 pt — под «100» (книги и фильмы, D-019)
+                        Text(verbatim: "\(number)").font(serif(7.5)).monospacedDigit().foregroundStyle(secondary)
+                            .frame(width: 18, alignment: .trailing).padding(.trailing, 4)
+                        Box(checked: have.contains(item.id)).alignmentGuide(.firstTextBaseline) { $0.height - 1.5 }
+                            .padding(.trailing, 7)
+                        Text(item.title.current).font(serif(10)).lineLimit(2).layoutPriority(1)
+                        Spacer(minLength: 14)
+                        if let sub = ArkPDF.subtitle(item) {
+                            Text(sub).font(serif(9)).foregroundStyle(secondary).lineLimit(1)
+                        }
+                    }
+                    .frame(height: ArkPDF.rowHeight(item), alignment: .top)
                 }
-                .frame(height: ArkPDF.rowHeight(item), alignment: .top)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+/// Содержание по жанрам: в папке на полторы сотни страниц жанр иначе не найти.
+private struct ContentsPage: View {
+    let lines: [ArkPDF.ContentsLine], number: Int, of: Int
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            VStack(alignment: .leading, spacing: 6) {
+                Text("Contents").font(serif(24))
+                Rule().padding(.top, 4)
+            }
+            .frame(height: ArkPDF.headerHeight - 10, alignment: .top)
+            .padding(.bottom, 10)
+            ForEach(Array(lines.enumerated()), id: \.offset) { _, l in
+                HStack {
+                    (l.genre ? l.title : l.title.bold()).lineLimit(1).padding(.leading, l.genre ? 14 : 0)
+                    Spacer()
+                    if let have = l.have, let total = l.total { Text("\(have) of \(total)").monospacedDigit() }
+                    Text(verbatim: "\(l.page)").monospacedDigit().frame(width: 30, alignment: .trailing)
+                }
+                .font(serif(l.genre ? 9.5 : 10.5)).frame(height: ArkPDF.contentsLineHeight)
+            }
+            Spacer(minLength: 0)
+            Footer(section: nil, number: number, of: of)
+        }
     }
 }
 
