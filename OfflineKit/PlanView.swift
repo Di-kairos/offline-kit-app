@@ -30,7 +30,7 @@ struct PlanView: View {
         let included = plan.archives.filter { $0.status == .included }
         return Page(title: "My Kit", subtitle: "AI model and knowledge archives for your disk") {
             PageSection("Space") { SpaceBars(plan: plan) }
-            PageSection("AI model") { modelBlock(plan.model) }
+            PageSection("AI model") { modelBlock(plan) }
             PageSection(verbatimLabel: Text("Knowledge · \(included.count) archives · \(formatBytes(included.reduce(0) { $0 + $1.sizeBytes }))")) {
                 ForEach(plan.archives, id: \.entry.id) { ArchiveRow(archive: $0) }
             }
@@ -53,9 +53,10 @@ struct PlanView: View {
     }
 
     @ViewBuilder
-    private func modelBlock(_ pick: ModelPick) -> some View {
+    private func modelBlock(_ plan: Plan) -> some View {
         @Bindable var model = model
-        switch pick {
+        modelChooser(plan)
+        switch plan.model {
         case .none(let reason):
             Note(noModelText(reason))
         case .model(let m, let status, let lighter, let stronger):
@@ -64,16 +65,14 @@ struct PlanView: View {
                 DottedLeader().frame(minWidth: 16)
                 Text(formatBytes(m.sizeBytes)).font(Theme.Font.numeric).foregroundStyle(Theme.textMuted)
             }
-            Note(verbatim: Text("\(m.why.current) Runs in LM Studio."))
+            // «Runs in LM Studio» — только когда модель подходит: рядом с причиной отказа фраза противоречила бы ей.
+            Note(verbatim: status == .included ? Text("\(m.why.current) Runs in LM Studio.") : Text(verbatim: m.why.current))
             if let t = m.tested {
                 Text("Tested on \(t.machine), \(t.date).").font(Theme.Font.caption).foregroundStyle(Theme.textMuted)
             }
-            if status == .doesNotFit {
-                Label("Doesn't fit the space you set aside.", systemImage: "exclamationmark.triangle")
-                    .foregroundStyle(Theme.textSecondary)
-            }
+            if status != .included { notSuitable(m, plan) }
             HStack(spacing: 16) {
-                Button("How to Install") { showInstall = true }.buttonStyle(OutlineButtonStyle())
+                if status == .included { Button("How to Install") { showInstall = true }.buttonStyle(OutlineButtonStyle()) }
                 Spacer()
                 Button("Lighter") { model.overrides.modelID = lighter?.id }.buttonStyle(.link).disabled(lighter == nil)
                 Button("Stronger") { model.overrides.modelID = stronger?.id }.buttonStyle(.link).disabled(stronger == nil)
@@ -84,9 +83,45 @@ struct PlanView: View {
         }
     }
 
+    /// Выбор режима (D-011): три подписанные опции; список моделей — только во втором режиме.
+    @ViewBuilder
+    private func modelChooser(_ plan: Plan) -> some View {
+        @Bindable var model = model
+        Picker("AI model choice", selection: $model.modelMode) {
+            Text("Automatic").tag(AppModel.ModelMode.auto)
+            Text("Choose a model and version").tag(AppModel.ModelMode.pick)
+            Text("No AI model").tag(AppModel.ModelMode.none)
+        }
+        .pickerStyle(.radioGroup).labelsHidden()
+        if plan.modelChoiceMissing {
+            Label("The model you chose is no longer in the catalog. The choice is automatic again.", systemImage: "info.circle")
+                .foregroundStyle(Theme.textSecondary)
+        }
+        if model.modelMode == .pick {
+            Picker("Model", selection: Binding(get: { model.overrides.modelID ?? "" }, set: { model.overrides.modelID = $0 })) {
+                ForEach(model.modelChoices) { m in
+                    Text("\(m.title?.current ?? m.name) · \(m.variant) · \(formatBytes(m.sizeBytes))").tag(m.id)
+                }
+            }
+            .pickerStyle(.menu)
+            Note("Versions of one model differ in file size and precision: a bigger file answers more precisely but needs more memory.")
+        }
+        Note("The app doesn't install or remove models. LM Studio downloads and deletes the model files.")
+    }
+
+    /// Причины из плана (`Plan.modelBlockers`): экран сам ничего не сравнивает.
+    @ViewBuilder
+    private func notSuitable(_ m: ModelEntry, _ plan: Plan) -> some View {
+        ForEach(plan.modelBlockers, id: \.self) { b in
+            Label(PlanMarkdown.blockerText(b, model: m, hardware: model.hardware, roomBytes: plan.modelRoomBytes),
+                  systemImage: "exclamationmark.triangle").foregroundStyle(Theme.textSecondary)
+        }
+    }
+
     private func noModelText(_ r: NoModelReason) -> LocalizedStringKey {
         switch r {
         case .memoryBelow16GB, .intel: "There's no tested recommendation for this Mac. The kit goes without an AI model."
+        case .userChoice: "You chose no AI model. The space it would take stays free."
         case .nothingFitsBudget: "No model fits the space you set aside. Give it more space on This Mac."
         }
     }

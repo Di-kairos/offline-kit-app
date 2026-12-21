@@ -174,3 +174,77 @@ func modelByMemory(mem: Int64, expected: String?) {
 func contextTokensFromLeftoverMemory(gb: Int64, modelBytes: Int64, expected: Int) {
     #expect(RulePlanner.contextTokens(memoryBytes: gb * Bytes.gigabyte, modelBytes: modelBytes) == expected)
 }
+
+// MARK: - Выбор модели человеком (D-011, Pack 5A.4)
+
+@Test func autoChoiceIsUnchangedAndNotFlagged() {
+    let p = plan(input(memGiB: 64))
+    #expect(modelID(p) == "gemma-26b-a4b" && !p.modelChoiceMissing)
+    #expect(p == plan(input(memGiB: 64, overrides: .init(noModel: false))))
+}
+
+@Test func manualModelThatFitsIsIncluded() {
+    let p = plan(input(memGiB: 64, overrides: .init(modelID: "gemma-12b-8bit")))
+    guard case .model(let m, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(m.id == "gemma-12b-8bit" && st == .included && !p.modelChoiceMissing)
+}
+
+@Test func manualModelAboveMemoryIsMarkedNotForbidden() {
+    let p = plan(input(memGiB: 24, overrides: .init(modelID: "gpt-oss-120b")))   // нужно 96 ГБ, место есть
+    guard case .model(let m, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(m.id == "gpt-oss-120b" && st == .doesNotFit)
+    #expect(m.minMemoryBytes > 24 << 30 && m.sizeBytes <= p.modelRoomBytes)   // не сходится именно память
+    // даже на Mac с 8 ГБ выбор не молча подменяется «без модели»
+    #expect(modelID(plan(input(memGiB: 8, overrides: .init(modelID: "gemma-12b-4bit")))) == "gemma-12b-4bit")
+}
+
+@Test func manualModelAboveSpaceIsMarkedNotForbidden() {
+    let p = plan(input(memGiB: 128, budget: 30 * G, overrides: .init(modelID: "gpt-oss-120b")))
+    guard case .model(let m, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(st == .doesNotFit && m.minMemoryBytes <= 128 << 30)   // память проходит,
+    #expect(m.sizeBytes > p.modelRoomBytes)                                       // не сходится место
+}
+
+@Test func noModelFreesItsBudget() {
+    let auto = plan(input(memGiB: 64, budget: 40 * G))
+    let none = plan(input(memGiB: 64, budget: 40 * G, overrides: .init(modelID: "gemma-12b-8bit", noModel: true)))
+    guard case .model(let m, .included, _, _) = auto.model else { Issue.record("нет модели"); return }
+    #expect(none.model == .none(.userChoice) && !none.modelChoiceMissing)
+    func archivesSum(_ p: Plan) -> Bytes { p.archives.filter { $0.status == .included }.reduce(0) { $0 + $1.sizeBytes } }
+    #expect(auto.usedBytes["A"]! == archivesSum(auto) + m.sizeBytes)
+    #expect(none.usedBytes["A"]! == archivesSum(none))                           // модель места не занимает
+    #expect(none.archives.filter { $0.status == .included }.count >= auto.archives.filter { $0.status == .included }.count)
+}
+
+@Test func vanishedModelFallsBackToAutoWithFlag() {
+    let auto = plan(input(memGiB: 64))
+    for id in ["no-such-model", "gated-big"] {
+        let p = plan(input(memGiB: 64, overrides: .init(modelID: id)))
+        #expect(p.model == auto.model && p.modelChoiceMissing)
+    }
+    #expect(!plan(input(memGiB: 64, overrides: .init(modelID: "no-such-model", noModel: true))).modelChoiceMissing)
+}
+
+@Test func manualModelOnIntelIsVisibleButNeverIncluded() {
+    let p = plan(input(memGiB: 64, arch: .x86_64, overrides: .init(modelID: "gemma-12b-8bit")))
+    guard case .model(let m, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(m.id == "gemma-12b-8bit" && st != .included && p.modelBlockers == [.intel])
+    #expect(plan(input(memGiB: 64, arch: .x86_64)).model == .none(.intel))   // автоподбор не менялся
+}
+
+@Test func manualModelBelow16GBGetsMemoryReason() {
+    let p = plan(input(memGiB: 8, overrides: .init(modelID: "gemma-12b-4bit")))
+    guard case .model(_, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(st != .included && p.modelBlockers.contains(.memoryBelowMinimum))
+}
+
+@Test func manualModelAboveFileLimitGetsFileSystemReason() {
+    let p = plan(input(memGiB: 64, archive: vol(maxFile: 4_294_967_295), overrides: .init(modelID: "gemma-26b-a4b")))
+    guard case .model(let m, let st, _, _) = p.model else { Issue.record("нет модели"); return }
+    #expect(m.sizeBytes > 4_294_967_295 && st == .blockedByFileSystem && p.modelBlockers.contains(.fileSystem))
+}
+
+@Test func fittingManualModelHasNoBlockers() {
+    #expect(plan(input(memGiB: 64, overrides: .init(modelID: "gemma-12b-8bit"))).modelBlockers.isEmpty)
+    #expect(plan(input(memGiB: 64)).modelBlockers.isEmpty)
+}

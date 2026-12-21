@@ -6463,6 +6463,262 @@
           }
         }
       }
+    },
+    "AI model choice" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбор модели ИИ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вибір моделі ШІ"
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автоподбор"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автопідбір"
+          }
+        }
+      }
+    },
+    "Choose a model and version" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать модель и версию"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обрати модель і версію"
+          }
+        }
+      }
+    },
+    "No AI model" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без модели ИИ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без моделі ШІ"
+          }
+        }
+      }
+    },
+    "Model" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модель"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Модель"
+          }
+        }
+      }
+    },
+    "Versions of one model differ in file size and precision: a bigger file answers more precisely but needs more memory." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версии одной модели различаются размером файла и точностью: файл больше — ответы точнее, но нужно больше памяти."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версії однієї моделі різняться розміром файлу й точністю: більший файл відповідає точніше, але потребує більше пам’яті."
+          }
+        }
+      }
+    },
+    "The app doesn't install or remove models. LM Studio downloads and deletes the model files." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложение не устанавливает и не удаляет модели. Файлы моделей скачивает и удаляет LM Studio."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Застосунок не встановлює й не видаляє моделі. Файли моделей завантажує та видаляє LM Studio."
+          }
+        }
+      }
+    },
+    "This model needs at least %@ of memory, and this Mac has %@." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этой модели нужно не меньше %@ памяти, а в этом Mac — %@."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цій моделі потрібно щонайменше %@ пам’яті, а в цьому Mac — %@."
+          }
+        }
+      }
+    },
+    "The model file (%@) is bigger than the space left for it (%@)." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл модели (%@) больше места, которое для него осталось (%@)."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл моделі (%@) більший за місце, що лишилось для нього (%@)."
+          }
+        }
+      }
+    },
+    "The kit goes without an AI model, by your choice." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Набор — без модели ИИ, по вашему выбору."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Набір — без моделі ШІ, за вашим вибором."
+          }
+        }
+      }
+    },
+    "The model you chose is no longer in the catalog. The choice is automatic again." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбранной вами модели больше нет в каталоге. Выбор снова автоматический."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обраної вами моделі більше немає в каталозі. Вибір знову автоматичний."
+          }
+        }
+      }
+    },
+    "You chose no AI model. The space it would take stays free." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вы выбрали набор без модели ИИ. Место, которое она заняла бы, остаётся свободным."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ви обрали набір без моделі ШІ. Місце, яке вона зайняла б, лишається вільним."
+          }
+        }
+      }
+    },
+    "The recommended way to run an AI model doesn't work on this Mac (Intel processor)." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рекомендованный способ запустить модель ИИ на этом Mac не работает (процессор Intel)."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рекомендований спосіб запустити модель ШІ на цьому Mac не працює (процесор Intel)."
+          }
+        }
+      }
+    },
+    "This Mac has less memory than the tested minimum of 16 GB." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этом Mac памяти меньше проверенного минимума — 16 ГБ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У цьому Mac пам’яті менше за перевірений мінімум — 16 ГБ."
+          }
+        }
+      }
+    },
+    "The model file (%@) is bigger than this disk's format allows for one file." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл модели (%@) больше, чем позволяет формат этого диска для одного файла."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл моделі (%@) більший, ніж дозволяє формат цього диска для одного файлу."
+          }
+        }
+      }
+    },
+    "This model is not suitable, so there is nothing to download:" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эта модель не подходит, поэтому скачивать нечего:"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ця модель не підходить, тож завантажувати нічого:"
+          }
+        }
+      }
     }
   },
   "version" : "1.3"

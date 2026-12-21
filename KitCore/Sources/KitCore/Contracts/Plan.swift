@@ -8,8 +8,10 @@ public struct PlanOverrides: Codable, Sendable, Equatable {
     /// Явно включённые/выключенные архивы по `KiwixEntry.id`.
     public var kiwixOn: Set<String>
     public var kiwixOff: Set<String>
-    public init(modelID: String? = nil, kiwixOn: Set<String> = [], kiwixOff: Set<String> = []) {
-        self.modelID = modelID; self.kiwixOn = kiwixOn; self.kiwixOff = kiwixOff
+    /// «Без модели» (D-011): план без нейросети, место модели свободно. Сильнее `modelID`.
+    public var noModel: Bool
+    public init(modelID: String? = nil, kiwixOn: Set<String> = [], kiwixOff: Set<String> = [], noModel: Bool = false) {
+        self.modelID = modelID; self.kiwixOn = kiwixOn; self.kiwixOff = kiwixOff; self.noModel = noModel
     }
 }
 
@@ -53,7 +55,21 @@ public struct PlannedArchive: Sendable, Equatable {
     public var lighterAlternative: KiwixEntry?
 }
 
-public enum NoModelReason: Sendable, Equatable { case memoryBelow16GB, intel, nothingFitsBudget }
+public enum NoModelReason: Sendable, Equatable { case memoryBelow16GB, intel, nothingFitsBudget, userChoice }
+
+/// Почему выбранная руками модель не может войти в набор (D-011). Причины отдаёт планировщик — экран и Markdown их только показывают.
+public enum ModelBlocker: Sendable, Hashable {
+    /// Intel: рекомендованный способ запуска (LM Studio) на этом Mac не работает.
+    case intel
+    /// Памяти Mac меньше проверенного минимума (16 ГБ).
+    case memoryBelowMinimum
+    /// Самой модели нужно больше памяти, чем есть.
+    case modelNeedsMoreMemory
+    /// Файл модели больше предела файловой системы тома (FAT32).
+    case fileSystem
+    /// Файл модели больше места, оставшегося для неё.
+    case space
+}
 
 public enum ModelPick: Sendable, Equatable {
     case model(ModelEntry, status: PlanItemStatus, lighter: ModelEntry?, stronger: ModelEntry?)
@@ -68,6 +84,12 @@ public struct Plan: Sendable, Equatable {
     /// Использовано из бюджета: uuid → байты.
     public var usedBytes: [String: Bytes]
     public var budgetBytes: [String: Bytes]
+    /// Выбранной руками модели больше нет в каталоге (или она gated): подбор пошёл по правилам, экран это показывает.
+    public var modelChoiceMissing = false
+    /// Сколько места на томе модели у неё есть: бюджет − запас (− медицинский минимум на общем томе). Экран сравнивает с ним размер.
+    public var modelRoomBytes: Bytes = 0
+    /// Причины, по которым выбранная руками модель не `.included` (пусто у автоподбора и у модели, которая подходит).
+    public var modelBlockers: [ModelBlocker] = []
 }
 
 public enum PlanError: Error, Sendable, Equatable {

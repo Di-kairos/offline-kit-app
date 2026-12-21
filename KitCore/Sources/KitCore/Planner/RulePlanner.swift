@@ -50,7 +50,7 @@ public struct RulePlanner: Planning {
         let mBudget = shared ? aBudget : max(defaultBudget(i.modelVolume), 0)
         let mReserve = shared ? aReserve : mBudget / 10
         let mRoom = mBudget - mReserve - (shared ? medMin : 0)
-        let pick = pickModel(i, room: mRoom)
+        let (pick, blockers) = pickModel(i, room: mRoom)
         var modelUsed: Bytes = 0
         if case .model(let m, .included, _, _) = pick { modelUsed = m.sizeBytes }
 
@@ -77,6 +77,9 @@ public struct RulePlanner: Planning {
         }
 
         var plan = Plan(model: pick, archives: archives, reserveBytes: [aVol: aReserve], usedBytes: [aVol: archiveUsed], budgetBytes: [aVol: aBudget])
+        plan.modelRoomBytes = mRoom
+        plan.modelBlockers = blockers
+        plan.modelChoiceMissing = !i.overrides.noModel && (i.overrides.modelID.map { findManual($0, i) == nil } ?? false)
         if shared { plan.usedBytes[aVol]! += modelUsed }
         else { plan.reserveBytes[mVol] = mReserve; plan.usedBytes[mVol] = modelUsed; plan.budgetBytes[mVol] = mBudget }
         return .success(plan)
@@ -91,27 +94,41 @@ public struct RulePlanner: Planning {
         a.rank != b.rank ? a.rank > b.rank : (a.sizeBytes, a.id) < (b.sizeBytes, b.id)
     }
 
-    private func pickModel(_ i: PlanInput, room: Bytes) -> ModelPick {
+    private func findManual(_ id: String, _ i: PlanInput) -> ModelEntry? {
+        i.catalog.models.first { $0.id == id && !$0.gated }
+    }
+
+    private func pickModel(_ i: PlanInput, room: Bytes) -> (ModelPick, [ModelBlocker]) {
         let hw = i.hardware
-        if hw.arch == .x86_64 { return .none(.intel) }
-        if hw.memoryBytes < Self.minMemory { return .none(.memoryBelow16GB) }
+        if i.overrides.noModel { return (.none(.userChoice), []) }
+        // Явный выбор человека остаётся видимым, но на Intel и при памяти < 16 ГБ никогда не `.included` (modelBlockers).
+        let manual = i.overrides.modelID.flatMap { findManual($0, i) }
+        if manual == nil {
+            if hw.arch == .x86_64 { return (.none(.intel), []) }
+            if hw.memoryBytes < Self.minMemory { return (.none(.memoryBelow16GB), []) }
+        }
         let pool = i.catalog.models.filter { !$0.gated && $0.minMemoryBytes <= hw.memoryBytes }.sorted(by: Self.better)
         let maxFile = i.modelVolume.maxFileSizeBytes
 
         let chosen: ModelEntry, st: PlanItemStatus
-        // ASSUMPTION: ручной выбор неизвестной или gated модели игнорируется — подбор по правилам.
-        if let id = i.overrides.modelID, let m = i.catalog.models.first(where: { $0.id == id && !$0.gated }) {
+        var blockers: [ModelBlocker] = []
+        // ASSUMPTION: ручной выбор неизвестной или gated модели игнорируется — подбор по правилам (Plan.modelChoiceMissing).
+        if let m = manual {
             chosen = m
-            st = m.sizeBytes > maxFile ? .blockedByFileSystem
-               : (m.minMemoryBytes <= hw.memoryBytes && m.sizeBytes <= room) ? .included : .doesNotFit
+            if hw.arch == .x86_64 { blockers.append(.intel) }
+            if hw.memoryBytes < Self.minMemory { blockers.append(.memoryBelowMinimum) }
+            else if m.minMemoryBytes > hw.memoryBytes { blockers.append(.modelNeedsMoreMemory) }
+            if m.sizeBytes > maxFile { blockers.append(.fileSystem) }
+            if m.sizeBytes > room { blockers.append(.space) }
+            st = blockers.isEmpty ? .included : (blockers.contains(.fileSystem) ? .blockedByFileSystem : .doesNotFit)
         } else {
             // ASSUMPTION: автоподбор пропускает модель, чей файл больше предела файла тома (FAT32), как не влезающую.
-            guard let m = pool.first(where: { $0.sizeBytes <= room && $0.sizeBytes <= maxFile }) else { return .none(.nothingFitsBudget) }
+            guard let m = pool.first(where: { $0.sizeBytes <= room && $0.sizeBytes <= maxFile }) else { return (.none(.nothingFitsBudget), []) }
             chosen = m; st = .included
         }
         // Соседи по rank из тех, что проходят по памяти: легче — лучшая из слабее, сильнее — худшая из сильнее.
         let lighter = pool.first { $0.rank < chosen.rank }
         let stronger = pool.last { $0.rank > chosen.rank }
-        return .model(chosen, status: st, lighter: lighter, stronger: stronger)
+        return (.model(chosen, status: st, lighter: lighter, stronger: stronger), blockers)
     }
 }

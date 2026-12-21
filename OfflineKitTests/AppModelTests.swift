@@ -112,3 +112,49 @@ func offlineCatalogs() -> CatalogStore {
     #expect(!catalog.kiwix.isEmpty)
     #expect(!catalog.kiwix.contains { $0.language == "rus" })
 }
+
+/// D-011: режим выбора модели запоминается между запусками; пропавшая из каталога модель — автоподбор с пометкой.
+@MainActor @Test func modelChoiceIsRememberedAndVanishedModelIsFlagged() async throws {
+    let defaults = freshDefaults()
+    let hw = HardwareProfile(memoryBytes: 64 << 30, arch: .arm64)
+    let first = AppModel(scanner: FakeScanner(hardware: hw), folders: NoFolders(), catalogs: offlineCatalogs(), defaults: defaults)
+    first.load()
+    await first.loadCatalog()
+    first.modelMode = .none
+    let again = AppModel(scanner: FakeScanner(hardware: hw), folders: NoFolders(), catalogs: offlineCatalogs(), defaults: defaults)
+    again.load()
+    await again.loadCatalog()
+    #expect(again.modelMode == .none && !again.planHasModel)
+    again.modelMode = .pick
+    let picked = try #require(again.overrides.modelID)
+    #expect(again.modelChoices.contains { $0.id == picked })
+    again.overrides.modelID = "gone-model"
+    #expect(again.modelChoiceMissing && again.modelMode == .auto)
+    again.modelMode = .auto
+    #expect(!again.modelChoiceMissing && again.overrides.modelID == nil)
+}
+
+/// D-011: конкретная модель переживает перезапуск; выбор для другого компьютера не трогает выбор этого Mac.
+@MainActor @Test func pickedModelSurvivesRestartAndOtherComputerHasOwnChoice() async throws {
+    let defaults = freshDefaults()
+    let hw = HardwareProfile(memoryBytes: 64 << 30, arch: .arm64)
+    func make() async -> AppModel {
+        let m = AppModel(scanner: FakeScanner(hardware: hw), folders: NoFolders(), catalogs: offlineCatalogs(), defaults: defaults)
+        m.load()
+        await m.loadCatalog()
+        return m
+    }
+    let first = await make()
+    first.modelMode = .pick
+    let id = try #require(first.modelChoices.last?.id)
+    first.overrides.modelID = id
+    first.planForOther = true
+    #expect(first.modelMode == .auto)            // у другого компьютера выбор свой, пока пустой
+    first.modelMode = .none
+    first.planForOther = false
+    #expect(first.overrides.modelID == id && !first.overrides.noModel)
+    let again = await make()
+    #expect(again.overrides.modelID == id && !again.overrides.noModel)
+    again.planForOther = true
+    #expect(again.overrides.noModel)             // «Без модели» для чужого Mac тоже запомнился отдельно
+}

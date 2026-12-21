@@ -14,7 +14,15 @@ final class AppModel {
     private(set) var diskProblem: String?
 
     /// «Планирую для другого компьютера».
-    var planForOther = false
+    var planForOther = false {
+        // Выбор модели свой у каждого режима: чужой Mac не меняет план этого (D-011).
+        didSet {
+            guard planForOther != oldValue else { return }
+            var o = overrides
+            (o.modelID, o.noModel) = savedModelChoice()
+            overrides = o
+        }
+    }
     var manual = ManualInput()
 
     /// Сколько места отдать под архивы. Запоминается для каждого тома: иначе на маленьком диске скачанные архивы
@@ -24,7 +32,17 @@ final class AppModel {
     }
 
     private(set) var catalog: Catalog?
-    var overrides = PlanOverrides()
+    /// Выбор модели (D-011) запоминается в UserDefaults, как бюджет; галочки архивов, как и раньше, — только на сеанс.
+    var overrides = PlanOverrides() {
+        didSet {
+            defaults.set(overrides.noModel, forKey: modelChoiceKey + ".none")
+            defaults.set(overrides.modelID, forKey: modelChoiceKey + ".id")
+        }
+    }
+    private var modelChoiceKey: String { planForOther ? "modelChoice.other" : "modelChoice" }
+    private func savedModelChoice() -> (String?, Bool) {
+        (defaults.string(forKey: modelChoiceKey + ".id"), defaults.bool(forKey: modelChoiceKey + ".none"))
+    }
     /// Галочка «Модели лежат на выбранном диске» (SPEC §3): тогда модель и архивы считаются на одном томе.
     var modelsOnChosenDisk = false
     /// ISO 639-3 языка архивов: интерфейс на украинском (в том числе на системе с русским, D-012) — ukr, иначе язык
@@ -48,6 +66,8 @@ final class AppModel {
         self.folders = folders
         self.catalogs = catalogs
         self.defaults = defaults
+        let saved = savedModelChoice()
+        overrides = PlanOverrides(modelID: saved.0, noModel: saved.1)
     }
 
     /// Встроенный каталог из бандла + last-good в Application Support (контейнер песочницы).
@@ -70,6 +90,32 @@ final class AppModel {
         return planner.plan(PlanInput(hardware: hardware, archiveVolume: archive, modelVolume: model,
                                       archiveBudget: budget, language: language, catalog: catalog,
                                       liveSizes: [:], overrides: overrides))
+    }
+
+    enum ModelMode: Hashable { case auto, pick, none }
+
+    /// Режим выбора модели. Сохранённая модель, которой нет в каталоге, показывается как «Автоподбор» + пометка (`modelChoiceMissing`).
+    var modelMode: ModelMode {
+        get {
+            if overrides.noModel { return .none }
+            return overrides.modelID != nil && !modelChoiceMissing ? .pick : .auto
+        }
+        set {
+            var o = overrides
+            o.noModel = newValue == .none
+            if newValue != .pick { o.modelID = nil }
+            else if o.modelID == nil || modelChoiceMissing { o.modelID = currentModelID ?? modelChoices.last?.id }   // автоподбор ничего не нашёл — начинаем с самой лёгкой
+            overrides = o
+        }
+    }
+
+    var modelChoiceMissing: Bool { if case .success(let p)? = plan { p.modelChoiceMissing } else { false } }
+
+    /// Модели каталога для ручного выбора: сильные первыми, без требующих входа на Hugging Face.
+    var modelChoices: [ModelEntry] { (catalog?.models ?? []).filter { !$0.gated }.sorted { $0.rank > $1.rank } }
+
+    private var currentModelID: String? {
+        if case .success(let p)? = plan, case .model(let m, _, _, _) = p.model { m.id } else { nil }
     }
 
     /// Набор рассчитан (каталог загружен, места хватает) — только тогда проверку можно считать пройденной.

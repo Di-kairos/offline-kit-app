@@ -11,6 +11,22 @@ enum PlanMarkdown {
         return render(plan, hardware: model.hardware, archiveVolume: v, date: date)
     }
 
+    /// Причина из `Plan.modelBlockers` словами; общая для экрана и Markdown, чтобы они не расходились.
+    static func blockerText(_ b: ModelBlocker, model m: ModelEntry, hardware: HardwareProfile, roomBytes: Bytes) -> String {
+        switch b {
+        case .intel:
+            String(localized: "The recommended way to run an AI model doesn't work on this Mac (Intel processor).")
+        case .memoryBelowMinimum:
+            String(localized: "This Mac has less memory than the tested minimum of 16 GB.")
+        case .modelNeedsMoreMemory:
+            String(localized: "This model needs at least \(formatBytes(m.minMemoryBytes)) of memory, and this Mac has \(formatBytes(hardware.memoryBytes)).")
+        case .fileSystem:
+            String(localized: "The model file (\(formatBytes(m.sizeBytes))) is bigger than this disk's format allows for one file.")
+        case .space:
+            String(localized: "The model file (\(formatBytes(m.sizeBytes))) is bigger than the space left for it (\(formatBytes(max(roomBytes, 0)))).")
+        }
+    }
+
     static func render(_ plan: Plan, hardware: HardwareProfile, archiveVolume: VolumeInfo, date: Date) -> String {
         var lines: [String] = []
         lines.append("# " + String(localized: "Offline kit summary"))
@@ -29,13 +45,19 @@ enum PlanMarkdown {
             lines.append("**\(m.title?.current ?? m.name)** — \(m.name), \(m.variant), \(formatBytes(m.sizeBytes))")
             lines.append("")
             lines.append(m.why.current)
-            if status != .included { lines += ["", String(localized: "Doesn't fit the space you set aside.")] }
             lines.append("")
-            lines.append("1. " + String(localized: "Install LM Studio: \(Links.lmStudio.absoluteString)"))
-            lines.append("2. " + String(localized: "Paste this link into LM Studio's search: \(m.hfURL.absoluteString)"))
-            lines.append("3. " + String(localized: "Download the model, load it and ask a question with Wi‑Fi turned off."))
-            let ctx = String(RulePlanner.contextTokens(memoryBytes: hardware.memoryBytes, modelBytes: m.sizeBytes))
-            lines.append("4. " + String(localized: "When loading the model, set Context Length to \(ctx) tokens."))
+            if status == .included {
+                lines.append("1. " + String(localized: "Install LM Studio: \(Links.lmStudio.absoluteString)"))
+                lines.append("2. " + String(localized: "Paste this link into LM Studio's search: \(m.hfURL.absoluteString)"))
+                lines.append("3. " + String(localized: "Download the model, load it and ask a question with Wi‑Fi turned off."))
+                let ctx = String(RulePlanner.contextTokens(memoryBytes: hardware.memoryBytes, modelBytes: m.sizeBytes))
+                lines.append("4. " + String(localized: "When loading the model, set Context Length to \(ctx) tokens."))
+            } else {
+                lines.append(String(localized: "This model is not suitable, so there is nothing to download:"))
+                for b in plan.modelBlockers { lines.append("- " + blockerText(b, model: m, hardware: hardware, roomBytes: plan.modelRoomBytes)) }
+            }
+        case .none(.userChoice):
+            lines.append(String(localized: "The kit goes without an AI model, by your choice."))
         case .none:
             lines.append(String(localized: "No tested recommendation for this Mac."))
         }
