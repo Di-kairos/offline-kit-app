@@ -7,14 +7,14 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: 990d41e
 tests: KitCore 117/117, OfflineKit 82/82
-last_session: 10
-last_reviewed: 2026-12-16
+last_session: 11
+last_reviewed: 2026-12-21
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_11_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_12_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
@@ -119,3 +119,4 @@ S11: «Реггі та Кариби» и «Кантрі» 50/50 — музыка
 S11: классика заполнена — 11 жанров × 50 = 550; HEAD `3af025d` feat: Ark classical shelves filled to 50 works each (11 genres, 550). KitCore 117/117, OfflineKit 82/82.
 S11: книги заполнены — 17 жанров × 100 = 1700; HEAD `a65150d` feat: Ark book shelves filled to 100 works each (17 genres, 1700). KitCore 117/117; OfflineKit 68/82 — 14 падений KeysMapTests на Keychain (-25308, Mac заблокирован), перепроверить на разблокированном.
 S11: фильмы заполнены — 16 жанров × 100 = 1600; HEAD `990d41e` feat: Ark film shelves filled to 100 films each (16 genres, 1600). KitCore 117/117; OfflineKit 68/82 — те же 14 падений KeysMapTests на Keychain (-25308, Mac заблокирован).
+S11 закрыта (2026-12-21): ковчег заполнен — 4600 позиций; код `990d41e`. KitCore 117/117, OfflineKit 82/82 (перепрогон на разблокированном Mac). Отчёт — `progress-report-session11.md`, старт S12 — `docs/sessions/SESSION_12_KICKOFF.md`.
