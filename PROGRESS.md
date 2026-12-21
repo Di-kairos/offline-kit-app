@@ -5,9 +5,9 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: d2a3930
-tests: KitCore 131/131, OfflineKit 88/88
-last_session: 12
+head: 7e3f9f9
+tests: KitCore 131/131, OfflineKit 93/93
+last_session: 13
 last_reviewed: 2026-12-21
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
@@ -20,6 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "S13 (2026-12-21): повторное ревью «Ключів» в Codex gpt-6.3-astra xhigh — 7e3f9f9 fix: Keys keep the draft and the new question when a save fails (четыре прохода, Approve; OfflineKit 93/93). Состязательную часть Codex не провёл — только сверка инвариантов по коду (D-020, Pack 2.5). Дальше: ручная проверка Touch ID и печати с Di-kairos (заодно — правки S13 живьём), затем бэклог CSV/PDF"
   - "ark-hub S11 (2026-12-21): Pack 5A.5, часть без второго Mac — d2a3930 test: папка «Digital Ark» после переезда в другое место открывается по тем же относительным путям, в collection.json нет абсолютных путей и следов старого расположения (OfflineKit 88/88). Ревью Codex пакетов 5A.3 и 5A.4 пройдено (Approve). Осталась живая проверка руками Di-kairos: папку ковчега на другой Mac без сети — файлы открываются"
   - "ark-hub S11 (2026-12-21, Mac Mini): Pack 5A.4 готов — 756528e feat: choose the AI model (радио-группа «Автоподбор» / «Выбрать модель и версию» / «Без модели ИИ» в блоке модели на «Моём наборе»; причины ModelBlocker отдаёт планировщик — ручной выбор на Intel, ниже 16 ГБ, сверх предела ФС или места виден, но не «подходит», «Как поставить» только у подходящей; выбор хранится в UserDefaults отдельно для «этого Mac» и «другого компьютера»; Lighter/Stronger теперь тоже запоминаются). Ревью Codex gpt-6.2-sol medium три прохода: Block → Needs changes → Approve. Живьём на Debug через дерево доступности: три режима переключаются, причины показываются. Принятый предел: пустой каталог молча возвращает автоподбор. Не проверено: вид глазами, клавиатура, VoiceOver на слух, юзабилити с персоной 70 лет. Тексты 5A.4 (en/uk/ru) ждут Di-kairos. Дальше 5A.5: живая проверка — папку ковчега на другой Mac без сети"
   - "ark-hub S11 (2026-12-21, Mac Mini): Pack 5A.3 готов — 2350a31 feat: Find in Apple Music / Spotify for music items (меню «Найти онлайн» в строке и в контекстном меню, только music и classical; MusicSearch в KitCore + 4 теста; «Перевір сам» и README называют, что уходит в ссылку; ревью Codex gpt-6.2-sol medium три прохода: Needs changes → Needs changes → Approve). afa25da fix: карточки разделов не нажимались через VoiceOver (children: .ignore снимал действие) — найдено проходом экрана через дерево доступности. Живьём на Debug: меню открывается, Spotify открылся в браузере, у книг кнопки нет. Не проверено: качество выдачи с локализованным именем исполнителя, вид строки в узком окне. Тексты ноты (en/uk/ru) и правка фразы «Только в трёх случаях. В них…» ждут Di-kairos. Дальше 5A.4"
@@ -126,3 +127,4 @@ S11 закрыта (2026-12-21): ковчег заполнен — 4600 пози
 S12: PDF и CSV ковчега по жанрам (D-025); HEAD `85e0753` feat: Ark PDF and CSV grouped by genre, with a genre contents page (D-025). Ревью Codex Approve (2 круга). KitCore 117/117, OfflineKit 84/84.
 S12: полная сверка книг и фильмов с Wikidata (D-026); HEAD `201002a` fix: Ark films and books checked against Wikidata — 4 wrong film ids, 13 titles, 6 years (D-026). KitCore 117/117, OfflineKit 84/84.
 S12 закрыта (2026-12-21): PDF и CSV по жанрам (D-025), сверка книг и фильмов с Wikidata (D-026); код `d2a3930` (Pack 5A.5 из параллельной сессии ark-hub S11). KitCore 131/131, OfflineKit 88/88. Отчёт — `progress-report-session12.md`, старт S13 — `docs/sessions/SESSION_13_KICKOFF.md`.
+S13: повторное ревью «Ключів» (D-020, Pack 2.5); HEAD `7e3f9f9` fix: Keys keep the draft and the new question when a save fails (Codex review, S13). KitCore 131/131 (не перепрогонялся), OfflineKit 93/93.
