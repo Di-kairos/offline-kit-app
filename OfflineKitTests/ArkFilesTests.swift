@@ -46,3 +46,26 @@ private func tempDir() throws -> URL {
     #expect(ArkFiles.writeManifest(Data("{}".utf8), in: kit))
     #expect(FileManager.default.fileExists(atPath: kit.appendingPathComponent("Digital Ark/collection.json").path))
 }
+
+/// Pack 5A.5, часть без второго Mac: папка ковчега переносима. Файл и `collection.json` после переезда папки в другое
+/// место читаются по тем же относительным путям, а в манифесте нет следов старого расположения.
+@Test func arkFolderStillOpensAfterItIsMovedElsewhere() throws {
+    let src = try tempDir(), kit = try tempDir(), other = try tempDir()
+    let file = src.appendingPathComponent("Мій щоденник.pdf")
+    try Data("diary".utf8).write(to: file)
+    let relative = try ArkFiles.copy(file, into: kit, section: "Family")
+    let item = OwnItems.make(id: "own:" + UUID().uuidString, title: "Щоденник", creator: "", year: nil, file: relative)
+    #expect(ArkFiles.writeManifest(ArkCollection(own: ["books": [item]], have: []).encoded(), in: kit))
+
+    let moved = other.appendingPathComponent("Digital Ark")
+    try FileManager.default.moveItem(at: kit.appendingPathComponent("Digital Ark"), to: moved)
+    try FileManager.default.removeItem(at: src)   // исходника на «другом Mac» нет
+
+    let manifest = try Data(contentsOf: moved.appendingPathComponent(ArkFiles.manifest))
+    let text = String(decoding: manifest, as: UTF8.self)
+    #expect(!text.contains(kit.path) && !text.contains(NSHomeDirectory()) && !text.contains("file://"))
+    let back = try #require(ArkCollection.decode(manifest)).merged(into: [:], have: [], known: [])
+    let stored = try #require(back.own["books"]?.first?.file)
+    let url = try #require(ArkFiles.resolve(stored, in: other))
+    #expect(try Data(contentsOf: url) == Data("diary".utf8))
+}
