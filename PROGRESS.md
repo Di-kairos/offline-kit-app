@@ -7,19 +7,20 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "4159296"
 tests: KitCore 131/131, OfflineKit 96/96
-last_session: 13
-last_reviewed: 2026-12-21
+last_session: 14
+last_reviewed: 2026-12-22
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_14_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_15_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "S14 (2026-12-22): бэклог CSV/PDF закрыт — 9fbaea0 fix: CSV formula guard catches a leading line break; a section title never ends a contents page (Codex gpt-6.2-sol medium: Approve с третьего прохода; OfflineKit 96/96). Дальше: ручная проверка Touch ID и печати «Ключів» с Di-kairos, заодно правки Pack 2.5 живьём"
   - "S13 (2026-12-21): повторное ревью «Ключів» в Codex gpt-6.3-astra xhigh — 7e3f9f9 fix: Keys keep the draft and the new question when a save fails (четыре прохода, Approve; OfflineKit 93/93). Состязательную часть Codex не провёл — только сверка инвариантов по коду (D-020, Pack 2.5). Дальше: ручная проверка Touch ID и печати с Di-kairos (заодно — правки S13 живьём), затем бэклог CSV/PDF"
   - "ark-hub S11 (2026-12-21): Pack 5A.5, часть без второго Mac — d2a3930 test: папка «Digital Ark» после переезда в другое место открывается по тем же относительным путям, в collection.json нет абсолютных путей и следов старого расположения (OfflineKit 88/88). Ревью Codex пакетов 5A.3 и 5A.4 пройдено (Approve). Осталась живая проверка руками Di-kairos: папку ковчега на другой Mac без сети — файлы открываются"
   - "ark-hub S11 (2026-12-21, Mac Mini): Pack 5A.4 готов — 756528e feat: choose the AI model (радио-группа «Автоподбор» / «Выбрать модель и версию» / «Без модели ИИ» в блоке модели на «Моём наборе»; причины ModelBlocker отдаёт планировщик — ручной выбор на Intel, ниже 16 ГБ, сверх предела ФС или места виден, но не «подходит», «Как поставить» только у подходящей; выбор хранится в UserDefaults отдельно для «этого Mac» и «другого компьютера»; Lighter/Stronger теперь тоже запоминаются). Ревью Codex gpt-6.2-sol medium три прохода: Block → Needs changes → Approve. Живьём на Debug через дерево доступности: три режима переключаются, причины показываются. Принятый предел: пустой каталог молча возвращает автоподбор. Не проверено: вид глазами, клавиатура, VoiceOver на слух, юзабилити с персоной 70 лет. Тексты 5A.4 (en/uk/ru) ждут Di-kairos. Дальше 5A.5: живая проверка — папку ковчега на другой Mac без сети"
@@ -131,3 +132,4 @@ S13: повторное ревью «Ключів» (D-020, Pack 2.5); HEAD `7e3
 S13 закрыта (2026-12-21): повторное ревью «Ключів» и правки (D-020, Pack 2.5, `7e3f9f9`); код `64e9084` (тексты «Перевір сам» из параллельной сессии). OfflineKit 93/93 на `7e3f9f9`. Отчёт — `progress-report-session13.md`, старт S14 — `docs/sessions/SESSION_14_KICKOFF.md`.
 S14: бэклог CSV/PDF (D-025); HEAD `9fbaea0` fix: CSV formula guard catches a leading line break; a section title never ends a contents page. Ревью Codex `gpt-6.2-sol` medium: Needs changes ×2 (тесты) → Approve. KitCore 131/131 (не перепрогонялся), OfflineKit 96/96.
 Из ark-hub S13 (2026-12-22): HEAD `4159296` fix(check-it-yourself): mark Terminal disclosures as for experts — пометка «(для опытных)» у двух раскрытий экрана «Перевір сам», en/ru/uk; OfflineKit 96/96; ревью Codex `gpt-6.2-sol` medium: Approve.
+S14 закрыта (2026-12-22): бэклог CSV/PDF (D-025, `9fbaea0`); код `4159296` (пометка «для опытных» из параллельной сессии). OfflineKit 96/96. Отчёт — `progress-report-session14.md`, старт S15 — `docs/sessions/SESSION_15_KICKOFF.md`.
