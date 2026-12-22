@@ -5,8 +5,8 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "64e9084"
-tests: KitCore 131/131, OfflineKit 93/93
+head: "9fbaea0"
+tests: KitCore 131/131, OfflineKit 96/96
 last_session: 13
 last_reviewed: 2026-12-21
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
@@ -129,3 +129,4 @@ S12: полная сверка книг и фильмов с Wikidata (D-026); H
 S12 закрыта (2026-12-21): PDF и CSV по жанрам (D-025), сверка книг и фильмов с Wikidata (D-026); код `d2a3930` (Pack 5A.5 из параллельной сессии ark-hub S11). KitCore 131/131, OfflineKit 88/88. Отчёт — `progress-report-session12.md`, старт S13 — `docs/sessions/SESSION_13_KICKOFF.md`.
 S13: повторное ревью «Ключів» (D-020, Pack 2.5); HEAD `7e3f9f9` fix: Keys keep the draft and the new question when a save fails (Codex review, S13). KitCore 131/131 (не перепрогонялся), OfflineKit 93/93.
 S13 закрыта (2026-12-21): повторное ревью «Ключів» и правки (D-020, Pack 2.5, `7e3f9f9`); код `64e9084` (тексты «Перевір сам» из параллельной сессии). OfflineKit 93/93 на `7e3f9f9`. Отчёт — `progress-report-session13.md`, старт S14 — `docs/sessions/SESSION_14_KICKOFF.md`.
+S14: бэклог CSV/PDF (D-025); HEAD `9fbaea0` fix: CSV formula guard catches a leading line break; a section title never ends a contents page. Ревью Codex `gpt-6.2-sol` medium: Needs changes ×2 (тесты) → Approve. KitCore 131/131 (не перепрогонялся), OfflineKit 96/96.
