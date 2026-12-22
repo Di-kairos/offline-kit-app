@@ -46,7 +46,7 @@ func bundledListHasUniqueRowsWithCreatorsWithinGenreQuota(_ list: MediaList) thr
 @MainActor @Test func arkPDFPaginatesEveryRowOnceByGenreWithCoverContentsAndAdditionsPage() throws {
     let sections = MediaList.allCases.map { (ArkSection.list($0), $0.load()) }
     let chunks = sections.map { ArkPDF.chunks(ArkPDF.rows($0.0, $0.1, have: [])) }
-    var headers = 0, starts: [(String, Int)] = [], body = 0   // жанр → страница от начала разделов
+    var flags: [Bool] = [], starts: [(String, Int)] = [], body = 0   // жанр → страница от начала разделов
     for (s, c) in zip(sections, chunks) {
         guard case .list(let list) = s.0 else { continue }
         let groups = GenreGroup.grouped(s.1, genres: list.genres())
@@ -67,11 +67,11 @@ func bundledListHasUniqueRowsWithCreatorsWithinGenreQuota(_ list: MediaList) thr
         }
         #expect(ids == groups.flatMap { $0.items.map(\.id) })   // ни одна строка не потеряна и не повторена
         #expect(numbers == groups.map { Array(1...$0.items.count) })   // номера от 1 в каждом жанре, как на экране
-        headers += groups.count
+        flags += [false] + groups.map { _ in true }
         body += c.count
     }
     let doc = try #require(PDFDocument(data: ArkPDF.render(sections, have: [], date: .now)))
-    let front = 1 + ArkPDF.contentsPages(lines: sections.count + headers + 1)
+    let front = 1 + ArkPDF.contentsRanges(flags + [false]).count
     #expect(doc.pageCount == front + chunks.reduce(0) { $0 + $1.count } + 1)
     // Подзаголовок каждого жанра стоит на странице, которую считает раскладка…
     #expect(starts.count == 59)
@@ -84,6 +84,57 @@ func bundledListHasUniqueRowsWithCreatorsWithinGenreQuota(_ list: MediaList) thr
     var first: [Int] = [], offset = 0
     for c in chunks { first.append(front + offset + 1); offset += c.count }
     #expect(printed.sorted() == (pages + first + [doc.pageCount]).sorted())
+}
+
+@Test func arkPDFContentsNeverLeavesASectionTitleAtTheBottomOfAPage() {
+    let per = ArkPDF.contentsPerPage
+    // Заголовок раздела выпал бы последней строкой первой страницы — уходит на вторую вместе с жанрами.
+    let split = ArkPDF.contentsRanges([false] + Array(repeating: true, count: per - 2) + [false, true, true])
+    #expect(split == [0..<(per - 1), (per - 1)..<(per + 2)])
+    // Раздел без жанров («Наши дополнения», своя глава) внизу страницы остаётся: тащить за ним нечего.
+    #expect(ArkPDF.contentsRanges(Array(repeating: true, count: per - 1) + [false, false]) == [0..<per, per..<(per + 1)])
+    #expect(ArkPDF.contentsRanges(Array(repeating: true, count: per)) == [0..<per])
+}
+
+@MainActor @Test func arkPDFMovesASectionTitleOffTheLastContentsLine() throws {
+    // Два самых «жанровых» раздела + пустые главы до строки per − 1: заголовок третьего раздела выпал бы
+    // последней строкой первой страницы содержания. Ещё главы — чтобы строк было ровно две страницы:
+    // без переноса содержание заняло бы 2 страницы, с переносом — 3.
+    let per = ArkPDF.contentsPerPage
+    let lists = MediaList.allCases.map { (ArkSection.list($0), $0.load()) }
+        .sorted { $0.0.genreLines(have: $0.1) > $1.0.genreLines(have: $1.1) }
+    let lines = lists.map { 1 + $0.0.genreLines(have: $0.1) }
+    let pad = per - 1 - lines[0] - lines[1]
+    let tail = 2 * per - 1 - (per - 1) - lines[2...].reduce(0, +)
+    try #require(pad >= 0 && tail >= 0)
+    func chapters(_ n: Int) -> [(ArkSection, [MediaItem])] { (0..<n).map { (.chapter(ArkChapter.make("C\($0)")), []) } }
+    let sections = Array(lists[..<2]) + chapters(pad) + Array(lists[2...]) + chapters(tail)
+    let body = sections.reduce(0) { $0 + ArkPDF.chunks(ArkPDF.rows($1.0, $1.1, have: [])).count }
+    let doc = try #require(PDFDocument(data: ArkPDF.render(sections, have: [], date: .now)))
+    #expect(doc.pageCount == 1 + 3 + body + 1)
+    // Сам перенос: на первой странице содержания на строку меньше, заголовок ушёл на вторую (счёт по номерам справа).
+    func printed(_ page: Int) -> Int {
+        (doc.page(at: page)?.string ?? "").components(separatedBy: "\n").filter { !$0.contains(" / ") }
+            .filter { Int($0.split(separator: " ").last ?? "") != nil }.count
+    }
+    let counts: [Int] = [printed(1), printed(2), printed(3)], expected: [Int] = [per - 1, per, 1]
+    #expect(counts == expected)
+    // Номер в содержании ведёт на страницу раздела: первый жанр перенесённого раздела стоит там, где обещано.
+    let before = sections[..<(2 + pad)].reduce(0) { $0 + ArkPDF.chunks(ArkPDF.rows($1.0, $1.1, have: [])).count }
+    guard case .header(let shelf)? = ArkPDF.rows(lists[2].0, lists[2].1, have: []).first else { Issue.record("no genre"); return }
+    #expect(doc.page(at: 4 + before)?.string?.contains(ArkPDF.groupTitleString(shelf)) == true)
+}
+
+private extension ArkSection {
+    func genreLines(have items: [MediaItem]) -> Int {
+        ArkPDF.rows(self, items, have: []).filter { if case .header = $0 { true } else { false } }.count
+    }
+}
+
+@Test func arkCSVNeutralizesACellThatStartsWithALineBreak() throws {
+    let items = ["\n=1+1", "\r\n=1+1"].enumerated().map { OwnItems.make(id: "own:\($0)", title: $1, creator: "", year: nil) }
+    let text = try #require(String(data: ArkCSV.render([(.list(.books), items)], have: []).dropFirst(3), encoding: .utf8))
+    #expect(text.contains(#""'"# + "\n=1+1\"") && text.contains(#""'"# + "\r\n=1+1\""))
 }
 
 @MainActor @Test func arkPDFKeepsAChapterFlatAndSurvivesAnEmptyOne() throws {

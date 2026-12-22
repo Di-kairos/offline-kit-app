@@ -74,20 +74,28 @@ enum ArkPDF {
         return out
     }
 
-    /// Сколько страниц займёт содержание по жанрам.
-    static func contentsPages(lines: Int) -> Int {
-        let per = Int((contentHeight - headerHeight) / contentsLineHeight)
-        return max(1, (lines + per - 1) / per)
+    /// Страницы содержания: какие строки на какой (`genre[i]` — строка жанра, иначе заголовок раздела).
+    /// Заголовок раздела не остаётся последней строкой страницы — уходит на следующую вместе со своими жанрами.
+    static func contentsRanges(_ genre: [Bool]) -> [Range<Int>] {
+        var out: [Range<Int>] = [], start = 0
+        while start < genre.count {
+            var end = min(start + contentsPerPage, genre.count)
+            if end < genre.count, end - start > 1, !genre[end - 1], genre[end] { end -= 1 }
+            out.append(start..<end); start = end
+        }
+        return out
     }
+    static var contentsPerPage: Int { Int((contentHeight - headerHeight) / contentsLineHeight) }
 
     @MainActor
     static func render(_ sections: [(ArkSection, [MediaItem])], have: Set<String>, date: Date) -> Data {
         // Сначала раскладка — чтобы в содержании были номера страниц разделов и жанров.
         let layout = sections.map { ($0.0, $0.1, chunks(rows($0.0, $0.1, have: have))) }
-        let lines = layout.reduce(1) { n, l in   // раздел + его жанры; +1 — «Наши дополнения»
-            n + 1 + l.2.reduce(0) { $0 + $1.rows.filter { if case .header = $0 { true } else { false } }.count }
-        }
-        let front = 1 + contentsPages(lines: lines)   // обложка + содержание по жанрам
+        // Строки содержания: раздел + его жанры; последняя — «Наши дополнения».
+        let tocPages = contentsRanges(layout.flatMap { l in
+            [false] + l.2.flatMap { $0.rows.compactMap { if case .header = $0 { true } else { nil } } }
+        } + [false])
+        let front = 1 + tocPages.count   // обложка + содержание по жанрам
         var plan: [(ArkSection, [MediaItem], Chunk, Bool)] = []
         var contents: [Contents] = []
         for (list, items, cs) in layout {
@@ -106,10 +114,8 @@ enum ArkPDF {
                 + c.genres.map { ContentsLine(title: groupTitle($0.0), have: $0.0.have, total: $0.0.total, page: $0.1, genre: true) }
         }
         toc.append(ContentsLine(title: Text("Our Additions"), have: nil, total: nil, page: totalPages, genre: false))
-        let per = Int((contentHeight - headerHeight) / contentsLineHeight)
-        for (n, start) in stride(from: 0, to: toc.count, by: per).enumerated() {
-            pages.append(AnyView(ContentsPage(lines: Array(toc[start..<min(start + per, toc.count)]),
-                                              number: n + 2, of: totalPages)))
+        for (n, range) in tocPages.enumerated() {
+            pages.append(AnyView(ContentsPage(lines: Array(toc[range]), number: n + 2, of: totalPages)))
         }
         for (n, p) in plan.enumerated() {
             pages.append(AnyView(SectionPage(list: p.0, count: p.1.filter { have.contains($0.id) }.count,

@@ -298,9 +298,10 @@ struct ArkState {
 enum ArkCSV {
     static func render(_ sections: [(ArkSection, [MediaItem])], have: Set<String>) -> Data {
         // Каждое поле в кавычках (RFC 4180) — разделители внутри не рвут запись; текст, который редактор принял бы
-        // за формулу (= + - @, табуляция, CR), начинаем с апострофа (рекомендация OWASP для CSV).
+        // за формулу (= + - @, табуляция, CR, LF), начинаем с апострофа (рекомендация OWASP для CSV).
+        // Сверяем первый скаляр, а не Character: «\r\n» в Swift — один символ и в набор не попал бы.
         func cell(_ v: String) -> String {
-            let safe = v.first.map { "=+-@\t\r".contains($0) } == true ? "'" + v : v
+            let safe = v.unicodeScalars.first.map { "=+-@\t\r\n".unicodeScalars.contains($0) } == true ? "'" + v : v
             return "\"" + safe.replacingOccurrences(of: "\"", with: "\"\"") + "\""
         }
         func number(_ n: Int?) -> String { n.map(String.init) ?? "\"\"" }   // год — проверенное число, без защиты
