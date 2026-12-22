@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "9fbaea0"
+head: "4159296"
 tests: KitCore 131/131, OfflineKit 96/96
 last_session: 13
 last_reviewed: 2026-12-21
@@ -130,3 +130,4 @@ S12 закрыта (2026-12-21): PDF и CSV по жанрам (D-025), свер�
 S13: повторное ревью «Ключів» (D-020, Pack 2.5); HEAD `7e3f9f9` fix: Keys keep the draft and the new question when a save fails (Codex review, S13). KitCore 131/131 (не перепрогонялся), OfflineKit 93/93.
 S13 закрыта (2026-12-21): повторное ревью «Ключів» и правки (D-020, Pack 2.5, `7e3f9f9`); код `64e9084` (тексты «Перевір сам» из параллельной сессии). OfflineKit 93/93 на `7e3f9f9`. Отчёт — `progress-report-session13.md`, старт S14 — `docs/sessions/SESSION_14_KICKOFF.md`.
 S14: бэклог CSV/PDF (D-025); HEAD `9fbaea0` fix: CSV formula guard catches a leading line break; a section title never ends a contents page. Ревью Codex `gpt-6.2-sol` medium: Needs changes ×2 (тесты) → Approve. KitCore 131/131 (не перепрогонялся), OfflineKit 96/96.
+Из ark-hub S13 (2026-12-22): HEAD `4159296` fix(check-it-yourself): mark Terminal disclosures as for experts — пометка «(для опытных)» у двух раскрытий экрана «Перевір сам», en/ru/uk; OfflineKit 96/96; ревью Codex `gpt-6.2-sol` medium: Approve.
