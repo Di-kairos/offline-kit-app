@@ -6000,34 +6000,34 @@
         }
       }
     },
-    "How to check an archive yourself" : {
+    "How to check an archive yourself (for experts)" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Как проверить архив самому"
+            "value" : "Как проверить архив самому (для опытных)"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Як перевірити архів самому"
+            "value" : "Як перевірити архів самому (для досвідчених)"
           }
         }
       }
     },
-    "How to check the app's signature" : {
+    "How to check the app's signature (for experts)" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Как проверить подпись приложения"
+            "value" : "Как проверить подпись приложения (для опытных)"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Як перевірити підпис застосунку"
+            "value" : "Як перевірити підпис застосунку (для досвідчених)"
           }
         }
       }

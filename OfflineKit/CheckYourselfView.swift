@@ -54,7 +54,7 @@ struct CheckYourselfView: View {
                         Note("and compare the result with the .sha256 file next to the archive on download.kiwix.org.")
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
-                } label: { Text("How to check an archive yourself").font(Theme.Font.body) }
+                } label: { Text("How to check an archive yourself (for experts)").font(Theme.Font.body) }
             }
             PageSection("2 · Where the app goes online") {
                 Note("Only in three cases. In none of them is anything about your Mac, your collection or your keys sent. Each server sees your IP address, as any website does.")
@@ -88,7 +88,7 @@ struct CheckYourselfView: View {
                         CopyButton(title: "Copy Check Command", value: Self.verifyCommand)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
-                } label: { Text("How to check the app's signature").font(Theme.Font.body) }
+                } label: { Text("How to check the app's signature (for experts)").font(Theme.Font.body) }
             }
         }
         .navigationTitle("Check It Yourself")
