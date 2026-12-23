@@ -69,7 +69,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "%1$@ of %2$@ · %3$@/s · %4$@"
           }
         },
@@ -171,7 +171,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "%1$lld of %2$lld"
           }
         },
@@ -609,7 +609,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Added %1$lld titles and %2$lld checkmarks."
           }
         },
@@ -2071,7 +2071,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Download %1$@ (%2$@, %3$@)."
           }
         },
@@ -2525,7 +2525,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Have %1$lld of %2$lld"
           }
         },
@@ -2739,7 +2739,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "In your Rubis: %1$@ — %2$@"
           }
         },
@@ -3033,7 +3033,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Knowledge · %1$lld archives · %2$@"
           }
         },
@@ -4354,7 +4354,7 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Tested on %1$@, %2$@."
           }
         },
@@ -4664,8 +4664,8 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The smallest kit needs %1$@, and %2$@ is set aside. Give it more space on My Mac or choose another disk."
+            "state" : "translated",
+            "value" : "The smallest kit needs %1$@, and %2$@ is set aside. Give it more space on This Mac or choose another disk."
           }
         },
         "ru" : {

@@ -158,3 +158,13 @@ func offlineCatalogs() -> CatalogStore {
     again.planForOther = true
     #expect(again.overrides.noModel)             // «Без модели» для чужого Mac тоже запомнился отдельно
 }
+
+// Без своей таблицы строк язык молча падает в development region (uk): английская система видела украинский
+// интерфейс, а шаблон «Ключів» и Localized.current при этом честно брали en.
+@Test func everyInterfaceLanguageHasItsOwnStringTable() {
+    for language in ["uk", "ru", "en"] {
+        let table = Bundle.main.url(forResource: "Localizable", withExtension: "strings",
+                                    subdirectory: nil, localization: language)
+        #expect(table?.deletingLastPathComponent().lastPathComponent == "\(language).lproj", "\(language)")
+    }
+}
