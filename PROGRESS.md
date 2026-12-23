@@ -5,10 +5,10 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "4159296"
-tests: KitCore 131/131, OfflineKit 96/96
+head: "f8b54df"
+tests: KitCore 131/131, OfflineKit 97/97
 last_session: 14
-last_reviewed: 2026-12-22
+last_reviewed: 2026-12-23
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
@@ -133,3 +133,4 @@ S13 закрыта (2026-12-21): повторное ревью «Ключів» 
 S14: бэклог CSV/PDF (D-025); HEAD `9fbaea0` fix: CSV formula guard catches a leading line break; a section title never ends a contents page. Ревью Codex `gpt-6.2-sol` medium: Needs changes ×2 (тесты) → Approve. KitCore 131/131 (не перепрогонялся), OfflineKit 96/96.
 Из ark-hub S13 (2026-12-22): HEAD `4159296` fix(check-it-yourself): mark Terminal disclosures as for experts — пометка «(для опытных)» у двух раскрытий экрана «Перевір сам», en/ru/uk; OfflineKit 96/96; ревью Codex `gpt-6.2-sol` medium: Approve.
 S14 закрыта (2026-12-22): бэклог CSV/PDF (D-025, `9fbaea0`); код `4159296` (пометка «для опытных» из параллельной сессии). OfflineKit 96/96. Отчёт — `progress-report-session14.md`, старт S15 — `docs/sessions/SESSION_15_KICKOFF.md`.
+S15: английская система получает английский интерфейс (D-027); HEAD `f8b54df` fix: English system gets the English interface, not Ukrainian. Найдено на ручной проверке «Ключів»: меню украинское, вопросы английские. Ревью Codex `gpt-6.2-sol` medium: Needs changes → Approve. OfflineKit 97/97.
