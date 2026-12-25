@@ -19,8 +19,8 @@ Both are free and installed separately.
   language, home repair, dictionaries, books) with sizes, and what doesn't fit.
 - **Downloads** — archives up to 127 GB straight to the drive you chose; keeps going with the window closed, resumes
   where the server allows it, verifies every finished file.
-- **Your Collection** — four lists of 50 works (world music, classical, films, books), titles and creators only, as a
-  checklist of what you own. Add your own titles, print the whole collection as a PDF, save it as a table (CSV for Google
+- **Your Collection** — four lists (world music, classical, films, books), 4,600 works in all: 50 per genre in the
+  music lists, 100 per genre in films and books. Titles and creators only, as a checklist of what you own. Add your own titles, print the whole collection as a PDF, save it as a table (CSV for Google
   Sheets, Numbers or Excel), or export your collection as a file and import it on another Mac.
   Albums from Rubis can be marked from a list saved in Rubis.
 - **Check** — turn off Wi-Fi and confirm an article opens, the model answers and maps work on your phone.
