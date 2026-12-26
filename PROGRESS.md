@@ -7,19 +7,20 @@ stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "f8b54df"
 tests: KitCore 131/131, OfflineKit 97/97
-last_session: 14
-last_reviewed: 2026-12-23
+last_session: 15
+last_reviewed: 2026-12-26
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
   spec: docs/SPEC.md
   build_plan: docs/PLAN.md
-  latest_kickoff: docs/sessions/SESSION_15_KICKOFF.md
+  latest_kickoff: docs/sessions/SESSION_16_KICKOFF.md
   plan: "/Volumes/X10 Pro/NEW PROJECTS/02-experiments/offline-kit-app/PLAN.md"
   check: "/Volumes/X10 Pro/NEW PROJECTS/01-directions/offline-kit.data/CHECK.md"
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "S15 (2026-12-23): ручная проверка «Ключів» — Touch ID, длина вопроса, «Збережено», печать до диалога работают; f8b54df fix: English system gets the English interface, not Ukrainian (D-027, Codex Approve, OfflineKit 97/97). НЕ ЗАКОММИЧЕНО: OfflineKit/KeysView.swift — «Новий запис» окном вместо alert (решение Di-kairos; тесты 97/97, живьём не открывалось, ревью не было). Дальше: живая проверка окна с отпечатком Di-kairos → ревью Codex → коммит; затем печать памятки в PDF и на бумаге"
   - "S14 (2026-12-22): бэклог CSV/PDF закрыт — 9fbaea0 fix: CSV formula guard catches a leading line break; a section title never ends a contents page (Codex gpt-6.2-sol medium: Approve с третьего прохода; OfflineKit 96/96). Дальше: ручная проверка Touch ID и печати «Ключів» с Di-kairos, заодно правки Pack 2.5 живьём"
   - "S13 (2026-12-21): повторное ревью «Ключів» в Codex gpt-6.3-astra xhigh — 7e3f9f9 fix: Keys keep the draft and the new question when a save fails (четыре прохода, Approve; OfflineKit 93/93). Состязательную часть Codex не провёл — только сверка инвариантов по коду (D-020, Pack 2.5). Дальше: ручная проверка Touch ID и печати с Di-kairos (заодно — правки S13 живьём), затем бэклог CSV/PDF"
   - "ark-hub S11 (2026-12-21): Pack 5A.5, часть без второго Mac — d2a3930 test: папка «Digital Ark» после переезда в другое место открывается по тем же относительным путям, в collection.json нет абсолютных путей и следов старого расположения (OfflineKit 88/88). Ревью Codex пакетов 5A.3 и 5A.4 пройдено (Approve). Осталась живая проверка руками Di-kairos: папку ковчега на другой Mac без сети — файлы открываются"
@@ -134,3 +135,4 @@ S14: бэклог CSV/PDF (D-025); HEAD `9fbaea0` fix: CSV formula guard catches
 Из ark-hub S13 (2026-12-22): HEAD `4159296` fix(check-it-yourself): mark Terminal disclosures as for experts — пометка «(для опытных)» у двух раскрытий экрана «Перевір сам», en/ru/uk; OfflineKit 96/96; ревью Codex `gpt-6.2-sol` medium: Approve.
 S14 закрыта (2026-12-22): бэклог CSV/PDF (D-025, `9fbaea0`); код `4159296` (пометка «для опытных» из параллельной сессии). OfflineKit 96/96. Отчёт — `progress-report-session14.md`, старт S15 — `docs/sessions/SESSION_15_KICKOFF.md`.
 S15: английская система получает английский интерфейс (D-027); HEAD `f8b54df` fix: English system gets the English interface, not Ukrainian. Найдено на ручной проверке «Ключів»: меню украинское, вопросы английские. Ревью Codex `gpt-6.2-sol` medium: Needs changes → Approve. OfflineKit 97/97.
+S15 закрыта (2026-12-26): ручная проверка «Ключів», D-027 (`f8b54df`); в рабочем дереве незакоммиченная правка окна «Новий запис» (D-020, дополнение S15). OfflineKit 97/97. Отчёт — `progress-report-session15.md`, старт S16 — `docs/sessions/SESSION_16_KICKOFF.md`.
