@@ -62,7 +62,7 @@ DOWNLOADS YOU CAN LEAVE RUNNING
 Archives up to 127 GB, one at a time, straight to the drive you chose. Close the window and they keep going. After a dropped connection or a restart, a download picks up where it stopped whenever the server allows it. Every finished archive is checked against its published checksum.
 
 YOUR COLLECTION
-Four lists of 50 — world music, classical music, films, and books — arranged by date, from ancient to modern. Titles and creators only: a checklist of what you own, not a source of downloads.
+Four lists, 4,600 works in all — world music, classical music, films, and books — sorted by genre. Titles and creators only: a checklist of what you own, not a source of downloads.
 
 CHECK IT FOR REAL
 Turn off Wi‑Fi, then open an article, ask your model a question, and get directions on your phone. Tick each one as it works.
