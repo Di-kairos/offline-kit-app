@@ -659,3 +659,37 @@ D-012 в части «русского в интерфейсе нет».
   связки вместе с приложением — на сайте сказано «may not remove»;
 - **найдено попутно, не исправлено:** в `README.md` разделы названы по-старому («My Mac», «Plan», «Check»);
 - ждёт Di-kairos: слово по текстам двух страниц; нужны ли ru/uk версии сайта.
+
+## D-029 — Скриншоты стора и Review Notes (2026-12-28)
+
+**Сделано (Claude, по слову Di-kairos «делай иконку, скриншоты и Review Notes»):**
+
+- **Иконка** — без изменений: D-021 уже в `AppIcon` (1024 px есть). Для Mac App Store иконка берётся из сборки,
+  отдельной загрузки нет.
+- **Скриншоты** — 5 штук 2880×1800 в `store/screenshots/mac/` (не в git, только X10): This Mac, My Kit, Overview,
+  Your Collection, Offline Check. Тёмная тема, английский. Исходники окон — `store/screenshots/raw/`.
+  Рецепт: сборка Debug → `open -n … --args -section <myMac|kit|overview|ark|check> -appearance dark
+  -AppleLanguages "(en)" -"NSWindow Frame main" "300 150 1314 760 0 0 1920 1049 "` → `screencapture -o -l <id окна>` →
+  `swift ../notebook-pdf/Scripts/store_screenshot.swift <raw> <out> 2880 1800 "<заголовок>" "<строка>" bleed 0 24`.
+  Для This Mac и My Kit бюджет диска временно ставился 64 ГБ (`defaults write`), потом возвращён прежний.
+  Вторые строки подписей: «Chip, memory, and free space, measured on your Mac» · «Knowledge archives and an AI model
+  for the space you set» · «Measure, plan, download, then check with Wi-Fi off» · «Music, films, and books: a checklist
+  of what you own» · «Open an article with no internet and tick it off».
+- **Review Notes** — `store/review-notes-en.md`, 3994 знака из 4000. Сверка с кодом — Codex (gpt-6.3-astra high, только
+  чтение): Needs changes (14) → Needs changes (3) → только превышение длины на 18 знаков, содержательных замечаний нет;
+  длина ужата после третьего прохода, четвёртого прохода не было.
+
+**Не сделано / не проверено:**
+- скриншот «Downloads» с идущей загрузкой — нужен выбор папки в системном окне и настоящая закачка;
+- шаги «HOW TO TEST» живьём не пройдены — Codex сверял статически;
+- App Store Connect не трогался.
+
+**Найдено, не исправлено (тексты — зона Di-kairos):**
+- `store/listing-en.md` — описание «Four lists of 50», в приложении 4 600 позиций (750 / 550 / 1600 / 1700);
+- в приложении «Your Collection»: «A hundred works in each section» и «We suggest 100 works in each section» при тех же
+  счётчиках (`ListsView.swift:373,377`, `ArkPDF.swift:216`);
+- на скриншотах в тексте интерфейса видны Wikipedia, LM Studio, Gemma, Stack Exchange, Rubis и «Keys» — правило листинга
+  «на скриншотах их нет» выполнено только для подписей и логотипов; комнаты «Музыка» и «Ключи» в описании не упомянуты;
+- «Music» на Overview ведёт на страницу загрузки Rubis вне Mac App Store — возможный вопрос ревью.
+
+**Ждёт Di-kairos:** слово по подписям скриншотов и тексту Review Notes; число произведений в текстах.

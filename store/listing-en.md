@@ -28,11 +28,14 @@ Library and AI for no internet
 
 ### Screenshot captions (1–3 видны в поиске)
 
-1. See what fits on your drive — «Мой Mac»: выбранный диск, бюджет, полоса места.
-2. A model sized for your Mac's memory — «План»: модель, почему она, размер; архивы «входит / не влезает».
-3. Leave the downloads running — «Загрузки»: очередь, полоса, проверка суммы.
-4. 200 works worth keeping — «Твоя коллекция».
-5. Turn off Wi‑Fi and check — «Проверка».
+1. See what fits on your drive — «This Mac»: чип, память, диск, ползунок места.
+2. A model sized for your Mac's memory — «My Kit»: полоса места, модель, архивы.
+3. Four steps to an offline kit — «Overview»: четыре шага и комнаты ковчега.
+4. 4,600 works worth keeping — «Your Collection» (было «200 works»: в списках 4 600 позиций).
+5. Turn off Wi‑Fi and check — «Offline Check».
+
+Собраны 2026-12-28 (D-029): `store/screenshots/mac/`, 2880×1800, вторая строка подписи — в D-029. «Leave the
+downloads running» («Downloads» с идущей загрузкой) не снят: нужен выбор папки в окне и настоящая закачка.
 
 ## 2. Просмотр
 

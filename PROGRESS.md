@@ -34,7 +34,7 @@ next_actions:
   - "Pack 5A (D-011): 5A.5 перенос папки ковчега на другой Mac без сети (нужен второй Mac)"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
-  - "Pack 6: сайт опубликован 2026-12-28 (D-028) — https://di-kairos.github.io/offline-kit-site/ (поддержка, privacy.html, catalog/v1/catalog.json; адрес каталога больше не 404). Остаток Pack 6 — иконка, скриншоты, Review Notes, запись в App Store Connect и отправка — только по «публикуй»"
+  - "Pack 6: сайт опубликован 2026-12-28 (D-028) — https://di-kairos.github.io/offline-kit-site/ (поддержка, privacy.html, catalog/v1/catalog.json; адрес каталога больше не 404). Скриншоты (5 шт., store/screenshots/mac/, только X10) и Review Notes (store/review-notes-en.md) готовы 2026-12-28 (D-029), иконка — D-021. Остаток Pack 6 — скриншот Downloads с идущей загрузкой, слово Di-kairos по текстам (в т.ч. «100 / 200 works» против 4 600), запись в App Store Connect и отправка — только по «публикуй»"
 ---
 
 # offline-kit-app — живое состояние
@@ -139,3 +139,4 @@ S15: английская система получает английский �
 S15 закрыта (2026-12-26): ручная проверка «Ключів», D-027 (`f8b54df`); в рабочем дереве незакоммиченная правка окна «Новий запис» (D-020, дополнение S15). OfflineKit 97/97. Отчёт — `progress-report-session15.md`, старт S16 — `docs/sessions/SESSION_16_KICKOFF.md`.
 Из ark-hub S16 (2026-12-28): сайт опубликован (D-028) — Support, Privacy Policy и каталог на `di-kairos.github.io/offline-kit-site`.
 HEAD `2be8b59` docs(site): support and privacy pages published with the catalog (D-028); код приложения — `f8b54df`.
+S16: D-029 — скриншоты стора и Review Notes; Codex три прохода, содержательных замечаний не осталось. Код приложения не менялся, тесты не запускались.
