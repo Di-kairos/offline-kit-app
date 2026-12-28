@@ -41,6 +41,9 @@ struct MyMacView: View {
             PageSection("Disk for the kit") {
                 if let v = model.archiveVolume {
                     LeaderRow(title: Text(v.name)) { Text("\(formatBytes(v.availableBytes)) free") }
+                    if !model.isManual, let folder = model.kitFolderName {
+                        LeaderRow(title: Text("Folder")) { Text(verbatim: folder) }
+                    }
                     BudgetSlider(budget: $model.budget, available: max(v.availableBytes, model.budget))
                 }
                 if !model.isManual {   // и без прочитанного тома: иначе выхода нет (Codex, юзабилити S08)

@@ -154,6 +154,9 @@ final class AppModel {
         else { overrides.kiwixOff.insert(a.entry.id) }
     }
 
+    /// Имя выбранной папки набора — для «This Mac»; nil — папка не выбрана или диск не прочитан.
+    var kitFolderName: String? { chosenVolume == nil ? nil : folders.savedURL()?.lastPathComponent }
+
     /// «Без картинок»: закрепить более лёгкий вариант группы.
     func useLighter(_ a: PlannedArchive) {
         guard let l = a.lighterAlternative else { return }
@@ -232,8 +235,9 @@ final class AppModel {
         let started = url.startAccessingSecurityScopedResource()
         defer { if started { url.stopAccessingSecurityScopedResource() } }
         do {
+            let volume = try scanner.volume(at: url)   // сначала прочитать: иначе закладка новая, а диск на экране прежний
             try folders.save(url)
-            chosenVolume = try scanner.volume(at: url)
+            chosenVolume = volume
             diskProblem = nil
         } catch {
             diskProblem = String(localized: "Couldn't read this disk. Choose another folder.")

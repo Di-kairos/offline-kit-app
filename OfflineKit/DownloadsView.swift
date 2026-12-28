@@ -149,7 +149,7 @@ private struct DownloadRow: View {
             if let host {
                 Text("From the server \(host)").font(Theme.Font.numeric).foregroundStyle(Theme.textSecondary).textSelection(.enabled)
                 if !item.isListedMirror(host) {
-                    Label("This server isn't on the Kiwix mirror list. The file is still kept only if its checksum matches.", systemImage: "exclamationmark.triangle")
+                    Label("A Kiwix mirror passed this download on to another server. The file is kept only if its checksum matches.", systemImage: "info.circle")
                         .font(Theme.Font.body).foregroundStyle(Theme.textSecondary)
                 }
             }

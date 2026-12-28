@@ -2091,6 +2091,24 @@
     },
     "Download %lld Archives · %@" : {
       "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Download %lld Archive · %@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Download %lld Archives · %@"
+                }
+              }
+            }
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2393,6 +2411,22 @@
         }
       }
     },
+    "Folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка"
+          }
+        }
+      }
+    },
     "For Family" : {
       "localizations" : {
         "ru" : {
@@ -2505,18 +2539,18 @@
         }
       }
     },
-    "This server isn't on the Kiwix mirror list. The file is still kept only if its checksum matches." : {
+    "A Kiwix mirror passed this download on to another server. The file is kept only if its checksum matches." : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Файл идёт с запасного сайта (зеркала), которого нет в списке Kiwix. Мы сохраним файл, только если он пройдёт проверку подлинности."
+            "value" : "Запасной сайт Kiwix (зеркало) передал загрузку на другой сервер. Мы сохраним файл, только если он пройдёт проверку подлинности."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Файл іде із запасного сайту (дзеркала), якого немає в списку Kiwix. Ми збережемо файл, лише якщо він пройде перевірку справжності."
+            "value" : "Запасний сайт Kiwix (дзеркало) передав завантаження на інший сервер. Ми збережемо файл, лише якщо він пройде перевірку справжності."
           }
         }
       }
