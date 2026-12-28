@@ -34,7 +34,7 @@ next_actions:
   - "Pack 5A (D-011): 5A.5 перенос папки ковчега на другой Mac без сети (нужен второй Mac)"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
-  - "Pack 6: сайт опубликован 2026-12-28 (D-028) — https://di-kairos.github.io/offline-kit-site/ (поддержка, privacy.html, catalog/v1/catalog.json; адрес каталога больше не 404). Скриншоты (5 шт., store/screenshots/mac/, только X10) и Review Notes (store/review-notes-en.md) готовы 2026-12-28 (D-029), иконка — D-021. Остаток Pack 6 — скриншот Downloads с идущей загрузкой, слово Di-kairos по текстам (в т.ч. «100 / 200 works» против 4 600), запись в App Store Connect и отправка — только по «публикуй»"
+  - "Pack 6: сайт опубликован 2026-12-28 (D-028) — https://di-kairos.github.io/offline-kit-site/ (поддержка, privacy.html, catalog/v1/catalog.json; адрес каталога больше не 404). Скриншоты (5 шт., store/screenshots/mac/, только X10) и Review Notes (store/review-notes-en.md) готовы 2026-12-28 (D-029), иконка — D-021. Шаги Review Notes пройдены живьём, скриншот Downloads снят (D-030). Остаток Pack 6 — слово Di-kairos по текстам (в т.ч. «100 / 200 works» против 4 600), запись в App Store Connect и отправка — только по «публикуй»"
 ---
 
 # offline-kit-app — живое состояние
@@ -141,3 +141,4 @@ S15 закрыта (2026-12-26): ручная проверка «Ключів»,
 HEAD `2be8b59` docs(site): support and privacy pages published with the catalog (D-028); код приложения — `f8b54df`.
 S16: D-029 — скриншоты стора и Review Notes; Codex три прохода, содержательных замечаний не осталось. Код приложения не менялся, тесты не запускались.
 S16: число произведений в текстах — 4 600 (приложение en/ru/uk, PDF, листинг); HEAD `5dd5ede`. Сборка Debug прошла, тесты не запускались (тесты «Ключей» вызывают окна связки ключей).
+S16: D-030 — живой проход Review Notes: загрузка, докачка после перезапуска, пауза, сумма совпала; тесты 97/97 и 131/131; README — названия разделов как в приложении.
