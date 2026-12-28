@@ -6,7 +6,7 @@ status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
 head: "c47dce9"
-tests: KitCore 131/131, OfflineKit 97/97
+tests: KitCore 136/136, OfflineKit 98/98
 last_session: 15
 last_reviewed: 2026-12-28
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
