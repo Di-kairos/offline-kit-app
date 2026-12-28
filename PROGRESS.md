@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "2427839"
+head: "5dd5ede"
 tests: KitCore 131/131, OfflineKit 97/97
 last_session: 15
 last_reviewed: 2026-12-28
@@ -140,3 +140,4 @@ S15 закрыта (2026-12-26): ручная проверка «Ключів»,
 Из ark-hub S16 (2026-12-28): сайт опубликован (D-028) — Support, Privacy Policy и каталог на `di-kairos.github.io/offline-kit-site`.
 HEAD `2be8b59` docs(site): support and privacy pages published with the catalog (D-028); код приложения — `f8b54df`.
 S16: D-029 — скриншоты стора и Review Notes; Codex три прохода, содержательных замечаний не осталось. Код приложения не менялся, тесты не запускались.
+S16: число произведений в текстах — 4 600 (приложение en/ru/uk, PDF, листинг); HEAD `5dd5ede`. Сборка Debug прошла, тесты не запускались (тесты «Ключей» вызывают окна связки ключей).
