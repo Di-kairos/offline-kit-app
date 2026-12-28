@@ -248,3 +248,55 @@ func contextTokensFromLeftoverMemory(gb: Int64, modelBytes: Int64, expected: Int
     #expect(plan(input(memGiB: 64, overrides: .init(modelID: "gemma-12b-8bit"))).modelBlockers.isEmpty)
     #expect(plan(input(memGiB: 64)).modelBlockers.isEmpty)
 }
+
+// MARK: Ручной набор (D-032)
+
+private func includedIDs(_ p: Plan) -> [String] { p.archives.filter { $0.status == .included }.map(\.entry.id) }
+
+/// Тесный бюджет: часть архивов в наборе, часть «не влезает» — как на маленьком диске.
+private func tight(_ only: Set<String>? = nil, budget: Bytes = 12 * G) -> Plan {
+    plan(input(memGiB: 8, budget: budget, overrides: .init(kiwixOnly: only)))
+}
+
+@Test func manualSetKeepsExactlyTheTickedArchives() {
+    let auto = includedIDs(tight())
+    #expect(auto.count > 1 && tight().archives.contains { $0.status == .doesNotFit })
+    let p = tight(Set(auto.dropFirst()))
+    #expect(includedIDs(p) == Array(auto.dropFirst()))                    // место снятого никто не занял
+    #expect(p.archives.first { $0.entry.name == tight().archives.first { $0.entry.id == auto[0] }!.entry.name }?.status == .excludedByUser)
+    #expect(includedIDs(tight(Set(auto))) == auto)                        // вернули галочку — набор прежний
+}
+
+@Test func manualSetNeverFillsFreedOrNewRoom() {
+    let auto = includedIDs(tight())
+    let kept = Set(auto.dropFirst())
+    #expect(includedIDs(tight(kept, budget: 1600 * G)) == Array(auto.dropFirst()))   // больше места — набор тот же
+    // Что помещается в остаток — со снятой галочкой, что нет — «не влезает»; включённых сверх набора нет.
+    let p = tight(kept)
+    let left = 12 * G - 12 * G / 10 - p.archives.filter { $0.status == .included }.reduce(0) { $0 + $1.sizeBytes }
+    for a in p.archives where a.status == .excludedByUser { #expect(a.sizeBytes <= left) }
+    for a in p.archives where a.status == .doesNotFit { #expect(a.sizeBytes > left && a.lighterAlternative == nil) }
+    #expect(includedIDs(tight([])) == [])
+}
+
+@Test func manualSetWithModelOnTheSameVolume() {
+    let auto = plan(input(memGiB: 16, budget: 20 * G))
+    #expect(modelID(auto) != nil)
+    let ids = includedIDs(auto)
+    #expect(ids.count > 1)
+    let p = plan(input(memGiB: 16, budget: 20 * G, overrides: .init(kiwixOnly: Set(ids.dropFirst()))))
+    #expect(modelID(p) == modelID(auto) && includedIDs(p) == Array(ids.dropFirst()))
+}
+
+@Test func manualSetKeepsTickedArchiveInAnotherLanguage() {
+    #expect(item(plan(input(memGiB: 8, lang: "ukr")), "wikipedia_ru_all") == nil)
+    let p = plan(input(memGiB: 8, lang: "ukr", overrides: .init(kiwixOnly: ["wikipedia_ru_all/mini"])))
+    #expect(status(p, "wikipedia_ru_all") == .included && flavour(p, "wikipedia_ru_all") == .mini)
+}
+
+@Test func manualSetShowsTickedArchiveThatNoLongerFits() {
+    let auto = includedIDs(tight())
+    let p = tight(Set(auto), budget: 1 * G)
+    #expect(p.archives.filter { auto.contains($0.entry.id) }.allSatisfy { $0.status != .excludedByUser })
+    #expect(p.archives.contains { auto.contains($0.entry.id) && $0.status == .doesNotFit })
+}

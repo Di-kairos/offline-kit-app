@@ -199,9 +199,9 @@ private struct ArchiveRow: View {
     let archive: PlannedArchive
 
     var body: some View {
-        let editable = (archive.status == .included || archive.status == .excludedByUser)
+        let editable = (archive.status == .excludedByUser || model.isTicked(archive))
         HStack(spacing: 8) {
-            Toggle(isOn: Binding(get: { archive.status == .included }, set: { _ in model.toggle(archive) })) {
+            Toggle(isOn: Binding(get: { model.isTicked(archive) }, set: { _ in model.toggle(archive) })) {
                 Text(archive.entry.title.current)
             }
             .toggleStyle(.checkbox)

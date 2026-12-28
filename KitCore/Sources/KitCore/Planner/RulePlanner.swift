@@ -37,7 +37,7 @@ public struct RulePlanner: Planning {
         let order = KiwixFlavour.fallbackOrder
         let groups: [[KiwixEntry]] = Dictionary(grouping: i.catalog.kiwix, by: \.name).values
             .map { $0.sorted { order.firstIndex(of: $0.flavour)! < order.firstIndex(of: $1.flavour)! } }
-            .filter { g in g[0].language == effLang[g[0].category] || g.contains { on.contains($0.id) } }
+            .filter { g in g[0].language == effLang[g[0].category] || g.contains { (i.overrides.kiwixOnly ?? on).contains($0.id) } }
             .sorted { ($0[0].priority, $0[0].name) < ($1[0].priority, $1[0].name) }
 
         // Медицинский минимум: самый лёгкий вариант каждой медицинской группы, резервируется до модели (§4 п. 3).
@@ -58,13 +58,32 @@ public struct RulePlanner: Planning {
         var room = aBudget - aReserve - (shared ? modelUsed : 0)
         var archives: [PlannedArchive] = []
         var archiveUsed: Bytes = 0
+        let fits = { (e: KiwixEntry) in size(e) <= i.archiveVolume.maxFileSizeBytes }
+        if let only = i.overrides.kiwixOnly {
+            // Ручной набор: сначала отмеченные по приоритету, в закреплённом варианте. Остальным место не отдаём:
+            // что поместилось бы в остаток — со снятой галочкой (её можно поставить), что нет — «не влезает».
+            let picked = groups.map { vs in vs.first { only.contains($0.id) } }
+            var status: [PlanItemStatus?] = picked.map { _ in nil }
+            for (n, e) in picked.enumerated() {
+                guard let e else { continue }
+                if fits(e) && size(e) <= room { room -= size(e); archiveUsed += size(e); status[n] = .included }
+                else { status[n] = fits(e) ? .doesNotFit : .blockedByFileSystem }
+            }
+            for (n, vs) in groups.enumerated() {
+                let e = picked[n] ?? vs.first { fits($0) && size($0) <= room } ?? vs[0]
+                let st = status[n] ?? (fits(e) && size(e) <= room ? .excludedByUser
+                                       : vs.allSatisfy { !fits($0) } ? .blockedByFileSystem : .doesNotFit)
+                // «Легче» — только у отмеченного: неотмеченному, которому нет места, более лёгкий вариант не поможет.
+                archives.append(PlannedArchive(entry: e, sizeBytes: size(e), status: st,
+                                               lighterAlternative: picked[n] == nil ? nil : lighter(e, in: vs)))
+            }
+        } else {
         for vs in groups {
             if let hit = vs.first(where: { off.contains($0.id) }) {      // «выключено» сильнее «включено»
                 archives.append(PlannedArchive(entry: hit, sizeBytes: size(hit), status: .excludedByUser, lighterAlternative: lighter(hit, in: vs)))
                 continue
             }
             let candidates = vs.first { on.contains($0.id) }.map { [$0] } ?? vs   // ручной выбор варианта — только он
-            let fits = { (e: KiwixEntry) in size(e) <= i.archiveVolume.maxFileSizeBytes }
             if let e = candidates.first(where: { fits($0) && size($0) <= room }) {
                 room -= size(e); archiveUsed += size(e)
                 archives.append(PlannedArchive(entry: e, sizeBytes: size(e), status: .included, lighterAlternative: lighter(e, in: vs)))
@@ -74,6 +93,7 @@ public struct RulePlanner: Planning {
                                                status: candidates.allSatisfy { !fits($0) } ? .blockedByFileSystem : .doesNotFit,
                                                lighterAlternative: lighter(e, in: vs)))
             }
+        }
         }
 
         var plan = Plan(model: pick, archives: archives, reserveBytes: [aVol: aReserve], usedBytes: [aVol: archiveUsed], budgetBytes: [aVol: aBudget])

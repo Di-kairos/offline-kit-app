@@ -148,10 +148,22 @@ final class AppModel {
         return entries.reduce(0) { $0 + $1.snapshotSizeBytes } + max(slack, 0)
     }
 
-    /// Галочка архива: выключить включённый или вернуть выключенный.
+    /// Галочка архива. С первой правки набор ручной (D-032): в нём ровно отмеченное, место само не дозаполняется.
     func toggle(_ a: PlannedArchive) {
-        if a.status == .excludedByUser { overrides.kiwixOff.remove(a.entry.id) }
-        else { overrides.kiwixOff.insert(a.entry.id) }
+        var only = manualSet
+        if only.remove(a.entry.id) == nil { only.insert(a.entry.id) }
+        overrides.kiwixOnly = only
+    }
+
+    /// Галочка стоит: архив в наборе. Отмеченный, но не поместившийся — тоже: иначе от него нельзя отказаться.
+    func isTicked(_ a: PlannedArchive) -> Bool {
+        a.status == .included || overrides.kiwixOnly?.contains(a.entry.id) == true
+    }
+
+    /// Ручной набор; до первой правки — то, что сейчас в плане.
+    private var manualSet: Set<String> {
+        overrides.kiwixOnly
+            ?? Set(((try? plan?.get())?.archives ?? []).filter { $0.status == .included }.map(\.entry.id))
     }
 
     /// Имя выбранной папки набора — для «This Mac»; nil — папка не выбрана или диск не прочитан.
@@ -160,6 +172,11 @@ final class AppModel {
     /// «Без картинок»: закрепить более лёгкий вариант группы.
     func useLighter(_ a: PlannedArchive) {
         guard let l = a.lighterAlternative else { return }
+        if overrides.kiwixOnly != nil {   // в ручном наборе — заменить вариант в нём
+            var only = manualSet
+            if only.remove(a.entry.id) != nil { only.insert(l.id); overrides.kiwixOnly = only }
+            return
+        }
         overrides.kiwixOn.remove(a.entry.id)
         overrides.kiwixOn.insert(l.id)
     }

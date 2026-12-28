@@ -80,6 +80,45 @@ func offlineCatalogs() -> CatalogStore {
     #expect(try m.plan?.get().archives.first?.status == .included)
 }
 
+/// D-032: после ручной правки в наборе ровно отмеченное — снятая галочка не подставляет другой архив.
+@MainActor @Test func uncheckingArchiveDoesNotPullInAnother() async throws {
+    let suite = "test.uncheckingArchiveDoesNotPullInAnother"
+    let defaults = try #require(UserDefaults(suiteName: suite))
+    defaults.removePersistentDomain(forName: suite)
+    defer { defaults.removePersistentDomain(forName: suite) }
+    let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs(), defaults: defaults)
+    m.load()
+    m.manual = .init(memoryGB: 8, arch: .arm64, freeGB: 300)
+    await m.loadCatalog()
+    m.budget = 5 * .gigabyte
+    let rows = { try #require(try m.plan?.get().archives) }
+    let included = { try rows().filter { $0.status == .included }.map(\.entry.id) }
+    let before = try included()
+    try #require(before.count > 2)
+    #expect(try rows().contains { $0.status == .doesNotFit })
+    let first = try #require(try rows().first { $0.status == .included })
+    m.toggle(first)
+    #expect(try included() == Array(before.dropFirst()))
+    let second = try #require(try rows().first { $0.status == .included })
+    m.toggle(second)
+    m.toggle(try #require(try rows().first { $0.entry.id == second.entry.id }))   // вернули вторую — первая снята
+    #expect(try included() == Array(before.dropFirst()))
+    m.budget = 50 * .gigabyte                                                      // больше места — ничего не добавилось
+    #expect(try included() == Array(before.dropFirst()))
+    m.toggle(try #require(try rows().first { $0.entry.id == first.entry.id }))
+    #expect(try included() == before)
+    // Места стало мало: отмеченный архив «не влезает», но галочка стоит и снимается — потом он сам не вернётся.
+    m.budget = 1 * .gigabyte
+    let stuck = try #require(try rows().first { $0.status == .doesNotFit && m.isTicked($0) })
+    m.useLighter(try #require(try rows().first { $0.status != .included && !m.isTicked($0) }))   // у неотмеченного — ничего
+    #expect(try rows().filter { m.isTicked($0) }.count == before.count)
+    m.toggle(stuck)
+    let after = try #require(try rows().first { $0.entry.name == stuck.entry.name })
+    #expect(!m.isTicked(after))
+    m.budget = 5 * .gigabyte
+    #expect(try included() == before.filter { $0 != stuck.entry.id })
+}
+
 @MainActor @Test func downloadButtonQueuesEveryIncludedArchive() async throws {
     let m = AppModel(scanner: FakeScanner(hardware: nil), folders: NoFolders(), catalogs: offlineCatalogs())
     m.load()

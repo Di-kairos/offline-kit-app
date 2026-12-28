@@ -8,10 +8,15 @@ public struct PlanOverrides: Codable, Sendable, Equatable {
     /// Явно включённые/выключенные архивы по `KiwixEntry.id`.
     public var kiwixOn: Set<String>
     public var kiwixOff: Set<String>
+    /// Ручной набор (D-032): не nil — в плане ровно эти архивы (`KiwixEntry.id`, вариант закреплён), свободное место
+    /// само не дозаполняется; `kiwixOn` и `kiwixOff` тогда не читаются. nil — подбор по правилам.
+    public var kiwixOnly: Set<String>?
     /// «Без модели» (D-011): план без нейросети, место модели свободно. Сильнее `modelID`.
     public var noModel: Bool
-    public init(modelID: String? = nil, kiwixOn: Set<String> = [], kiwixOff: Set<String> = [], noModel: Bool = false) {
-        self.modelID = modelID; self.kiwixOn = kiwixOn; self.kiwixOff = kiwixOff; self.noModel = noModel
+    public init(modelID: String? = nil, kiwixOn: Set<String> = [], kiwixOff: Set<String> = [], kiwixOnly: Set<String>? = nil,
+                noModel: Bool = false) {
+        self.modelID = modelID; self.kiwixOn = kiwixOn; self.kiwixOff = kiwixOff; self.kiwixOnly = kiwixOnly
+        self.noModel = noModel
     }
 }
 
