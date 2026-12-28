@@ -8,7 +8,7 @@ hosting: "Mac App Store (iOS вторым шагом); код только ло�
 head: "f8b54df"
 tests: KitCore 131/131, OfflineKit 97/97
 last_session: 15
-last_reviewed: 2026-12-26
+last_reviewed: 2026-12-28
 keywords: [offline, local-ai, kiwix, privacy, mac-app-store, ios, niche-lab]
 links:
   decisions: DECISIONS.md
@@ -20,6 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "ark-hub S16 (2026-12-28): сайт Digital Ark опубликован по «публикуй» Di-kairos — D-028; исходники страниц в site/, ревью текстов Codex gpt-6.3-astra high три прохода (Block → Needs changes → Approve). Код приложения не менялся, тесты не запускались. Не проверено: каталог из сети живым приложением. Ждёт Di-kairos: слово по текстам страниц, ru/uk версии сайта. Попутно: README называет разделы по-старому (My Mac, Plan, Check)"
   - "S15 (2026-12-23): ручная проверка «Ключів» — Touch ID, длина вопроса, «Збережено», печать до диалога работают; f8b54df fix: English system gets the English interface, not Ukrainian (D-027, Codex Approve, OfflineKit 97/97). НЕ ЗАКОММИЧЕНО: OfflineKit/KeysView.swift — «Новий запис» окном вместо alert (решение Di-kairos; тесты 97/97, живьём не открывалось, ревью не было). Дальше: живая проверка окна с отпечатком Di-kairos → ревью Codex → коммит; затем печать памятки в PDF и на бумаге"
   - "S14 (2026-12-22): бэклог CSV/PDF закрыт — 9fbaea0 fix: CSV formula guard catches a leading line break; a section title never ends a contents page (Codex gpt-6.2-sol medium: Approve с третьего прохода; OfflineKit 96/96). Дальше: ручная проверка Touch ID и печати «Ключів» с Di-kairos, заодно правки Pack 2.5 живьём"
   - "S13 (2026-12-21): повторное ревью «Ключів» в Codex gpt-6.3-astra xhigh — 7e3f9f9 fix: Keys keep the draft and the new question when a save fails (четыре прохода, Approve; OfflineKit 93/93). Состязательную часть Codex не провёл — только сверка инвариантов по коду (D-020, Pack 2.5). Дальше: ручная проверка Touch ID и печати с Di-kairos (заодно — правки S13 живьём), затем бэклог CSV/PDF"
@@ -33,7 +34,7 @@ next_actions:
   - "Pack 5A (D-011): 5A.5 перенос папки ковчега на другой Mac без сети (нужен второй Mac)"
   - "Остаток Pack 5: первый запуск без сети, сон с закрытой крышкой (с Di-kairos), macOS 14 (нужна VM), печать PDF"
   - "Ждёт Di-kairos: удалить тестовые архивы с Fortress (~41 ГБ); название приложения (OfflineKit — рабочее); финал листинга v4"
-  - "Pack 6 (сайт каталога — сейчас 404, privacy URL) — только по «публикуй»"
+  - "Pack 6: сайт опубликован 2026-12-28 (D-028) — https://di-kairos.github.io/offline-kit-site/ (поддержка, privacy.html, catalog/v1/catalog.json; адрес каталога больше не 404). Остаток Pack 6 — иконка, скриншоты, Review Notes, запись в App Store Connect и отправка — только по «публикуй»"
 ---
 
 # offline-kit-app — живое состояние
@@ -136,3 +137,4 @@ S14: бэклог CSV/PDF (D-025); HEAD `9fbaea0` fix: CSV formula guard catches
 S14 закрыта (2026-12-22): бэклог CSV/PDF (D-025, `9fbaea0`); код `4159296` (пометка «для опытных» из параллельной сессии). OfflineKit 96/96. Отчёт — `progress-report-session14.md`, старт S15 — `docs/sessions/SESSION_15_KICKOFF.md`.
 S15: английская система получает английский интерфейс (D-027); HEAD `f8b54df` fix: English system gets the English interface, not Ukrainian. Найдено на ручной проверке «Ключів»: меню украинское, вопросы английские. Ревью Codex `gpt-6.2-sol` medium: Needs changes → Approve. OfflineKit 97/97.
 S15 закрыта (2026-12-26): ручная проверка «Ключів», D-027 (`f8b54df`); в рабочем дереве незакоммиченная правка окна «Новий запис» (D-020, дополнение S15). OfflineKit 97/97. Отчёт — `progress-report-session15.md`, старт S16 — `docs/sessions/SESSION_16_KICKOFF.md`.
+Из ark-hub S16 (2026-12-28): сайт опубликован (D-028) — Support, Privacy Policy и каталог на `di-kairos.github.io/offline-kit-site`.

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Ark — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #1c1d20; } }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  .muted { color: var(--muted); }
+  a { color: inherit; }
+  ul { padding-left: 1.3em; }
+  li { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Digital Ark: Offline Kit · Effective December 28, 2026</p>
+
+  <p>Digital Ark doesn't collect any personal data. There is no account, no analytics, no telemetry, and no ads. The app does not upload anything about you or your Mac to us: we run no server that could receive it.</p>
+
+  <h2>What is stored, and where</h2>
+  <ul>
+    <li><strong>Only while the app is open:</strong> the scan of your Mac (chip, memory, disks) and the plan built from it. They are worked out again at each launch.</li>
+    <li><strong>In the app's own data on your Mac:</strong> your settings (space budget, model choice, the folder you chose and its disk), the Offline Check marks, your collection (what you have, the titles and chapters you added, what you hid), the download list with file locations and check results, and the last copy of the catalog.</li>
+    <li><strong>In the Mac's Keychain:</strong> the Keys map. It is kept on this device only and doesn't sync.</li>
+    <li><strong>In the folder you chose</strong>, which can be on an external drive: the archives, unfinished downloads (the app's <code>.part</code> and <code>.part.json</code> files), and, once you add files to your collection, a <code>Digital Ark</code> folder with copies of those files and a <code>collection.json</code> list of your collection.</li>
+    <li><strong>Wherever you save them:</strong> files you export or print yourself — the plan (it names your Mac's hardware and disk), the collection as PDF, CSV or JSON, the Keys map on paper or as a PDF.</li>
+  </ul>
+
+  <h2>When the app connects to the internet</h2>
+  <p>The app connects on its own only for these three things:</p>
+  <ul>
+    <li><strong>The catalog of models and archives</strong>, a file on this site (<code>di-kairos.github.io</code>, hosted by GitHub Pages) — each time the main window opens. Digital Ark adds nothing about your Mac or about you to this request.</li>
+    <li><strong>The Kiwix catalog</strong> (<code>opds.library.kiwix.org</code>) — when you add an archive. The name of the archive is sent.</li>
+    <li><strong>Archive downloads</strong> — only after you click Download Archives or Download Again…. The app gets the download details from <code>download.kiwix.org</code> or <code>lb.download.kiwix.org</code>, then requests the archive from a mirror Kiwix lists for the file; a mirror can redirect to another HTTPS server; the server actually sending the file is shown in Downloads, with a note when it isn't on the Kiwix mirror list. A request names the file and, when a download resumes, how much of it you already have. Unfinished downloads may resume on their own at launch, when the network returns, and when the disk is connected again; downloads you paused stay paused.</li>
+  </ul>
+  <p>Every server you connect to sees your IP address and what you request. These servers are not ours; their operators' privacy policies apply, and we have no access to their logs.</p>
+  <p>These connections have no switch in the app. To stay offline, disconnect the Mac from the network.</p>
+
+  <h2>Links you click</h2>
+  <p>Links open outside the app, in your browser or another app, only when you click them. “Find in Apple Music” and “Find in Spotify” put the title of the item you clicked and, if it has one, the artist into the link. For an item you added yourself, the title can be a file name. The app does not upload your collection.</p>
+
+  <h2>Removing your data</h2>
+  <p>Deleting the app may not remove what it stored. To remove it yourself:</p>
+  <ul>
+    <li>Delete the archives, the <code>.part</code> and <code>.part.json</code> files, the <code>Digital Ark</code> folder, and anything you exported or printed, wherever you saved them.</li>
+    <li>In Keys, clear each answer (Clear Answer…) and delete each entry you added (Delete Entry…), including the ones under Show Hidden; unhide the built-in questions you hid as well. The app has no button that erases the whole map: the Keychain item (service <code>com.dikairos.offlinekit.keys</code>) stays on this Mac.</li>
+    <li>The app's own data lives in its container on your Mac and stays there until it is removed.</li>
+  </ul>
+
+  <h2>This site</h2>
+  <p>This site uses no cookies, scripts, or analytics. GitHub hosts it and sees your IP address when you open a page.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will appear on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:allregdata@proton.me">allregdata@proton.me</a></p>
+
+  <p class="muted"><a href="index.html">Support</a></p>
+</main>
+</body>
+</html>

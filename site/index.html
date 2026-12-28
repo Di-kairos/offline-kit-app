@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Ark — Support</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #1c1d20; } }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  .muted { color: var(--muted); }
+  a { color: inherit; }
+  ol { padding-left: 1.3em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Digital Ark: Offline Kit</h1>
+  <p class="muted">Support · Mac</p>
+
+  <p>Digital Ark helps you prepare an offline library while you still have internet. It measures your Mac, shows which offline archives fit on your drive, downloads them, and checks each file against its published checksum.</p>
+
+  <h2>Prepare your kit</h2>
+  <ol>
+    <li>In This Mac, choose the disk and how much space to give.</li>
+    <li>In My Kit, pick the archives you want. On Apple silicon with at least 16 GB of memory, Digital Ark can also recommend an AI model if one fits your memory and free disk space.</li>
+    <li>Still in My Kit, click the Download Archives button (it shows how many archives and their size), then follow the progress in Downloads. You can leave the downloads running.</li>
+    <li>In Offline Check, turn off Wi-Fi and confirm an article opens.</li>
+  </ol>
+
+  <h2>How do I open an archive?</h2>
+  <p>Use <a href="https://kiwix.org">Kiwix</a> to open the archives; it is a free app you install separately. The AI model runs in <a href="https://lmstudio.ai">LM Studio</a>, also free and installed separately; LM Studio downloads the model itself.</p>
+
+  <h2>A download stopped</h2>
+  <p>Downloads continue on their own after a network or disk interruption the app detects. Some failures need a click on Resume, and a download you paused stays paused. A download picks up where it stopped when the server allows it; otherwise it may start again, or stop with a message if Kiwix has replaced the file with a new release. The server sending the file is shown in Downloads.</p>
+
+  <h2>A file didn't pass the check</h2>
+  <p>Every finished archive is compared with the SHA-256 checksum Kiwix publishes. If a new download doesn't match, the app doesn't accept it as a finished archive: cancel that download and add the archive again. If an archive you already have fails a later check, don't open it; use Download Again… in Downloads when it is offered (the archive has to be part of your current kit). For finished downloads, Check It Yourself shows the Kiwix checksum and, when there is one, the result and date of the last check.</p>
+
+  <h2>Is it free?</h2>
+  <p>Yes. No ads, no accounts, no in-app purchases.</p>
+
+  <h2>Source code</h2>
+  <p>The app is open source (MIT): <a href="https://github.com/Di-kairos/offline-kit-app">github.com/Di-kairos/offline-kit-app</a>.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:allregdata@proton.me">allregdata@proton.me</a></p>
+
+  <p class="muted"><a href="privacy.html">Privacy Policy</a></p>
+  <p class="muted">Medical archives are reference content, not medical advice. Kiwix, Wikipedia, and LM Studio are trademarks of their respective owners. Digital Ark is independent and is not affiliated with or endorsed by them.</p>
+</main>
+</body>
+</html>
