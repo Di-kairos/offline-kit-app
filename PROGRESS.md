@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "f8b54df"
+head: "2be8b59"
 tests: KitCore 131/131, OfflineKit 97/97
 last_session: 15
 last_reviewed: 2026-12-28
@@ -138,3 +138,4 @@ S14 закрыта (2026-12-22): бэклог CSV/PDF (D-025, `9fbaea0`); код
 S15: английская система получает английский интерфейс (D-027); HEAD `f8b54df` fix: English system gets the English interface, not Ukrainian. Найдено на ручной проверке «Ключів»: меню украинское, вопросы английские. Ревью Codex `gpt-6.2-sol` medium: Needs changes → Approve. OfflineKit 97/97.
 S15 закрыта (2026-12-26): ручная проверка «Ключів», D-027 (`f8b54df`); в рабочем дереве незакоммиченная правка окна «Новий запис» (D-020, дополнение S15). OfflineKit 97/97. Отчёт — `progress-report-session15.md`, старт S16 — `docs/sessions/SESSION_16_KICKOFF.md`.
 Из ark-hub S16 (2026-12-28): сайт опубликован (D-028) — Support, Privacy Policy и каталог на `di-kairos.github.io/offline-kit-site`.
+HEAD `2be8b59` docs(site): support and privacy pages published with the catalog (D-028); код приложения — `f8b54df`.
