@@ -368,8 +368,6 @@ struct KeysView: View {
     @State private var deleting: String?
     @State private var adding: KeysGroup?
     @State private var newQuestion = ""
-    /// Группа, где свой вопрос не приняли из-за длины: причина — у её кнопки, сам вопрос остаётся для правки.
-    @State private var addTooLong: KeysGroup?
     @State private var printing: KeysPrintMode?
     @State private var whoCanOpen = false
 
@@ -390,7 +388,7 @@ struct KeysView: View {
         .onChange(of: keys.map == nil) { _, closed in
             guard closed else { return }
             // Закрыли — ни черновиков, ни открытых диалогов, ни поля в редактировании.
-            expanded = nil; adding = nil; deleting = nil; printing = nil; newQuestion = ""; addTooLong = nil; showHidden = false
+            expanded = nil; adding = nil; deleting = nil; printing = nil; newQuestion = ""; showHidden = false
         }
         .confirmationDialog(deleteTitle, isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
             Button(deleting.map(KeysTemplate.ids.contains) == true ? String(localized: "Clear Answer") : String(localized: "Delete Entry"),
@@ -411,20 +409,14 @@ struct KeysView: View {
         } message: {
             Text("Print on your home printer — someone else's or an office printer may keep a copy. Put the sheet with your important documents.\n\nIf you save a PDF, don't put it in iCloud Drive.")
         }
-        .alert("New entry", isPresented: Binding(get: { adding != nil }, set: { if !$0 { adding = nil } })) {
-            TextField("Where is …?", text: $newQuestion)
-            Button("Add") {
-                // Не добавилось (длина, сбой записи) — вопрос остаётся в поле до следующей попытки, молча не обрезаем.
-                if let group = adding {
-                    let long = newQuestion.trimmingCharacters(in: .whitespacesAndNewlines).count > KeysMap.maxLength
-                    addTooLong = long ? group : nil
-                    if let id = keys.addOwn(question: newQuestion, group: group) { expanded = id; newQuestion = "" }
-                }
-                adding = nil
-            }
-            Button("Cancel", role: .cancel) { adding = nil; newQuestion = ""; addTooLong = nil }
-        } message: {
-            Text("Ask “where?”, not what the secret is: for example, “Where is the spare key to the cottage?”")
+        // Окно, а не alert: alert закрывается от любой кнопки и при повторном открытии не показывал оставленный текст.
+        // Не добавилось (длина, сбой записи) — окно остаётся открытым, вопрос перед глазами, молча не обрезаем.
+        .sheet(isPresented: Binding(get: { adding != nil }, set: { if !$0 { adding = nil } })) {
+            KeysNewEntrySheet(question: $newQuestion) {
+                guard let group = adding, let id = keys.addOwn(question: newQuestion, group: group) else { return false }
+                expanded = id; newQuestion = ""; adding = nil
+                return true
+            } onCancel: { adding = nil; newQuestion = "" }
         }
     }
 
@@ -482,10 +474,6 @@ struct KeysView: View {
                 Button { adding = group } label: { Label("Add Entry…", systemImage: "plus") }
                     .buttonStyle(.plain).foregroundStyle(Theme.accent).padding(.top, 2)
                     .disabled(!map.canAddOwn)
-                if addTooLong == group {
-                    Label(String(localized: "Too long: up to \(KeysMap.maxLength) characters"), systemImage: "exclamationmark.triangle")
-                        .font(Theme.Font.body).foregroundStyle(Theme.textPrimary)
-                }
             }
         }
         printButtons(filled)
@@ -706,4 +694,56 @@ struct KeysRow: View {
         rowFocused = true
         AccessibilityNotification.Announcement(String(localized: "Saved")).post()
     }
+}
+
+/// «Новий запис»: свой вопрос. Слишком длинный не уходит в «Додати» — причина тут же, текст остаётся в поле.
+private struct KeysNewEntrySheet: View {
+    @Binding var question: String
+    /// false — не записалось: окно остаётся, причина — здесь же.
+    let onAdd: () -> Bool
+    let onCancel: () -> Void
+    /// Отказ только своей попытки «Додати»: чужая прежняя ошибка памятки в новом окне не показывается.
+    @State private var failed = false
+
+    private var trimmed: String { question.trimmingCharacters(in: .whitespacesAndNewlines) }
+    private var tooLong: Bool { trimmed.count > KeysMap.maxLength }
+
+    var body: some View {
+        Form {
+            Section("New entry") {
+                TextField("Where is …?", text: $question, prompt: Text("Where is …?"), axis: .vertical)
+                    .lineLimit(1...6)   // длинная вставка прокручивается в поле, причина отказа остаётся на экране
+                    .labelsHidden().onSubmit(add)
+                Text("Ask “where?”, not what the secret is: for example, “Where is the spare key to the cottage?”")
+                    .foregroundStyle(.secondary)
+                if tooLong {
+                    Label(tooLongText, systemImage: "exclamationmark.triangle")
+                } else if failed {
+                    Label(failedText, systemImage: "exclamationmark.triangle")
+                }
+            }
+        }
+        .formStyle(.grouped)
+        .frame(width: 420)
+        .onChange(of: question) { failed = false }
+        // Причина появляется молча — VoiceOver её называет сам.
+        .onChange(of: tooLong) { _, long in if long { announce(tooLongText) } }
+        .toolbar {
+            ToolbarItem(placement: .cancellationAction) { Button("Cancel", action: onCancel) }
+            ToolbarItem(placement: .confirmationAction) {
+                Button("Add", action: add).disabled(trimmed.isEmpty || tooLong)
+            }
+        }
+    }
+
+    private var tooLongText: String { String(localized: "Too long: up to \(KeysMap.maxLength) characters") }
+    private var failedText: String { String(localized: "Couldn't save on this computer. Try again.") }
+
+    private func add() {
+        guard !trimmed.isEmpty, !tooLong else { return }
+        failed = !onAdd()
+        if failed { announce(failedText) }
+    }
+
+    private func announce(_ text: String) { AccessibilityNotification.Announcement(text).post() }
 }
