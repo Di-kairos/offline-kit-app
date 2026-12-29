@@ -476,6 +476,7 @@ private func domain(_ name: String) -> NSDictionary { (UserDefaults.standard.per
     let op = KeysPrint.operation(map, date: .now)
     #expect(op.showsPrintPanel)
     #expect(op.printInfo.jobDisposition == .spool)
+    #expect(!op.printInfo.isVerticallyCentered)
     #expect(op.printInfo.dictionary()[NSPrintInfo.AttributeKey.jobSavingURL] == nil)
     let pdf = op.view?.dataWithPDF(inside: op.view?.bounds ?? .zero) ?? Data()   // лист собирается в памяти
     #expect(!pdf.isEmpty)

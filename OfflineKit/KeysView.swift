@@ -332,6 +332,7 @@ enum KeysPrint {
         info.jobDisposition = .spool
         info.horizontalPagination = .fit
         info.verticalPagination = .automatic
+        info.isVerticallyCentered = false   // короткая памятка начинается сверху листа, а не посередине
         info.topMargin = 48; info.bottomMargin = 48; info.leftMargin = 54; info.rightMargin = 54
         let width = info.paperSize.width - info.leftMargin - info.rightMargin
         let view = NSTextView(frame: NSRect(x: 0, y: 0, width: width, height: 100))
