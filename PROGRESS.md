@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "b9160e0"
+head: "3bcd451"
 tests: KitCore 136/136, OfflineKit 98/98
 last_session: 15
 last_reviewed: 2026-12-28
@@ -20,6 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "ark-hub S18 (2026-12-29, MacBook): D-037 — «Новий запис» окном (ca9d5c0, ревью Sonnet три раунда: 3 P1 → 1 P1 → чисто по P0/P1) и печать памятки с верха листа (3bcd451); OfflineKit 98/98, живьём проверено окно и превью печати. Запись ниже про «НЕ ЗАКОММИЧЕНО: KeysView.swift» закрыта. Не внесено: перенос строки внутри своего вопроса на печати (P2). Не проверено: бумага, сон с закрытой крышкой, macOS 14, второй Mac"
   - "ark-hub S16 (2026-12-28): сайт Digital Ark опубликован по «публикуй» Di-kairos — D-028; исходники страниц в site/, ревью текстов Codex gpt-6.3-astra high три прохода (Block → Needs changes → Approve). Код приложения не менялся, тесты не запускались. Не проверено: каталог из сети живым приложением. Ждёт Di-kairos: слово по текстам страниц, ru/uk версии сайта. Попутно: README называет разделы по-старому (My Mac, Plan, Check)"
   - "S15 (2026-12-23): ручная проверка «Ключів» — Touch ID, длина вопроса, «Збережено», печать до диалога работают; f8b54df fix: English system gets the English interface, not Ukrainian (D-027, Codex Approve, OfflineKit 97/97). НЕ ЗАКОММИЧЕНО: OfflineKit/KeysView.swift — «Новий запис» окном вместо alert (решение Di-kairos; тесты 97/97, живьём не открывалось, ревью не было). Дальше: живая проверка окна с отпечатком Di-kairos → ревью Codex → коммит; затем печать памятки в PDF и на бумаге"
   - "S14 (2026-12-22): бэклог CSV/PDF закрыт — 9fbaea0 fix: CSV formula guard catches a leading line break; a section title never ends a contents page (Codex gpt-6.2-sol medium: Approve с третьего прохода; OfflineKit 96/96). Дальше: ручная проверка Touch ID и печати «Ключів» с Di-kairos, заодно правки Pack 2.5 живьём"
