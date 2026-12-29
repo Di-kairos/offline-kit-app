@@ -13,10 +13,21 @@ struct PlanView: View {
             case nil:
                 ProgressView()
             case .failure(.budgetBelowMinimum(let needed, let budget)):
+                // Ничего не отведено (мало свободного места → запас по умолчанию съел всё) — это не ошибка, а шаг.
                 ContentUnavailableView {
-                    Label("Not enough space", systemImage: "externaldrive.badge.exclamationmark")
+                    if budget == 0 {
+                        Label("No space set aside yet", systemImage: "externaldrive")
+                    } else {
+                        Label("Not enough space", systemImage: "externaldrive.badge.exclamationmark")
+                    }
                 } description: {
-                    Text("The smallest kit needs \(formatBytes(needed)), and \(formatBytes(budget)) is set aside. Give it more space on This Mac or choose another disk.")
+                    if budget == 0 {
+                        Text("Nothing is set aside for the kit yet. The smallest kit needs \(formatBytes(needed)). Set the space on This Mac or choose another disk.")
+                    } else {
+                        Text("The smallest kit needs \(formatBytes(needed)), and \(formatBytes(budget)) is set aside. Give it more space on This Mac or choose another disk.")
+                    }
+                } actions: {
+                    Button("Open This Mac") { selection = .myMac }.buttonStyle(OutlineButtonStyle())
                 }
             case .success(let plan):
                 form(plan)

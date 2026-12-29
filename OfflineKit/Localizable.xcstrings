@@ -3422,6 +3422,22 @@
         }
       }
     },
+    "No space set aside yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Место под набор не отведено"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Місце під набір не відведено"
+          }
+        }
+      }
+    },
     "No tested recommendation for this Mac." : {
       "localizations" : {
         "ru" : {
@@ -3578,6 +3594,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Тут поки порожньо. Додайте назву або власні файли."
+          }
+        }
+      }
+    },
+    "Nothing is set aside for the kit yet. The smallest kit needs %@. Set the space on This Mac or choose another disk." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Под набор пока не отведено место. Самому маленькому набору нужно %@. Отведите место в разделе «Мой Mac» или выберите другой диск."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Під набір поки не відведено місця. Найменшому набору потрібно %@. Відведіть місце в розділі «Мій Mac» або виберіть інший диск."
           }
         }
       }
@@ -3770,6 +3802,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Відкрити сторінку архіву на сайті Kiwix"
+          }
+        }
+      }
+    },
+    "Open This Mac" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть «Мой Mac»"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відкрити «Мій Mac»"
           }
         }
       }
@@ -4220,6 +4268,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Збережено"
+          }
+        }
+      }
+    },
+    "Set aside space for the kit" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отведите место под набор"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відведіть місце під набір"
           }
         }
       }

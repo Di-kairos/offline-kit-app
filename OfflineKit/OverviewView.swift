@@ -167,6 +167,8 @@ struct OverviewView: View {
             kit = Step(section: .kit, detail: model.planHasModel ? Text("AI model and \(inc.count) knowledge archives")
                                                                      : Text("\(inc.count) knowledge archives"),
                        status: Text(verbatim: formatBytes(inc.reduce(0) { $0 + $1.sizeBytes })), done: true)
+        case .failure(.budgetBelowMinimum(_, 0))?:
+            kit = Step(section: .kit, detail: Text("Set aside space for the kit"), status: todo, done: false)
         case .failure?: kit = Step(section: .kit, detail: Text("Not enough space"), status: todo, done: false)
         case nil: kit = Step(section: .kit, detail: Text("Loading the catalog…"), status: todo, done: false)
         }
