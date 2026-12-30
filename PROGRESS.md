@@ -5,7 +5,7 @@ repo: https://github.com/Di-kairos/offline-kit-app
 status: active
 stack: [Swift 6, SwiftUI, Xcode]
 hosting: "Mac App Store (iOS вторым шагом); код только локально + GitHub"
-head: "835ad3a"
+head: "32e5f76"
 tests: KitCore 136/136, OfflineKit 98/98
 last_session: 15
 last_reviewed: 2026-12-28
@@ -20,6 +20,7 @@ links:
   content_source: ../offline-kit/
   reference_release_pipeline: ../notebook-pdf/
 next_actions:
+  - "ark-hub S19 (2026-12-30): вопрос из нескольких строк в «Ключах» хранится и печатается одной строкой (32e5f76 fix(keys): pasted multi-line question is stored as one line; D-037, дополнение). OfflineKit 98/98; ревью Codex gpt-6.2-sol: R1 1 P0 внесён, R2 1 P0 отклонён с причиной. Вживую вставка и печать не проверены"
   - "ark-hub S18 (2026-12-29): D-038 — проверки на macOS 14 не будет (Di-kairos); минимум 14.0 и строка листинга остаются, на 14–26 приложение не запускалось. Остаток Pack 5: сон с закрытой крышкой, второй Mac, бумага"
   - "ark-hub S18 (2026-12-29, MacBook): D-037 — «Новий запис» окном (ca9d5c0, ревью Sonnet три раунда: 3 P1 → 1 P1 → чисто по P0/P1) и печать памятки с верха листа (3bcd451); OfflineKit 98/98, живьём проверено окно и превью печати. Запись ниже про «НЕ ЗАКОММИЧЕНО: KeysView.swift» закрыта. Не внесено: перенос строки внутри своего вопроса на печати (P2). Не проверено: бумага, сон с закрытой крышкой, macOS 14, второй Mac"
   - "ark-hub S16 (2026-12-28): сайт Digital Ark опубликован по «публикуй» Di-kairos — D-028; исходники страниц в site/, ревью текстов Codex gpt-6.3-astra high три прохода (Block → Needs changes → Approve). Код приложения не менялся, тесты не запускались. Не проверено: каталог из сети живым приложением. Ждёт Di-kairos: слово по текстам страниц, ru/uk версии сайта. Попутно: README называет разделы по-старому (My Mac, Plan, Check)"
@@ -146,3 +147,4 @@ S16: число произведений в текстах — 4 600 (прило
 S16: D-030 — живой проход Review Notes: загрузка, докачка после перезапуска, пауза, сумма совпала; тесты 97/97 и 131/131; README — названия разделов как в приложении.
 S16: D-031 — кнопка «Download 1 Archive», строка про сервер, строка «Folder» на This Mac. Галочки My Kit не исправлены: три прохода ревью не сошлись, нужна развилка Di-kairos (D-031).
 S16: D-032 — ручной набор: после правки галочки в наборе ровно отмеченное, место само не дозаполняется. KitCore 136/136, OfflineKit 98/98, Codex Approve.
+S19 (ark-hub, 2026-12-30): вопрос из нескольких строк в «Ключах» — одной строкой; HEAD `32e5f76` fix(keys): pasted multi-line question is stored as one line. OfflineKit 98/98.
