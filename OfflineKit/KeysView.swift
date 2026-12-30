@@ -706,7 +706,7 @@ private struct KeysNewEntrySheet: View {
     /// Отказ только своей попытки «Додати»: чужая прежняя ошибка памятки в новом окне не показывается.
     @State private var failed = false
 
-    private var trimmed: String { question.trimmingCharacters(in: .whitespacesAndNewlines) }
+    private var trimmed: String { KeysMap.oneLine(question) }
     private var tooLong: Bool { trimmed.count > KeysMap.maxLength }
 
     var body: some View {

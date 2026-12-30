@@ -118,6 +118,14 @@ private func eraseAndCheck(_ vault: KeysVault) {
     map.delete(own)
     #expect(map.entry(own) == nil && !map.hidden.contains(own))
     #expect(map.addOwn(question: "   ", group: .money) == nil)
+    // Вставка в две строки — одна строка: перенос внутри вопроса ломал отступ на печати.
+    let twoLines = map.addOwn(question: "Де ключ\n\n  від   дачі?\r\n", group: .family)
+    let pasted = try #require(twoLines)
+    #expect(map.entry(pasted)?.question == "Де ключ від   дачі?")   // пробелы внутри строки целы
+    #expect(map.addOwn(question: " \n ", group: .money) == nil)
+    // Запись со старым переносом из связки читается уже одной строкой.
+    let old = Data(#"{"entries":[{"id":"keys.own.x","question":"Де\nфайл «Акт  2026.pdf»?","group":"family","location":"","inVault":false,"split":false,"vaultChecked":false,"drillChecked":false}],"hidden":[]}"#.utf8)
+    #expect(try JSONDecoder().decode(KeysMap.self, from: old).entry("keys.own.x")?.question == "Де файл «Акт  2026.pdf»?")
     map.update("keys.unknown") { $0.location = "x" }
     #expect(map.entries.allSatisfy { $0.id != "keys.unknown" })
 }

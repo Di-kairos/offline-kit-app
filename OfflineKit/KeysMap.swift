@@ -140,7 +140,7 @@ struct KeyEntry: Codable, Equatable, Identifiable {
         var e = self
         e.location = String(e.location.prefix(KeysMap.maxLength))
         if e.location != location { e.vaultChecked = false; e.drillChecked = false }
-        if let q = e.question { e.question = String(q.prefix(KeysMap.maxLength)) }
+        if let q = e.question { e.question = String(KeysMap.oneLine(q).prefix(KeysMap.maxLength)) }
         if !e.inVault { e.vaultChecked = false }
         if !e.split { e.drillChecked = false }
         return e
@@ -201,13 +201,20 @@ struct KeysMap: Codable, Equatable {
         if let i = entries.firstIndex(where: { $0.id == e.id }) { entries[i] = e } else { entries.append(e) }
     }
 
+    /// Вопрос одной строкой: перенос — в один пробел, края обрезаны; пробелы внутри строки не трогаем (имя файла).
+    /// Перенос ломал отступ на печати.
+    static func oneLine(_ s: String) -> String {
+        s.split(whereSeparator: \.isNewline).map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
+            .joined(separator: " ")
+    }
+
     /// Можно ли добавить ещё свою позицию (предел `maxOwn`).
     var canAddOwn: Bool { entries.filter { $0.question != nil }.count < Self.maxOwn }
 
     /// Своя позиция; nil — пустой вопрос, вопрос длиннее `maxLength` (молча не обрезаем) или предел числа позиций.
     @discardableResult
     mutating func addOwn(question: String, group: KeysGroup) -> String? {
-        let q = question.trimmingCharacters(in: .whitespacesAndNewlines)
+        let q = Self.oneLine(question)
         guard !q.isEmpty, q.count <= Self.maxLength, canAddOwn else { return nil }
         let e = KeyEntry(id: "keys.own." + UUID().uuidString, question: q, group: group)
         entries.append(e)
