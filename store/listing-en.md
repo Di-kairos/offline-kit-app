@@ -93,5 +93,6 @@ llm,internet,encyclopedia,knowledge,prepper,survival,emergency,blackout,checklis
 - Review Notes — `store/review-notes-en.md` (D-029): объяснение 4.2, сценарий по шагам, лицензии архивов.
 - Support URL — https://di-kairos.github.io/offline-kit-site/ · Privacy Policy URL —
   https://di-kairos.github.io/offline-kit-site/privacy.html (D-028).
-- Письмо Kiwix (contact@kiwix.org) — вежливое согласие на упоминание; решение Di-kairos.
+- Kiwix: согласие получено письмом 2026-12-30 (Ticket#166390; ark-hub D-014) — строка об этом в Review Notes. Оговорка
+  о товарных знаках в описании остаётся: Kiwix её не требует, просит только не писать двусмысленно.
 - Название: поиск в MAS (D-007) не проверяет права на знак — до Pack 6.

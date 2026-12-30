@@ -42,5 +42,6 @@ OTHER
 - Idle system sleep is prevented only during downloads and verification.
 - Sandbox: user-selected folder with an app-scoped bookmark, outgoing network, Keychain, printing (used for the Keys map). Collection PDF and CSV files are generated locally and saved through the system file exporter.
 - Digital Ark is independent of Kiwix, Wikipedia and LM Studio.
+- Kiwix confirmed by email (contact@kiwix.org, 30 December 2026, ticket 166390) that Digital Ark may mention Kiwix and download archives through its catalog and mirrors. The email is available on request.
 
 Contact: allregdata@proton.me
